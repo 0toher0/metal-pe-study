@@ -1,0 +1,41 @@
+{
+ "id": "130-4-5",
+ "type": "compare",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "압탕(riser·hot top) 역할 = 최종 응고부로 수축 보충. 슬리브로 압탕 응고 지연 → 수율"},
+  {"h": "2. 관련 이론", "guide": "Chvorinov 식 t=B(V/A)^n, 모듈러스 M=V/A, 압탕 조건 M_riser > M_casting, 테르밋 발열 반응식"},
+  {"h": "3. 본론 — 발열성 / 단열성 슬리브", "guide": "각각 원리·구성 재료·작동 + 장점, 비교표·압탕 그림"},
+  {"h": "4. 문제점 및 대책", "guide": "발열 슬리브의 가스·Al 오염·발열 불균일, 단열 슬리브의 흡습·강도 → 대책 표"},
+  {"h": "5. 최신 기술·동향", "guide": "발열·단열 복합(exo-insulating) 슬리브, 저불소·친환경 바인더, 폐자원 원료"},
+  {"h": "6. 결론(기술사 의견)", "guide": "대형·고모듈러스는 발열, 청정·원가는 단열 — 용도별 선택"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "**압탕(riser, 강괴의 hot top)** 은 주물·강괴에서 가장 늦게 응고하면서 응고 수축분의 용강을 공급하여 **수축공을 압탕부로 모으는 용탕 저장부** 다. 압탕을 그냥 두면 외부로 열을 빨리 잃어 빨리 굳으므로, 압탕 둘레에 **슬리브(sleeve)** 를 끼워 응고를 늦춘다.\n- **발열성 슬리브**: 자체 발열 반응으로 열을 공급\n- **단열성 슬리브**: 열전도가 낮은 재료로 열 손실을 차단\n- 목적은 같다 — **압탕 크기를 줄이면서 건전한 급탕을 확보하여 수율 향상**."},
+  {"h": "2. 관련 이론", "body": "**(1) Chvorinov 식(응고시간)**\n- t = B·(V/A)^n   (B: 주형 상수, n ≈ 2),  모듈러스 M = V/A\n- 압탕 조건: 압탕이 본체보다 늦게 응고해야 함 → 통상 M_압탕 ≥ 약 1.2 × M_주물\n- 슬리브는 압탕의 **유효 모듈러스** 를 키워(열 손실↓ 또는 열 공급↑) 같은 효과를 더 작은 압탕으로 얻게 한다.\n\n**(2) 발열 반응(테르밋형)**\n- Fe2O3 + 2Al → 2Fe + Al2O3   (강한 발열)\n- 산화제로 Fe2O3 외에 MnO2·질산염 등을 쓰기도 함\n\n```\n        보온재(발열 분말)  ↓\n      ┌─┬────────────┬─┐\n      │▓│   압탕부    │▓│ ← 슬리브(발열: 열 공급 / 단열: 열 차단)\n      │▓│  (늦게 응고) │▓│\n      ├─┴────────────┴─┤\n      │    본체(강괴·주물)│ ← 먼저 응고 → 압탕에서 급탕\n      └────────────────┘\n```"},
+  {"h": "3. 본론 — 발열성·단열성 압탕 슬리브", "body": "**(1) 발열성 압탕 슬리브(exothermic sleeve)**\n- 구성: Al 분말(연료) + 산화제(Fe2O3 등) + 내화 충전재 + 점결제\n- 작동: 용탕 열로 점화 → 테르밋 반응 발열 → 압탕 벽을 가열, 반응 후 잔류물이 단열층 역할\n- **장점**\n  - 열을 직접 공급하므로 압탕 연장 효과가 커 **압탕 크기를 가장 많이 줄일 수 있음** → 수율 향상\n  - 대형 강괴·두꺼운 단면(고모듈러스) 급탕에 유리\n  - 압탕 위치·형상 제약 완화\n\n**(2) 단열성 압탕 슬리브(insulating sleeve)**\n- 구성: 저밀도·저열전도 내화물(세라믹 파이버, 경량 내화 골재, 규산계 등) + 점결제\n- 작동: 열 공급 없이 **열 손실만 차단** 하여 압탕 응고를 지연\n- **장점**\n  - 연소 반응이 없어 **가스·연기·Al·산화물 오염이 적음** → 청정강·개재물 민감 강종에 유리\n  - 가격이 싸고 성능이 안정적(점화 불균일 없음), 취급·보관 용이\n  - 작업 환경(흄) 개선\n\n**(3) 비교**\n| 항목 | 발열성 슬리브 | 단열성 슬리브 |\n|---|---|---|\n| 원리 | 자체 발열로 열 공급 | 저열전도로 열 손실 차단 |\n| 주 재료 | Al 분말 + 산화제 + 내화재 | 세라믹 파이버·경량 내화재 |\n| 압탕 축소 효과 | 큼 | 중간 |\n| 청정도 영향 | 반응 생성물·가스 혼입 우려 | 적음 |\n| 비용 | 상대적으로 높음 | 상대적으로 낮음 |\n| 적합 용도 | 대형 강괴·고모듈러스 단면 | 청정강, 중소형, 원가 우선 |"},
+  {"h": "4. 문제점 및 대책", "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 발열 불균일·조기 연소 | 원료 혼합 불량, 입도 편차 | 혼합 조건 관리, 점화 특성 시험 |\n| 개재물·가스 혼입 | 반응 생성물·바인더 분해 가스 | 압탕부 크롭 여유, 저가스 바인더, 단열형 병용 |\n| 흡습 → 기포 | 슬리브 수분 | 건조 보관, 사용 전 예열 |\n| 강도 부족·파손 | 저밀도 단열재 | 강화 점결제, 취급 기준 |\n| 2차 수축공 | 압탕 보온 부족 | 상부 발열 보온재 투입, 슬리브 두께 적정화 |\n| 환경·흄 | 불소계 첨가제, 연소 | 저불소·친환경 조성 |"},
+  {"h": "5. 최신 기술·동향", "body": "- 발열과 단열을 한 몸에 결합한 **발열-단열 복합 슬리브** 가 일반화되고, 유기규소 슬래그·왕겨(rice husk) 등 **폐자원을 발열·단열 원료로 쓰는 연구** 가 진행 중이다.\n- 응고 해석으로 슬리브 종류·크기를 설계해 수율을 높인다."},
+  {"h": "6. 결론(기술사 의견)", "body": "- 두 슬리브는 '열을 더하느냐(발열) / 지키느냐(단열)'의 차이이며, **대형·고모듈러스는 발열성, 청정도·원가 우선은 단열성** 이 기본 선택 기준이다.\n- 현장에서는 복합형을 표준으로 하고, 압탕 비율·크롭량을 데이터로 관리해 수율과 품질을 함께 잡는 것이 바람직하다."}
+ ],
+ "keywords": ["압탕(riser·hot top)", "발열성 슬리브", "단열성 슬리브", "Chvorinov 식", "모듈러스", "테르밋 반응", "수율"],
+ "theories": [
+  {"name": "압탕과 Chvorinov 식", "summary": "압탕은 본체보다 늦게 응고해야 하며, 응고시간은 (V/A)^n에 비례 — 슬리브는 압탕의 유효 모듈러스를 키운다.", "links": [
+   {"title": "Wikipedia — Riser (casting)", "url": "https://en.wikipedia.org/wiki/Riser_(casting)", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Wikipedia — Chvorinov's rule", "url": "https://en.wikipedia.org/wiki/Chvorinov%27s_rule", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "발열 반응(테르밋)", "summary": "Al + 산화철 발열 반응 — 발열성 슬리브의 열원.", "links": [
+   {"title": "Wikipedia — Thermite", "url": "https://en.wikipedia.org/wiki/Thermite", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Effect of Mixing Condition of Raw Materials on the Thermal Properties of the Exothermic & Insulating (2009, 소성가공)", "url": "http://koreascience.or.kr/article/JAKO200927161764141.pdf", "source": "KoreaScience", "verified": "2026-10-03"}
+  ]},
+  {"name": "발열·단열 압탕재 연구", "summary": "폐자원(유기규소 슬래그·왕겨)을 이용한 발열·단열 압탕재 개발 — 최신 동향 근거.", "links": [
+   {"title": "Preparation and Performance Optimization of Organosilicon Slag Exothermic Insulating Riser (2022, Archives of Foundry Engineering)", "url": "http://journals.pan.pl/Content/126709/PDF/AFE%201_2023_11_final.pdf", "source": "Archives of Foundry Engineering (오픈액세스)", "verified": "2026-10-03"},
+   {"title": "Rice Husk Waste as an Exothermic Material for a Riser Sleeve for Steel Casting (2020, International Journal of Technology)", "url": "https://ijtech.eng.ui.ac.id/download/article/2544", "source": "International Journal of Technology (오픈액세스)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "원리 설명 뒤 '각각의 장점'을 따로 소제목으로 명시해야 한다. 압탕을 이용한 킬드강 편석·수축공 대책은 → 106-4-2 답안 참고.",
+ "books": "제강기능장(연속주조·조괴) / 제철제강공학(양훈영)",
+ "review_notes": "압탕 모듈러스 조건(약 1.2배)과 단열 슬리브 재료 구성을 교재·주조 핸드북과 대조할 것."
+}

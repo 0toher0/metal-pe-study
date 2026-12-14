@@ -1,0 +1,36 @@
+{
+ "id": "130-1-5",
+ "type": "concept",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(편석·편석도 정의)", "guide": "편석 정의 + 편석도 식(C/C0 또는 (C−C0)/C0) 한 줄"},
+  {"h": "2. 원리 — 분배계수와 농화(식)", "guide": "k = Cs/CL < 1 → 응고 진행 중 잔액 농화, Scheil 식 1줄"},
+  {"h": "3. 위치별 편석도(강괴 단면 그림) + 크기별 경향", "guide": "상부 정편석·하부 침강정 부편석·역V(A)·V·표층, 그림 + 위치 표 / 강괴가 클수록 편석도↑"},
+  {"h": "4. 현장 적용·결론", "guide": "원소별(S·P·C 큼) 차이와 압탕·크롭 위치 결정에 활용 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "**편석(segregation)** 은 응고 과정에서 용질 원소가 고르게 분포하지 못하고 특정 부위에 농화(정편석) 또는 결핍(부편석)되는 현상이다.\n- **편석도(편석비)** = C / C0  또는  (C − C0)/C0 × 100(%)  (C: 국부 농도, C0: 레이들 평균 농도)\n- 1보다 크면 정편석(+), 작으면 부편석(−)이며, 강괴에서는 **위치**와 **강괴 크기(응고 시간)** 에 따라 체계적으로 달라진다."},
+  {"h": "2. 원리 — 분배계수와 잔액 농화", "body": "- 평형분배계수 k = Cs / CL < 1 인 원소(C·S·P 등)는 고상이 용질을 덜 받아들여 남은 액상에 농화된다.\n- Scheil 식: CL = C0 · fL^(k−1)  → 응고 말기(fL→0)일수록 잔액 농도가 급증 → **마지막에 응고하는 부위(상부 중심)** 가 정편석\n- 농화된 잔액은 열·용질 자연대류와 응고 수축 흡인으로 이동하고, 농도가 낮은 등축정은 가라앉아 하부에 쌓인다 → 이것이 위치별 편석도 차이의 원인이다."},
+  {"h": "3. 위치·크기에 따른 편석도", "body": "**(1) 위치별 (킬드강 강괴 종단면)**\n```\n        ┌──────────┐  압탕부\n        │ ++ 상부  │  ← 정편석 최대(최종 응고부)\n        │  ╲ V ╱   │  ← 중심축 V편석(+)\n        │ /  │  \\  │  ← 중간 반경 역V(A)편석(+)\n        │/   │   \\ │\n        │ ── ▽ ── │  ← 하부 침강정 원뿔: 부편석(−)\n        └──────────┘  정반\n   표층 칠(chill)층: C0 부근(편석 거의 없음)\n```\n| 위치 | 편석 형태 | 편석도 |\n|---|---|---|\n| 표층(칠층) | 급랭, 용질 이동 적음 | ≈ 1 |\n| 주상정대 | 수지상간 미크로편석 | 거시적으로 ≈ 1 |\n| 중간 반경 | 역V(A)편석 — 농화액 상승 통로 | > 1 |\n| 중심축 | V편석 — 수축 흡인으로 농화액 유입 | > 1 |\n| 상부(압탕 아래) | 최종 응고부 | 최대(> 1) |\n| 하부 원뿔 | 저농도 등축정 침강·퇴적 | < 1(부편석) |\n\n**(2) 크기별**\n- 강괴가 클수록(단면·중량 ↑) 응고 시간 t ∝ (V/A)² 가 길어져 농화액 이동·결정 침강 시간이 늘어 **편석도가 커진다**(특히 상부 정편석·하부 부편석·A편석).\n- 소형 강괴는 응고가 빨라 편석도가 작고, 대형 단조용 강괴에서 문제가 가장 심하다."},
+  {"h": "4. 현장 적용·결론", "body": "- 원소별로는 k가 작은 **S·P·C** 의 편석도가 크고, Mn 등은 상대적으로 작다.\n- 편석도 분포는 압탕 크기, 상·하부 크롭(절단) 위치, 강괴 크기(H/D 비) 결정의 근거이며, 대형 강괴일수록 압탕 보온·저과열 주입으로 응고 말기를 관리해야 한다."}
+ ],
+ "keywords": ["편석도(편석비)", "분배계수 k", "정편석·부편석", "역V(A)편석", "V편석", "침강정 원뿔", "강괴 크기"],
+ "theories": [
+  {"name": "편석의 기본 개념", "summary": "응고 중 용질 재분배로 생기는 미크로·매크로 편석의 정의.", "links": [
+   {"title": "Wikipedia — Segregation (materials science)", "url": "https://en.wikipedia.org/wiki/Segregation_(materials_science)", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "Wikipedia — Scheil equation", "url": "https://en.wikipedia.org/wiki/Scheil_equation", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "강괴 매크로편석 수치해석", "summary": "강괴 내 위치별 편석 분포와 주형 형상·과열도의 영향을 계산으로 보여주는 연구 — 그림 감 잡기용.", "links": [
+   {"title": "MATHEMATICAL MODELLING OF MACROSEGREGATION IN INGOT CASTING (2018, Revista de Engenharia Térmica)", "url": "https://revistas.ufpr.br/reterm/article/download/64133/37438", "source": "Revista de Engenharia Térmica (오픈액세스)", "verified": "2026-10-03"},
+   {"title": "Modeling of macrosegregation in steel ingot: Influence of mold shape and melt superheat (2011, Metallic Materials)", "url": "http://www.kovmat.sav.sk/full.php?rr=49&cc=2&ss=143", "source": "Kovove Materialy", "verified": "2026-10-03"}
+  ]},
+  {"name": "대형 강괴의 수축공·개재물·편석", "summary": "36톤 강괴의 수축공·개재물·매크로편석 예측 — 강괴 크기 효과 이해.", "links": [
+   {"title": "Multiphase Model for the Prediction of Shrinkage Cavity, Inclusion and Macrosegregation in a 36-Ton Steel Ingot (2020, Frontiers in Materials)", "url": "https://www.frontiersin.org/articles/10.3389/fmats.2020.577290/pdf", "source": "Frontiers in Materials (오픈액세스)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "'크기에 따른' 부분(대형일수록 편석도↑)을 빠뜨리기 쉽다 — 위치 그림과 크기 경향을 둘 다 쓴다. 감소대책은 → 118-1-9, 발생거동 상세는 → 124-4-1, 킬드강 조괴 대책은 → 106-4-2 답안 참고.",
+ "books": "제강기능장(연속주조·조괴) / 제철제강공학(양훈영)",
+ "review_notes": "역V(A)·V편석과 하부 부편석 원뿔의 명칭·위치 그림, 편석도 정의식(C/C0 vs 백분율)을 교재와 대조할 것."
+}

@@ -1,0 +1,35 @@
+{
+ "id": "118-1-9",
+ "type": "cause",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "편석 = 응고 중 용질 불균일 분포. 미크로·매크로 구분 한 줄"},
+  {"h": "2. 발생 원리(식·그림)", "guide": "k = Cs/CL < 1 → 잔액 농화, 강괴 단면 편석 위치 간단 그림"},
+  {"h": "3. 종류와 감소대책(표)", "guide": "원인(성분·주입·주형·크기) → 대책 5~6행 표"},
+  {"h": "4. 현장 적용·결론", "guide": "강괴는 압탕·크롭, 연주는 EMS·경압하로 이어진다 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "**편석(segregation)** 은 용강이 응고할 때 C·S·P 등 용질 원소가 고상과 액상에 다르게 분배되어 강괴 내 성분이 불균일해지는 내부 결함이다.\n- **미크로편석**: 수지상정 가지 사이(수 μm~수백 μm)의 농도차 — 확산 소둔으로 일부 해소 가능\n- **매크로편석**: 강괴 단면 수준(cm~m)의 농도차 — 정편석(농화)·부편석(결핍), 열처리로 해소 불가\n- 편석부는 기계적 성질 불균일, 내부 균열, 수소 유기 균열(HIC), 가공 결함의 원인이 된다."},
+  {"h": "2. 발생 원리", "body": "- 분배계수 k = Cs / CL < 1 → 응고 계면 앞 액상에 용질 농화\n- Scheil 식: CL = C0·fL^(k−1) → 최종 응고부일수록 농도 급증\n- 농화액이 자연대류·응고 수축 흡인으로 이동하고, 저농도 등축정이 침강하여 매크로편석 형성\n```\n   ┌────────┐\n   │ ++++   │  상부 정편석(최종 응고)\n   │ ╲ │ ╱  │  V편석(중심) / 역V(A)편석(중간 반경)\n   │  ▽▽    │  하부 부편석(침강정)\n   └────────┘\n```"},
+  {"h": "3. 감소대책", "body": "| 구분 | 원인 | 감소대책 |\n|---|---|---|\n| 성분 | S·P 등 k 작은 원소 다량 | 용선 예비처리·2차정련으로 S·P 저감 |\n| 주입 온도 | 과열도 과대 → 주상정 발달·응고 지연 | 저과열 주입(적정 주입온도) |\n| 주입 속도·방법 | 난류·불균일 | 적정 주입속도, 하주법 |\n| 주형·압탕 | 상부 조기 응고 → 농화액 갇힘 | 상광형 주형 + 압탕 보온(발열·단열 슬리브, 보온재) |\n| 강괴 크기 | 대형일수록 응고 시간↑ | 강괴 중량·H/D 비 적정화 |\n| 응고 조직 | 주상정 과다 | 등축정 확대(저과열, 접종·교반) |\n| 특수 요구 | 고청정·무편석 요구 | ESR·VAR 재용해 |\n| 미크로편석 | 수지상간 농화 | 고온 확산 소둔(균질화) |"},
+  {"h": "4. 현장 적용·결론", "body": "- 강괴는 압탕부·하부 원뿔을 크롭(절단)하여 편석부를 제거하므로, 편석 저감이 곧 **수율 향상** 이다.\n- 연속주조에서는 같은 원리로 전자교반(EMS)과 경압하(soft reduction)가 중심편석 대책이 된다."}
+ ],
+ "keywords": ["편석", "미크로편석", "매크로편석", "분배계수", "저과열 주입", "압탕 보온", "ESR"],
+ "theories": [
+  {"name": "편석과 용질 재분배", "summary": "분배계수 k<1에 의한 잔액 농화(Scheil 식)가 편석의 근본 원리.", "links": [
+   {"title": "Wikipedia — Segregation (materials science)", "url": "https://en.wikipedia.org/wiki/Segregation_(materials_science)", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "Wikipedia — Scheil equation", "url": "https://en.wikipedia.org/wiki/Scheil_equation", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "강괴 매크로조직과 편석", "summary": "강괴 매크로조직(칠·주상정·등축정)이 편석 분포에 미치는 영향 연구.", "links": [
+   {"title": "INFLUENCE OF THE MACROSTRUCTURE ON SEGREGATION OF THE STEEL INGOT (2017, Litiyo i Metallurgiya)", "url": "https://lim.bntu.by/jour/article/download/1726/1720", "source": "Foundry Production and Metallurgy (오픈액세스)", "verified": "2026-10-03"},
+   {"title": "Wikipedia — Ingot", "url": "https://en.wikipedia.org/wiki/Ingot", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "재용해 정련(ESR)", "summary": "방향성 응고로 편석·개재물을 줄이는 고급강 재용해법.", "links": [
+   {"title": "Wikipedia — Electroslag remelting", "url": "https://en.wikipedia.org/wiki/Electroslag_remelting", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "정의만 길게 쓰고 대책을 나열식으로 끝내기 쉽다 — 원인→대책 표로 짝지어 쓴다. 위치·크기별 편석도는 → 130-1-5, 25점 확장판은 → 124-4-1·106-4-2 답안 참고.",
+ "books": "제강기능장(연속주조·조괴) / 제철제강공학(양훈영)"
+}

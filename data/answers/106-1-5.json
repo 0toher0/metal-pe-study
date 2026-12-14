@@ -1,0 +1,35 @@
+{
+ "id": "106-1-5",
+ "type": "concept",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "EMS = 교류 이동·회전 자기장으로 미응고 용강을 비접촉 교반하는 장치. 설치 목적 한 줄"},
+  {"h": "2. 원리(식·그림)", "guide": "F=J×B 로렌츠 힘, 회전 자장 그림. 교반 → 수지상 절단 → 등축정 핵"},
+  {"h": "3. 설치 이유(효과) 표", "guide": "등축정↑·중심편석↓·기공↓·표층 개재물↓·내부크랙↓ 5~6행"},
+  {"h": "4. 현장 적용·결론", "guide": "설치 위치(M·S·F) 한 줄, 과교반 시 백색대(負편석) 주의"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "**EMS(Electro-Magnetic Stirrer, 전자교반장치)** 는 주편 바깥에 설치한 코일에 **교류를 흘려 이동(또는 회전) 자기장**을 만들고, 미응고 용강에 유도된 전류와의 상호작용(로렌츠 힘)으로 **용강을 비접촉으로 교반**하는 장치이다.\n- 설치 이유: 응고 조직을 **주상정 → 등축정**으로 바꾸고 용질·개재물·기포 분포를 균일하게 하여 **중심편석·중심기공·내부크랙·표층 결함을 줄이기 위함**이다."},
+  {"h": "2. 원리", "body": "**(1) 구동력**\n- 이동 자장 B가 용강을 가로지르면 유도전류 J = σ(E + v×B) → 로렌츠 힘 F = J × B\n- 힘은 자장의 이동 방향으로 작용 → 용강이 자장을 따라 회전·선형 유동 (유도전동기와 같은 원리, 용강이 회전자 역할)\n\n**(2) 금속학적 효과의 연결**\n- 교반류 → 응고 계면의 수지상 가지 절단(재용해) → 떨어진 조각이 **등축정 핵**으로 작용\n- 과열도 소산(액상 온도 균일화) → 주상정 성장 억제, 등축정대 확대\n\n```\n   빌릿 단면(회전형 M-EMS)\n        코일\n     ┌──────────┐\n     │  ↻  ↻   │ ← 회전류\n 코일 │    ●    │ 코일   (●: 액심)\n     │  ↻  ↻   │\n     └──────────┘\n        코일\n```"},
+  {"h": "3. 설치 이유(효과)", "body": "| 효과 | 기구 | 개선 품질 |\n|---|---|---|\n| 등축정률 증가 | 수지상 절단·과열도 소산 | 조직 균일, 가공성↑ |\n| 중심편석 저감 | 농화 용강의 국부 집적 방지, 등축정이 잔류 액상 분산 | 선재·후판 중심 편석 |\n| 중심기공(porosity) 저감 | 등축정 → 브리지(bridging) 억제, 수축 보급 원활 | 내부 건전성 |\n| 표층 개재물·기포 저감(M-EMS) | 응고 계면 세정(washing) 효과 | 표면·표층 결함 |\n| 내부크랙 감소 | 주상정 축소로 취약 계면 감소 | 내부 품질 |\n| 셸 균일화 | 탕면·몰드 내 온도 균일 | 표면 크랙·브레이크아웃 저감 |\n\n- 한계: 과도한 교반은 응고 계면의 농화 용질을 씻어 **백색대(white band, 負편석대)** 를 만들고, 몰드 내 과교반은 파우더 혼입을 일으킨다."},
+  {"h": "4. 현장 적용·결론", "body": "- 설치 위치에 따라 **M-EMS(몰드)·S-EMS(2차냉각대)·F-EMS(응고 말기)** 로 나뉘며, 목적(표층 청정 vs 중심 편석)에 맞게 조합한다(→ 118-3-4 답안 참고).\n- 빌릿·블룸의 고탄소 선재강, 베어링강처럼 중심편석이 민감한 강종에서 필수 설비이며, 교반 세기는 강종별로 최적화해야 한다."}
+ ],
+ "keywords": ["EMS", "로렌츠 힘", "등축정", "중심편석", "중심기공", "백색대", "M·S·F-EMS"],
+ "theories": [
+  {"name": "로렌츠 힘", "summary": "이동 자장에 의한 유도전류와 자기장의 상호작용 — EMS 교반력의 원리.", "links": [
+   {"title": "Wikipedia — Lorentz force", "url": "https://en.wikipedia.org/wiki/Lorentz_force", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "EMS 유동·응고 해석", "summary": "몰드 EMS의 유동·응고, Joule 가열을 다룬 연구.", "links": [
+   {"title": "STUDY OF FLUID FLOW AND SOLIDIFICATION IN BILLET CASTER CONTINUOUS CASTING MOLD WITH ELECTROMAGNETIC STIRRING (2018, AMM)", "url": "http://journals.pan.pl/Content/103505/PDF/AMM-2018-1-55-Kumar.pdf", "source": "Archives of Metallurgy and Materials", "verified": "2026-10-03"},
+   {"title": "Electromagnetic Stirring and Joule Heating in Continuous Casting Mold (2022, IJERA)", "url": "https://doi.org/10.56896/ijera.2022.1.1.004", "source": "IJERA", "verified": "2026-10-03"}
+  ]},
+  {"name": "수지상 응고와 편석", "summary": "주상정·수지상 성장과 편석 — EMS가 바꾸려는 대상.", "links": [
+   {"title": "Wikipedia — Dendrite (metal)", "url": "https://en.wikipedia.org/wiki/Dendrite_(metal)", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Wikipedia — Segregation (materials science)", "url": "https://en.wikipedia.org/wiki/Segregation_(materials_science)", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "'교반한다'로 끝내지 말고 '등축정 → 편석·기공 저감'으로 이어지는 금속학적 이유를 써야 점수가 된다. 위치별 효과 → 118-3-4, 제동장치 → 124-1-9 답안 참고.",
+ "books": "제강기능장(연속주조·조괴) / 제철제강공학(양훈영)"
+}

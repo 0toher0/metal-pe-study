@@ -1,0 +1,33 @@
+{
+ "id": "133-1-8",
+ "type": "cause",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "노즐 막힘 = 턴디시 노즐·SEN 내벽에 Al2O3 등이 부착·성장해 유로가 좁아지는 현상. 영향(주속 저하·편류·연주 중단) 한 줄"},
+  {"h": "2. 원인·기구(반응식·그림)", "guide": "탈산 생성물 부착, 재산화(공기 흡인), 내화물–용강 반응, 응고(온도) 4가지 + 반응식 + 노즐 단면 그림"},
+  {"h": "3. 대책(원인–대책표)", "guide": "청정강화·Ca 처리·Ar 취입·무산화 실링·노즐 재질·온도 관리 표"},
+  {"h": "4. 현장 적용·결론", "guide": "스토퍼 위치·Ar 배압 모니터링으로 조기 감지, 막힘 시 노즐 교환 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "턴디시 노즐 막힘(nozzle clogging)은 턴디시에서 몰드로 용강을 주입하는 **상부 노즐·슬라이드 게이트·침지노즐(SEN) 내벽에 Al2O3 등 고융점 개재물이 부착·성장**하여 유로가 좁아지는 현상이다.\n- 주로 **Al 킬드강**에서 심하며, 주속 저하·몰드 내 편류(탕면 변동)·부착물 탈락에 의한 개재물 결함을 일으키고, 심하면 연연주를 중단시킨다."},
+  {"h": "2. 원인·기구", "body": "**(1) 탈산 생성물 부착(주원인)**\n- 2[Al] + 3[O] = Al2O3(s)  — 용강 중 미세 Al2O3가 노즐 벽에 충돌·소결되어 망상으로 성장\n\n**(2) 재산화**\n- 노즐 이음부·슬라이드 게이트 틈으로 공기 흡인(노즐 내부 부압) → 새 Al2O3 생성\n\n**(3) 내화물–용강 반응**\n- 알루미나–흑연질 노즐: SiO2(내화물) + C → SiO(g) + CO(g), 계면에서 [Al]이 이들을 환원해 벽면에 Al2O3 생성\n  - 3SiO(g) + 2[Al] = Al2O3 + 3[Si],  3CO(g) + 2[Al] = Al2O3 + 3[C]\n\n**(4) 온도 저하**\n- 과열도 부족·노즐 예열 불량 → 벽면 용강 응고, 고Ti강 등에서 TiN 동반 부착\n\n```\n    턴디시\n  ──┐     ┌──\n    │▓   ▓│  ← 노즐 벽 부착물(Al2O3 망상)\n    │▓▓ ▓▓│     → 유로 축소, 편류\n    │▓   ▓│\n    └┐   ┌┘   침지노즐(SEN) 토출공\n  ~~~~~~~~~~ 몰드 탕면\n```"},
+  {"h": "3. 대책", "body": "| 원인 | 대책 |\n|---|---|\n| Al2O3 개재물 | 2차정련 청정화(RH·버블링으로 부상분리), **Ca 처리**로 저융점 칼슘 알루미네이트(12CaO·7Al2O3 부근) 액상화 |\n| 재산화 | 레이들–턴디시 롱노즐·턴디시–몰드 이음부 **Ar 실링**, 턴디시 플럭스 피복 |\n| 부착·소결 | 노즐 내부 **Ar 취입**(다공질 내화물·슬릿)으로 벽면 가스막 형성·부착물 박리 |\n| 내화물 반응 | SiO2·C 낮은 노즐 내층, CaO·ZrO2계 등 비반응성 재질 적용 |\n| 온도 | 노즐 충분 예열, 적정 과열도 유지 |\n\n- Ca 처리는 Ca 과다 시 CaS 생성으로 오히려 막힘을 일으키므로 Ca/Al 비·S 함량을 함께 관리한다."},
+  {"h": "4. 현장 적용·결론", "body": "- 스토퍼 위치(또는 슬라이드 게이트 개도)가 같은 주속에서 점점 커지면 막힘 진행 신호 → Ar 유량·배압 조정, 한계 시 **주조 중 노즐 교환**.\n- 기술사 의견: 노즐 막힘은 노즐 문제가 아니라 **2차정련 청정도와 재산화 관리의 결과**다. 정련–턴디시–노즐을 한 흐름으로 관리해야 근본 대책이 된다."}
+ ],
+ "keywords": ["노즐 막힘", "Al2O3 부착", "Ca 처리", "Ar 취입", "재산화", "침지노즐(SEN)"],
+ "theories": [
+  {"name": "노즐 막힘 생성 기구와 방지", "summary": "Al2O3 부착·재산화·내화물 반응 등 막힘 기구와 Ar 취입·Ca 처리·노즐 재질 대책을 정리한 리뷰.", "links": [
+   {"title": "Formation and Prevention of Nozzle Clogging during the Continuous Casting of Steels: A Review (2023, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-376/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Methods of Eliminating the Phenomenon of Ladle Nozzle Clogging (2012, Archives of Metallurgy and Materials)", "url": "http://journals.pan.pl/Content/86275/PDF/10172%20Volume%2057%20Issue%201-41%20paper.pdf.pdf", "source": "Archives of Metallurgy and Materials (오픈액세스)", "verified": "2026-10-03"}
+  ]},
+  {"name": "개재물 개질(Ca 처리)", "summary": "Ca 처리로 고상 Al2O3를 액상 칼슘 알루미네이트로 바꿔 막힘을 줄이는 원리와 한계.", "links": [
+   {"title": "Influence of Inclusions Modification on Nozzle Clogging (2012, Archives of Metallurgy and Materials)", "url": "http://journals.pan.pl/Content/86283/PDF/10172%20Volume%2057%20Issue%201-42%20paper.pdf.pdf", "source": "Archives of Metallurgy and Materials (오픈액세스)", "verified": "2026-10-03"},
+   {"title": "Research on ladle nozzle clogging during continuous casting of non-oriented electrical steel with high silicon (2019, Archives of Metallurgy and Materials)", "url": "http://journals.pan.pl/Content/110159/PDF/AMM-2019-1-37-Kong.pdf", "source": "Archives of Metallurgy and Materials (오픈액세스)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "원인을 'Al2O3 부착' 하나로 끝내지 말고 재산화·내화물 반응·온도까지 분류해야 점수가 나온다. → 가스취입 방식 상세는 109-2-4 답안 참고.",
+ "books": "제강기능장(연속주조·조괴) / 제철제강공학(양훈영)",
+ "review_notes": "알루미나–흑연질 노즐의 SiO/CO 기구 반응식과 Ca 처리 목표 상(12CaO·7Al2O3 부근)을 교재로 대조할 것."
+}
