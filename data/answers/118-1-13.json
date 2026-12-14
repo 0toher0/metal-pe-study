@@ -1,0 +1,86 @@
+{
+ "id": "118-1-13",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요(정의)",
+   "guide": "Kroll법 = TiCl4를 Mg로 환원해 스펀지 Ti를 얻는 배치식 공정. Ti 생산의 주류"
+  },
+  {
+   "h": "2. 원리(반응식·공정 흐름)",
+   "guide": "염화 → 정제 → Mg 환원 → 진공분리 → MgCl2 전해 재순환. 반응기 개략도"
+  },
+  {
+   "h": "3. 특징(장단점 표)",
+   "guide": "순도·산소 제어 장점 vs 배치식·생산성·에너지 단점, Hunter법 1행 비교"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "연속화(TiRO·Armstrong)·직접 전해(FFC) 동향 1~2줄"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "**Kroll법**은 정제한 **사염화타이타늄(TiCl4)을 Ar 분위기의 강제 반응용기에서 용융 Mg로 환원**하여 다공질의 **스펀지 Ti**를 얻는 금속열환원법이다.\n- Ti는 산소·질소와 친화력이 매우 커 산화물 직접 환원이 어렵기 때문에 염화물을 거치며, 현재 상업 Ti 생산의 대부분을 차지한다."
+  },
+  {
+   "h": "2. 원리",
+   "body": "**(1) 반응식**\n- 염화: TiO2 + 2Cl2 + C = TiCl4 + CO2 (약 900~1000℃, 유동층)\n- 환원: TiCl4(g) + 2Mg(l) = Ti(s) + 2MgCl2(l)  (강한 발열, 약 800~900℃)\n- 재생: MgCl2 = Mg + Cl2 (용융염 전해) → Mg는 환원에, Cl2는 염화에 재사용\n\n**(2) 공정 흐름**\n```\n 루틸/Ti 슬래그 -> [chlorination] -> TiCl4 -> [distillation] -> 정제 TiCl4\n                                                        |\n           Mg(l) ---------------------------------------> [reduction, Ar, 800-900 C]\n                                                        |\n                         MgCl2 tapping <-----------------+\n                                                        v\n           [vacuum distillation ~1000 C] -> Ti sponge -> crushing -> VAR ingot\n                    |\n                    +-> Mg, MgCl2 회수 -> [MgCl2 electrolysis] -> Mg + Cl2 재순환\n```\n- 반응열이 커서 TiCl4 공급속도로 온도를 제어하고, 생성 MgCl2(융점 약 714℃)는 주기적으로 배출한다."
+  },
+  {
+   "h": "3. 특징",
+   "body": "| 구분 | 내용 |\n|---|---|\n| 장점 | 고순도·저산소 스펀지, 공정 성숙·대형화(배치당 수 t~10 t급), Mg·Cl2 재순환 |\n| 단점 | 배치식(1 사이클 수일), 진공분리·전해에 에너지 다소비, 스펀지 후처리(파쇄·용해) 필요 |\n| 품질 인자 | TiCl4 순도(V·Fe·O), 반응기 Fe 오염, 대기(O·N) 혼입 차단 |\n| Hunter법 비교 | Na 환원(TiCl4 + 4Na = Ti + 4NaCl), 분리는 침출 — 미세 분말 생성, 현재는 거의 쓰지 않음 |"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- Ti 가격이 높은 주된 원인이 Kroll법의 배치식·저생산성이므로, TiCl4 연속 환원(TiRO, Armstrong)과 TiO2 직접 전해(FFC) 등 대체 공정이 개발되고 있다.\n- 기술사 의견: 단기적으로는 반응기 대형화·열 제거 개선과 Mg·Cl2 재순환 효율 향상이 원가 절감의 현실적 수단이다."
+  }
+ ],
+ "keywords": [
+  "Kroll법",
+  "TiCl4 Mg 환원",
+  "스펀지 Ti",
+  "진공증류 분리",
+  "MgCl2 전해 재순환",
+  "배치식"
+ ],
+ "theories": [
+  {
+   "name": "Kroll 공정 개요",
+   "summary": "TiCl4의 Mg 환원, 진공분리, Mg·Cl2 재순환의 공정 흐름과 한계.",
+   "links": [
+    {
+     "title": "Wikipedia — Kroll process",
+     "url": "https://en.wikipedia.org/wiki/Kroll_process",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Production Technology of Titanium by Kroll Process (2020, 한국자원리싸이클링학회지)",
+     "url": "https://j-kirr.or.kr/articles/pdf/jP9v/kirr-2020-029-04-0.pdf",
+     "source": "Journal of the Korean Institute of Resources Recycling",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "실조업 사례",
+   "summary": "일본 OTC의 스펀지 Ti 생산 방식(반응기 대형화·진공분리).",
+   "links": [
+    {
+     "title": "Titanium Sponge Production Method by Kroll Process at OTC (2017, MATERIALS TRANSACTIONS)",
+     "url": "https://www.jstage.jst.go.jp/article/matertrans/58/3/58_MK201634/_pdf",
+     "source": "MATERIALS TRANSACTIONS (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "반응식 3개(염화·환원·전해 재생)와 흐름도가 핵심 — 환원 반응만 쓰면 감점된다. 25점형 Kroll 공정 → 127-4-3, Hunter법 → 109-2-2, TiRO법 → 124-4-6 답안 참고.",
+ "books": "비철금속 고온제련 원리",
+ "review_notes": "Kroll 환원 온도·진공분리 온도, 배치 규모와 사이클 시간을 교재 수치로 대조할 것."
+}

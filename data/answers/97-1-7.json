@@ -1,0 +1,33 @@
+{
+ "id": "97-1-7",
+ "type": "concept",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "공침 = 용해도상 침전하지 않을 성분이 주 침전물에 끌려 함께 침전되는 현상"},
+  {"h": "2. 기구(흡착·흡장·혼정)", "guide": "3가지 기구 그림 + Fe(OH)3 가수분해 반응식"},
+  {"h": "3. 이용과 폐해(표)", "guide": "As·Sb·Ge 제거에 이용(장점) vs Zn·Cu·In 손실(단점), 영향 인자"},
+  {"h": "4. 현장 적용·결론", "guide": "pH·온도·숙성·종자로 제어 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "공침(co-precipitation)은 침출액 정제 중 어떤 성분을 침전시킬 때, 그 조건에서는 단독으로 침전하지 않아야 할 다른 이온이 **주 침전물에 흡착·포획되어 함께 침전**되는 현상이다.\n- 습식제련에서는 불순물 제거에 **적극 이용**하기도 하지만, 유가금속 **손실 원인**이 되기도 한다."},
+  {"h": "2. 기구", "body": "**대표 반응(철 가수분해)**\n- Fe3+ + 3H2O → Fe(OH)3(s) + 3H+\n- 생성된 수산화제2철 콜로이드가 비표면적이 커서 AsO4 3−·Sb·Ge 등을 붙잡아 함께 침전\n\n| 기구 | 내용 |\n|---|---|\n| 표면 흡착 | 침전 입자 표면에 이온이 전기적으로 흡착(콜로이드·겔상 침전에서 큼) |\n| 흡장(occlusion) | 결정 성장 중 주변 용액·이온이 입자 내부에 갇힘 |\n| 혼정(고용체 형성) | 이온 반경·전하가 비슷한 이온이 격자 자리를 치환해 들어감 |\n\n```\n  ○ ○ 불순물 이온       ┌──────────┐\n     ↘ 흡착 →          │ Fe(OH)3  │ ← 표면에 붙음\n                       │  ● 갇힘  │ ← 흡장\n                       │  ◆ 치환  │ ← 혼정\n                       └──────────┘\n```"},
+  {"h": "3. 이용과 폐해", "body": "| 구분 | 예 | 비고 |\n|---|---|---|\n| 이용(정제) | 아연 중성침출 시 Fe(OH)3와 As·Sb·Ge 공침 제거 | 전해 시 수소 발생·역용해 유발 원소 제거 |\n| 이용(회수) | 미량 성분을 담체 침전에 모아 농축 | 희유금속 회수 |\n| 폐해(손실) | Zn·Cu·In 등이 수산화철·자로사이트에 함께 들어감 | 회수율 저하 |\n| 폐해(여과) | 겔상 침전 → 여과성 악화, 모액 흡장 | 고액분리 부하 |\n\n**영향 인자**: pH 상승 속도(급하면 공침↑), 온도(높으면 결정성 침전·공침↓), 침전 숙성 시간, 종자(seed) 첨가, 불순물/주성분 농도비"},
+  {"h": "4. 현장 적용·결론", "body": "- 제거하려는 불순물은 Fe/불순물 비를 충분히 확보해 공침을 유도하고, 유가금속 손실은 pH를 서서히 올리고 고온·종자 첨가로 결정성 침전(침철석 등)을 만들어 줄인다.\n- 기술사 의견: 공침은 '불순물 제거의 도구'이자 '회수율 손실의 원인'이므로, 정액 공정은 두 효과의 균형으로 설계해야 한다."}
+ ],
+ "keywords": ["공침", "흡착", "흡장", "혼정", "Fe(OH)3", "As·Sb·Ge 제거"],
+ "theories": [
+  {"name": "공침의 기구", "summary": "흡착·흡장·혼정(inclusion) 3가지 공침 기구와 분석화학·분리 응용.", "links": [
+   {"title": "Wikipedia — Coprecipitation", "url": "https://en.wikipedia.org/wiki/Coprecipitation", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "공침을 이용한 회수 사례", "summary": "폐 Ni-MH 전지 침출액에서 공침과 용매추출로 이트륨을 회수한 연구.", "links": [
+   {"title": "Yttrium Recovery Process from Leaching Solution of Spent Ni-MH Batteries Using Coprecipitation and Solvent Extraction (2022, SERDJ)", "url": "https://www.jstage.jst.go.jp/article/serdj/29/2/29_79/_pdf", "source": "Solvent Extraction Research and Development Japan (J-STAGE)", "verified": "2026-10-03"}
+  ]},
+  {"name": "습식제련 정액 흐름", "summary": "침출 → 정액(불순물 제거) → 회수 흐름에서 공침이 일어나는 위치.", "links": [
+   {"title": "위키백과: Hydrometallurgy", "url": "https://en.wikipedia.org/wiki/Hydrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "공침의 '이용(As·Sb·Ge 제거)'과 '폐해(유가금속 손실)'를 함께 써야 완성도가 높다. 같은 주제 → 133-1-12, Fe 제거 시 산화제 선첨가 → 97-2-4 답안 참고.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

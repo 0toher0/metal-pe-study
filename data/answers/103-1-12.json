@@ -1,0 +1,86 @@
+{
+ "id": "103-1-12",
+ "type": "concept",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요(정의)",
+   "guide": "개량처리 = Na·Sr 미량 첨가로 공정 Si를 판상→섬유상 미세화. 목적(인성·연신)"
+  },
+  {
+   "h": "2. 원리(상태도·기구)",
+   "guide": "Al-Si 공정(약 12.6% Si, 577℃) 그림 + 불순물 유도 쌍정(IIT)·과냉 증가"
+  },
+  {
+   "h": "3. 개량제 비교표",
+   "guide": "Na·Sr·Sb(+P는 과공정 초정 Si 미세화) 첨가량·지속성·문제점"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "Sr 수소 흡수·과개량, 열분석으로 개량도 관리"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "Al-Si 합금(실루민, 아공정~공정 조성)의 **공정 Si는 무처리 시 조대한 판상·침상**으로 정출되어 응력집중원이 되므로 연신율·인성이 낮다. **개량처리(modification)**는 Na·Sr 등을 미량 첨가해 공정 Si를 **미세한 섬유상(fibrous)**으로 바꾸는 용탕처리다.\n- 효과: 연신율·충격치·피로강도 향상, 주조성(유동성) 개선."
+  },
+  {
+   "h": "2. 원리",
+   "body": "**(1) Al-Si 공정형 상태도(개략)**\n```\n 온도(℃)\n  660 ●＼                         ／ Si 초정\n        ＼  L                   ／\n  577 ───●──────── 공정점(약 12.6% Si) ──\n        α-Al + (Al-Si 공정)\n        └───────────────────────── Si wt%\n   개량 시: 공정 온도 약 5~10℃ 저하(과냉), 공정점이 고Si 쪽으로 이동\n```\n**(2) 기구**\n- 불순물 유도 쌍정(IIT): Na·Sr 원자가 Si 성장면에 흡착해 쌍정을 다수 형성 → Si가 한 방향으로 크게 자라지 못하고 가지 친 섬유상으로 성장\n- 성장 억제(TPRE 기구 차단) + 과냉 증가로 공정 Si의 핵생성·성장 양식 변화\n- 결과: 판상 Si(수십 μm) → 섬유상 Si(수 μm 이하)"
+  },
+  {
+   "h": "3. 개량제 비교",
+   "body": "| 구분 | Na | Sr | Sb | (참고) P |\n|---|---|---|---|---|\n| 첨가량(약) | 0.005~0.015% | 0.01~0.03% | 0.1~0.3% | 수십 ppm |\n| 효과 | 강력·즉효 | 강력, 잠복기 필요 | 층상 미세화(완전 섬유화 아님) | 과공정 초정 Si 미세화(AlP 핵) |\n| 지속성(fading) | 짧음(증발·산화, 수십 분) | 김(재용해 후에도 일부 유지) | 영구적 | — |\n| 첨가 형태 | 금속 Na, Na염 플럭스 | Al-10Sr 모합금 | Al-Sb 모합금 | Cu-P 모합금 |\n| 문제점 | 과개량 시 조대 밴드, 내화물 침식 | 수소 흡수·기공 증가 경향 | Na·Sr과 혼용 시 상쇄 | Na·Sr 개량과 상충 |\n\n- P는 Na·Sr과 반응(Na3P 등)해 개량 효과를 떨어뜨리므로 아공정 합금에서는 P 함량을 낮게 관리한다."
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 개량도는 열분석(공정 온도 저하량)이나 조직 등급 비교로 관리하고, Sr 처리 시에는 탈가스를 강화한다.\n- 금형주조처럼 냉각이 빠르면 무처리로도 어느 정도 미세화되므로 사형주조·후육 주물에서 효과가 크다.\n- 기술사 의견: 지속성이 긴 Sr 모합금이 주류이며, 미세화(Al-Ti-B)와 병행 시 Sr과 B의 상호작용(효과 감소)을 함께 관리해야 한다."
+  }
+ ],
+ "review_notes": "Na·Sr·Sb 첨가량 범위와 지속시간, Sr-B 상호작용은 주조 교재로 확인 필요.",
+ "keywords": [
+  "개량처리(modification)",
+  "Al-Si 공정",
+  "공정 Si 섬유화",
+  "Na·Sr 개량제",
+  "불순물 유도 쌍정",
+  "과개량"
+ ],
+ "theories": [
+  {
+   "name": "Al-Si 합금과 개량",
+   "summary": "Na·Sr·Sb가 서랭 시 조대 공정 Si를 막는 개량제로 쓰인다.",
+   "links": [
+    {
+     "title": "Wikipedia — Aluminium–silicon alloys",
+     "url": "https://en.wikipedia.org/wiki/Aluminium%E2%80%93silicon_alloys",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "Sr·Na 개량의 효과 비교",
+   "summary": "AlSi7Mg 등에서 Na·Sr 개량 후 조직·기계적 성질 변화를 비교한 연구.",
+   "links": [
+    {
+     "title": "Strontium As a Structure Modifier for Non-binary Al–Si Alloy (2012, Acta Polytechnica)",
+     "url": "https://ojs.cvut.cz/ojs/index.php/ap/article/download/1580/1412",
+     "source": "Acta Polytechnica (오픈액세스)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Usable Properties of AlSi7Mg Alloy after Sodium or Strontium Modification (2016, Archives of Foundry Engineering)",
+     "url": "http://journals.pan.pl/Content/101908/PDF/afe-2016-0064.pdf",
+     "source": "Archives of Foundry Engineering (오픈액세스)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "개량처리를 결정립 미세화(α-Al 핵생성, Al-Ti-B)와 혼동하지 말 것 — 개량은 공정 Si의 형상 제어다. 미세화는 → 103-4-6, 용탕처리 전체는 → 121-1-13 답안 참고.",
+ "books": "실전 금속재료 기술사(비철재료) — 용해·용탕처리 실무는 일부만"
+}

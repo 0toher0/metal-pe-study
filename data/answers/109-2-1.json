@@ -1,0 +1,114 @@
+{
+ "id": "109-2-1",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "방연석(PbS)은 직접 C 환원이 안 됨 → 배소로 PbO(·PbSO4)를 만든 뒤 환원. 종류: 탄소환원(배소-환원)·반응환원(배소-반응) + 침전법 비교"
+  },
+  {
+   "h": "2. 관련 이론",
+   "guide": "PbS 탄소 환원 불가 이유(ΔG°), PbO 환원 용이성(엘링감), 배소 반응식"
+  },
+  {
+   "h": "3. 본론 — 환원반응의 종류",
+   "guide": "① 탄소(CO) 환원 — 소결배소+용광로 ② 반응 환원 — PbS+2PbO, PbS+PbSO4 ③ (참고) 침전법·ISP·직접제련. 비교표·흐름도"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "guide": "슬래그 Pb 손실, 규산납, Zn 거동, SO2·Pb 분진 → 대책 표"
+  },
+  {
+   "h": "5. 최신 동향",
+   "guide": "QSL·Kivcet·TSL 직접제련(산화대+환원대 일체화)"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "원료 S·Zn 함량에 따른 방식 선택, 환경(Pb·SO2) 관리"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "납의 주 광석은 방연석(PbS)이다. 황화물은 탄소로 직접 환원되지 않으므로 먼저 **배소(산화·소결배소)**로 S를 제거해 PbO(일부 PbSO4)를 만든 뒤 금속 Pb로 환원한다.\n- 배소 후 환원반응은 크게 **① 탄소(CO) 환원법(배소-환원법)**과 **② 반응 환원법(배소-반응법, PbS와 PbO/PbSO4의 상호반응)**으로 나뉜다.\n- 배소 없이 Fe로 S를 빼앗는 **침전법**, 산화·환원을 한 노에서 하는 **직접제련(QSL 등)**과 구분해 쓴다."
+  },
+  {
+   "h": "2. 관련 이론",
+   "body": "**(1) PbS를 직접 C로 환원할 수 없는 이유**\n- 2PbS + C = 2Pb + CS2 : ΔG° 큰 양수(CS2가 불안정) → 진행 불가\n- 따라서 S를 산소로 먼저 바꾼다: 2PbS + 3O2 = 2PbO + 2SO2 (발열)\n- 일부 황산염 생성: PbS + 2O2 = PbSO4\n\n**(2) PbO 환원의 용이성**\n- 엘링감 도표에서 PbO 선은 위쪽(불안정 산화물) → CO·C로 비교적 낮은 온도에서 환원\n- PbO + CO = Pb + CO2 (발열, 넓은 온도에서 자발),  PbO + C = Pb + CO\n\n**(3) 반응 환원의 열역학**\n- PbS + 2PbO = 3Pb + SO2,  PbS + PbSO4 = 2Pb + 2SO2\n- SO2가 기체로 빠져나가며(엔트로피 증가) 고온에서 자발 → 탄소 없이 황화물 자신이 환원제 역할"
+  },
+  {
+   "h": "3. 본론 — 배소 후 환원반응의 종류",
+   "body": "**① 탄소 환원법(배소-환원법, roast-reduction)**\n- 공정: 소결배소(드와이트-로이드 소결기, 약 1000℃ 전후로 S 제거 + 괴성화) → 용광로(shaft furnace)에서 코크스로 환원\n- 반응: PbO + CO = Pb + CO2,  C + CO2 = 2CO\n- 규산납 분해: PbSiO3 + CaO + CO = Pb + CaSiO3 + CO2 (석회·Fe 산화물로 슬래그를 만들어 PbO를 유리)\n- 특징: 대규모·연속, 저품위·복합광 처리 가능 / 소결 SO2·분진, 슬래그 중 Pb·Zn 손실\n\n**② 반응 환원법(배소-반응법, roast-reaction)**\n- 공정: 정광 일부만 배소해 PbS:PbO(PbSO4) 비를 맞춘 뒤 노상로(ore hearth)·반사로·전로 등에서 약 800~900℃로 가열\n- 반응: PbS + 2PbO = 3Pb + SO2,  PbS + PbSO4 = 2Pb + 2SO2\n- 조건: 고품위(PbS 많고 SiO2·Zn 적은) 정광에 적합 — SiO2가 많으면 PbO가 규산납으로 묶여 반응 저하\n- 특징: 코크스 불필요, 설비 단순 / 처리량 작고 미반응 잔사(재처리 필요)\n\n**③ (참고) 기타 방식**\n- 침전법(precipitation): PbS + Fe = Pb + FeS — 배소 없이 Fe로 S 치환(고품위 정광, 현재 소규모)\n- ISP(Imperial Smelting): Pb·Zn 혼합 소결광을 용광로에서 C 환원, Pb는 탕으로, Zn은 증기로 회수(납 스플래시 응축)\n- 직접제련(QSL·Kivcet·TSL): 한 노 안의 산화대(PbS + O2 = Pb + SO2, PbS + 3/2O2 = PbO + SO2)와 환원대(PbO + C/CO = Pb)로 배소·환원을 일체화\n\n**④ 비교표**\n\n| 항목 | 탄소 환원법 | 반응 환원법 | 침전법 |\n|---|---|---|---|\n| 전처리 | 완전(소결)배소 | 부분배소 | 없음 |\n| 환원제 | 코크스(C·CO) | PbS 자체 | 철 |\n| 주반응 | PbO + CO = Pb + CO2 | PbS + 2PbO = 3Pb + SO2 | PbS + Fe = Pb + FeS |\n| 적합 원료 | 저품위·복합광 | 고품위 PbS | 고품위 PbS |\n| 설비 | 소결기 + 용광로 | 노상로·반사로 | 반사로·도가니 |\n| 비고 | 주류 전통 공정 | 처리량 작음 | 매트(FeS) 생성 |\n\n```\n PbS 정광 --+--> [full sinter-roast] --> PbO sinter --> [shaft furnace + coke] --> 조연\n            |\n            +--> [partial roast] --> PbS + PbO/PbSO4 --> [hearth ~850 C] --> 조연 + SO2\n```"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 슬래그 중 Pb 손실 | 규산납 생성, 환원 부족 | CaO·FeO 배합으로 슬래그 조정, 환원대 온도·CO 확보 |\n| 소결 불량·통기 저하 | S 잔류, 소결 온도 불균일 | 반광 순환, 장입 수분·S 관리 |\n| Zn 손실·노벽 부착 | ZnO 환원·재산화 | 슬래그 퓨밍으로 Zn 회수, ISP 적용 |\n| SO2·Pb 분진 | 소결·반응 배가스 | 고농도 SO2 → 황산 공장, 백필터·전기집진 |\n| 작업자 Pb 노출 | 비산 분진 | 밀폐·국소배기, 생물학적 모니터링 |"
+  },
+  {
+   "h": "5. 최신 동향",
+   "body": "- 저농도 SO2·분진이 많은 소결-용광로 공정 대신, 산소를 이용해 배소·환원을 한 노에서 하는 QSL·Kivcet·TSL(Isasmelt) 직접제련과 2차(폐배터리) 납 재생 비중이 커지고 있다."
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- 배소 후 환원은 '외부 환원제(C·CO)를 쓰는 탄소 환원'과 '황화물 자체가 환원제가 되는 반응 환원'으로 정리되며, 원료 품위·SiO2·Zn 함량에 따라 선택한다.\n- 현장에서는 슬래그 중 Pb 손실과 SO2·Pb 분진 관리가 원가·환경 경쟁력을 좌우하므로, 직접제련 전환과 배가스 자원화가 바람직하다."
+  }
+ ],
+ "keywords": [
+  "소결배소",
+  "탄소(CO) 환원",
+  "반응 환원(PbS + 2PbO)",
+  "용광로",
+  "침전법",
+  "QSL 직접제련"
+ ],
+ "theories": [
+  {
+   "name": "납 제련",
+   "summary": "방연석 산화 후 PbO 환원으로 이어지는 납 제련 개요.",
+   "links": [
+    {
+     "title": "Wikipedia — Lead smelting",
+     "url": "https://en.wikipedia.org/wiki/Lead_smelting",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Wikipedia — Smelting",
+     "url": "https://en.wikipedia.org/wiki/Smelting",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "황화광 배소",
+   "summary": "배소의 종류와 반응식 — 소결배소·부분배소 이해.",
+   "links": [
+    {
+     "title": "위키백과: Roasting (metallurgy)",
+     "url": "https://en.wikipedia.org/wiki/Roasting_(metallurgy)",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "산화물 환원 열역학",
+   "summary": "엘링감 도표로 PbO가 C·CO로 쉽게 환원되는 이유 확인.",
+   "links": [
+    {
+     "title": "Wikipedia — Ellingham diagram",
+     "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "탄소 환원만 쓰면 '종류'를 묻는 문제에 반쪽 답 — 반응 환원(PbS + 2PbO, PbS + PbSO4)을 반드시 함께 쓴다. 배소 일반 → 106-1-6·109-1-2, QSL 산화대·환원대 → 109-3-3 답안 참고.",
+ "books": "비철금속 고온제련 원리",
+ "review_notes": "반응 환원(roast-reaction) 조업 온도와 설비(노상로·반사로), 교재가 침전법을 '배소 후 환원' 분류에 포함하는지 대조할 것."
+}

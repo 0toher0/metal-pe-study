@@ -1,0 +1,114 @@
+{
+ "id": "133-3-1",
+ "type": "cause",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "염화배소(염소화) 정의 + TiO2는 Cl2만으로는 TiCl4가 되지 않는다는 결론 먼저"
+  },
+  {
+   "h": "2. 관련 이론(열역학)",
+   "guide": "TiO2 + 2Cl2 = TiCl4 + O2 ΔG°>0 → 탄소 첨가로 O2 포텐셜 낮춰 ΔG°<0. 결합 반응 계산"
+  },
+  {
+   "h": "3. 본론 — 어려운 이유와 해결방법",
+   "guide": "이유: 열역학(Ti-O 안정)·속도론(치밀 루틸)·불순물(Fe·Ca·Mg 염화물). 해결: 탄소 염화(유동층)·원료 고품위화·대체 염화제. 표"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "guide": "CaCl2·MgCl2 유동층 고착, Cl2 손실, VOCl3·SiCl4 혼입, 배가스 → 대책 표"
+  },
+  {
+   "h": "5. 최신 동향",
+   "guide": "선택 염화·폐염화물 활용·탄소 배출 저감"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "산소 수용체가 핵심, 원료 품위·유동층 관리"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "**염화배소(chlorination roasting)**는 산화물을 Cl2 등 염소화제와 고온 반응시켜 휘발성 염화물로 만들어 분리하는 건식 처리다. Ti 제련(Kroll법)과 염소법 TiO2 안료 제조는 모두 **TiO2 → TiCl4** 염소화를 출발점으로 한다.\n- 그러나 **TiO2는 Ti–O 결합이 매우 안정하여 Cl2만으로는 거의 염화되지 않는다.** 산소를 받아 줄 환원제(탄소)를 함께 넣는 **탄소 염화(carbochlorination)**로 해결한다."
+  },
+  {
+   "h": "2. 관련 이론 — 열역학",
+   "body": "**(1) 단독 염소화**\n- TiO2(s) + 2Cl2(g) = TiCl4(g) + O2(g)\n- ΔG° = ΔfG°(TiCl4) − ΔfG°(TiO2) ≈ (−726) − (−889) ≈ **+160 kJ (298 K, 약값)** → 고온에서도 양(+)으로 평형이 왼쪽\n- 의미: 생성된 O2가 쌓이면 역반응(TiCl4 산화 = 염소법 안료 제조 반응)이 진행\n\n**(2) 탄소 첨가(산소 수용)**\n- C + O2 = CO2  ΔG° ≈ −395 kJ (온도 영향 작음)\n- 2C + O2 = 2CO  ΔG° ≈ −223 − 0.175T kJ (고온일수록 더 음수)\n- 합성: TiO2 + 2Cl2 + C = TiCl4 + CO2  ΔG° ≈ +160 − 395 ≈ **−235 kJ** (음수 → 자발)\n- 고온(약 1000℃): TiO2 + 2Cl2 + 2C = TiCl4 + 2CO 가 주반응\n\n**(3) 개념도 — 산소 포텐셜**\n```\n ΔG°(kJ)\n  +160 |  TiO2 + 2Cl2 -> TiCl4 + O2      (not spontaneous)\n     0 |------------------------------------------\n  -235 |  ... + C -> TiCl4 + CO2         (spontaneous)\n  -400~|  ... + 2C -> TiCl4 + 2CO  (at ~1000 C, more negative)\n```\n- 탄소가 O2를 CO/CO2로 제거해 계의 산소분압을 낮춤 → 르샤틀리에 원리로 염화 진행"
+  },
+  {
+   "h": "3. 본론 — 염화배소가 어려운 이유와 해결방법",
+   "body": "**(1) 어려운 이유**\n① 열역학: TiO2의 생성 자유에너지가 TiCl4보다 훨씬 음수 → Cl2 단독 염소화 ΔG° > 0\n② 속도론: 루틸(rutile)은 치밀·화학적으로 불활성인 결정 → 기-고 반응 속도 느림, 고온 필요\n③ 불순물 영향: 일메나이트(FeTiO3)의 Fe, 맥석의 Ca·Mg가 먼저 염화되어 Cl2 소비·FeCl3 다량 발생, CaCl2·MgCl2는 저융점(약 700~800℃대) 액상으로 남아 입자를 고착 → 유동층 막힘\n④ 동시 염화되는 Si·Al·V(SiCl4·AlCl3·VOCl3)가 TiCl4를 오염 → 정제 부담\n\n**(2) 해결방법**\n\n| 구분 | 방법 | 효과 |\n|---|---|---|\n| 환원제 첨가 | 석유코크스(C)와 혼합해 탄소 염화 | ΔG° < 0, 산소 제거 |\n| 반응기 | 유동층 염화로(약 900~1000℃) | 기-고 접촉·열전달 우수, 연속 조업 |\n| 원료 고품위화 | 천연 루틸, 합성 루틸(일메나이트 Fe 제거), 고Ti 슬래그(UGS 등) | Cl2 손실·고착 억제 |\n| 대체 염화제 | CCl4·COCl2·CO+Cl2 혼합가스 | 염화+산소 수용 동시 수행 |\n| 정제 | 응축 후 분별증류, VOCl3는 Cu·광유 등으로 제거 | 고순도 TiCl4 확보 |\n\n**(3) 탄소 염화 유동층 흐름**\n```\n TiO2 feed + coke --> [fluidized-bed chlorinator ~1000 C] --> gas\n Cl2 (+ recycle) ---^                                        |\n                                                            v\n  고체 잔사(미반응·CaCl2) <- 하부 배출   응축: FeCl3 분리 -> TiCl4(조) -> 증류 -> 정제 TiCl4\n```\n- TiCl4 비점은 약 136℃로 낮아 응축·증류로 다른 염화물과 분리가 쉽다는 것이 염화 경로를 택하는 또 다른 이유다."
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 유동층 고착(defluidization) | CaCl2·MgCl2 액상 | 원료 Ca·Mg 상한 관리, 고품위 원료 사용 |\n| Cl2 원단위 증가 | Fe 동시 염화 | 합성 루틸화, FeCl3 회수·Cl2 재생 |\n| 반응 불완전 | 코크스 부족·입도 불량 | C/TiO2 비, 입도·유속 최적화 |\n| 제품 오염 | SiCl4·VOCl3 | 분별증류, V 제거 공정 |\n| 배가스·독성 | CO, 잔류 Cl2, 포스겐 가능성 | 가스 세정·연소, 누출 감시 |"
+  },
+  {
+   "h": "5. 최신 동향",
+   "body": "- 저품위 일메나이트의 Fe를 먼저 선택 염화(예: TiCl4·MgCl2 등을 염화제로 이용)해 고품위 TiO2를 얻는 연구, 폐염화물 재활용, 코크스 사용에 따른 CO2 저감 방안이 연구되고 있다."
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- TiO2 염화의 본질적 장벽은 Ti–O의 높은 안정성이며, 탄소를 '산소 수용체'로 넣어 ΔG°를 음수로 바꾸는 것이 표준 해법이다.\n- 현장에서는 원료 중 Fe·Ca·Mg 관리와 유동층 온도·C/TiO2 비 관리가 Cl2 원단위와 연속 조업 안정성을 좌우한다."
+  }
+ ],
+ "keywords": [
+  "염화배소",
+  "탄소 염화(carbochlorination)",
+  "TiCl4",
+  "ΔG° 산소 포텐셜",
+  "유동층 염화로",
+  "합성 루틸"
+ ],
+ "theories": [
+  {
+   "name": "탄소 염화와 염소법",
+   "summary": "TiO2(일메나이트·루틸)를 탄소와 Cl2로 염화해 TiCl4를 만드는 염소법 공정.",
+   "links": [
+    {
+     "title": "Wikipedia — Chloride process",
+     "url": "https://en.wikipedia.org/wiki/Chloride_process",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Wikipedia — Titanium tetrachloride",
+     "url": "https://en.wikipedia.org/wiki/Titanium_tetrachloride",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "산화물 안정성(엘링감 도표)",
+   "summary": "Ti 산화물의 높은 안정성과 탄소에 의한 산소 포텐셜 저하를 도표로 이해.",
+   "links": [
+    {
+     "title": "Wikipedia — Ellingham diagram",
+     "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "선택 염화 연구",
+   "summary": "TiCl4를 염화제로 써서 Ti 광석에서 Fe를 선택 제거하고 TiO2를 직접 얻는 연구.",
+   "links": [
+    {
+     "title": "Production of Titanium Dioxide Directly from Titanium Ore through Selective Chlorination Using Titanium Tetrachloride (2014, MATERIALS TRANSACTIONS)",
+     "url": "https://www.jstage.jst.go.jp/article/matertrans/55/3/55_M-M2013843/_pdf",
+     "source": "MATERIALS TRANSACTIONS (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "'고온으로 올리면 된다'만 쓰면 감점 — Cl2 단독 반응 ΔG°>0과 탄소 첨가 후 ΔG°<0을 식으로 대비해야 한다. 중간화합물 이유 → 109-1-3, Kroll법 → 127-4-3, 배소 일반 → 106-1-6 답안 참고.",
+ "books": "비철금속 고온제련 원리",
+ "review_notes": "TiO2·TiCl4의 표준 생성 자유에너지(및 고온값)와 CaCl2·MgCl2 융점, 유동층 염화 온도 범위를 교재 수치로 대조할 것."
+}

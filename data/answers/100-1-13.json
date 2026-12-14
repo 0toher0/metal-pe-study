@@ -1,0 +1,35 @@
+{
+ "id": "100-1-13",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "황동광 = CuFeS2(구리 최대 광물), 산화제 없이는 거의 녹지 않는 난용성 황화광"},
+  {"h": "2. 침출반응식(침출제별)", "guide": "황산제2철·염화제2철·가압산화(저온/고온)·세균 침출 반응식, Fe3+ 재생 반응"},
+  {"h": "3. 특징 비교표·부동태", "guide": "침출제별 조건·황 생성 형태·장단점 표, 표면 부동태(황·폴리설파이드층) 그림"},
+  {"h": "4. 현장 적용·결론", "guide": "부동태 극복(가압·미분쇄·전위 제어) 동향 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "황동광(chalcopyrite, CuFeS2)은 세계 구리 매장량의 대부분을 차지하는 황화광이지만, 산 단독으로는 거의 녹지 않아 **산화제(Fe3+, O2, 세균)** 가 필요하다. 침출 시 황은 조건에 따라 **원소 황(S0)** 또는 **황산염(SO4 2−)** 으로 산화된다."},
+  {"h": "2. 침출반응식", "body": "**(1) 황산제2철 침출**(상압, 힙·덤프 침출)\n- CuFeS2 + 2Fe2(SO4)3 → CuSO4 + 5FeSO4 + 2S0\n\n**(2) 염화제2철 침출**(염화물계)\n- CuFeS2 + 3FeCl3 → CuCl + 4FeCl2 + 2S0\n- 반응이 황산계보다 빠르고, Cu는 Cl−와 착이온을 만들어 Cu+로 안정화된다.\n\n**(3) 가압 산화 침출**(오토클레이브)\n- 중온(황 생성): 4CuFeS2 + 5O2 + 10H2SO4 → 4CuSO4 + 2Fe2(SO4)3 + 8S0 + 10H2O\n- 고온(완전 산화, Fe는 적철광 침전): 4CuFeS2 + 17O2 + 4H2O → 4CuSO4 + 2Fe2O3 + 4H2SO4\n\n**(4) 세균 침출** — 철산화 세균이 Fe3+와 황산을 재생\n- 4FeSO4 + O2 + 2H2SO4 → 2Fe2(SO4)3 + 2H2O  (세균 촉매)\n- 2S0 + 3O2 + 2H2O → 2H2SO4"},
+  {"h": "3. 특징 비교 및 부동태", "body": "| 침출 방식 | 산화제 | 황의 형태 | 특징 |\n|---|---|---|---|\n| 황산제2철(상압) | Fe3+ | S0 | 느림, 부동태 문제 큼 |\n| 염화제2철 | Fe3+/Cu2+ (Cl−) | S0 | 빠름, 부식·Cl 관리 필요 |\n| 가압 중온 | O2 | S0 | 산 소비 적음, 황 용융 피복 주의 |\n| 가압 고온 | O2 | SO4 2− | 빠르고 완전, 산소 소비·산 생성 많음 |\n| 세균(생물) | Fe3+ 재생 | SO4 2− | 저품위 힙에 적합, 매우 느림 |\n\n**부동태(passivation)**: 반응 중 표면에 원소 황·금속 결핍 황화물층이 생겨 확산을 막아 침출이 정체된다.\n```\n  용액(Fe3+) ──▶ │ S0·폴리설파이드층 │ ──▶ CuFeS2 미반응핵\n                    ↑ 확산 장벽 → 침출 정체\n```"},
+  {"h": "4. 현장 적용·결론", "body": "- 대책: 미분쇄, 고온 가압 산화, 산화환원전위(ORP)를 적정 범위로 낮게 제어, 염화물·촉매(은 이온 등) 첨가 연구가 진행 중이다.\n- 기술사 의견: 황동광은 여전히 건식(매트 용련)이 주류지만, 저품위·불순물(As) 광 증가로 습식 침출 기술의 비중이 커질 것이다."}
+ ],
+ "keywords": ["황동광", "CuFeS2", "황산제2철 침출", "염화제2철 침출", "가압산화", "부동태"],
+ "theories": [
+  {"name": "황동광 광물과 처리", "summary": "CuFeS2의 성질과 건식·습식(가압산화 포함) 처리 경로.", "links": [
+   {"title": "Wikipedia — Chalcopyrite", "url": "https://en.wikipedia.org/wiki/Chalcopyrite", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Wikipedia — Copper extraction", "url": "https://en.wikipedia.org/wiki/Copper_extraction", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "황동광 선택 침출 연구", "summary": "인산염계에서 황동광의 구리를 선택 침출한 최근 연구 — 침출제 설계 감 잡기용.", "links": [
+   {"title": "Selective copper leaching from chalcopyrite in PO43− system (2026, Scientific Reports)", "url": "https://www.nature.com/articles/s41598-026-68830-x_reference.pdf", "source": "Scientific Reports", "verified": "2026-10-03"}
+  ]},
+  {"name": "힙 침출(세균 침출)", "summary": "저품위 구리광을 쌓아 살수·세균 산화로 침출하는 방법.", "links": [
+   {"title": "Wikipedia — Heap leaching", "url": "https://en.wikipedia.org/wiki/Heap_leaching", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "review_notes": "염화제2철 침출식의 생성물 표기(CuCl vs CuCl2)와 가압 중온·고온 산화 온도 구분을 비철제련 교재로 확인할 것.",
+ "pitfalls": "'황동광'은 황동(brass)이 아니라 CuFeS2 광물이다. 반응식은 반드시 질량·전하 균형을 맞추고, 산화제가 필요한 이유(난용성·부동태)를 한 줄 덧붙인다.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "124-2-5",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "복합 Cu-Zn 황화정광은 선광 분리·건식 개별 제련이 어려움 → 황산화배소로 Cu·Zn을 수용성 황산염, Fe는 산화물로 바꿔 물/약산 침출로 분리"
+  },
+  {
+   "h": "2. 관련 이론",
+   "guide": "SO2→SO3 평형, 황산염 생성·분해 반응식, 분해온도 차이에 의한 선택성(우세영역도 개념)"
+  },
+  {
+   "h": "3. 본론 — 황산화배소와 습식처리",
+   "guide": "배소 조건(온도·가스·설비) → 수침출 → 고액분리 → Cu 회수(SX-EW/치환) → Zn 정액·전해 → 잔사(Pb·Ag) 흐름도 + 단계표"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "guide": "징크페라이트, 염기성 황산염, 소결, Fe 용출, SO2 → 대책 표"
+  },
+  {
+   "h": "5. 최신 동향",
+   "guide": "SO2-O2 황산화 배소 연구, 저품위·폐기물 적용"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "온도창 관리가 선택성의 핵심, 배가스 황산 회수와 연계"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "구리·아연 황화물이 미세하게 공생한 **복합정광**은 선광으로 Cu 정광·Zn 정광을 깨끗이 나누기 어렵고, 건식 동제련에 넣으면 Zn이 슬래그·분진으로 손실된다.\n- **황산화배소(sulfation roasting)**는 이런 정광을 SO2·SO3·O2 분위기에서 **약 600~700℃로 배소하여 Cu·Zn은 수용성 황산염(CuSO4·ZnSO4)으로, Fe는 불용성 Fe2O3로** 만드는 선택 배소다.\n- 이어서 **물 또는 묽은 황산으로 침출**하면 Cu·Zn은 녹고 Fe·Pb·귀금속은 잔사로 남아, 습식 공정으로 각각 회수한다."
+  },
+  {
+   "h": "2. 관련 이론",
+   "body": "**(1) 주요 반응**\n- 산화: 2ZnS + 3O2 = 2ZnO + 2SO2,  2CuFeS2 + 13/2 O2 = 2CuO + Fe2O3 + 4SO2\n- SO3 생성: 2SO2 + O2 = 2SO3  (발열, 저온일수록 SO3 유리 — 산화물 촉매 작용)\n- 황산화: ZnO + SO3 = ZnSO4,  CuO + SO3 = CuSO4  (직접: ZnS + 2O2 = ZnSO4)\n- 철 황산염 분해: Fe2(SO4)3 = Fe2O3 + 3SO3 (Cu·Zn 황산염보다 낮은 온도에서 분해)\n\n**(2) 선택성의 원리 — 분해온도·분압 차이**\n- 황산염 안정성: ZnSO4 > CuSO4 > Fe2(SO4)3 (같은 SO3 분압에서 Fe 황산염이 가장 먼저 분해)\n- 따라서 'Fe 황산염은 분해되고 Cu·Zn 황산염은 남는' 온도창(대략 600~700℃)에서 배소\n```\n log pSO3\n   ^   MSO4 (sulfate)\n   |  ............ ZnSO4/CuSO4 stable\n   |       ------ Fe2(SO4)3 boundary (lower)\n   |   MO (oxide)\n   +-----------------------------------> T\n          [  selective window  ]\n   <- 저온: Fe도 황산염(Fe 용출)   고온: Cu·Zn도 분해(산화물 → 불용) ->\n```\n- 우세영역도(Kellogg diagram, M-S-O계)로 pSO2·pO2·T에 따른 안정상을 판단한다."
+  },
+  {
+   "h": "3. 본론 — 황산화배소와 습식처리 과정",
+   "body": "**(1) 공정 흐름**\n```\n 복합정광(CuFeS2, ZnS, FeS2, PbS ...)\n     |\n     v  [fluidized-bed sulfation roaster, ~600-700 C, air(+SO2)]\n 소성광: CuSO4, ZnSO4, Fe2O3, PbSO4      --> 배가스 SO2 -> 황산 공장\n     |\n     v  수침출 / 묽은 H2SO4 침출 (약 60~80℃)\n 고액분리 --> 잔사: Fe2O3, PbSO4, Au·Ag, SiO2 -> 납·귀금속 회수 / 처리\n     |\n     v  침출액(Cu2+, Zn2+, 소량 Fe)\n  [Cu 회수] SX(용매추출)-EW 또는 Fe·Zn말 치환 -> 전기동 / 시멘트 동\n     |\n     v  라피네이트(Zn2+)\n  [Fe 제거(산화·중화)] -> [아연말 정액: Cd·Co·Ni] -> [전해채취] -> 전기아연\n     |\n     +-> 폐전해액(H2SO4) 침출 공정 재순환\n```\n\n**(2) 단계별 요점**\n\n| 단계 | 조건(통상) | 요점 |\n|---|---|---|\n| 황산화배소 | 유동배소로, 약 600~700℃, 공기 과잉·SO2 분압 유지 | 온도창 관리, 융착 방지, 체류시간 확보 |\n| 침출 | 물 또는 pH 1~3 묽은 산 | Cu·Zn 선택 용출, Fe 잔사 |\n| 고액분리 | 시크너·필터 | 잔사 세척으로 유가금속 회수 |\n| Cu 분리 | SX-EW(구리 선택 추출제) 또는 치환 | Zn과 분리, 고순도 Cu |\n| Zn 정액 | Fe 산화·가수분해 → 아연말 치환 | 전해 유해 불순물 제거 |\n| Zn 전해 | Pb-Ag 양극·Al 음극 | 폐액 재순환 |\n\n**(3) 장점**\n- 복합광에서 Cu·Zn 동시 회수, Fe를 배소 단계에서 불용화 → 습식 Fe 제거 부담↓\n- Pb·귀금속이 잔사에 농축 → 별도 회수 용이\n- 저품위·복합광, 폐기물(침출 잔사)에도 적용 가능"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 징크페라이트(ZnFe2O4) 생성 → Zn 불용 | 고온·장시간, ZnO-Fe2O3 접촉 | 온도 상한 관리, 잔사 열산 침출 |\n| 염기성 황산염(CuO·CuSO4) → 용해 저하 | 온도 과다·SO3 부족 | SO2/O2 분압 유지, 가스 순환 |\n| Fe 용출 증가 | 온도 부족(Fe 황산염 잔존) | 온도창 하한 관리 |\n| 소결·융착 | 황산염 저융점 공정, 국부 과열 | 유동층 온도 균일화, 첨가제(Na2SO4 등 효과 검토) |\n| SO2·SO3 배출 | 황 산화 | 황산 공장, 산 미스트 제거 |"
+  },
+  {
+   "h": "5. 최신 동향",
+   "body": "- SO2-O2 혼합가스를 이용한 황산화배소로 저품위·복합 Cu 원료와 침출 잔사에서 Cu를 회수하는 연구가 이어지고 있으며, 배소-수침출이 산 사용을 줄이는 대안으로 재평가되고 있다."
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- 황산화배소의 핵심은 'Fe 황산염은 분해, Cu·Zn 황산염은 유지'되는 온도·SO3 분압 창을 지키는 것이며, 이것이 습식 분리의 선택성을 결정한다.\n- 현장에서는 유동층 온도 균일화와 배가스 황산 회수를 묶어 운영하고, 페라이트화로 인한 Zn 손실을 잔사 재처리로 보완해야 한다."
+  }
+ ],
+ "keywords": [
+  "황산화배소",
+  "복합 황화정광",
+  "SO3 분압",
+  "선택 온도창",
+  "수침출",
+  "SX-EW",
+  "징크페라이트"
+ ],
+ "theories": [
+  {
+   "name": "배소와 황산화배소",
+   "summary": "산화·황산화 배소의 구분과 반응.",
+   "links": [
+    {
+     "title": "위키백과: Roasting (metallurgy)",
+     "url": "https://en.wikipedia.org/wiki/Roasting_(metallurgy)",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Engineering Simulation of Sulfation Roasting Reactions (1999, Materials Transactions JIM)",
+     "url": "https://www.jstage.jst.go.jp/article/matertrans1989/40/10/40_10_1166/_pdf",
+     "source": "Materials Transactions (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "Cu 원료의 황산화배소 연구",
+   "summary": "SO2-O2 가스 황산화배소와 Cu 황화정광 황산화배소 후 침출 회수.",
+   "links": [
+    {
+     "title": "Extraction of Copper from Copper-Bearing Materials by Sulfation Roasting with SO2-O2 Gas (2020, JOM)",
+     "url": "https://link.springer.com/content/pdf/10.1007/s11837-020-04300-7.pdf",
+     "source": "JOM (Springer)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Recovery of Copper from Copper Sulfide Concentrate by Sulfation Roasting (2015, IJNM)",
+     "url": "http://www.scirp.org/journal/PaperDownload.aspx?paperID=53964",
+     "source": "International Journal of Nonferrous Metallurgy",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "CHARACTERISTICS OF THE ROASTING PROCESS OF COPPER-ZINC-LEAD SULFIDE CONCENTRATE (2024, Proc. NPUA)",
+     "url": "https://doi.org/10.53297/18293395-2024.2-25",
+     "source": "Proceedings of National Polytechnic University of Armenia",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "습식 회수와 배가스 황산",
+   "summary": "침출 후 아연 정액·전해, 배가스 SO2의 접촉식 황산 제조.",
+   "links": [
+    {
+     "title": "Wikipedia — Zinc smelting",
+     "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "위키백과: Contact process",
+     "url": "https://en.wikipedia.org/wiki/Contact_process",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "'산화배소'와 혼동하면 오답 — 목표 생성물이 산화물이 아니라 수용성 황산염이며, Fe만 산화물로 남기는 온도창이 핵심이다. 아연 정액 → 103-3-6, Fe 제거 → 97-2-4, 유동배소로 → 112-1-11 답안 참고.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고",
+ "review_notes": "CuSO4·ZnSO4·Fe2(SO4)3 분해온도와 선택 황산화 온도창(약 600~700℃)을 교재·우세영역도로 대조할 것."
+}

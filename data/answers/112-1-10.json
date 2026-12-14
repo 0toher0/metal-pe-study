@@ -1,0 +1,34 @@
+{
+ "id": "112-1-10",
+ "type": "factor",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "침출속도 = 단위시간당 용해되는 유가금속량. 공정 처리량·회수율을 좌우한다는 한 줄"},
+  {"h": "2. 지배식(속도식)", "guide": "속도 = k·A·Cⁿ, 아레니우스식 → 각 항에서 인자를 끌어냄. 미반응핵 그림"},
+  {"h": "3. 주요 인자별 영향(표)", "guide": "입도·온도·농도·교반·산화제·광물조성·펄프농도·압력 8행 ↑/↓ 효과"},
+  {"h": "4. 현장 적용·결론", "guide": "율속단계를 먼저 판정해 맞는 인자를 조정 — 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "침출속도는 광석 중 유가성분이 침출제와 반응하여 용액으로 녹아 나오는 속도로, 침출조 크기·체류시간·회수율을 결정한다.\n- 침출은 고-액 불균일 반응이므로 '반응 표면적, 계면 화학반응 속도, 물질이동(확산)'의 세 묶음 인자로 정리할 수 있다."},
+  {"h": "2. 지배식", "body": "**(1) 속도식**\n- 침출속도 r = −dW/dt = k · A · Cⁿ  (A: 반응 표면적, C: 침출제 농도, n: 반응 차수)\n- 아레니우스식: k = k0 · exp(−Ea/RT) → 온도 영향\n- 확산 율속이면 r ∝ D·A·ΔC/δ (δ: 경막 두께 → 교반으로 감소)\n\n**(2) 미반응핵 모델(그림)**\n```\n   침출액(벌크, C)\n   ┌ ─ ─ ─ ─ ─ ─ ┐   ← 액경막(δ) : 교반으로 얇게\n   │ ┌─────────┐ │\n   │ │ 잔류층   │ │   ← 생성물/맥석층 : 확산 저항\n   │ │ ┌─────┐ │ │\n   │ │ │미반응│ │ │   ← 반응 계면 : 화학반응(온도 민감)\n   │ │ └─────┘ │ │\n   │ └─────────┘ │\n   └ ─ ─ ─ ─ ─ ─ ┘\n```"},
+  {"h": "3. 주요 인자별 영향", "body": "| 인자 | 증가 시 효과 | 비고 |\n|---|---|---|\n| 입도(분쇄도) | 미세할수록 A↑ → 속도↑ | 과분쇄 시 고액분리 곤란·분쇄비↑ |\n| 온도 | k 지수적 ↑ | 화학반응 율속일 때 특히 큼, 증발·부식↑ |\n| 침출제 농도 | Cⁿ ↑ → 속도↑ | 과잉 시 불순물 동시 용해·산 소비↑ |\n| 교반 강도 | 경막 δ↓ → 확산 율속일 때 속도↑ | 화학반응 율속이면 효과 작음 |\n| 산화제·산화환원전위 | 황화광·금속 용해 촉진(Fe3+, O2) | 황화광은 산화제 없이는 느림 |\n| 광물 조성·결정구조 | 산화광 > 황화광, 페라이트·규산염은 난용 | 예비 배소로 개선 |\n| 펄프 농도(고액비) | 고형분↑ → 처리량↑, 속도 저하 가능 | 점도·교반 효율 고려 |\n| 압력(가스 용해도) | O2 분압↑ → 용존 O2↑ → 속도↑ | 가압침출(오토클레이브) |\n\n- 보조 인자: 생성물층(황·석고)의 피복(부동태), 공존 이온, 세균(생물침출) 활성"},
+  {"h": "4. 현장 적용·결론", "body": "- 먼저 율속단계를 판정(교반 의존성·활성화에너지)하고, 확산 율속이면 교반·입도, 화학반응 율속이면 온도·농도·산화제를 조정하는 것이 효율적이다.\n- 기술사 의견: 침출속도만 높이면 불순물 용해와 산 소비가 함께 늘므로 '속도 – 선택성 – 원가'의 균형점에서 조건을 정해야 한다."}
+ ],
+ "keywords": ["침출속도", "아레니우스식", "미반응핵 모델", "입도", "교반", "산화제"],
+ "theories": [
+  {"name": "습식제련과 침출", "summary": "침출제·침출 방식과 침출 후 정액·회수 흐름의 개요.", "links": [
+   {"title": "위키백과: Hydrometallurgy", "url": "https://en.wikipedia.org/wiki/Hydrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "침출 인자 사례 연구", "summary": "금 시안화·플라이애시 희토류 산침출에서 입도·온도·농도·교반이 침출률에 미치는 영향 사례.", "links": [
+   {"title": "Review of gold cyanide leaching and the main factors affecting gold dissolution rate (2024, Naturalis Scientias)", "url": "http://dx.doi.org/10.62252/nss.2024.1004", "source": "Naturalis Scientias", "verified": "2026-10-03"},
+   {"title": "Study on factors affecting rare earth leaching rate in acid leaching process of fly ash (2022, JTAS)", "url": "https://escipub.com/Articles/JTAS/JTAS-2022-02-1805.pdf", "source": "Journal of Theoretical and Applied Sciences", "verified": "2026-10-03"}
+  ]},
+  {"name": "침출 속도론(율속단계)", "summary": "강 슬래그 Ca 침출 속도론 — 미반응핵 모델로 율속단계를 판정하는 실제 예.", "links": [
+   {"title": "Kinetics of Calcium Leaching from Particulate Steelmaking Slag in Acetic Acid Solution (2022, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/62/1/62_ISIJINT-2021-121/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "인자를 나열만 하지 말고 속도식의 어느 항(A·k·C·δ)에 해당하는지 연결해야 점수가 난다. 율속단계 판정 자체 → 100-1-8 답안 참고.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

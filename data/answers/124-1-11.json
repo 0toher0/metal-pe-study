@@ -1,0 +1,36 @@
+{
+ "id": "124-1-11",
+ "type": "compare",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "일메나이트(FeTiO3)에서 Fe를 떼어 TiO2를 얻는 습식 처리 — 부분침출(Fe만 용해)과 완전용해(Ti·Fe 모두 용해)로 구분된다는 한 줄"},
+  {"h": "2. 부분침출(선택침출) — 합성 루틸", "guide": "예비환원 → Fe 선택 용해(HCl·폭기) 반응식, TiO2는 고체로 남음"},
+  {"h": "3. 완전용해 — 황산법", "guide": "황산 용해 → FeSO4 정출 → 가수분해 → 하소 반응식 + 흐름도"},
+  {"h": "4. 비교표·결론", "guide": "생성물·순도·부산물·용도 비교표, 폐산 처리·염화법 원료 연결 1줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "일메나이트(FeTiO3 = FeO·TiO2)는 TiO2가 약 45~55%(통상)인 Ti 복합산화광물로, Fe 성분을 제거해야 안료·금속 Ti 원료로 쓸 수 있다.\n- **부분침출**: Fe만 선택적으로 녹이고 TiO2는 고체로 남겨 '합성 루틸(TiO2 약 90% 이상)'을 만드는 방법\n- **완전용해**: 광석 전체를 산에 녹여 Ti를 용액(TiOSO4)으로 만든 뒤 Fe를 분리하고 TiO2를 다시 석출시키는 방법(황산법)"},
+  {"h": "2. 부분침출(선택침출) — 합성 루틸 제조", "body": "**(1) 예비 처리**: 산화·환원 배소로 Fe를 침출하기 쉬운 형태(FeO 또는 금속 Fe)로 바꾼다.\n- FeTiO3 + C → Fe + TiO2 + CO (환원 배소)\n\n**(2) Fe 선택 제거**\n- 폭기법(Becher법): 환원광을 NH4Cl 수용액 중 공기로 폭기 → 금속 Fe를 미세 산화철로 녹/분리 → 묽은 산 세척으로 잔류 Fe 제거\n- 염산 침출: FeO·TiO2 + 2HCl → TiO2(s) + FeCl2 + H2O  → 폐염산은 열분해로 HCl 재생\n\n**(3) 결과**: 입자 형태를 유지한 다공성 TiO2(합성 루틸) → 주로 **염화법(TiCl4)** 원료\n```\n FeTiO3 ──환원배소──▶ Fe + TiO2 ──Fe 선택침출──▶ TiO2(s) 고체 잔류\n                                    │\n                                    └──▶ Fe 용액/산화철 (제거)\n```"},
+  {"h": "3. 완전용해 — 황산법(sulfate process)", "body": "**(1) 용해**: FeTiO3 + 2H2SO4 → TiOSO4 + FeSO4 + 2H2O (진한 황산, 발열 반응)\n**(2) Fe 분리**: Fe3+는 고철로 Fe2+로 환원 후 냉각 → FeSO4·7H2O(녹반) 정출·분리\n**(3) 가수분해**: TiOSO4 + 2H2O → TiO(OH)2(s) + H2SO4 (가열·종자 첨가)\n**(4) 하소**: TiO(OH)2 → TiO2 + H2O (통상 약 800~1000℃, 아나타제/루틸 결정형 조절)\n```\n 광석 → H2SO4 용해 → 환원·냉각 → 여과 → 가수분해 → 하소 → TiO2 안료\n                        │                 │\n                   FeSO4·7H2O 분리     폐황산(재농축·중화)\n```"},
+  {"h": "4. 비교 및 결론", "body": "| 항목 | 부분침출(선택침출) | 완전용해(황산법) |\n|---|---|---|\n| Ti 거동 | 고체로 잔류 | 용액(TiOSO4) → 재석출 |\n| 침출제 | 묽은 HCl·폭기 용액 | 진한 H2SO4 |\n| 생성물 | 합성 루틸(TiO2 약 90% 이상) | 고순도 TiO2 안료 |\n| 부산물 | FeCl2(HCl 재생), 산화철 | 녹반, 다량 폐황산 |\n| 후공정 | 염화법·크롤법 원료 | 직접 안료 제품 |\n\n- 기술사 의견: 고품위 루틸 자원이 줄어 일메나이트 부분침출(합성 루틸)의 중요성이 커지고 있으며, 황산법은 폐산 재생·녹반 활용이 경제성과 환경성을 좌우한다."}
+ ],
+ "keywords": ["일메나이트", "합성 루틸", "Becher법", "황산법", "TiOSO4 가수분해", "선택침출"],
+ "theories": [
+  {"name": "일메나이트 광물과 처리", "summary": "FeTiO3 조성·산지와 합성 루틸·TiO2 원료로서의 용도.", "links": [
+   {"title": "Wikipedia — Ilmenite", "url": "https://en.wikipedia.org/wiki/Ilmenite", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "A comparative study on the chloride effectiveness of synthetic rutile and natural rutile manufactured from ilmenite ore (2021, Scientific Reports)", "url": "https://www.nature.com/articles/s41598-021-83485-6.pdf", "source": "Scientific Reports (오픈액세스)", "verified": "2026-10-03"}
+  ]},
+  {"name": "부분침출 — Becher법·황산철 침출", "summary": "환원 → 폭기 → 산 세척으로 Fe를 떼어 합성 루틸을 얻는 선택침출 경로.", "links": [
+   {"title": "Wikipedia — Becher process", "url": "https://en.wikipedia.org/wiki/Becher_process", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Identifying the conditions for production of synthetic rutile by leaching of reduced Samotkan ilmenite with ferric sulfate solutions (2025, EEJET)", "url": "https://journals.uran.ua/eejet/article/download/328308/318293", "source": "Eastern-European Journal of Enterprise Technologies", "verified": "2026-10-03"}
+  ]},
+  {"name": "완전용해 — 황산법·염화법", "summary": "황산으로 광석 전체를 녹여 TiO2 안료를 만드는 황산법과, 합성 루틸을 원료로 하는 염화법의 개요.", "links": [
+   {"title": "Wikipedia — Titanium dioxide", "url": "https://en.wikipedia.org/wiki/Titanium_dioxide", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "review_notes": "Becher법 폭기 조건(NH4Cl 사용)과 황산법 하소 온도 범위를 습식제련/티타늄 제련 교재로 확인할 것.",
+ "pitfalls": "'부분침출 = 덜 녹인 것'이 아니라 'Ti는 고체로 남기고 Fe만 녹이는 선택침출'임을 분명히 쓴다. 두 방법 모두 반응식과 흐름도를 넣고 마지막에 비교표로 정리한다.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

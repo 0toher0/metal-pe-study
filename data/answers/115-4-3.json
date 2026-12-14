@@ -1,0 +1,40 @@
+{
+ "id": "115-4-3",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "산성 침출이 어려운 동광(규산동·결합 산화동, 산화·황화 혼합광) 처리법 두 가지 — TORCO(분리 배소+부선), LPF(침출+치환+부선)"},
+  {"h": "2. 관련 이론", "guide": "TORCO: HCl 생성 → 휘발성 Cu 염화물 → H2 환원 반응식 / LPF: 산 침출·철 치환 반응식"},
+  {"h": "3. 조업 방법(흐름도·조건)", "guide": "TORCO와 LPF 각각 공정 흐름도와 단계별 조업 포인트, 비교표"},
+  {"h": "4. 문제점 및 대책", "guide": "TORCO: 가열 연료·염소 부식·배가스 / LPF: 철 소비·산 소비·치환동 부선성 → 대책 표"},
+  {"h": "5. 최신 기술·동향", "guide": "SX-EW·힙 침출로 대체된 흐름, 혼합광 처리의 현재 선택지"},
+  {"h": "6. 결론(기술사 의견)", "guide": "광석 특성별 처리 선택 원칙 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "산화동광 중 규공작석(chrysocolla) 같은 규산동이나 맥석과 결합한 산화동, 그리고 산화·황화 혼합광은 **단순 산 침출이나 부유선광 한 가지만으로는 회수가 어렵다**(산 소비 과다, 부선 불가).\n- **TORCO(Treatment Of Refractory Copper Ore)법**: 식염·탄재와 함께 가열해 Cu를 휘발성 염화물로 만들고 탄소 입자 표면에 **금속 Cu로 분리 석출(segregation)** 시킨 뒤 부선으로 회수\n- **LPF(Leach–Precipitation–Flotation)법**: 황산 침출로 산화동을 녹이고 **철로 치환 석출**시킨 시멘트 동을 미용해 황화동과 함께 **부선**으로 회수"},
+  {"h": "2. 관련 이론", "body": "**(1) TORCO법(분리 배소)**\n- HCl 생성: 2NaCl + H2O + SiO2 → Na2SiO3 + 2HCl\n- Cu 염화물 휘발: Cu2O + 2HCl → (2/3)Cu3Cl3(g) + H2O\n- 수소 생성: C + H2O → CO + H2\n- 탄소 표면에서 환원: (2/3)Cu3Cl3 + H2 → 2Cu(s) + 2HCl  → HCl이 재생되어 반응이 순환\n```\n  광석 중 Cu산화물 ─HCl─▶ Cu3Cl3(g) ─확산─▶ 탄소 입자 표면 ─H2─▶ 금속 Cu 석출\n          ▲                                                   │\n          └───────────────── HCl 재생 ◀───────────────────────┘\n```\n**(2) LPF법(침출–치환–부선)**\n- 침출: CuO + H2SO4 → CuSO4 + H2O,  CuCO3·Cu(OH)2 + 2H2SO4 → 2CuSO4 + CO2 + 3H2O\n- 치환: CuSO4 + Fe → Cu(s) + FeSO4  (Cu2+/Cu 전위가 Fe2+/Fe보다 높음)\n- 부선: 산성 펄프에서 시멘트 동과 황화동을 함께 부유"},
+  {"h": "3. 조업 방법", "body": "**(1) TORCO법 조업**\n```\n 광석 분쇄 ─▶ 예열(약 700~800℃ 전후) ─▶ 분리 반응로(NaCl·코크스 혼합, 비산화 분위기)\n   ─▶ 수냉(급랭, 재산화 방지) ─▶ 부유선광 ─▶ Cu 정광(금속 Cu) ─▶ 건식 제련\n```\n- 식염·탄재는 광석 대비 소량(통상 수 % 이하) 첨가, 반응로는 산소를 차단해 석출 Cu의 재산화를 막는다.\n- 광석 중 수분(H2O)이 HCl·H2 생성에 필요하다.\n\n**(2) LPF법 조업**\n```\n 혼합광 분쇄 ─▶ 묽은 황산 교반 침출(산화동 용해) ─▶ 철분(스크랩·해면철) 첨가 치환\n   ─▶ 산성 펄프 부유선광(시멘트 동 + 황화동) ─▶ 혼합 정광 ─▶ 건식 제련\n                                         └▶ 광미\n```\n- 침출과 치환을 고액분리 없이 같은 펄프에서 연속 진행 → 여과·세척 설비 생략이 장점\n\n| 항목 | TORCO법 | LPF법 |\n|---|---|---|\n| 원리 | 염화 휘발 → 탄소 표면 금속 Cu 석출 | 산 침출 → 철 치환 → 부선 |\n| 대상 광 | 규산동 등 산 침출 곤란 산화광 | 산화·황화 혼합광 |\n| 주요 약품 | NaCl, 코크스(석탄) | H2SO4, 철 스크랩 |\n| 온도 | 고온(약 700~800℃) | 상온~저온 |\n| 회수 형태 | 금속 Cu 정광 | 시멘트 동 + 황화동 정광 |\n| 장점 | 산 소비 없음, 난처리광 대응 | 고액분리 생략, 혼합광 일괄 처리 |\n| 단점 | 연료비, 염소 부식, 배가스 | 철·산 소비, 치환동 순도 낮음 |"},
+  {"h": "4. 문제점 및 대책", "body": "| 공정 | 문제점 | 원인 | 대책 |\n|---|---|---|---|\n| TORCO | 연료비 과다 | 광석 전량 고온 가열 | 열교환·폐열 회수, 고품위부만 처리 |\n| TORCO | 설비 부식 | HCl·염화물 가스 | 내식 라이닝, 가스 세정 |\n| TORCO | 석출 Cu 재산화 | 냉각 중 공기 접촉 | 비산화 분위기 유지, 수중 급랭 |\n| LPF | 철 소비 과다 | Fe3+·산과 철의 부반응 | 침출액 산 농도·Fe3+ 관리, 적정 철 입도 |\n| LPF | 산 소비 과다 | 탄산염 맥석 | 산 원단위 평가, 맥석 많은 광 배제 |\n| LPF | 부선 회수율 저하 | 미세 시멘트 동, 산성 펄프 | 포수제 선정, 치환 입자 조대화 |"},
+  {"h": "5. 최신 기술·동향", "body": "- 두 방법은 1950~70년대 산화·혼합광 처리에 쓰였으나, 이후 **힙 침출 → 용매추출(SX) → 전해채취(EW)** 가 저비용으로 보급되며 대부분 대체되었다.\n- 다만 난처리 산화동·혼합광 증가로 염화 배소·분리 원리, 침출–부선 결합 공정은 여전히 연구 대상이다."},
+  {"h": "6. 결론(기술사 의견)", "body": "- 거시적으로 고품위 황화광 고갈에 따라 난처리 산화·혼합광의 처리 기술은 자원 확보 수단으로 다시 중요해지고 있다.\n- 현장에서는 광물 형태(규산동·탄산염 맥석·황화물 비율)를 먼저 분석해 TORCO·LPF·SX-EW 중 산·연료·철 원단위가 가장 낮은 경로를 선택해야 한다."}
+ ],
+ "keywords": ["TORCO법", "분리 배소(segregation)", "Cu3Cl3", "LPF법", "치환(시멘테이션)", "산성 부선", "혼합광"],
+ "theories": [
+  {"name": "구리 추출 공정 전반", "summary": "산화동·황화동의 건식·습식 처리 경로와 힙 침출–SX–EW.", "links": [
+   {"title": "Wikipedia — Copper extraction", "url": "https://en.wikipedia.org/wiki/Copper_extraction", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "위키백과: Hydrometallurgy", "url": "https://en.wikipedia.org/wiki/Hydrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "치환 석출(시멘테이션)", "summary": "철로 구리 이온을 금속 구리로 석출시키는 원리 — LPF의 핵심 단계.", "links": [
+   {"title": "Wikipedia — Cementation (metallurgy)", "url": "https://en.wikipedia.org/wiki/Cementation_(metallurgy)", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "용매추출·전해채취(대체 공정)", "summary": "TORCO·LPF를 대체한 SX-EW 공정의 원리.", "links": [
+   {"title": "Wikipedia — Liquid–liquid extraction (Solvent extraction)", "url": "https://en.wikipedia.org/wiki/Solvent_extraction", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Wikipedia — Electrowinning", "url": "https://en.wikipedia.org/wiki/Electrowinning", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "review_notes": "TORCO 반응 온도·NaCl·코크스 첨가량과 Cu 염화물 표기(Cu3Cl3), 원문 'TOKCO/Kefracfory'가 TORCO(Refractory) 오타인지 비철제련 교재로 확인할 것.",
+ "pitfalls": "문제는 '조업방법'을 묻으므로 원리 반응식 뒤에 반드시 단계별 흐름도·조업 포인트를 쓴다. 치환 원리 → 124-4-5(정액), 산 침출 율속 → 100-1-8 답안 참고.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

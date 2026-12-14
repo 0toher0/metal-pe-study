@@ -1,0 +1,37 @@
+{
+ "id": "109-2-2",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "review_notes": "Hunter법 1단계·2단계의 반응온도와 반응기 형태(연속/배치)는 기억에 의존했으므로 '비철금속 고온제련 원리' Ti 장에서 확인할 것.",
+ "frame": [
+  {"h": "1. 개요", "guide": "TiCl4 경유 이유 + Kroll(Mg)·Hunter(Na) 한 줄 정의"},
+  {"h": "2. 관련 이론", "guide": "염화 반응식, 염화물 ΔG° 비교, 정제(VOCl3 제거)"},
+  {"h": "3. 본론 ① Kroll법 반응식·조업 특징", "guide": "흐름도 + 반응식 + 조업 특징 6~8개"},
+  {"h": "4. 본론 ② Hunter법 1·2단계", "guide": "단계별 반응식·특징 표 + Kroll과 비교"},
+  {"h": "5. 문제점 및 대책·동향", "guide": "배치식·오염·Na 위험 → 대책, 연속화 동향"},
+  {"h": "6. 결론(기술사 의견)", "guide": "Kroll 주류 이유 + 원가 방향"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "Ti는 O·N·C와의 친화력이 매우 커서 광석을 직접 환원하면 산소가 고용된 취약한 금속이 된다. 그래서 TiO2를 **TiCl4로 염화 → 증류 정제 → 금속 환원**하는 경로를 쓴다.\n- **Kroll법**: 용융 Mg로 TiCl4를 환원(세계 상업 생산의 주류)\n- **Hunter법**: 용융 Na로 TiCl4를 환원, 통상 1단계(TiCl2까지) + 2단계(Ti까지)로 나눠 조업"},
+  {"h": "2. 관련 이론", "body": "**(1) 염화(TiCl4 제조)**\n- TiO2 + 2Cl2 + C → TiCl4 + CO2\n- TiO2 + 2Cl2 + 2C → TiCl4 + 2CO\n- 탄소가 산소를 빼앗아 염화 반응의 ΔG°를 음(−)으로 만든다(탄소 없이 TiO2 + 2Cl2는 불리).\n\n**(2) 정제**\n- 조 TiCl4 중 FeCl3·SiCl4·VOCl3 등을 분별 증류로 제거, 비점이 TiCl4와 가까운 VOCl3는 Cu·광유 등으로 환원 처리 후 제거\n\n**(3) 환원 열역학**\n- MgCl2·NaCl의 생성 ΔG°가 TiCl4보다 더 음 → Mg·Na가 TiCl4를 환원\n- 두 반응 모두 강한 발열 → 공급 속도로 온도 제어\n```\n ΔG°(per mol Cl2)\n  ─── TiCl4      (높음, 덜 안정)\n  ─── MgCl2      ← Mg가 환원\n  ─── NaCl       ← Na가 환원 (가장 안정)\n```"},
+  {"h": "3. Kroll법 — 반응식과 조업 특징", "body": "**(1) 반응식**\n- 환원: TiCl4(g) + 2Mg(l) → Ti(s) + 2MgCl2(l)\n- 재생: MgCl2(l) → Mg(l) + Cl2(g)  (용융염 전해, Mg·Cl2 순환)\n\n**(2) 공정 흐름**\n```\n 광석(루타일·Ti슬래그) → 염화 → 조TiCl4 → 증류 정제 → 순TiCl4\n      → Mg 환원(레토르트) → MgCl2 배출 → 진공증류 → 스펀지 Ti\n                        ↘ MgCl2 → 전해 → Mg(재사용) + Cl2(염화로)\n```\n\n**(3) 조업 특징**\n- 스테인리스 레토르트에 용융 Mg 장입, **Ar 분위기**, 약 800~900℃ 유지\n- TiCl4를 위에서 서서히 공급 — 발열이 커서 **공급 속도로 온도 제어**(과열 시 Fe 오염·레토르트 손상)\n- 비중 큰 MgCl2는 하부로 가라앉아 주기적으로 배출(tapping)\n- Mg는 이론량보다 과잉으로 넣어 TiCl2·TiCl3 같은 저급 염화물 잔류를 막는다.\n- 반응 후 **진공증류**(약 1000℃)로 잔류 Mg·MgCl2 제거 → 덩어리 스펀지를 절단·파쇄·선별\n- 배치식이며 한 사이클이 수일 단위로 길다 → 생산성·원가의 한계\n- 레토르트 벽 근처 스펀지는 Fe·Ni 오염이 커서 별도 등급 처리"},
+  {"h": "4. Hunter법 — 1단계·2단계 조업", "body": "**(1) 반응식**\n- 1단계: TiCl4 + 2Na → TiCl2 + 2NaCl\n- 2단계: TiCl2 + 2Na → Ti + 2NaCl\n- 전체: TiCl4 + 4Na → Ti + 4NaCl\n\n**(2) 단계별 특징**\n| 구분 | 1단계 | 2단계 |\n|---|---|---|\n| 반응 | TiCl4 → TiCl2(저급 염화물) | TiCl2 → Ti |\n| 온도 | 비교적 저온 | 고온(NaCl 용융 부근 이상) |\n| 목적 | 큰 발열을 나눠 처리, 반응 제어 | 금속 Ti 생성·입자 성장 |\n| 생성물 | TiCl2 + NaCl 혼합물 | Ti + NaCl salt cake |\n| 조업 | TiCl4·Na 동시 공급, 연속적 처리 가능 | 반응 용기에서 가열·Na 추가 |\n\n**(3) 조업 특징(전체)**\n- Na 환원은 Mg보다 발열이 커서 단계를 나눠 열 제어\n- 생성물은 파쇄 후 **묽은 염산 침출**로 NaCl 제거 → 미세 입상 Ti\n- Fe 오염이 적고 입자가 미세해 분말야금용에 유리\n- 단점: Na 취급 위험, Na 원가, 침출 시 O 혼입, NaCl 전해 재생 부담 → 상업 생산 대부분 중단\n\n**(4) Kroll vs Hunter 요약**\n| 항목 | Kroll | Hunter |\n|---|---|---|\n| 환원제 | Mg(1단) | Na(2단) |\n| 분리 | 진공증류 | 산 침출 |\n| 제품 | 괴상 스펀지 | 미세 입상 |\n| 현황 | 주류 | 대부분 중단 |"},
+  {"h": "5. 문제점 및 대책·최신 동향", "body": "| 문제점 | 대책 |\n|---|---|\n| 배치식·장시간(Kroll) | 대형 레토르트, 반응·증류 일체형 설비 |\n| 과열로 인한 Fe 오염 | TiCl4 공급 속도·냉각 제어, 벽면부 스펀지 분리 |\n| O·N 혼입 | Ar 기밀 관리, 침출 대신 진공증류 |\n| Na 화재·폭발(Hunter) | 불활성 분위기, 수분 차단 |\n\n- 동향: Mg 연속 환원(TiRO법 등), Ca 환원+CaCl2 전해 결합(OS법), TiO2 직접 전해(FFC) 등 연속화·저원가 연구 진행(→ 124-4-6 답안 참고)."},
+  {"h": "6. 결론(기술사 의견)", "body": "- 거시: Kroll법은 Mg·Cl2 순환과 진공증류로 고순도를 얻는 성숙 기술이라 주류를 유지하지만, 배치식이 Ti 고가의 원인이다.\n- 현장: TiCl4 공급 속도·온도·Ar 분위기 관리, Mg 과잉률 관리가 수율·등급을 좌우한다."}
+ ],
+ "keywords": ["Kroll법", "Hunter법", "TiCl4 염화", "Mg·Cl2 순환", "TiCl2(저급 염화물)", "진공증류", "산 침출"],
+ "theories": [
+  {"name": "Kroll법 공정", "summary": "TiCl4 Mg 환원, MgCl2 배출, 진공증류, MgCl2 전해 재생까지의 흐름과 실조업 사례.", "links": [
+   {"title": "위키백과: Kroll process", "url": "https://en.wikipedia.org/wiki/Kroll_process", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "Titanium Sponge Production Method by Kroll Process at OTC (2017, MATERIALS TRANSACTIONS)", "url": "https://www.jstage.jst.go.jp/article/matertrans/58/3/58_MK201634/_pdf", "source": "J-STAGE", "verified": "2026-10-03"},
+   {"title": "Production Technology of Titanium by Kroll Process (2020, 한국자원리싸이클링학회지)", "url": "https://j-kirr.or.kr/articles/pdf/jP9v/kirr-2020-029-04-0.pdf", "source": "한국자원리싸이클링학회", "verified": "2026-10-03"}
+  ]},
+  {"name": "Hunter법", "summary": "Na 환원 2단계 조업과 침출 분리, 상업 생산 중단 배경.", "links": [
+   {"title": "위키백과: Hunter process", "url": "https://en.wikipedia.org/wiki/Hunter_process", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "Hunter법은 '1단계·2단계'를 반드시 나눠 반응식을 써야 한다. 분리 방법은 115-3-1, 환원 3방법 비교는 121-4-6, 염화 단계는 109-1-3 문항 참고.",
+ "books": "비철금속 고온제련 원리"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "100-1-8",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "산 침출 = 고-액 불균일 반응, 직렬 단계 중 가장 느린 단계가 율속단계"},
+  {"h": "2. 반응 단계(미반응핵 모델 그림)", "guide": "액경막 확산 → 잔류층 확산 → 계면 화학반응 → 생성물 역확산 4단계 + 반응식 예"},
+  {"h": "3. 율속단계별 속도식·판정 기준(표)", "guide": "각 율속의 적분 속도식, 교반·온도(Ea)·입도 의존성 비교"},
+  {"h": "4. 현장 적용·결론", "guide": "판정 결과에 따라 교반/온도/분쇄 중 무엇을 바꿀지 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "광석의 산 침출은 고체 입자와 산 용액 사이의 **불균일 반응**으로, 여러 단계가 직렬로 일어난다. 이 중 가장 느린 단계가 전체 속도를 지배하며 이를 **율속단계**라 한다.\n- 예: CuO + H2SO4 → CuSO4 + H2O,  ZnO + 2H+ → Zn2+ + H2O"},
+  {"h": "2. 반응 단계", "body": "① 벌크 용액의 H+가 **액경막**을 통해 입자 표면으로 확산\n② 맥석·생성물로 된 **잔류층(다공층)** 을 통해 반응 계면까지 확산\n③ 반응 계면에서 **화학반응**(용해)\n④ 생성 이온(Cu2+ 등)이 잔류층·액경막을 거쳐 벌크로 **역확산**\n```\n  벌크 용액 H+ ──①──▶ 액경막 ──②──▶ 잔류층 ──③──▶ 미반응핵 계면\n            ◀──────────────④ 생성물 이온 역확산──────────────\n\n      ┌───────────────┐\n      │  잔류층(맥석)  │   반응이 진행되면 미반응핵이\n      │   ┌───────┐   │   안쪽으로 줄어든다\n      │   │미반응핵│   │   (미반응핵 모델)\n      │   └───────┘   │\n      └───────────────┘\n```"},
+  {"h": "3. 율속단계별 속도식과 판정", "body": "X: 침출률, t: 시간, k: 겉보기 속도상수 (구형 입자, 미반응핵 모델)\n\n| 율속단계 | 적분 속도식 | 교반 영향 | 활성화에너지(통상) | 입도 의존 |\n|---|---|---|---|---|\n| 액경막 확산 | X = k·t | 큼 | 작음(약 20 kJ/mol 이하) | 1/r0 (또는 그 이상) |\n| 잔류층 확산 | 1 − 3(1−X)^(2/3) + 2(1−X) = k·t | 작음 | 작음 | 1/r0² |\n| 계면 화학반응 | 1 − (1−X)^(1/3) = k·t | 거의 없음 | 큼(약 40 kJ/mol 이상) | 1/r0 |\n\n- 판정 방법: 실험 데이터를 각 식에 대입해 직선성이 좋은 식을 고르고, 교반 속도 변화·아레니우스 플롯(ln k vs 1/T)의 기울기로 확인한다.\n- 혼합 율속: 온도가 낮을 때는 화학반응, 높을 때는 확산이 율속으로 바뀌는 경우가 많다."},
+  {"h": "4. 현장 적용·결론", "body": "- 액경막 확산 율속 → 교반 강화, 잔류층 확산 율속 → 미분쇄·생성물층(황·석고) 제거, 화학반응 율속 → 온도·산 농도·산화제 증가가 효과적이다.\n- 기술사 의견: 율속단계를 모른 채 조건을 바꾸면 에너지·약품만 낭비되므로, 소규모 침출 시험으로 율속을 먼저 판정하는 것이 공정 설계의 출발점이다."}
+ ],
+ "keywords": ["율속단계", "미반응핵 모델", "액경막 확산", "잔류층 확산", "계면 화학반응", "활성화에너지"],
+ "theories": [
+  {"name": "침출 속도론 실제 예", "summary": "고인광·말라카이트·제강 슬래그의 산 침출에서 미반응핵 모델로 율속단계를 판정한 연구.", "links": [
+   {"title": "Dephosphorization Treatment of High Phosphorus Oolitic Iron Ore by Hydrometallurgical Process and Leaching Kinetics (2013, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/12/53_2056/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Leaching of Copper from Malachite with Methane-sulfonic Acid (2015, SERDJ)", "url": "https://www.jstage.jst.go.jp/article/serdj/22/2/22_159/_pdf", "source": "Solvent Extraction Research and Development Japan (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Kinetics of Calcium Leaching from Particulate Steelmaking Slag in Acetic Acid Solution (2022, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/62/1/62_ISIJINT-2021-121/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"}
+  ]},
+  {"name": "습식제련 개요", "summary": "침출이 습식제련 전체 흐름(침출 → 정액 → 회수)에서 차지하는 위치.", "links": [
+   {"title": "위키백과: Hydrometallurgy", "url": "https://en.wikipedia.org/wiki/Hydrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "review_notes": "율속 판정용 활성화에너지 경계값(확산 약 20 kJ/mol 이하, 화학반응 약 40 kJ/mol 이상)과 적분 속도식 형태를 야금 속도론 교재로 확인할 것.",
+ "pitfalls": "단계 나열에 그치지 말고 율속별 속도식과 판정 기준(교반·Ea)을 표로 제시해야 한다. 침출속도 인자 → 112-1-10, 배소 율속(기-고 반응) → 97-1-6 답안과 구분.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

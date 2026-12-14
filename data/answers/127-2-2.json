@@ -1,0 +1,40 @@
+{
+ "id": "127-2-2",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "아연 소광 중 페라이트(ZnFe2O4)가 중성침출에 안 녹음 → 열산침출로 녹인 뒤 Fe를 자로사이트로 침전시키는 방법"},
+  {"h": "2. 관련 이론(반응식)", "guide": "페라이트 열산침출 반응, 자로사이트 생성 반응, 중화(소광) 반응, 생성 조건(온도·pH·알칼리 이온)"},
+  {"h": "3. 공정 흐름·조업 조건", "guide": "중성침출 → 열산침출 → 자로사이트 침전 → 산세척 흐름도, 조건 표, 장단점"},
+  {"h": "4. 문제점 및 대책", "guide": "다량 잔재·중금속 용출·Zn 손실·여과 → 대책 표, 침철석·적철광법 비교"},
+  {"h": "5. 최신 기술·동향", "guide": "Jarofix 고형화, 잔재 건식 재처리(퓨밍), 적철광법 전환"},
+  {"h": "6. 결론(기술사 의견)", "guide": "회수율 vs 잔재 처분 비용 균형 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "아연 RLE 공정에서 배소 시 정광 중 Fe와 Zn이 결합해 **아연 페라이트(ZnO·Fe2O3)** 가 생기는데, 이는 중성침출에서 녹지 않아 잔재로 Zn이 손실된다.\n- **자로사이트법**은 이 잔재를 고온·고산(열산침출)으로 녹여 Zn을 회수하고, 함께 녹아 나온 다량의 Fe3+를 여과성이 좋은 **자로사이트[(NH4,Na)Fe3(SO4)2(OH)6]** 결정으로 침전시켜 제거하는 방법이다.\n- 아연 회수율을 통상 약 85~90% 수준에서 약 95% 이상으로 높인 공정으로 평가된다."},
+  {"h": "2. 관련 이론", "body": "**(1) 페라이트 열산침출**(통상 약 90~95℃, 높은 황산 농도)\n- ZnO·Fe2O3 + 4H2SO4 → ZnSO4 + Fe2(SO4)3 + 4H2O\n\n**(2) 자로사이트 침전**(암모늄 자로사이트 예)\n- 3Fe2(SO4)3 + (NH4)2SO4 + 12H2O → 2NH4Fe3(SO4)2(OH)6(s) + 6H2SO4\n- 생성되는 산은 소광(ZnO)으로 중화: ZnO + H2SO4 → ZnSO4 + H2O\n\n**(3) 생성 조건**\n- 온도: 약 90℃ 이상(끓는점 근처)\n- pH: 약 1.5 전후(산이 너무 강하면 생성 안 됨, 약하면 겔상 수산화물)\n- 1가 양이온(NH4+, Na+, K+) 공급 필수, 자로사이트 종자(seed) 반송으로 결정 성장 촉진\n- Fe는 반드시 Fe3+ 상태여야 한다(Fe2+는 산화 후 처리).\n```\n Fe 거동:  Fe2(SO4)3 용액 ──(90℃↑, pH≈1.5, NH4+/Na+, 종자)──▶ 자로사이트 결정 ↓\n                    └──(pH↑ 급격, 저온)──▶ Fe(OH)3 겔 (여과 불량·Zn 공침)\n```"},
+  {"h": "3. 공정 흐름·조업 조건", "body": "```\n 소광 ─▶ 중성침출 ─▶ 상등액 ─▶ 정액 ─▶ 전해\n            │잔재(페라이트)\n            ▼\n         열산침출(90~95℃, 고산) ─▶ 고액분리 ─▶ 잔재(Pb·Ag 정광)\n            │용액(Zn2+, Fe3+)\n            ▼\n         예비중화(소광) ─▶ 자로사이트 침전(NH3/Na2SO4, 종자) ─▶ 자로사이트 잔재\n            │용액(Zn2+)\n            └──────────▶ 중성침출로 반송\n```\n\n| 항목 | 통상 조건·특징 |\n|---|---|\n| 침전 온도 | 약 90~95℃ |\n| pH | 약 1.5 전후 |\n| 알칼리 이온 | NH3(암모니아수) 또는 Na2SO4 |\n| 체류시간 | 수 시간 |\n| 잔재 Fe 품위 | 약 30% 전후 |\n| Zn 회수율 | 통상 약 95% 이상 |\n\n- 장점: 산성에서 Fe를 결정상으로 침전 → 여과성 양호, Zn 회수율 대폭 향상, 황산염이 함께 제거되어 계의 황산염 균형 조절\n- 단점: 잔재량이 많고(자로사이트 1톤에 Fe 약 1/3), 잔재 중 Zn·Pb·Cd·As 등이 남아 유해 폐기물 처분 부담"},
+  {"h": "4. 문제점 및 대책", "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 잔재 다량 발생 | Fe당 부피·질량 큰 화합물 | 잔재 감량형 적철광법 검토, 정광 Fe 관리 |\n| 중금속 용출 | 불안정 상태 장기 매립 | 시멘트·석회 고형화(Jarofix), 차수 매립장 |\n| Zn·In 손실 | 미반응 소광 혼입, 공침 | 예비중화 제어, 잔재 산세척 |\n| 여과 불량 | pH 급상승·저온 → 겔 생성 | 온도 유지, 종자 반송, 단계 중화 |\n| 암모니아 관리 | NH3 사용 | Na계 대체, 배수 처리 |\n\n**Fe 제거법 비교**\n| 방법 | 침전물 | 조건 | 특징 |\n|---|---|---|---|\n| 자로사이트법 | (NH4,Na)Fe3(SO4)2(OH)6 | 약 95℃, pH≈1.5 | 가장 널리 사용, 잔재 많음 |\n| 침철석법 | FeOOH(α) | 약 90℃, Fe3+ 저농도 유지 | 잔재 적음, Fe2+ 환원·재산화 필요 |\n| 적철광법 | Fe2O3 | 약 200℃ 오토클레이브 | 잔재 최소·활용 가능, 설비비 큼 |"},
+  {"h": "5. 최신 기술·동향", "body": "- 자로사이트 잔재를 퓨밍(fuming)·건식 재처리하여 Zn·Pb·Ag·In 회수 후 무해 슬래그화\n- 매립 규제 강화로 적철광법 전환 또는 잔재 시멘트·건자재 활용 연구\n- 침전 반응조 pH·온도 자동 제어로 종자 상태와 여과성 안정화"},
+  {"h": "6. 결론(기술사 의견)", "body": "- 거시적으로 자로사이트법은 아연 회수율을 크게 높였지만 잔재 처분이 지속가능성의 걸림돌이므로, 잔재 재자원화·감량 공정으로의 전환이 과제다.\n- 현장에서는 온도·pH·종자·알칼리 이온 4대 조건을 안정적으로 관리해 여과성과 Zn 손실을 동시에 잡는 것이 핵심이다."}
+ ],
+ "keywords": ["자로사이트법", "아연 페라이트", "열산침출", "Fe 제거", "침철석법", "적철광법", "Jarofix"],
+ "theories": [
+  {"name": "자로사이트 광물", "summary": "자로사이트의 조성·생성 조건과 아연 제련에서 철 제거 침전물로서의 역할.", "links": [
+   {"title": "Wikipedia — Jarosite", "url": "https://en.wikipedia.org/wiki/Jarosite", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "Precipitation of jarosite as a purifying procedure of the solution obtained after leaching of zinc secondary material (2010, PJCT)", "url": "https://sciendo.com/pdf/10.2478/v10026-010-0047-5", "source": "Polish Journal of Chemical Technology", "verified": "2026-10-03"}
+  ]},
+  {"name": "자로사이트 잔재의 환경 영향", "summary": "아연 습식 공정 자로사이트 잔재의 물리화학 특성과 중금속 용출 문제.", "links": [
+   {"title": "Physico-Chemical Characterization and Environmental Implications of Jarosite Waste from Zinc Hydrometallurgical Processing (2025, Asian Journal of Chemistry)", "url": "https://asianpubs.org/index.php/ajchem/article/download/37_8_21/30162", "source": "Asian Journal of Chemistry", "verified": "2026-10-03"}
+  ]},
+  {"name": "아연 RLE 공정과 Fe 제거", "summary": "배소 → 이중 침출 → 정액 → 전해 흐름과 침철석·자로사이트·적철광 형태의 Fe 제거.", "links": [
+   {"title": "Wikipedia — Zinc smelting", "url": "https://en.wikipedia.org/wiki/Zinc_smelting", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "위키백과: Hydrometallurgy", "url": "https://en.wikipedia.org/wiki/Hydrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "review_notes": "자로사이트 침전 온도·pH·Zn 회수율 수치와 침철석·적철광법 조건을 아연 제련 교재로 확인할 것.",
+ "pitfalls": "자로사이트법을 '단순 Fe 침전'으로만 쓰지 말고, 페라이트 열산침출로 Zn을 회수하는 목적부터 써야 한다. 아연 직접침출 → 121-1-12, 정액 → 103-3-6 답안 참고.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}
