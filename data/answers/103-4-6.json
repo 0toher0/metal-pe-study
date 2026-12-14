@@ -1,0 +1,120 @@
+{
+ "id": "103-4-6",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "결정립 미세화 = 주상정 → 미세 등축정. 목적(열간균열↓·성질 균일·표면 품질)"
+  },
+  {
+   "h": "2. 관련 이론",
+   "guide": "불균일 핵생성(접촉각), 성장제한인자 Q=m·c0·(k−1), Al-Ti 포정 — 식·그림"
+  },
+  {
+   "h": "3. 미세화 방법과 기구",
+   "guide": "화학적(Al-Ti-B·Al-Ti-C), 열적(냉각속도), 물리적(교반·초음파·전단) + TiB2/Al3Ti 기구 그림"
+  },
+  {
+   "h": "4. 첨가 조업과 평가",
+   "guide": "첨가 시점·량·fading·poisoning, 평가법(TP-1·링 시험) 표"
+  },
+  {
+   "h": "5. 문제점 및 대책",
+   "guide": "TiB2 응집 개재물·Zr/Si 피독·도전율 저하 — 원인→대책"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "Al-Ti-C·물리적 처리 동향, 현장은 첨가량 최소화"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "알루미늄 합금을 무처리로 주조하면 조대한 **주상정·깃털상(twinned columnar) 결정**이 생겨 열간균열, 편석, 기계적 성질의 이방성, 표면 줄무늬(아노다이징 불량) 등이 나타난다. **결정립 미세화 처리(grain refining)**는 접종제(주로 Al-Ti-B 모합금) 첨가 등으로 용탕에 유효한 핵을 공급해 **미세한 등축정**을 얻는 처리다."
+  },
+  {
+   "h": "2. 관련 이론",
+   "body": "**(1) 불균일 핵생성**\n- ΔG*het = ΔG*hom · f(θ),  f(θ) = (2 + cosθ)(1 − cosθ)² / 4\n- α-Al과 격자정합이 좋은(접촉각 θ 작은) 입자일수록 작은 과냉에서 핵생성 → TiB2·Al3Ti·TiC\n\n**(2) 용질의 성장 억제 — 성장제한인자(GRF)**\n- Q = m·c0·(k − 1)  (m: 액상선 기울기, c0: 농도, k: 분배계수)\n- Q가 크면 고/액 계면 앞 조성적 과냉이 커져 성장이 느려지고 새 핵이 활성화됨\n- Ti는 단위 농도당 Q가 가장 큰 원소 → 소량의 용해 Ti가 매우 효과적 (Si·Mg·Cu는 작음)\n\n**(3) Al-Ti 포정 반응**\n- L + Al3Ti → α-Al (약 665℃, 약 0.15% Ti 부근)\n- Al3Ti 표면에서 α-Al이 포정 반응으로 직접 형성 → 강력한 핵생성 자리"
+  },
+  {
+   "h": "3. 미세화 방법과 기구",
+   "body": "| 구분 | 방법 | 기구 |\n|---|---|---|\n| 화학적(접종) | Al-5Ti-1B 로드·와플, Al-3Ti-1B, Al-Ti-C, Ti·B 염 플럭스(K2TiF6+KBF4) | 핵 입자(TiB2·TiC) 공급 + 용해 Ti 성장 억제 |\n| 열적 | 냉각속도 증가(금형·수랭), 주입온도 낮춤 | 과냉 증가 → 핵생성 수 증가 |\n| 물리적 | 전자기 교반, 초음파 처리, 강전단, 기계 진동 | 수지상 절단·증식, 산화물 분산으로 핵 증가 |\n\n**Al-Ti-B 미세화 기구(복합 핵생성 설)**\n```\n   용해 Ti 농축층(성장 억제)\n      ↓\n   ┌───────────┐\n   │  TiB2     │  ← 육방정 입자 (약 1~3 μm, 녹지 않음)\n   └───────────┘\n   ═════════════  ← 표면의 Al3Ti 초박층 (Ti 흡착)\n        ↓\n   α-Al 핵생성 → 미세 등축정\n```\n- Al-5Ti-1B는 Ti/B 비 약 2.2(TiB2 화학양론)보다 Ti가 과잉 → 여분 Ti가 Al3Ti(빠르게 용해)와 용해 Ti로 작용"
+  },
+  {
+   "h": "4. 첨가 조업과 평가",
+   "body": "| 항목 | 통상 관리(약) |\n|---|---|\n| 첨가 형태 | 연속주조: Al-5Ti-1B 로드를 탕도에 인라인 공급 / 배치 주조: 와플·모합금을 노·레이들에 |\n| 첨가량 | 0.5~2 kg/t(Ti 약 0.005~0.01% 증가 수준) |\n| 첨가 시점 | 주조 직전(탈가스 후, 필터 전·후는 공장 기준) — 접촉시간 수 분 이내가 효과 최대 |\n| fading | 장시간 유지 시 TiB2 침강·응집, Al3Ti 용해로 효과 저하 → 재교반 |\n| 평가 | Aluminum Association TP-1 시험, KBI 링 시험 등 표준 시편의 결정립 크기 측정 |\n\n- 미세화 후 결정립: 수 mm(주상정) → 통상 수백 μm 이하 등축정"
+  },
+  {
+   "h": "5. 문제점 및 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| TiB2 응집 개재물 | 과다 첨가, 장시간 유지·침강 | 첨가량 최소화, 인라인 첨가, 필터 |\n| 피독(poisoning) | Zr·Cr이 TiB2 표면을 피복, 고Si(약 4% 이상) 합금에서 Ti 실리사이드 | Al-Ti-C 또는 Al-B계 미세화제 사용 |\n| 도전율 저하 | 용해 Ti·V (전선용 1xxx) | 붕소 처리로 Ti·V 침전, 저Ti 미세화제 |\n| 개량제 상호작용 | B가 Sr과 반응(SrB6) → 개량 효과 감소 | B/Sr 비 관리, Al-Ti-C 사용 |\n| 효과 편차 | 모합금 품질(입자 크기·분포) | 수입검사(TP-1), 공급사 관리 |"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- 동향: 응집 없는 Al-Ti-C, Si 피독에 강한 Al-Nb-B 등 신규 미세화제와 초음파·강전단 같은 물리적 미세화가 연구된다.\n- 거시 관점: 미세화는 균열 저감·수율 향상으로 재활용 합금의 품질 편차를 줄이는 저비용 수단이다.\n- 현장 관점: 효과는 '첨가량'보다 '첨가 시점과 접촉시간'이 좌우하므로 최소 첨가·인라인 투입을 원칙으로 한다."
+  }
+ ],
+ "review_notes": "Al-Ti 포정 온도·조성(약 665℃, 0.15% Ti)과 첨가량 범위, 미세화 기구(복합 핵생성 설) 표현은 주조 교재로 확인 필요.",
+ "keywords": [
+  "결정립 미세화",
+  "Al-5Ti-1B",
+  "TiB2·Al3Ti 핵",
+  "성장제한인자(GRF)",
+  "포정 반응",
+  "fading·poisoning"
+ ],
+ "theories": [
+  {
+   "name": "Al 합금 결정립 미세화제",
+   "summary": "Al-Ti-B가 Al 합금의 가장 일반적인 미세화제다.",
+   "links": [
+    {
+     "title": "Wikipedia — Grain refinement",
+     "url": "https://en.wikipedia.org/wiki/Grain_refinement",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Enhancement of TiB Grain Refining Effect on A356 Gravity Die Casting with the Addition of Yttrium (2012, Materials Sciences and Applications)",
+     "url": "http://www.scirp.org/journal/PaperDownload.aspx?paperID=23491",
+     "source": "Materials Sciences and Applications (오픈액세스)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "불균일 핵생성",
+   "summary": "기존 입자 표면에서 핵생성 장벽이 낮아지는 원리 — 접종의 이론 근거.",
+   "links": [
+    {
+     "title": "Wikipedia — Nucleation",
+     "url": "https://en.wikipedia.org/wiki/Nucleation",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "대체 미세화제·물리적 미세화",
+   "summary": "Al3V 함유 Al-V 미세화제, 강전단 용탕처리로 결정립·기공을 함께 줄인 연구.",
+   "links": [
+    {
+     "title": "Grain Refining of Aluminium and 6063 Alloys Using Al-V Alloy Containing Al3V Intermetallic Compound (2022, Materials Science)",
+     "url": "https://matsc.ktu.lt/index.php/MatSc/article/download/28297/15236",
+     "source": "Materials Science (Medžiagotyra, 오픈액세스)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Refining grain structure and porosity of an aluminium alloy with intensive melt shearing (2011, Scripta Materialia)",
+     "url": "http://bura.brunel.ac.uk/bitstream/2438/4714/1/Fulltext.pdf",
+     "source": "Brunel University 저장소",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "개량처리(공정 Si 형상 제어)와 혼동 금지. 반사로 1xxx계 조건이 붙은 문항은 → 130-4-6, 136-4-5 답안 참고.",
+ "books": "실전 금속재료 기술사(비철재료) — 용해·용탕처리 실무는 일부만"
+}

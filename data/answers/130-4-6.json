@@ -1,0 +1,121 @@
+{
+ "id": "130-4-6",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "1xxx(순 Al)은 용질이 적어 조대 주상정·깃털상 발생 → 반사로 용해 후 미세화 필수"
+  },
+  {
+   "h": "2. 관련 이론",
+   "guide": "GRF·조성적 과냉 부족이 1xxx의 약점, TiB2/Al3Ti 핵생성 — 식·그림"
+  },
+  {
+   "h": "3. 반사로 용해 시 입자미세화 방법",
+   "guide": "공정 흐름도(반사로→보온로→탈가스→로드 첨가→필터→DC 주조) + 방법별 표(로 내 첨가·인라인 로드·염 플럭스·물리적)"
+  },
+  {
+   "h": "4. 미세화 처리 후 얻어지는 변화",
+   "guide": "조직·주조성·가공성·표면·기계적 성질·도전율 전/후 비교표"
+  },
+  {
+   "h": "5. 문제점 및 대책",
+   "guide": "TiB2 응집(박 핀홀)·도전율·fading·반사로 수분 — 원인→대책"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "인라인 최소 첨가, 전선용은 붕소 처리 병행"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "1xxx계는 Al 99.0% 이상의 순 알루미늄(박·전선·판재용)이다. 용질 원소가 매우 적어 응고 시 조성적 과냉이 거의 없으므로, 반사로에서 용해해 그대로 DC(반연속) 주조하면 **조대 주상정·깃털상(feathery) 결정**이 쉽게 생긴다.\n- 그 결과 주괴 균열, 압연 시 표면 줄무늬·결함, 박판 핀홀, 아노다이징 얼룩이 발생 → **Al-Ti-B 접종에 의한 입자미세화가 필수 공정**이다."
+  },
+  {
+   "h": "2. 관련 이론",
+   "body": "**(1) 1xxx가 미세화에 불리한 이유 — 성장제한인자**\n- Q = Σ m_i·c0,i·(k_i − 1)\n- 순 Al은 Q가 매우 작아 고/액 계면 앞에서 새 핵이 활성화될 과냉이 생기지 않음 → 핵 입자만 넣어서는 부족하고 **용해 Ti(Q 기여가 가장 큰 원소)**를 함께 공급해야 함\n\n**(2) 핵생성 반응**\n- TiB2 입자 표면의 Al3Ti 층에서 포정형 핵생성: L + Al3Ti → α-Al (약 665℃)\n- 불균일 핵생성 장벽: ΔG*het = ΔG*hom · f(θ) → 격자정합 좋은 TiB2/Al3Ti는 θ가 작음\n\n```\n  무처리(1xxx)                 미세화 후\n  주괴 단면                     주괴 단면\n  ┌──────────────┐            ┌──────────────┐\n  │ ⇢⇢⇢⇢   ⇠⇠⇠⇠ │            │ ∘∘∘∘∘∘∘∘∘∘∘∘ │\n  │ ⇢⇢⇢⇢   ⇠⇠⇠⇠ │            │ ∘∘∘∘∘∘∘∘∘∘∘∘ │\n  └──────────────┘            └──────────────┘\n  조대 주상정·깃털상(수 mm)        미세 등축정(수백 μm 이하)\n```"
+  },
+  {
+   "h": "3. 반사로 용해 시 입자미세화 방법",
+   "body": "**공정 흐름**\n```\n 반사로(용해) → 보온로(성분·온도 조정, 플럭스) → 인라인 탈가스 → [Al-Ti-B 로드 연속 첨가] → 세라믹 폼 필터 → DC 주조\n```\n| 방법 | 내용 | 특징 |\n|---|---|---|\n| ① 인라인 로드 첨가(주류) | Al-5Ti-1B(또는 Al-3Ti-1B) 와이어 로드를 탕도에 일정 속도로 송급, 첨가량 약 0.5~2 kg/t | 접촉시간 짧아 fading 없음, 첨가량 정밀 |\n| ② 로 내 모합금 첨가 | 보온로에 Al-Ti 또는 Al-Ti-B 와플 투입 후 교반 | 배치식, 침강·응집으로 효과 저하 쉬움 |\n| ③ 염 플럭스법 | K2TiF6 + KBF4 혼합염을 용탕에 반응시켜 TiB2·Al3Ti 생성 | 저가, 드로스·불화물 흄 발생 |\n| ④ Al-Ti-C 첨가 | TiC 핵 이용 | TiB2 응집 문제 감소, Zr 피독에 강함 |\n| ⑤ 열적·물리적 보조 | 주조 속도·냉각 강화, 주입온도 낮춤, 전자기 교반·초음파 | 화학 첨가량 절감 |\n\n- 반사로 고려 사항: 연소가스 H2O로 수소 흡수가 크므로 **탈가스 후** 미세화제를 넣고, 미세화제 첨가 후 장시간 보온하지 않는다."
+  },
+  {
+   "h": "4. 미세화 처리 후 얻어지는 변화",
+   "body": "| 항목 | 무처리 | 미세화 후 |\n|---|---|---|\n| 응고 조직 | 조대 주상정·깃털상 | 미세 균일 등축정 |\n| 주조성 | 열간균열·표면 균열 多 | 균열 감소, 주조 속도 상향 가능 |\n| 편석·기공 | 수지상 간 수축·편석 집중 | 급탕 원활, 기공·편석 분산 |\n| 가공성 | 압연 시 이방성·표면 결함 | 균일 변형, 압연·박 가공 수율↑ |\n| 표면 품질 | 아노다이징 줄무늬·얼룩 | 균일한 외관 |\n| 기계적 성질 | 연신·인성 편차 큼 | 강도·연신 균일, Hall-Petch 효과(σy = σ0 + k·d^−½) |\n| 도전율(전선용) | — | 용해 Ti 증가 시 저하(부정적 변화) |"
+  },
+  {
+   "h": "5. 문제점 및 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 박판 핀홀·줄무늬 | TiB2 응집체(개재물) | 첨가량 최소화, 미세화제 품질 관리, 필터 후단 관리 |\n| 도전율 저하(1350 전선) | 용해 Ti·V·Cr·Zr | 붕소 처리로 붕화물 침전·제거, 저Ti 미세화제 |\n| 효과 저하(fading) | 로 내 첨가 후 장시간 유지·침강 | 인라인 로드 첨가, 주조 직전 투입 |\n| 수소 기공 | 반사로 연소가스 수분 | 탈가스 강화, 장입물 건조 |\n| 피독 | Zr·Cr 혼입 스크랩 | 스크랩 선별, Al-Ti-C 대체 |"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- 동향: Al-Ti-C 등 응집 없는 미세화제와 초음파·강전단 등 물리적 미세화로 첨가량 자체를 줄이는 기술이 확대된다.\n- 거시 관점: 1xxx는 박·전선 등 고부가 제품이라 미세화가 수율과 품질을 결정하는 핵심 변수다.\n- 현장 관점: '탈가스 후 인라인 최소 첨가'를 표준으로 하고, 전선용은 도전율 확보를 위해 붕소 처리와 Ti 상한을 함께 관리해야 한다."
+  }
+ ],
+ "review_notes": "Al-5Ti-1B 첨가량(kg/t)과 전선용(1350) 붕소 처리 시 미세화제 사용 기준은 교재·현장 표준으로 확인 필요.",
+ "keywords": [
+  "1xxx 순 알루미늄",
+  "반사로",
+  "Al-5Ti-1B 로드",
+  "인라인 첨가",
+  "깃털상 결정",
+  "붕소 처리",
+  "등축정"
+ ],
+ "theories": [
+  {
+   "name": "Al 결정립 미세화제",
+   "summary": "Al-Ti-B는 Al 합금에 가장 널리 쓰이는 미세화제이며 Y 등 첨가로 효과를 높인 연구가 있다.",
+   "links": [
+    {
+     "title": "Wikipedia — Grain refinement",
+     "url": "https://en.wikipedia.org/wiki/Grain_refinement",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Enhancement of TiB Grain Refining Effect on A356 Gravity Die Casting with the Addition of Yttrium (2012, Materials Sciences and Applications)",
+     "url": "http://www.scirp.org/journal/PaperDownload.aspx?paperID=23491",
+     "source": "Materials Sciences and Applications (오픈액세스)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "대체 미세화제(Al-V)와 강전단",
+   "summary": "순 Al·6063에 Al3V 미세화제를 쓴 연구, 강한 전단으로 결정립·기공을 줄인 연구.",
+   "links": [
+    {
+     "title": "Grain Refining of Aluminium and 6063 Alloys Using Al-V Alloy Containing Al3V Intermetallic Compound (2022, Materials Science)",
+     "url": "https://matsc.ktu.lt/index.php/MatSc/article/download/28297/15236",
+     "source": "Materials Science (Medžiagotyra, 오픈액세스)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Refining grain structure and porosity of an aluminium alloy with intensive melt shearing (2011, Scripta Materialia)",
+     "url": "http://bura.brunel.ac.uk/bitstream/2438/4714/1/Fulltext.pdf",
+     "source": "Brunel University 저장소",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "불균일 핵생성",
+   "summary": "접종 입자 표면에서 핵생성 장벽이 낮아지는 원리.",
+   "links": [
+    {
+     "title": "Wikipedia — Nucleation",
+     "url": "https://en.wikipedia.org/wiki/Nucleation",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "'방법'과 '처리 후 변화' 두 소문항을 각각 대제목으로 나누고, 1xxx(용질이 적음)·반사로(수분)라는 조건을 답안에 반영해야 한다. 같은 문제 → 136-4-5, 일반 미세화 이론은 → 103-4-6 답안 참고.",
+ "books": "실전 금속재료 기술사(비철재료) — 용해·용탕처리 실무는 일부만"
+}

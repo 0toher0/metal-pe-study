@@ -1,0 +1,115 @@
+{
+ "id": "124-4-6",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "TiRO법 = 호주 CSIRO가 개발한 TiCl4의 Mg 연속 열환원(유동층) + 연속 진공분리로 Ti 분말을 직접 얻는 공정. Kroll의 배치 한계 극복 목적"
+  },
+  {
+   "h": "2. 관련 이론",
+   "guide": "Kroll의 한계(배치·열 제거·스펀지 후처리) → TiRO 반응식, 온도창(Mg 융점 < T < MgCl2 융점)의 의미"
+  },
+  {
+   "h": "3. 본론 — TiRO 공정",
+   "guide": "1단 유동층 환원(입자 구조 그림), 2단 연속 진공증류, 제품 특성, Kroll·Armstrong·FFC 비교표"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "guide": "유동층 고착·미세 Ti 산화·Cl 잔류·스케일업·Mg 분말 비용 → 대책 표"
+  },
+  {
+   "h": "5. 최신 동향",
+   "guide": "Ti 분말 수요(적층제조·PM), 상업화 시도"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "연속화·분말 직접 생산이 Ti 원가 구조를 바꿀 수 있음, 품질 안정성 검증이 과제"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "**TiRO법**은 호주 CSIRO가 개발한 **TiCl4의 Mg 열환원을 유동층(fluidized bed)에서 연속으로 수행**하고, 생성물을 **연속 진공증류**로 분리하여 **Ti 분말을 직접** 얻는 염화물 열환원 공정이다.\n- 개발 목적: Kroll법의 **배치식·저생산성(반응 강도 낮음)·스펀지 후처리(파쇄·용해·분말화) 비용**을 줄이고, 분말야금·적층제조용 Ti 분말을 저가로 공급하는 것."
+  },
+  {
+   "h": "2. 관련 이론",
+   "body": "**(1) Kroll법의 한계**\n- 배치식: 1 사이클(환원 + 진공분리)이 수일, 반응기 크기는 반응열 제거 능력에 묶임\n- 생성물이 덩어리 스펀지 → 파쇄·용해·재분말화에 추가 비용\n- 반응 계면이 용융 Mg 표면으로 한정되어 단위 부피당 생산 강도가 낮음\n\n**(2) TiRO 반응**\n- TiCl4(g) + 2Mg = Ti(s) + 2MgCl2(s)  (발열)\n- 유동층 온도창: **Mg 융점(약 650℃) 이상, MgCl2 융점(약 714℃) 미만** — 특허에서는 약 650~710℃ 범위로 제시\n- 의미: Mg는 녹아 반응성이 높고, MgCl2는 고체로 남아 Ti 미립자를 감싸므로 → Ti끼리 소결·층 고착(bed lock)을 막고 연속 유동화 유지\n\n**(3) 생성 입자 구조(개념도)**\n```\n     MgCl2 particle (~ hundreds of um)\n    +------------------------------+\n    |  .   .    .   .   .    .     |   . = fine Ti (~ 1-2 um)\n    |    .    .    .    .   .      |\n    |  .   .    .   .    .    .    |\n    +------------------------------+\n  -> 진공증류로 MgCl2 제거 후 Ti 입자가 엉긴 다공질 분말(쉽게 부서지는 덩어리) 회수\n```"
+  },
+  {
+   "h": "3. 본론 — TiRO 공정",
+   "body": "**(1) 공정 흐름**\n```\n Mg powder --+\n             v\n TiCl4 vapor -> [Stage 1: fluidized-bed reactor, ~650-710 C, continuous]\n                       |  (Ti dispersed in solid MgCl2 particles)\n                       v\n               [Stage 2: continuous vacuum distillation]\n                       |                     |\n                       v                     v\n                   Ti powder            MgCl2, Mg (증발 회수)\n                   -> PM / AM            -> [MgCl2 electrolysis] -> Mg + Cl2 재순환\n```\n\n**(2) 단계별 특징**\n\n| 단계 | 내용 | 요점 |\n|---|---|---|\n| 1단 유동층 환원 | Mg 분말 + TiCl4 증기를 유동층에 연속 공급 | 넓은 반응 표면, 반응열을 유동층이 분산 → 고강도 연속 반응 |\n| 생성물 | 고체 MgCl2 입자 안에 미세 Ti 분산 | Ti 소결 억제, 연속 배출 가능 |\n| 2단 진공분리 | 연속 진공증류로 MgCl2·잔류 Mg 제거 | Kroll 대비 분리 시간 단축 목표 |\n| 제품 | Ti 분말(보고치: O 약 0.25 wt% 이하, Cl 수백 ppm 미만, CP 등급 수준) | 분말야금·적층제조 원료로 직접 사용 |\n\n**(3) Kroll법·기타 신공정과 비교**\n\n| 항목 | Kroll법 | TiRO법 | Armstrong법 | FFC법 |\n|---|---|---|---|---|\n| 원료 | TiCl4 | TiCl4 | TiCl4 | TiO2 |\n| 환원제 | 용융 Mg | Mg(유동층) | 용융 Na | 전자(용융 CaCl2 전해) |\n| 조업 | 배치 | 연속 | 연속 | 배치/반연속 |\n| 온도 | 약 800~900℃ | 약 650~710℃ | TiCl4 증기를 Na 액체 흐름에 주입 | 약 900℃ 전후 |\n| 생성물 | 스펀지 | 분말 | 분말 | 분말·소결체 |\n| 분리 | 진공증류(배치) | 연속 진공증류 | 수세(NaCl) | 수세·탈염 |"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 유동층 고착 | 온도 상승 시 MgCl2 용융·Ti 소결 | 온도창(MgCl2 융점 미만) 엄격 관리, 냉각 분산 |\n| 산소 함량 증가 | 미세 Ti 분말의 큰 비표면적 | 불활성 분위기 취급, 부동화(passivation) 처리 |\n| Cl 잔류 | MgCl2 분리 불완전 | 진공도·체류시간 확보 |\n| Mg 분말 원가·안전 | 분말 Mg 제조·발화 위험 | 취급 설비 방폭, Mg 재순환 |\n| 스케일업 | 실험·파일럿 규모 검증 위주 | 연속 운전 신뢰성·품질 균일성 실증 |"
+  },
+  {
+   "h": "5. 최신 동향",
+   "body": "- 적층제조(3D 프린팅)·분말야금용 Ti 분말 수요가 늘면서, 스펀지를 거치지 않고 분말을 직접 만드는 연속 공정(TiRO·Armstrong 등)의 상업화 시도가 이어지고 있다. 다만 대규모 상업 생산은 여전히 Kroll법이 주류다."
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- TiRO법은 '유동층 연속 환원 + 연속 진공분리'로 Kroll법의 배치성·열 제거 한계를 정면으로 해결하려는 공정이며, MgCl2 융점 아래의 온도창이 연속 조업을 가능하게 하는 핵심이다.\n- 실용화를 위해서는 분말의 산소·Cl 함량 안정 관리와 연속 운전 신뢰성 실증이 선행되어야 하며, 적층제조용 분말 시장과 연계한 단계적 도입이 현실적이다."
+  }
+ ],
+ "keywords": [
+  "TiRO법",
+  "CSIRO",
+  "유동층 연속 환원",
+  "TiCl4 Mg 환원",
+  "연속 진공증류",
+  "Ti 분말",
+  "Kroll 한계"
+ ],
+ "theories": [
+  {
+   "name": "TiRO 공정 원리(특허)",
+   "summary": "Mg 융점 이상·MgCl2 융점 미만 온도의 유동층에서 TiCl4를 Mg로 환원하고, 생성물을 진공증류 등으로 분리하는 CSIRO 특허.",
+   "links": [
+    {
+     "title": "US7837759B2 — Low temperature industrial process (CSIRO, Google Patents)",
+     "url": "https://patents.google.com/patent/US7837759",
+     "source": "Google Patents",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "Kroll법과 그 한계",
+   "summary": "배치식·저생산성 등 TiRO가 극복하려는 Kroll법의 구조적 한계.",
+   "links": [
+    {
+     "title": "Wikipedia — Kroll process",
+     "url": "https://en.wikipedia.org/wiki/Kroll_process",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Production Technology of Titanium by Kroll Process (2020, 한국자원리싸이클링학회지)",
+     "url": "https://j-kirr.or.kr/articles/pdf/jP9v/kirr-2020-029-04-0.pdf",
+     "source": "Journal of the Korean Institute of Resources Recycling",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "Kroll 반응기 열전달",
+   "summary": "반응열 제거가 Kroll 반응기 대형화·생산성의 병목임을 보여 주는 연구.",
+   "links": [
+    {
+     "title": "Quantifying Heat Transfer Characteristics of the Kroll Reactor in Titanium Sponge Production (2021, Frontiers in Energy Research)",
+     "url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.759781/pdf",
+     "source": "Frontiers in Energy Research",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "TiRO를 '용융염 전해법'으로 쓰면 오답 — Mg 열환원이며, 유동층·연속·분말 생성·온도창(MgCl2 융점 미만)이 핵심어다. Kroll 공정 → 127-4-3, TiCl4 환원 3가지 방법 → 121-4-6 답안 참고.",
+ "books": "비철금속 고온제련 원리",
+ "review_notes": "TiRO 유동층 온도 범위, 생성 입자 크기, 제품 O·Cl 수치와 상업화 현황을 교재·CSIRO 논문(Doblin 등)으로 대조할 것."
+}

@@ -1,0 +1,121 @@
+{
+ "id": "127-4-3",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "TiCl4 환원법(Kroll·Hunter) 중 Kroll법 = Mg 환원 배치 공정, 상업 Ti의 주류. 왜 염화물을 거치는지 한 줄"
+  },
+  {
+   "h": "2. 관련 이론",
+   "guide": "염화·환원·전해 반응식, 환원 반응의 발열과 열 제거, 엘링감(Mg가 Ti보다 Cl 친화력 큼)"
+  },
+  {
+   "h": "3. 본론 — 공정 단계",
+   "guide": "① 염화 ② TiCl4 정제 ③ Mg 환원(반응기 그림) ④ 진공분리 ⑤ 스펀지 후처리 ⑥ MgCl2 전해 재순환. 단계별 조건표"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "guide": "배치식 저생산성·Fe/O 오염·열 제거·에너지·Cl2 안전 → 대책 표"
+  },
+  {
+   "h": "5. 최신 동향",
+   "guide": "반응기 대형화·결합형 반응/분리, TiRO·Armstrong·FFC"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "Ti 원가는 Kroll 배치성에서 결정, 연속화가 과제"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "사염화타이타늄 환원법은 정제한 TiCl4를 활성 금속으로 환원하는 방법으로, **Mg 환원의 Kroll법**과 Na 환원의 Hunter법이 있다. 이 중 **Kroll법**은 Ar 분위기 강제 반응용기에서 TiCl4를 용융 Mg와 반응시켜 **스펀지 Ti**를 만들고, 진공증류로 Mg·MgCl2를 분리하는 **배치식 공정**으로 현재 상업 Ti 생산의 주류다.\n- Ti는 O·N·C를 고용해 취화하므로 산화물 직접 환원이 어렵고, 염화물을 거쳐 산소를 제거·정제한 뒤 환원한다."
+  },
+  {
+   "h": "2. 관련 이론",
+   "body": "**(1) 반응식**\n- 염화: TiO2 + 2Cl2 + 2C = TiCl4 + 2CO (또는 + C → CO2), 약 900~1000℃\n- 환원: TiCl4(g) + 2Mg(l) = Ti(s) + 2MgCl2(l)  (강한 발열)\n- 전해 재생: MgCl2(l) = Mg(l) + Cl2(g)\n- 전체 순환: TiO2 + C(+ 전력) → Ti + CO/CO2  (Mg·Cl2는 공정 내 재순환)\n\n**(2) 열역학 근거**\n- 염화물 생성 자유에너지: MgCl2가 TiCl4보다 (Cl 1 mol당) 더 안정 → Mg가 Ti를 환원\n- 반응열이 커서 TiCl4 공급속도 = 온도 제어 수단, 과열 시 Ti-Fe 반응(용기 오염)·스펀지 소결\n\n**(3) 온도 조건의 의미**\n- MgCl2 융점 약 714℃, Mg 비점 약 1090℃ → 환원은 약 800~900℃(MgCl2 액상 배출 가능, Mg 휘발 억제)\n- 진공증류는 약 1000℃ 전후 감압에서 Mg·MgCl2의 높은 증기압을 이용"
+  },
+  {
+   "h": "3. 본론 — Kroll법 공정",
+   "body": "**(1) 공정 흐름**\n```\n 루틸·Ti 슬래그 + 코크스 + Cl2\n   -> [1. fluidized-bed chlorination] -> 조 TiCl4\n   -> [2. purification: distillation, VOCl3 removal] -> 정제 TiCl4\n   -> [3. Mg reduction in steel retort, Ar, 800-900 C] --+--> MgCl2(l) 주기 배출\n   -> [4. vacuum distillation ~1000 C]                   |\n   -> [5. sponge press-out, crushing, sorting]           |\n   -> [6. electrode compaction -> VAR/EB melting -> ingot]\n                                                         v\n        Mg <------- [MgCl2 molten-salt electrolysis] ------> Cl2 -> 1. 염화로 재순환\n```\n\n**(2) 환원 반응기 개략**\n```\n         TiCl4 feed ↓        ↑ Ar / off-gas\n      +------------------------+\n      |   TiCl4 vapor          |\n      |~~~~~~~~~~~~~~~~~~~~~~~~|  <- 용융 Mg 표면 (반응 영역)\n      |   Ti sponge grows      |  <- 스펀지 Ti 성장\n      |   MgCl2 (l) layer      |  <- 비중 큰 MgCl2 하부 침강\n      +-----------||-----------+\n                  ||  -> MgCl2 tapping\n      노(furnace) 외부 가열/냉각으로 온도 제어\n```\n\n**(3) 단계별 조건·요점**\n\n| 단계 | 조건(통상) | 요점 |\n|---|---|---|\n| 염화 | 유동층, 약 900~1000℃ | 탄소가 O 제거, 원료 Ca·Mg 관리 |\n| 정제 | 분별증류, V 제거(Cu·광유 등) | TiCl4 중 V·Fe·Si·O 최소화 → 스펀지 품위 |\n| 환원 | 강제 레토르트, Ar, 약 800~900℃ | TiCl4 공급속도로 발열 제어, Mg 과잉, MgCl2 주기 배출 |\n| 분리 | 진공증류 약 1000℃ 전후 | 잔류 Mg·MgCl2 증발·회수, 수일 소요 |\n| 후처리 | 압출·파쇄·선별 | 용기 접촉부(Fe 오염)·표면 산화부 등급 분리 |\n| 재순환 | MgCl2 용융염 전해 | Mg·Cl2 회수 → 원료비 절감 |\n\n- 배치 규모는 수 t~10 t급, 1 사이클(환원+분리)은 수일~1주 수준으로 길다.\n- 환원과 진공분리를 같은 용기에서 연속 수행하는 결합형(combined) 방식이 주로 쓰인다."
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 낮은 생산성 | 배치식, 반응열 제거 한계, 긴 진공분리 | 반응기 대형화, 냉각 강화(공기·수냉 재킷), 결합형 공정 |\n| Fe·Ni 오염 | 고온에서 용기 벽과 Ti 반응 | 반응 온도 상한 관리, 벽 접촉부 스펀지 등급 분리 |\n| O·N·Cl 잔류 | 대기 누입, 분리 불충분 | 기밀·Ar 관리, 진공도·시간 확보 |\n| 에너지 다소비 | 진공증류·MgCl2 전해 | 폐열 회수, 고효율 전해조 |\n| Cl2·TiCl4 누출 | 독성·부식성 | 밀폐·감지·스크러버, 비상 중화 설비 |"
+  },
+  {
+   "h": "5. 최신 동향",
+   "body": "- 반응기 대형화·열전달 모델링으로 생산성을 높이는 한편, TiCl4를 유동층에서 연속 환원하는 TiRO법, Na 연속 환원의 Armstrong법, TiO2를 직접 전해 탈산하는 FFC법 등 Kroll 대체 공정이 개발되고 있다."
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- Kroll법은 '염화로 산소 제거 → 증류 정제 → Mg 환원 → 진공분리 → Mg·Cl2 재순환'의 폐회로 공정이며, Ti의 고원가는 배치식·열 제거·진공분리 시간에서 나온다.\n- 현장에서는 TiCl4 순도와 환원 온도 관리가 스펀지 품질을, 반응기 대형화와 재순환 효율이 원가를 좌우하므로 두 축을 함께 개선해야 한다."
+  }
+ ],
+ "keywords": [
+  "Kroll법",
+  "TiCl4 환원",
+  "스펀지 Ti",
+  "진공증류",
+  "MgCl2 전해",
+  "배치식 한계",
+  "VAR"
+ ],
+ "theories": [
+  {
+   "name": "Kroll 공정 개요",
+   "summary": "염화·환원·진공분리·Mg 재순환의 전체 흐름과 한계.",
+   "links": [
+    {
+     "title": "Wikipedia — Kroll process",
+     "url": "https://en.wikipedia.org/wiki/Kroll_process",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Production Technology of Titanium by Kroll Process (2020, 한국자원리싸이클링학회지)",
+     "url": "https://j-kirr.or.kr/articles/pdf/jP9v/kirr-2020-029-04-0.pdf",
+     "source": "Journal of the Korean Institute of Resources Recycling",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "Kroll 실조업과 열전달",
+   "summary": "OTC 스펀지 생산 방식, 반응기 열전달 정량화(대형화의 병목).",
+   "links": [
+    {
+     "title": "Titanium Sponge Production Method by Kroll Process at OTC (2017, MATERIALS TRANSACTIONS)",
+     "url": "https://www.jstage.jst.go.jp/article/matertrans/58/3/58_MK201634/_pdf",
+     "source": "MATERIALS TRANSACTIONS (J-STAGE)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Quantifying Heat Transfer Characteristics of the Kroll Reactor in Titanium Sponge Production (2021, Frontiers in Energy Research)",
+     "url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.759781/pdf",
+     "source": "Frontiers in Energy Research",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "TiCl4 제조",
+   "summary": "탄소 염화로 TiCl4를 만들고 증류 정제하는 과정.",
+   "links": [
+    {
+     "title": "Wikipedia — Titanium tetrachloride",
+     "url": "https://en.wikipedia.org/wiki/Titanium_tetrachloride",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "환원 반응만 쓰지 말고 염화~재순환까지 '공정 전체'를 흐름도로 그려야 25점 분량이 나온다. 10점형 → 118-1-13, Hunter법 비교 → 109-2-2, 스펀지 분리 → 115-3-1, TiRO법 → 124-4-6 답안 참고.",
+ "books": "비철금속 고온제련 원리",
+ "review_notes": "환원 온도·진공분리 온도와 사이클 시간, V 제거 방법(Cu·광유·H2S)을 교재 서술과 대조할 것."
+}
