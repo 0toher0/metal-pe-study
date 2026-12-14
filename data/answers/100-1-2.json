@@ -1,0 +1,36 @@
+{
+ "id": "100-1-2",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "PCI = 풍구로 미분탄을 불어넣어 코크스 일부를 대체하는 연료취입법. 목적 한 줄"},
+  {"h": "2. 원리(레이스웨이 연소·설비 흐름)", "guide": "연소 반응식 + 분쇄→건조→저장→기송→랜스 블록 흐름도, RAFT 저하와 열보상"},
+  {"h": "3. 특징(장·단점 표)", "guide": "코크스비·원가·노열 조절·환경 장점 vs RAFT 저하·미연 char·통기 악화 단점"},
+  {"h": "4. 현장 적용·결론", "guide": "산소부화·고송풍온도와 짝, 고PCI 시 코크스 품질(CSR) 관리"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "미분탄 취입법(PCI, Pulverized Coal Injection)은 일반탄(비점결탄)을 미세하게 분쇄·건조해 **풍구(tuyere)의 송풍관에 꽂은 랜스로 열풍과 함께 노내 레이스웨이에 불어넣는** 연료취입 송풍법이다.\n- 목적: 고가의 코크스(강점결탄 필요)를 값싼 일반탄으로 일부 대체해 **코크스비·용선 원가를 낮추고**, 취입량으로 노열을 빠르게 조절한다."},
+  {"h": "2. 원리", "body": "**(1) 레이스웨이 내 연소**\n- 휘발분 열분해(흡열): Coal → char + CnHm + H2 …\n- 연소: C + O2 = CO2 → CO2 + C = 2CO (코크스층 통과 후 최종 CO)\n- 탄화수소: CnHm + n/2 O2 = nCO + m/2 H2  → **H2 공급**으로 간접환원 보조\n- 미분탄은 휘발분 분해·상온 상태로 들어와 가열되므로 **풍구 앞 이론연소온도(RAFT)가 저하** → 산소부화·송풍온도 상승으로 열보상\n\n**(2) 설비 흐름(개략)**\n```\n 원탄 → [분쇄·건조 밀] → [저장 빈] → [가압 분배 탱크] → (N2 기송) → 랜스\n                                                          ↓\n   열풍로 열풍 ══════════════════► 송풍관(blowpipe) ══► 풍구 → 레이스웨이\n```\n- 입도: 통상 −74μm(200mesh)가 약 70~80% 수준\n- 기송 가스는 폭발 방지를 위해 불활성(N2) 사용, 밀·빈 내 산소농도 관리"},
+  {"h": "3. 특징 — 장·단점", "body": "| 구분 | 내용 |\n|---|---|\n| 원가 | 코크스 대체(치환율 통상 약 0.8~0.9 kg코크스/kg미분탄) → 용선 원가↓ |\n| 코크스로 부하 | 코크스 필요량↓ → 코크스로 수명 연장·신설 투자 억제, 강점결탄 의존↓ |\n| 노열 조절 | 취입량 변경으로 응답 빠른 노열 제어 |\n| 환원 | 휘발분 H2가 간접환원 보조 |\n| 단점① RAFT 저하 | 다량 취입 시 노하부 열부족 → 산소부화 병행 필요 |\n| 단점② 미연 char | 고취입 시 미연소 char가 노심·융착대에 쌓여 통기·통액 악화 |\n| 단점③ 코크스 부담 | 코크스 체류시간↑·장입량↓ → 고강도(CSR) 코크스 요구 |\n| 단점④ 안전 | 분진 폭발·랜스 마모·막힘 관리 필요 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 현대 고로는 미분탄비 통상 약 150~200 kg/t-p 수준을 운영하며, 산소부화·고송풍온도·습분 조절과 한 세트로 RAFT를 일정 범위로 유지한다.\n- 기술사 의견: PCI는 '연료 원가'와 '노열 제어'를 동시에 잡는 핵심 기술이지만, 고취입일수록 코크스 품질과 통기 관리가 조업의 한계를 결정한다."}
+ ],
+ "keywords": ["PCI", "풍구·레이스웨이", "코크스 치환율", "RAFT(이론연소온도)", "산소부화 열보상", "미연 char"],
+ "theories": [
+  {"name": "풍구 앞 레이스웨이와 미분탄 연소", "summary": "PCI 유무에 따른 레이스웨이 주변 가스·고체 이동과 온도 변화 수치해석 — RAFT 저하·미연 char 감 잡기용.", "links": [
+   {"title": "Simulation of Transport Phenomena around the Raceway Zone in the Blast Furnace with and without Pulverized Coal Injection (1993, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/33/6/33_6_646/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Wikipedia — Tuyere", "url": "https://en.wikipedia.org/wiki/Tuyere", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "최대 미분탄 취입량의 한계", "summary": "미연 char와 노내 통기·열수지가 고PCI의 상한을 정한다는 해석.", "links": [
+   {"title": "Maximum Rates of Pulverized Coal Injection in Ironmaking Blast Furnaces (2011, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/7/51_7_1033/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Maximum Injection Rate of Pulverized Coal into Blast Furnace through Tuyeres with Consideration of Unburnt Char (1992, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/32/6/32_6_716/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"}
+  ]},
+  {"name": "고로 개요", "summary": "고로 송풍·풍구·연료 구성 전체 그림.", "links": [
+   {"title": "위키백과: Blast furnace", "url": "https://en.wikipedia.org/wiki/Blast_furnace", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "PCI를 '노정 장입'으로 쓰면 오답 — 반드시 풍구(레이스웨이) 취입이다. RAFT 저하와 산소부화 열보상을 한 줄이라도 넣는다. 같은 주제 → 133-4-2(필요 이유), 124-4-2(연료취입 송풍), 112-2-1(산소부화+연료취입) 답안 참고.",
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
+ "review_notes": "코크스 치환율(약 0.8~0.9)과 미분탄 입도(−74μm 약 70~80%), 통상 미분탄비 범위를 교재 수치와 대조할 것."
+}

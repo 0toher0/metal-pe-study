@@ -1,0 +1,35 @@
+{
+ "id": "124-1-5",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "CDQ = 적열 코크스를 불활성 순환가스로 건식 냉각하고 현열을 회수하는 방법"},
+  {"h": "2. 처리 방법(설비 흐름도)", "guide": "운반→장입→예비실·냉각실→배출, 순환가스 루프(집진→보일러→사이클론→송풍기) 그림 + 단계별 온도"},
+  {"h": "3. 습식소화와 비교표", "guide": "냉각 매체·열회수·코크스 품질·수분·환경·설비비 5~6행"},
+  {"h": "4. 현장 적용·결론", "guide": "가연성 가스 관리·백업 습식소화 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "CDQ(Coke Dry Quenching, 코크스 건식소화)는 코크스로에서 압출한 약 1000℃ 이상의 적열 코크스를 물 대신 **밀폐된 냉각탑 안에서 불활성 순환가스로 냉각**하고, 가열된 가스의 현열을 **폐열보일러로 회수**해 증기·전력을 얻는 소화 방법이다."},
+  {"h": "2. 처리 방법", "body": "**(1) 설비 흐름(개략)**\n```\n 코크스로 → 버킷 운반 → 상부 장입\n                ↓\n          ┌──────────┐\n          │          │  ← 예비실(pre-chamber): 장입 완충·균열\n          ├──────────┤\n  고온가스 ←│          │  ← 냉각실: 코크스 하강, 가스 상승(향류)\n  (약 800℃대)│          │\n          └────┬─────┘\n               ↓  ← 하부 배출: 약 200℃ 이하 코크스 → 컨베이어\n 고온가스 → 1차 집진 → 폐열보일러(증기·발전) → 사이클론 → 순환 송풍기 → 냉각실 하부 재취입\n```\n\n**(2) 처리 단계**\n- ① 압출 적열 코크스를 버킷에 받아 냉각탑 상부로 장입(밀폐 장입)\n- ② 예비실에서 장입 변동을 흡수하고 온도를 고르게 함\n- ③ 냉각실에서 하강하는 코크스와 하부에서 불어넣은 순환가스(N2 주성분 + CO2·CO·H2)가 향류 열교환 → 코크스 약 200℃ 이하로 냉각\n- ④ 가열된 가스(약 800℃대)는 집진 후 보일러에서 증기 발생 → 냉각된 가스는 송풍기로 재순환\n- ⑤ 냉각 코크스는 하부에서 연속 배출되어 고로로 이송\n\n**(3) 관련 반응(관리 대상)**\n- 공기 혼입 시 코크스 연소: C + O2 = CO2, CO2 + C = 2CO (소손 손실)\n- 잔류 휘발분·수분: C + H2O = CO + H2 → 순환가스 중 CO·H2 축적 → 적정량 공기를 넣어 연소·희석(폭발 방지)"},
+  {"h": "3. 습식소화(CWQ)와 비교", "body": "| 항목 | CDQ(건식) | 습식소화(CWQ) |\n|---|---|---|\n| 냉각 매체 | 불활성 순환가스 | 물 살수 |\n| 열회수 | 현열 상당 부분 회수(증기·발전) | 수증기로 방산 |\n| 코크스 품질 | 강도(DI·CSR) 향상, 수분 거의 없음 | 수분 함유·변동, 강도 상대적으로 낮음 |\n| 환경 | 소화 증기·분진 비산 감소 | 백연·분진·폐수 문제 |\n| 설비 | 대형·고가, 보수 시 백업 필요 | 단순·저가 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 순환가스 중 CO·H2 농도 관리(공기 도입량 제어)와 냉각탑 내화물 관리가 조업 핵심이며, CDQ 정비 기간에는 습식소화 설비로 백업한다.\n- 기술사 의견: CDQ는 에너지 회수·코크스 품질·환경을 함께 개선하는 제선 부문의 대표 에너지 절감 설비다."}
+ ],
+ "keywords": ["CDQ(건식소화)", "불활성 순환가스", "향류 열교환", "폐열보일러", "코크스 강도", "가연성 가스 관리"],
+ "theories": [
+  {"name": "CDQ 에너지 절감 원리", "summary": "CDQ의 열회수 구조와 에너지 절감 효과에 대한 고전 해설.", "links": [
+   {"title": "The Coke Dry Quenching Process as Energy-saving Technology (1980, Transactions ISIJ)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/20/2/20_108/_pdf", "source": "Transactions ISIJ (J-STAGE)", "verified": "2026-10-03"}
+  ]},
+  {"name": "냉각가스 조성과 코크스 품질", "summary": "CDQ 순환가스 조성이 코크스 품질 지표에 미치는 영향.", "links": [
+   {"title": "Determination of the cooling gas composition effect on the coke quality parameters during a coke dry quenching (2025, Scientific Reports)", "url": "https://www.nature.com/articles/s41598-025-20857-2.pdf", "source": "Scientific Reports (오픈액세스)", "verified": "2026-10-03"},
+   {"title": "Improvement of the Mechanical Properties of Dry Quenched Coke (1981, Transactions ISIJ)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/21/9/21_9_632/_pdf", "source": "Transactions ISIJ (J-STAGE)", "verified": "2026-10-03"}
+  ]},
+  {"name": "코크스 기초", "summary": "코크스 제조와 용도 개요.", "links": [
+   {"title": "위키백과: Coke (fuel)", "url": "https://en.wikipedia.org/wiki/Coke_(fuel)", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "'처리방법'을 묻으므로 설비 흐름과 단계별 온도를 그림으로 반드시 보이고, 효과는 비교표로 짧게 정리한다. 같은 주제 → 100-1-5(방법과 효과), 139-4-1(특징·장단점) 답안 참고.",
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
+ "review_notes": "순환가스 출구 온도(약 800℃대)·배출 코크스 온도(약 200℃ 이하)와 예비실/냉각실 명칭을 교재와 대조할 것."
+}

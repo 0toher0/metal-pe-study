@@ -1,0 +1,35 @@
+{
+ "id": "121-1-5",
+ "type": "cause",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "행잉 정의 + 발생 위치에 따라 상부(샤프트·괴상대)/하부(보시·융착·적하대)로 구분"},
+  {"h": "2. 발생 위치·기구(그림)", "guide": "노 단면에 상부·하부 행잉 위치 표시, 각각 통기 저항 증가의 원인 물질(분·융착물·액체)"},
+  {"h": "3. 상부 vs 하부 행잉 원인 비교표", "guide": "위치·온도·원인(원료/조업/설비)·풍압 징후·대응 5~6행"},
+  {"h": "4. 현장 적용·결론", "guide": "구분 판단(존데·노체 압력 분포)과 대응 방향 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "행잉(hanging)은 장입물 하강이 멈추는 이상조업이며, 걸림이 생기는 높이에 따라 **상부 행잉**(샤프트 상·중부, 괴상대 — 주로 고체 장입물의 통기 문제)과 **하부 행잉**(보시·노복 부근, 연화·융착대~적하대 — 주로 융착물·액체·열 문제)으로 나눈다.\n- 원인 계통이 달라 대응도 다르므로 위치 구분이 조치의 출발점이다."},
+  {"h": "2. 발생 위치·기구", "body": "```\n  노정 ▽\n  ┌──────────┐\n  │ ░░░░░░░░ │  ← 상부 행잉: 괴상대, 분·환원분화·부착물\n  │ ░░░░░░░░ │\n  │  ╱‾‾‾‾╲  │  ← 연화·융착대\n  │ ╱ ▓▓▓▓ ╲ │  ← 하부 행잉: 융착층 통기↓, 액 홀드업·플러딩\n  └══►    ◄══┘  ← 풍구(레이스웨이)\n```\n- 공통 기구: 국부 통기 저항↑ → 압력손실(ΔP)↑ → 가스 부력 + 마찰 ≥ 장입물 하강력 → 정지\n- 하부 특유 반응: SiO2 + C = SiO(g) + CO (고온부에서 생성) → 상부 저온부에서 SiO가 재산화·응축해 공극을 막음"},
+  {"h": "3. 상부·하부 행잉 원인 비교", "body": "| 항목 | 상부 행잉 | 하부 행잉 |\n|---|---|---|\n| 위치 | 샤프트 상·중부(괴상대) | 보시·노복(융착대~적하대) |\n| 원료 원인 | 분율↑, 소결광 환원분화(RDI↑), 장입물 수분·입도 불량 | 코크스 강도(CSR) 저하로 세립화, 연화·용융 특성 불량 광석 |\n| 조업 원인 | 장입물 분포 불량(주변류·편류), 탄소 석출(2CO = C + CO2) | 노열 과대(송풍온도·RAFT 과다)로 융착대 상승·SiO 응축, 슬래그 점도↑·슬래그량↑, 과대 송풍 → 플러딩 |\n| 설비 원인 | 노벽 부착물(scaffold, 알칼리·Zn 순환), 노벽 프로파일 변형 | 풍구 파손·누수로 국부 냉각, 노상 정체 |\n| 징후 | 상부 노체압 차 증가, 존데 정지 | 하부 노체압 차·송풍압 급상승 |\n| 대응 | 장입 분포 조정, 분 체질 강화, 부착물 제거 | 감풍·송풍온도↓·습분 첨가, 코크스 증배, 슬래그 조성 조정 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 노체 높이별 정압계의 압력차(어느 구간에서 ΔP가 커졌는지)와 존데 거동으로 상부/하부를 판단한 뒤, 상부는 '원료·분포', 하부는 '노열·슬래그·코크스' 쪽으로 조치한다.\n- 기술사 의견: 상부 행잉은 원료 관리, 하부 행잉은 열 관리의 실패 신호로 보고 근본 원인을 분리해 대응해야 재발을 막는다."}
+ ],
+ "keywords": ["상부 행잉", "하부 행잉", "괴상대·융착대", "환원분화(RDI)", "SiO 응축", "플러딩", "노체 압력 분포"],
+ "theories": [
+  {"name": "고로 행잉 연구", "summary": "행잉 발생 위치와 노내 압력 분포의 관계에 대한 고전 연구.", "links": [
+   {"title": "Studies on Hanging in a Blast Furnace (1964, Tetsu-to-Hagané Overseas)", "url": "https://www.jstage.jst.go.jp/article/isijintoverseas/4/1/4_26/_pdf", "source": "Tetsu-to-Hagané Overseas (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Blast Furnace Hanging Diagnosis Model Based On ReliefF-Decision Tree (ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-350/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"}
+  ]},
+  {"name": "고로 상부 장입물 표면·공극률 분포", "summary": "장입물 표면 형상과 공극률 분포에 영향을 주는 인자 — 상부 통기·상부 행잉 원인 이해용.", "links": [
+   {"title": "Numerical Analysis of Factors Affecting the Burden Surface and Porosity Distribution in the Upper Part of the Blast Furnace (2023, Metals)", "url": "https://research.abo.fi/ws/files/57235104/metals-13-00292-v2.pdf", "source": "Metals (MDPI, 오픈액세스)", "verified": "2026-10-03"}
+  ]},
+  {"name": "고로 개요", "summary": "노내 구역과 가스 흐름 기초.", "links": [
+   {"title": "위키백과: Blast furnace", "url": "https://en.wikipedia.org/wiki/Blast_furnace", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "상부·하부를 위치만 구분하고 원인을 섞어 쓰면 감점 — 상부=고체 통기(분·부착물), 하부=융착·액체·노열로 원인 계통을 갈라 표로 쓴다. 같은 주제 → 100-1-7(정의·원인), 130-1-1(현상), 115-2-3(슬립·걸림) 답안 참고.",
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
+ "review_notes": "교재가 상부/하부 행잉의 경계 위치와 원인 분류(특히 SiO 응축·노열 과대를 하부 원인으로 두는지)를 어떻게 정리하는지 대조할 것."
+}

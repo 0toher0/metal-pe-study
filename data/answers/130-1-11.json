@@ -1,0 +1,92 @@
+{
+ "id": "130-1-11",
+ "type": "concept",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요(정의)",
+   "guide": "solution loss = 코크스 탄소가 CO2에 의해 가스화되는 흡열 반응"
+  },
+  {
+   "h": "2. 반응식·원리",
+   "guide": "C + CO2 → 2CO(흡열) + 간접환원과의 연계 반응식, 발생 온도대"
+  },
+  {
+   "h": "3. 반응성지수(CRI·CSR) 시험·의미",
+   "guide": "시험 흐름 그림 + 계산식 + 관리 목표 표"
+  },
+  {
+   "h": "4. 고로 영향·결론",
+   "guide": "반응성 과대 시 코크스 열화·통기 악화, 열보존대 온도와의 관계 1~2줄"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "**Solution loss 반응**은 고로 내에서 광석의 간접환원으로 생긴 CO2가 코크스의 탄소와 반응해 다시 CO로 재생되는 **탄소 가스화(Boudouard) 반응**으로, 코크스를 '녹여 없애는(손실시키는)' 반응이라 해서 붙은 이름이다. 흡열 반응이라 열 소비와 코크스 열화의 원인이 된다."
+  },
+  {
+   "h": "2. 반응식·원리",
+   "body": "- Solution loss: C(코크스) + CO2 → 2CO   (ΔH 약 +172 kJ/mol, 강한 흡열)\n- 간접환원과 결합: FeO + CO → Fe + CO2 , CO2 + C → 2CO\n  → 합하면 FeO + C → Fe + CO (직접환원과 동일한 결과)\n- 온도: 열역학적으로 약 700℃ 이상에서 진행 가능하나 고로에서는 통상 약 900~1000℃ 이상(열보존대 하단~융착대)에서 본격 진행.\n- 코크스 표면·기공 내부에서 반응 → 기공벽이 얇아져 강도 저하, 분화."
+  },
+  {
+   "h": "3. 반응성지수(CRI)와 반응후강도(CSR)",
+   "body": "```\n 코크스 200 g(약 20 mm)\n        │  1100℃, CO2 약 5 L/min, 2 h\n        ▼\n 반응 후 질량 W1  →  CRI(%) = (W0 − W1) / W0 × 100\n        │  I형 드럼 600회 회전\n        ▼\n +10 mm 잔류 질량 W2 →  CSR(%) = W2 / W1 × 100\n```\n\n| 지표 | 의미 | 고로용 관리 방향(통상) |\n|---|---|---|\n| CRI(반응성지수) | CO2와의 반응 질량 감소율 | 낮을수록 유리(약 30% 이하) |\n| CSR(반응후강도) | 반응 후 드럼 강도 | 높을수록 유리(약 60% 이상) |\n| 상관 | CRI↑ → CSR↓ (강한 음의 상관) | 둘을 함께 관리 |\n\n- 영향 인자: 원료탄 등급(석탄화도·이방성 조직), 회분 중 알칼리·Fe 등 촉매 성분, 기공 구조, 건류 조건·CDQ."
+  },
+  {
+   "h": "4. 고로 영향·결론",
+   "body": "- CRI가 크면 샤프트 하부~융착대에서 코크스가 과도하게 소모·분화되어 **노하부 통기·통액성 악화, 연료비 증가**를 일으킨다.\n- 기술사 의견: 저CRI·고CSR 코크스가 기본이며, 미분탄 다량 취입 조업일수록 코크스 장입량이 줄어 '골격' 역할이 커지므로 CSR 관리가 더욱 중요하다."
+  }
+ ],
+ "keywords": [
+  "solution loss",
+  "Boudouard 반응",
+  "CRI(반응성지수)",
+  "CSR(반응후강도)",
+  "코크스 열화",
+  "통기성"
+ ],
+ "theories": [
+  {
+   "name": "코크스와 품질 지표",
+   "summary": "고로 코크스의 역할(열원·환원제·골격)과 품질 지표.",
+   "links": [
+    {
+     "title": "위키백과: Coke (fuel)",
+     "url": "https://en.wikipedia.org/wiki/Coke_(fuel)",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "Boudouard 반응",
+   "summary": "C + CO2 = 2CO 평형의 온도·압력 의존성 — solution loss의 열역학 기초.",
+   "links": [
+    {
+     "title": "Wikipedia — Boudouard reaction",
+     "url": "https://en.wikipedia.org/wiki/Boudouard_reaction",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "고로 코크스 품질 개선",
+   "summary": "코크스 강도·반응성 개선 방안 연구.",
+   "links": [
+    {
+     "title": "A new approach to improving the quality of blast furnace coke (2017, Modern science: researches, ideas, results, technologies)",
+     "url": "https://chiffa.org/JournalEngine/engine/index.php/msj/article/view/567/568",
+     "source": "Modern science (오픈액세스)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "반응식만 쓰고 지수 시험 조건·계산식을 빠뜨리면 감점. 25점 버전 → 106-2-3, Boudouard 평형 → 109-2-6·127-4-4, 코크스 품질 → 106-1-12·112-3-1 답안 참고.",
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
+ "review_notes": "CRI·CSR 시험 조건(시료 약 200 g·약 20 mm, 1100℃, CO2 약 5 L/min, 2 h, I형 드럼 600회)과 고로용 코크스 관리 목표치(CRI 약 30% 이하·CSR 약 60% 이상), JIS 반응성 시험 방식은 교재(제철공학 코크스 장)와 대조할 것."
+}

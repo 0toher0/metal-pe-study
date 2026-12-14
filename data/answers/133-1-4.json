@@ -1,0 +1,37 @@
+{
+ "id": "133-1-4",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "고로가스 습식 정밀 청정 설비, 환상 간극(annular gap) 스크러버. 위치: 제진기(dust catcher) 다음"},
+  {"h": "2. 구조·원리(그림)", "guide": "상부 예비 세정(포화·냉각) + 하부 가변 환상 간극 + 탈수기. 관성 충돌·응집 원리"},
+  {"h": "3. 특징(타 방식 비교표)", "guide": "벤투리 스크러버·건식 백필터와 비교 5행"},
+  {"h": "4. 현장 적용·결론", "guide": "노정압 제어 겸용, TRT 연계, 건식화 동향"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "고로 노정에서 나오는 고로가스(BFG)는 분진을 많이 품고 있어, 연료(열풍로·발전·코크스로)로 쓰기 전에 **1차 제진기(중력식 dust catcher) → 2차 습식 정밀 청정** 순서로 처리한다. 비숍 스크러버(Bischoff scrubber)는 2차 청정에 쓰이는 **환상 간극(annular gap)형 습식 스크러버**로, 한 탑 안에서 가스 냉각·포화와 미세 분진 포집을 함께 하고, 간극 조절로 **노정압 제어 기능**까지 겸한다."},
+  {"h": "2. 구조·원리", "body": "**(1) 구조(개략)**\n```\n        BFG 입구(제진기 출구)\n             ↓\n   ┌─────────────────┐\n   │  ≋≋ 살수 ≋≋     │  ← 상부: 예비 세정(냉각·포화, 조립 분진)\n   │      ↓↓↓        │\n   │   ╲  ▼  ╱       │  ← 하부: 원추형 가변 요소와 환상 간극\n   │    ╲ ■ ╱        │     (유압으로 상하 이동 → 간극·차압 조절)\n   │─────────────────│\n   │  물방울 분리    │  → 청정가스 → 탈수기 → TRT/가스 홀더\n   └────────┬────────┘\n            ↓ 슬러지 수 → 시크너(침전) → 순환\n```\n**(2) 원리**\n- 좁은 환상 간극을 지날 때 가스가 고속이 되어 분사수를 미세 액적으로 쪼개고, 분진이 **관성 충돌·확산**으로 액적에 포집된다(벤투리와 같은 원리).\n- 포집 효율은 간극 통과 차압(ΔP)에 비례해 커진다: ΔP ∝ ρg·v²/2\n- 원추 요소를 올리고 내려 간극을 바꾸면 **송풍량이 변해도 차압(=청정도)을 일정**하게 유지하고, 동시에 노정압을 조절한다."},
+  {"h": "3. 특징 — 타 방식과 비교", "body": "| 항목 | 비숍(환상 간극) 스크러버 | 벤투리 스크러버(2단) | 건식 백필터 |\n|---|---|---|---|\n| 방식 | 습식, 1탑 일체형 | 습식, 세정탑 + 벤투리 | 건식 여과 |\n| 청정도 | 통상 수 mg/Nm³ 수준 | 비슷 | 매우 우수 |\n| 노정압 제어 | 간극으로 겸용 가능 | 별도 셉텀 밸브 필요 | 별도 |\n| 가스 현열 | 냉각으로 손실 | 손실 | 보존 → TRT 출력↑ |\n| 단점 | 슬러지·폐수 처리, 차압 손실 | 설치 공간·차압 | 고온·결로 시 백 손상 |\n\n- 장점: 설비가 컴팩트하고 송풍량 변동에 대한 청정도 안정성이 좋다.\n- 단점: 물 사용·슬러지(Zn·Pb 함유) 처리 부담, 차압만큼 TRT 회수 에너지 감소."},
+  {"h": "4. 현장 적용·결론", "body": "- 고압 고로에서 TRT와 직렬로 두고, TRT 정지 시 환상 간극이 노정압 제어를 대신한다.\n- 슬러지는 Zn 등이 농축되므로 소결 재활용 전 탈아연 처리가 필요하다.\n- 동향: 현열을 살려 TRT 출력을 높이는 **건식 청정(백필터)** 으로 전환하는 추세이며, 습식은 백업 또는 기존로 개조용으로 남는다.\n- 기술사 의견: 가스 청정은 '분진 제거'를 넘어 노정압 제어·에너지 회수와 한 계통이므로, 청정도와 TRT 회수량의 균형으로 방식을 선택해야 한다."}
+ ],
+ "review_notes": "비숍 스크러버의 출구 분진 농도 수치와 '환상 간극 = 비숍형' 대응 관계를 제철공학 고로가스 청정 설비 부분에서 확인하세요.",
+ "keywords": ["비숍 스크러버", "환상 간극(annular gap)", "습식 가스 청정", "노정압 제어", "고로가스(BFG)", "TRT"],
+ "theories": [
+  {"name": "고로가스와 청정 계통", "summary": "BFG의 조성·발열량, 제진기 → 습식/건식 청정 → TRT로 이어지는 처리 흐름.", "links": [
+   {"title": "Wikipedia — Blast furnace gas", "url": "https://en.wikipedia.org/wiki/Blast_furnace_gas", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "위키백과: Blast furnace", "url": "https://en.wikipedia.org/wiki/Blast_furnace", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "습식 스크러버 포집 원리", "summary": "액적과 분진의 관성 충돌·확산 포집, 차압과 효율의 관계(벤투리형과 공통).", "links": [
+   {"title": "Wikipedia — Wet scrubber", "url": "https://en.wikipedia.org/wiki/Wet_scrubber", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Wikipedia — Venturi scrubber", "url": "https://en.wikipedia.org/wiki/Venturi_scrubber", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "고로가스 스크러버 물 분배 제어", "summary": "고로가스 습식 청정 스크러버의 단별 물 분배 제어 연구 — 운전 변수 감 잡기용.", "links": [
+   {"title": "Mathematical simulation of the control process over water distribution in the tiers of the scrubber of blast-furnace gas wet cleaning (2018)", "url": "http://journals.uran.ua/vestnikpgtu_tech/article/download/160286/161487", "source": "Reporter of the Priazovskyi State Technical University", "verified": "2026-10-03"},
+   {"title": "Automatic distribution of the water through the tiers of a scrubber of blast furnace gas wet purification (2019)", "url": "http://journals.uran.ua/vestnikpgtu_tech/article/download/181435/184569", "source": "Reporter of the Priazovskyi State Technical University", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "전로 배가스 처리(OG 벤투리)와 섞지 말고 '고로가스 2차 청정 + 노정압 제어 겸용'을 강조한다. 전로 쪽은 133-1-5·136-1-7, TRT는 139-2-2 답안 참고.",
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)"
+}
