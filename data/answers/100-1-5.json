@@ -1,0 +1,36 @@
+{
+ "id": "100-1-5",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "CDQ 정의 + 목적(현열 회수·품질·환경) 한 줄"},
+  {"h": "2. 방법(원리·흐름도)", "guide": "냉각탑 향류 열교환 + 순환가스 루프 블록도, 단계별 온도"},
+  {"h": "3. 효과(표)", "guide": "에너지 회수·코크스 품질·고로 효과·환경·원료탄 선택폭 5행"},
+  {"h": "4. 현장 적용·결론", "guide": "설비비·가연성 가스 관리 한계와 의의 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "CDQ(Coke Dry Quenching)는 코크스로에서 꺼낸 약 1000℃ 이상의 적열 코크스를 **밀폐 냉각탑에서 불활성 순환가스로 냉각**하고, 그 현열을 폐열보일러로 회수하는 건식 소화 방법이다.\n- 목적: 습식소화에서 버려지던 코크스 현열 회수(에너지 절감), 코크스 품질 향상, 소화 공해 저감."},
+  {"h": "2. 방법", "body": "**(1) 흐름(개략)**\n```\n 적열 코크스(약 1000℃↑) → [냉각탑: 예비실 → 냉각실] → 냉각 코크스(약 200℃ 이하) → 고로\n                               ↑ 하부 취입        ↓ 상부 배출(약 800℃대)\n                          [순환 송풍기] ← [사이클론] ← [폐열보일러] ← [1차 집진]\n                                                        ↓\n                                                  증기 → 발전·공정 증기\n```\n**(2) 원리**\n- 코크스는 위에서 아래로, 순환가스(N2 주성분)는 아래에서 위로 흐르는 **향류 열교환**\n- 가스는 밀폐 루프로 재순환, 보일러에서 열을 내주고 다시 냉각실로 돌아감\n- 관리 반응: C + H2O = CO + H2, CO2 + C = 2CO → 가스 중 가연분 축적 → 공기를 소량 도입해 연소·제거(폭발 방지), 대신 일부 코크스 소손 발생"},
+  {"h": "3. 효과", "body": "| 구분 | 효과 |\n|---|---|\n| 에너지 | 코크스 현열의 상당 부분을 증기로 회수(코크스 1 t당 증기 약 0.5 t 안팎) → 자가발전·CO2 저감 |\n| 코크스 품질 | 서랭·기계적 안정화로 강도(DI·CSR)↑, 입도 균일, 수분 거의 0 |\n| 고로 | 수분 변동 없음 → 장입 계량·노열 안정, 강도↑로 통기 개선·코크스비↓ |\n| 원료탄 | 품질 향상분만큼 저가 약점결탄 배합 비율 확대 여지 |\n| 환경 | 습식소화의 백연·분진·폐수 감소 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 단점은 높은 설비비, 냉각탑 내화물·보일러 정비 부담, 정비 시 습식소화 백업 필요, 순환가스의 CO·H2 폭발 위험 관리다.\n- 기술사 의견: CDQ는 제철소 에너지 회수와 코크스 품질을 동시에 개선하는 설비로, 탄소중립 관점에서 우선 적용 대상이다."}
+ ],
+ "keywords": ["CDQ", "향류 열교환", "현열 회수", "폐열보일러", "코크스 강도(DI·CSR)", "습식소화(CWQ)"],
+ "theories": [
+  {"name": "CDQ 에너지 절감", "summary": "CDQ의 열회수 구조와 에너지 절감 효과.", "links": [
+   {"title": "The Coke Dry Quenching Process as Energy-saving Technology (1980, Transactions ISIJ)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/20/2/20_108/_pdf", "source": "Transactions ISIJ (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Thermal Neutralization Of Excessive Heat Transfer Agent In Coke Dry-Quenching Plants (CDQP) (2017, KnE Materials Science)", "url": "https://knepublishing.com/index.php/KnE-Materials/article/download/940/2508", "source": "KnE Materials Science", "verified": "2026-10-03"}
+  ]},
+  {"name": "건식소화 코크스 품질", "summary": "건식소화 코크스의 기계적 성질 개선과 냉각가스 조성의 영향.", "links": [
+   {"title": "Improvement of the Mechanical Properties of Dry Quenched Coke (1981, Transactions ISIJ)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/21/9/21_9_632/_pdf", "source": "Transactions ISIJ (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Determination of the cooling gas composition effect on the coke quality parameters during a coke dry quenching (2025, Scientific Reports)", "url": "https://www.nature.com/articles/s41598-025-20857-2.pdf", "source": "Scientific Reports (오픈액세스)", "verified": "2026-10-03"}
+  ]},
+  {"name": "코크스 기초", "summary": "코크스 제조·용도 개요.", "links": [
+   {"title": "위키백과: Coke (fuel)", "url": "https://en.wikipedia.org/wiki/Coke_(fuel)", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "'방법과 효과' 두 가지를 묻으므로 흐름도(방법)와 효과표를 균형 있게 쓴다. 같은 주제 → 124-1-5(처리방법), 139-4-1(특징·장단점) 답안 참고.",
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
+ "review_notes": "코크스 1 t당 증기 회수량(약 0.5 t)과 냉각 온도 수치를 교재와 대조할 것."
+}

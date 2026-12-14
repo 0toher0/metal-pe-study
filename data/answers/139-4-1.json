@@ -1,0 +1,41 @@
+{
+ "id": "139-4-1",
+ "type": "compare",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "코크스 소화의 의미(습식/건식) + CDQ 정의·도입 배경(에너지·품질·환경)"},
+  {"h": "2. 관련 이론", "guide": "향류 충전층 열교환, 현열 회수 열수지, 순환가스 반응(소손·가연분 생성) 식"},
+  {"h": "3. 본론 — 설비·특징·장단점", "guide": "설비 흐름도, 특징 4~5개, 장점·단점 표, 습식소화와 비교표"},
+  {"h": "4. 문제점 및 대책", "guide": "가스 폭발·코크스 소손·내화물 손상·보일러 고장·설비비 → 대책 표"},
+  {"h": "5. 최신 기술·동향", "guide": "대용량화·발전 효율, 소손 저감, 탄소중립 에너지 회수"},
+  {"h": "6. 결론(기술사 의견)", "guide": "설비비 대비 에너지·품질·환경 이득이 커 표준 설비"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "코크스 소화는 코크스로에서 압출한 약 1000℃ 이상의 적열 코크스가 공기 중에서 타지 않도록 급속히 식히는 작업이며, 물을 뿌리는 **습식소화(CWQ)**와 불활성가스로 식히는 **건식소화(CDQ)**가 있다.\n- CDQ는 밀폐 냉각탑에서 순환가스로 코크스를 냉각하고 그 현열을 폐열보일러로 회수하는 방식으로, 에너지 절감·코크스 품질 향상·환경 개선을 위해 도입되었다."},
+  {"h": "2. 관련 이론", "body": "**(1) 향류 충전층 열교환**\n- 코크스(고체)는 하강, 순환가스는 상승 → 출구 코크스는 입구 가스 온도 가까이, 출구 가스는 입구 코크스 온도 가까이까지 접근 → 높은 열회수율\n- 열수지(개략): 코크스 방출 현열 ≈ m_coke·Cp,coke·(T_in − T_out) = m_gas·Cp,gas·(T_gas,out − T_gas,in) + 열손실\n\n**(2) 순환가스 중 반응**\n- 공기 혼입 시: C + O2 = CO2, CO2 + C = 2CO (코크스 소손)\n- 잔류 수분·휘발분: C + H2O = CO + H2\n- 가연분(CO·H2) 축적 → 공기를 소량 도입해 연소시켜 농도 제어(폭발 방지) ↔ 소손 증가와 trade-off\n\n**(3) 서랭 효과**\n- 물에 의한 급랭 열충격이 없고 냉각탑 내에서 천천히 하강하며 마모·충격으로 약한 부분이 미리 떨어져 나감(기계적 안정화) → 강도·입도 균일화"},
+  {"h": "3. 본론 — 설비·특징·장단점", "body": "**(1) 설비 흐름(개략)**\n```\n 적열 코크스 → 버킷 → [예비실] → [냉각실] → 배출(약 200℃ 이하) → 고로\n                                  ↑가스↓\n  순환 송풍기 → 냉각실 하부 ... 상부 고온가스(약 800℃대) → 1차 집진 → 폐열보일러 → 사이클론 → 순환 송풍기\n                                                                     ↓\n                                                               증기 → 터빈 발전\n```\n\n**(2) 특징**\n- 밀폐 순환 계통(불활성 N2 주성분 가스)으로 코크스를 냉각\n- 현열의 상당 부분을 증기로 회수(코크스 1 t당 증기 약 0.5 t 안팎)\n- 코크스 수분이 거의 없고 강도·입도가 균일\n- 냉각탑이 완충 저장 역할 → 코크스로 압출과 고로 공급 사이 변동 흡수\n\n**(3) 장점·단점**\n\n| 구분 | 내용 |\n|---|---|\n| 장점① 에너지 | 현열 회수로 증기·전력 생산, 제철소 에너지 원단위·CO2↓ |\n| 장점② 품질 | DI·CSR 향상, 수분 0에 가까움 → 고로 통기·노열 안정, 코크스비↓ |\n| 장점③ 원료 | 품질 여유만큼 저가 약점결탄 배합 확대 |\n| 장점④ 환경 | 백연·분진·폐수 감소 |\n| 단점① 비용 | 설비비·부지·보수비 큼 |\n| 단점② 소손 | 공기 도입·CO2 반응으로 코크스 일부 소손(수율 저하) |\n| 단점③ 안전 | 순환가스 CO·H2 폭발, 가스 누설(CO 중독) 위험 |\n| 단점④ 정비 | 내화물·보일러 정비 시 습식소화 백업 필요 |\n\n**(4) 습식소화와 비교**\n\n| 항목 | CDQ | CWQ |\n|---|---|---|\n| 냉각 매체 | 불활성 순환가스 | 물 |\n| 열회수 | 가능(증기·발전) | 불가(수증기 방산) |\n| 코크스 수분 | 거의 0 | 수 % 수준, 변동 |\n| 코크스 강도 | 높음 | 상대적으로 낮음 |\n| 설비비 | 높음 | 낮음 |\n| 환경 | 양호 | 백연·분진·폐수 |"},
+  {"h": "4. 문제점 및 대책", "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 순환가스 폭발 위험 | CO·H2 축적 | 가스 조성 연속 분석, 공기 도입량 자동 제어, N2 퍼지 |\n| 코크스 소손 | 과잉 공기·CO2 + C 반응 | 공기 도입 최적화, 밀폐성 유지 |\n| 냉각탑 내화물 손상 | 마모·열충격 | 내마모 내화물, 정기 보수 |\n| 보일러 튜브 마모 | 코크스 분진 | 1차 집진·사이클론 효율 관리 |\n| 정비 시 공백 | 설비 정지 | 습식소화 백업 설비 유지 |\n| 높은 투자비 | 대형 설비 | 발전 수익·코크스비 절감으로 경제성 평가 |"},
+  {"h": "5. 최신 기술·동향", "body": "- 냉각탑 대용량화와 고온·고압 보일러로 발전 효율을 높이는 방향이며, 소손 저감을 위한 가스 조성 제어 연구가 이어지고 있다.\n- 탄소중립 관점에서 CDQ 회수 에너지는 제철소 자가발전의 주요 원천으로 평가되며, 미설치 코크스로에 대한 CDQ 적용 확대가 꾸준한 과제다."},
+  {"h": "6. 결론(기술사 의견)", "body": "- 거시적으로 CDQ는 버려지던 코크스 현열을 회수해 에너지·CO2·환경 문제를 함께 줄이는 대표 설비로, 높은 설비비에도 제철소 표준 설비로 자리 잡았다.\n- 현장에서는 순환가스 조성 관리(폭발 방지 vs 소손 최소화)와 설비 가동률 유지가 장점을 살리는 핵심이다."}
+ ],
+ "keywords": ["CDQ(건식소화)", "습식소화(CWQ)", "향류 열교환", "현열 회수", "코크스 강도", "코크스 소손", "가연성 가스 관리"],
+ "theories": [
+  {"name": "CDQ 에너지 절감", "summary": "CDQ 열회수 구조와 에너지 절감 효과, 과잉 열매체 처리.", "links": [
+   {"title": "The Coke Dry Quenching Process as Energy-saving Technology (1980, Transactions ISIJ)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/20/2/20_108/_pdf", "source": "Transactions ISIJ (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Thermal Neutralization Of Excessive Heat Transfer Agent In Coke Dry-Quenching Plants (CDQP) (2017, KnE Materials Science)", "url": "https://knepublishing.com/index.php/KnE-Materials/article/download/940/2508", "source": "KnE Materials Science", "verified": "2026-10-03"}
+  ]},
+  {"name": "건식소화 코크스 품질과 냉각가스", "summary": "냉각가스 조성이 코크스 품질에 주는 영향, 건식소화 코크스의 기계적 성질.", "links": [
+   {"title": "Determination of the cooling gas composition effect on the coke quality parameters during a coke dry quenching (2025, Scientific Reports)", "url": "https://www.nature.com/articles/s41598-025-20857-2.pdf", "source": "Scientific Reports (오픈액세스)", "verified": "2026-10-03"},
+   {"title": "Improvement of the Mechanical Properties of Dry Quenched Coke (1981, Transactions ISIJ)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/21/9/21_9_632/_pdf", "source": "Transactions ISIJ (J-STAGE)", "verified": "2026-10-03"}
+  ]},
+  {"name": "코크스와 건식 제련 기초", "summary": "코크스 제조·용도, 건식 제련 개요.", "links": [
+   {"title": "위키백과: Coke (fuel)", "url": "https://en.wikipedia.org/wiki/Coke_(fuel)", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "위키백과: Pyrometallurgy", "url": "https://en.wikipedia.org/wiki/Pyrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "'특징'과 '장·단점'을 구분해 쓰고, 단점(설비비·소손·폭발 위험·정비 공백)을 빠뜨리지 않는다. 같은 주제 → 100-1-5(방법과 효과), 124-1-5(처리방법) 답안 참고.",
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
+ "review_notes": "증기 회수량(코크스 1 t당 약 0.5 t), 순환가스 온도, 습식소화 코크스 수분 수준을 교재 수치와 대조할 것."
+}

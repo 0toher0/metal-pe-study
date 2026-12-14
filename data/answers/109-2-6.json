@@ -1,0 +1,39 @@
+{
+ "id": "109-2-6",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "Boudouard 반응 + Fe-O-C 평형도(Baur-Glaessner)로 철광석 환원 순서를 읽는다는 방향 2줄"},
+  {"h": "2. 관련 이론", "guide": "Boudouard ΔG°·K, Fe-O-C 평형도(온도-CO%) 그림, 570℃ 우스타이트 공석 분해"},
+  {"h": "3. 본론 (1) 고온+저압 / 저온+고압", "guide": "르샤틀리에 → 반응 방향·탄소 소모/석출 표"},
+  {"h": "4. 본론 (2)(3) 570℃ 이상·이하 순차 환원", "guide": "CO% 증가에 따른 단계별 반응식·평형선 통과 순서, 비교표"},
+  {"h": "5. 문제점 및 대책(고로 적용)", "guide": "탄소 석출·환원분화·솔루션 로스 과다 → 대책 표"},
+  {"h": "6. 결론(기술사 의견)", "guide": "평형도 해석이 간접환원율·연료비 판단의 기초"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "Boudouard 반응 **CO2 + C = 2CO (흡열)**은 고로에서 환원 가스(CO)를 만들어 내는 반응이며, 그 평형 CO%를 철 산화물 환원 평형선과 한 그림(Fe-O-C 평형도, Baur-Glaessner 도)에 겹쳐 보면 **어떤 온도·가스 조성에서 어느 산화물이 안정한지**, 즉 환원 순서를 읽을 수 있다.\n- 핵심은 우스타이트(FeO)가 **약 570℃ 이상에서만 안정**하다는 점으로, 570℃를 경계로 환원 경로가 달라진다."},
+  {"h": "2. 관련 이론", "body": "**(1) Boudouard 반응**\n- CO2 + C = 2CO, ΔH° ≈ +172 kJ/mol\n- ΔG° ≈ 170,700 − 174.5T (J/mol), K = pCO²/pCO2\n- 흡열·기체 몰수 증가(1→2) 반응\n\n**(2) 철 산화물 간접환원**\n- 3Fe2O3 + CO = 2Fe3O4 + CO2 (발열, 매우 낮은 CO%에서도 진행)\n- Fe3O4 + CO = 3FeO + CO2 (570℃ 이상, 흡열)\n- FeO + CO = Fe + CO2 (570℃ 이상, 발열)\n- ¼Fe3O4 + CO = ¾Fe + CO2 (570℃ 이하)\n- 우스타이트 공석 분해: 4FeO = Fe3O4 + Fe (약 570℃ 이하)\n\n**(3) Fe-O-C 평형도(개략)**\n```\n CO%\n 100┤          Fe 안정            ╭── Boudouard 곡선(1 atm)\n    │                 FeO/Fe 선 ╱\n  60┤ ─ ─ ─ ─ ─ ─ ─────────╱─\n    │   (Fe3O4/Fe선) │  FeO 안정  ╱\n  40┤ ──────────────●──────\n    │  Fe3O4 안정    │╲ Fe3O4/FeO 선\n    │               │\n   0┤ Fe2O3/Fe3O4 선(거의 0% CO)\n    └───────────────┼──────────────→ 온도\n                  약 570℃\n```\n- ● 은 세 상(Fe3O4·FeO·Fe)이 공존하는 약 570℃ 점, 평형선 위쪽일수록 더 환원된 상이 안정"},
+  {"h": "3. 본론 (1) 고온+저압 / 저온+고압에서의 반응 방향과 탄소 거동", "body": "| 조건 | 르샤틀리에 근거 | 반응 방향 | 탄소 거동 |\n|---|---|---|---|\n| 고온 + 저압 | 흡열 → 고온에서 정반응, 몰수 증가 → 저압에서 정반응 | CO2 + C → 2CO | 고체 탄소가 **가스화·소모**(솔루션 로스), 평형 CO%↑ |\n| 저온 + 고압 | 저온에서 역반응(발열 방향), 고압에서 몰수 감소 방향 | 2CO → C + CO2 | CO 분해로 **탄소 석출**(검댕), 평형 CO%↓ |\n\n- 1 atm에서 평형 CO%는 약 700℃ 전후에서 급변하여 약 1,000℃ 이상에서는 거의 100% CO, 약 400~500℃ 이하에서는 거의 CO2 쪽이다.\n- 고로 상부(저온)에서 CO가 많은 가스는 평형상 탄소를 석출하려 하며, Fe 촉매가 있는 약 400~600℃에서 실제 석출이 활발하다."},
+  {"h": "4. 본론 (2)(3) 570℃ 이상·이하에서 CO 농도 증가에 따른 순차 환원", "body": "**(2) 570℃ 이상(예: 약 800~1,000℃)** — CO%를 0에서 높여 가면 평형선을 차례로 넘는다.\n- ① CO 극소량: 3Fe2O3 + CO → 2Fe3O4 + CO2 (헤마타이트 → 마그네타이트)\n- ② CO% 약 20~30%대 이상(Fe3O4/FeO 선 초과): Fe3O4 + CO → 3FeO + CO2 (→ 우스타이트)\n- ③ CO% 약 60~70%대 이상(FeO/Fe 선 초과): FeO + CO → Fe + CO2 (→ 금속철)\n- 순서: **Fe2O3 → Fe3O4 → FeO → Fe (3단계)**\n- 온도가 높을수록 Fe3O4/FeO 선은 낮아지고 FeO/Fe 선은 높아져, FeO → Fe 단계가 가장 많은 CO를 요구하는 율속 단계가 된다.\n\n**(3) 570℃ 이하(예: 약 500℃)** — FeO가 불안정하므로 중간 단계가 없다.\n- ① CO 극소량: 3Fe2O3 + CO → 2Fe3O4 + CO2\n- ② Fe3O4/Fe 선 초과(CO% 대략 40~50%대 이상): Fe3O4 + 4CO → 3Fe + 4CO2\n- 순서: **Fe2O3 → Fe3O4 → Fe (2단계)**\n- 단, 이 온도역은 Boudouard 평형상 CO가 불안정해 2CO → C + CO2 탄소 석출과 경쟁하고, 반응속도도 느리다.\n\n| 구분 | 570℃ 이상 | 570℃ 이하 |\n|---|---|---|\n| 환원 경로 | Fe2O3 → Fe3O4 → FeO → Fe | Fe2O3 → Fe3O4 → Fe |\n| 우스타이트 | 안정(중간상) | 불안정(공석 분해) |\n| 금속철 생성 반응 | FeO + CO = Fe + CO2 | Fe3O4 + 4CO = 3Fe + 4CO2 |\n| 부반응 | 솔루션 로스(고온) | 탄소 석출(저온) |"},
+  {"h": "5. 문제점 및 대책(고로 적용)", "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 상부 탄소 석출·광석 붕괴 | 저온부 2CO → C + CO2 | 노정 온도·가스 분포 관리, 촉매 Fe 생성 구간 단축 |\n| 환원분화(RDI) | 약 400~600℃ Fe2O3 → Fe3O4 변태 팽창 | 소결광 RDI 관리(FeO·염기도·MgO 조정) |\n| 솔루션 로스 과다(연료비↑) | 간접환원 부족 → 고온부 직접환원 | 피환원성 좋은 원료, 가스 이용률(ηCO) 향상 |\n| 코크스 열화 | 고온 CO2 반응 | 저CRI·고CSR 코크스 |"},
+  {"h": "6. 결론(기술사 의견)", "body": "- Fe-O-C 평형도는 '어느 온도에서 몇 % CO가 있어야 다음 단계 환원이 되는가'를 보여 주므로, 간접환원율과 연료비를 판단하는 기본 도구다.\n- 현장에서는 570℃ 이상 열보존대에서 FeO → Fe 간접환원을 최대화하고, 저온부 탄소 석출·고온부 솔루션 로스를 억제하도록 원료·코크스·가스 분포를 관리해야 한다."}
+ ],
+ "keywords": ["Boudouard 반응", "Fe-O-C 평형도", "우스타이트 570℃", "순차 환원", "탄소 석출", "솔루션 로스"],
+ "theories": [
+  {"name": "Boudouard 평형", "summary": "CO2 + C = 2CO 평형의 온도·압력 의존성과 탄소 석출 조건.", "links": [
+   {"title": "위키백과: Boudouard reaction", "url": "https://en.wikipedia.org/wiki/Boudouard_reaction", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "철 산화물 환원 열역학", "summary": "산화물 안정성(엘링감 도표)과 CO에 의한 철 산화물 단계 환원.", "links": [
+   {"title": "Wikipedia — Ellingham diagram", "url": "https://en.wikipedia.org/wiki/Ellingham_diagram", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "탄재 내장 광석 환원 속도론", "summary": "광석-석탄 복합체에서 Boudouard 반응과 철 산화물 환원이 결합되는 기구·속도.", "links": [
+   {"title": "Kinetics and Mechanisms of Reactions in Iron Ore/Coal Composites. (1993, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/33/10/33_10_1055/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Mechanism and Kinetics of Carburization in Direct Reduced Iron via the Boudouard Reaction (2026, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2025-368/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "570℃ 이하에서 FeO 단계를 쓰면 틀린다 — Fe3O4에서 바로 Fe로 간다. 같은 주제 → 127-4-4(Boudouard·행잉), 간접·직접환원 → 112-2-3, 노내 구역 → 133-2-2 답안 참고.",
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
+ "review_notes": "Fe3O4/FeO·FeO/Fe·Fe3O4/Fe 평형선의 CO% 값과 Boudouard 곡선 위치는 기억에 의한 근사치이므로 교재의 Fe-O-C 평형도(문제 그림)와 대조할 것."
+}
