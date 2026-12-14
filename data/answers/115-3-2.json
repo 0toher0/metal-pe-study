@@ -1,0 +1,40 @@
+{
+ "id": "115-3-2",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "복합송풍 = 고온송풍에 조습·산소부화·연료취입을 조합, 목적: 코크스비↓·생산성↑·노황 안정"},
+  {"h": "2. 관련 이론", "guide": "풍구 앞 연소·수성가스 반응식, RAFT 증감 인자 그림, 열보상 개념"},
+  {"h": "3. 본론 — 구성 요소별 방법·효과 + 조합 원리", "guide": "고온송풍·조습(탈습)·산소부화·연료취입 각각, 조합 비교표"},
+  {"h": "4. 문제점 및 대책", "guide": "RAFT 과대/과소, 노정온도 저하, 미연분·통기, 산소 안전 → 대책 표"},
+  {"h": "5. 최신 기술·동향", "guide": "고PCI·고산소, 수소·COG 취입, 노정가스 순환"},
+  {"h": "6. 결론(기술사 의견)", "guide": "RAFT·가스량을 축으로 여러 송풍 수단을 묶어 최적화"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "**복합송풍**이란 고로 풍구로 불어넣는 열풍에 **조습(또는 탈습), 산소부화, 보조연료(중유·미분탄·가스) 취입**을 단독이 아니라 **조합하여** 송풍 조건을 최적화하는 조업 기술이다.\n- 목적: 코크스비 저감, 출선량 증대, 노열·노황 안정\n- 각 수단은 풍구 앞 이론연소온도(RAFT)와 보시가스량을 서로 반대 방향으로 바꾸므로, 조합해서 균형을 맞추는 것이 핵심이다."},
+  {"h": "2. 관련 이론", "body": "**(1) 풍구 앞 반응**\n- 연소: C + O2 = CO2 → CO2 + C = 2CO  (전체 2C + O2 = 2CO, 발열)\n- 습분 분해: H2O + C = H2 + CO  (흡열 → RAFT↓, 환원가스 H2 공급)\n- 미분탄 열분해·연소: CxHy → C + H2 (흡열) → RAFT↓\n\n**(2) RAFT 증감 인자**\n```\n  RAFT ↑ : 송풍온도↑ , 산소부화↑ , 탈습\n  RAFT ↓ : 습분↑ , 연료취입↑ (분해 흡열, 상온 투입)\n        ⇒ ↓ 인자로 코크스 대체·환원 촉진, ↑ 인자로 열 보상\n```\n**(3) 열보상 개념**\n- 연료 1 단위를 취입해 RAFT가 떨어진 만큼 송풍온도·산소부화로 보상 → RAFT를 적정 범위(통상 약 2000~2300℃ 전후)로 유지하면서 코크스 대체\n- 산소부화는 보시가스 중 N2를 줄여 단위 가스량당 연소 탄소량↑ → 출선량↑"},
+  {"h": "3. 본론 — 구성 요소와 조합", "body": "**(1) 고온송풍**\n- 열풍로로 송풍온도↑(통상 약 1100~1250℃) → 송풍 현열로 코크스 연소열 대체 → 코크스비↓\n\n**(2) 조습송풍 / 탈습송풍**\n- 조습: 송풍에 증기를 일정량 가해 습분을 일정하게 유지 → 대기 습도 변동에 의한 노열 변동 제거, 과대 RAFT 억제, H2로 환원 촉진\n- 탈습: 습분을 제거해 습분 분해 흡열을 없앰 → 연료비 절감, 연료취입 여지 확보(고PCI 시대에 주로 사용)\n\n**(3) 산소부화송풍**\n- 송풍에 순산소 혼합 → RAFT↑, 가스량↓, 생산성↑ / 과도 시 노정온도 저하·노하부 과열\n\n**(4) 연료취입송풍**\n- 중유·천연가스·미분탄(PCI)·COG를 풍구로 취입 → 코크스 대체, 노열 조절 수단 / RAFT↓, 미연분 발생\n\n**(5) 조합 비교**\n\n| 수단 | RAFT | 보시가스량 | 코크스비 | 생산성 | 주 역할 |\n|---|---|---|---|---|---|\n| 고온송풍 | ↑ | − | ↓ | ↑ | 현열 공급 |\n| 조습 | ↓ | ↑(H2) | ↑(흡열) | 변동 억제 | 노열 안정·환원 |\n| 탈습 | ↑ | ↓ | ↓ | − | 연료비 절감 |\n| 산소부화 | ↑ | ↓(N2↓) | − | ↑ | 열보상·증산 |\n| 연료취입 | ↓ | ↑ | ↓↓ | − | 코크스 대체 |\n\n- **대표 조합**: '고온송풍 + 산소부화 + 고PCI(+탈습)' → 연료취입으로 떨어진 RAFT를 송풍온도·산소로 보상하면서 코크스비를 낮추고 출선량을 유지·증대\n- 과거 '조습 + 중유취입' 조합에서 원가 변화에 따라 '탈습 + 미분탄 + 산소부화' 조합으로 바뀌어 온 것이 복합송풍의 발전 흐름이다."},
+  {"h": "4. 문제점 및 대책", "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| RAFT 과소 → 노냉·미연 char | 연료·습분 과다 | 산소부화·송풍온도↑, 연료 감량 |\n| RAFT 과대 → Si↑·행잉 | 산소·송풍온도 과다 | 조습·연료 증량 |\n| 노정온도 저하·괴상대 예열 부족 | 산소부화로 가스량↓ | 부화율 상한, 노정온도 하한 관리 |\n| 통기성 악화 | 고PCI로 미연 char·코크스 부하↑ | 고강도·고CSR 코크스, 중심 코크스 장입 |\n| 산소·연료 계통 안전 | 고농도 산소, 취입 막힘 | 탈지 배관, 차단 인터록, 랜스 감시 |"},
+  {"h": "5. 최신 기술·동향", "body": "- 고PCI(약 150~200 kg/t 이상)와 고산소부화를 결합한 복합송풍이 일반화되어 있으며, RAFT·코크스 부하를 실시간 계산해 송풍 조건을 자동 조정하는 제어가 확산되고 있다.\n- 탄소중립 대응으로 COG·수소·천연가스 취입을 늘리는 실증이 진행되며, 수소 흡열로 인한 RAFT 저하를 산소부화·송풍온도로 보상하는 것이 복합송풍의 새 과제다."},
+  {"h": "6. 결론(기술사 의견)", "body": "- 거시적으로 복합송풍은 '값싼 연료로 코크스를 대체하고, 그 열 손실을 산소·송풍온도로 메우는' 고로 원가 절감의 핵심 수단이다.\n- 현장에서는 RAFT·보시가스량·노정온도 세 지표를 동시에 보며 수단별 증감을 조합해야 하고, 한 수단만 극단적으로 쓰면 노황이 깨진다."}
+ ],
+ "keywords": ["복합송풍", "조습송풍", "탈습송풍", "산소부화", "연료취입(PCI)", "RAFT", "열보상"],
+ "theories": [
+  {"name": "열풍과 풍구 송풍", "summary": "열풍 송풍의 원리와 풍구 구조 기초.", "links": [
+   {"title": "Wikipedia — Hot blast", "url": "https://en.wikipedia.org/wiki/Hot_blast", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Wikipedia — Tuyere", "url": "https://en.wikipedia.org/wiki/Tuyere", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "산소부화 하 복합 취입", "summary": "산소부화와 미분탄·환원광·플럭스 등 다중 취입의 노내 영향 수치해석.", "links": [
+   {"title": "Numerical Analysis of Multiple Injection of Pulverized Coal, Prereduced Iron Ore and Flux with Oxygen Enrichment to the Blast Furnace (2001, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/41/1/41_1_18/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Numerical Investigation of Simultaneous Injection of Pulverized Coal and Natural Gas with Oxygen Enrichment to the Blast Furnace (2002, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/42/11/42_11_1203/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"}
+  ]},
+  {"name": "미분탄 최대 취입량", "summary": "PCI 증량의 한계 요인(미연 char·열수지)과 최대 취입률.", "links": [
+   {"title": "Maximum Rates of Pulverized Coal Injection in Ironmaking Blast Furnaces (2011, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/7/51_7_1033/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "산소부화·연료취입만 쓰고 조습(탈습)·고온송풍을 빼면 '복합'의 의미가 약해진다 — RAFT 증감 그림으로 수단을 묶어 설명한다. 산소부화·연료취입 → 112-2-1·103-2-1·124-4-2, PCI → 100-1-2·133-4-2 답안 참고.",
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
+ "review_notes": "교재에서 '복합송풍'을 정의하는 범위(조습+연료취입 조합으로 한정하는지 여부)와 RAFT·PCI 통상 범위를 대조할 것."
+}

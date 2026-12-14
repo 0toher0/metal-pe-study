@@ -1,0 +1,99 @@
+{
+ "id": "136-1-10",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요(정의)",
+   "guide": "고로는 탄소(코크스·미분탄)가 환원재 겸 열원 → CO2 다배출, 저감 방향 3축 한 줄"
+  },
+  {
+   "h": "2. 원리(반응식·저감 경로 그림)",
+   "guide": "CO 환원 vs H2 환원 반응식 + 탄소 투입·배출 흐름 그림"
+  },
+  {
+   "h": "3. 저감 방안(표)",
+   "guide": "환원재비 저감·수소계 환원재·저탄소 장입물·탑가스 순환/CCUS·바이오 탄재·공정 전환 6행"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "단기(환원재비·PCI) → 중기(수소 취입·CCUS) → 장기(수소환원 DRI-전기로) 1~2줄"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "고로는 코크스·미분탄이 **환원재이자 열원**으로 쓰이므로 산화철 환원 과정에서 CO2가 대량 발생하며, 일관제철 CO2 배출의 대부분을 차지한다. 저감 방향은 ① 탄소 투입량 자체를 줄이고(효율화), ② 탄소를 수소로 대체하며, ③ 배출 CO2를 회수·재이용하는 것이다."
+  },
+  {
+   "h": "2. 원리",
+   "body": "**(1) 환원 반응 비교**\n- 탄소 환원: Fe2O3 + 3CO → 2Fe + 3CO2 (발열)\n- 수소 환원: Fe2O3 + 3H2 → 2Fe + 3H2O (흡열 → 열 보상 필요)\n- 직접환원: FeO + C → Fe + CO (강한 흡열, 탄소 소비 증가)\n\n**(2) 탄소 흐름과 저감 지점**\n```\n 코크스·미분탄(C) ─┐                      ┌─▶ 탑가스(CO·CO2) ─▶ ④ CO2 분리·순환/CCUS\n ① 환원재비 저감     ▼                      │\n ② H2·COG·천연가스 ─▶ [   고   로   ] ──────┘\n ③ HBI·스크랩 장입 ─▶     │\n                          ▼ 용선\n```"
+  },
+  {
+   "h": "3. CO2 저감 방안",
+   "body": "| 방안 | 내용 | 원리 |\n|---|---|---|\n| ① 환원재비(RAR) 저감 | 고품위·고피환원성 소결광, 열풍 온도↑, 장입물 분포 최적화, 노황 안정 | 간접환원(CO·H2) 비율↑, 투입 탄소↓ |\n| ② 수소계 환원재 취입 | COG·천연가스·H2를 풍구로 취입(예: 일본 COURSE50) | C 대신 H2가 환원 → H2O 배출 |\n| ③ 저탄소 철원 장입 | HBI(환원철)·스크랩을 고로에 장입 | 환원 부담 감소 → 코크스비↓ |\n| ④ 탑가스 순환·CCUS | 탑가스에서 CO2 분리 후 CO를 재취입(TGR), CO2 포집·저장·활용 | 탄소 재이용, 배출 CO2 회수 |\n| ⑤ 바이오매스 탄재 | 목탄·바이오 코크스 일부 대체 | 탄소중립 탄소원 |\n| ⑥ 공정 전환 | 수소환원제철(유동환원 HyREX, 샤프트 DRI) + 전기로 | 탄소 환원 자체를 대체 |"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 단기: 환원재비 저감과 PCI·COG 취입 최적화 / 중기: 수소 취입 확대 + CO2 포집(COURSE50은 약 30% 저감 목표로 알려짐) / 장기: 수소환원 DRI–전기로 체제 전환.\n- 기술사 의견: 고로 단독 개선으로는 감축 한계가 있으므로, 기존 고로의 효율화로 시간을 벌면서 수소·재생전력 인프라와 연계한 공정 전환을 병행해야 한다."
+  }
+ ],
+ "keywords": [
+  "환원재비 저감",
+  "수소 취입",
+  "COURSE50",
+  "탑가스 순환(TGR)",
+  "CCUS",
+  "HBI 장입",
+  "수소환원제철"
+ ],
+ "theories": [
+  {
+   "name": "고로 환원 원리",
+   "summary": "고로의 간접·직접 환원과 탄소 소비 구조.",
+   "links": [
+    {
+     "title": "위키백과: Blast furnace",
+     "url": "https://en.wikipedia.org/wiki/Blast_furnace",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "고로 수소 환원(COURSE50)",
+   "summary": "고로에 수소를 취입해 CO2를 줄이는 COURSE50 프로젝트의 원리와 효과.",
+   "links": [
+    {
+     "title": "Sustainable Aspects of CO2 Ultimate Reduction in the Steelmaking Process (COURSE50 Project), Part 1 (2016, J. Sustainable Metallurgy)",
+     "url": "https://link.springer.com/content/pdf/10.1007%2Fs40831-016-0061-9.pdf",
+     "source": "Journal of Sustainable Metallurgy",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "직접환원철·CCS",
+   "summary": "수소 기반 DRI로의 전환과 CO2 포집·저장 기술 개요.",
+   "links": [
+    {
+     "title": "Wikipedia — Direct reduced iron",
+     "url": "https://en.wikipedia.org/wiki/Direct_reduced_iron",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Wikipedia — Carbon capture and storage",
+     "url": "https://en.wikipedia.org/wiki/Carbon_capture_and_storage",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "'수소환원제철'만 쓰면 고로 자체의 저감 방안(환원재비·취입·TGR)이 빠진다 — 단기·중기·장기로 나눠 쓸 것. 수소 환원 원리·탄소중립 관련 답안과 연계해 복습.",
+ "books": "제철공학 / 제선기능장 — 최신 동향은 논문 보충",
+ "review_notes": "COURSE50의 저감 목표치(약 30%)와 내역, HyREX 공정 방식은 최신 자료로 대조할 것."
+}

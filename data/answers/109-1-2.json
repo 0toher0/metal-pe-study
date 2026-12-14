@@ -1,0 +1,35 @@
+{
+ "id": "109-1-2",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "황화물 배소 = 용융점 이하에서 공기와 반응시켜 황화물을 산화물·황산염으로 바꾸는 처리"},
+  {"h": "2. 반응식(+ 안정영역도)", "guide": "산화배소·황산화배소·부분배소 반응식, Kellogg(우세영역)도 개략 그림"},
+  {"h": "3. 목적(종류별 표)", "guide": "S 제거·환원 준비, 매트 품위 조정, 침출 전처리, As·Sb 휘발 제거, SO2 회수"},
+  {"h": "4. 현장 적용·결론", "guide": "pO2·pSO2·온도로 생성물을 고른다는 관점 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "**황화물 배소(roasting)**는 Cu·Zn·Pb·Ni 등의 황화 정광을 **용융점 이하 온도에서 공기(산소)와 반응**시켜 황을 SO2로 제거하고 금속을 산화물 또는 황산염 형태로 바꾸는 건식 예비처리이다.\n- 배소 생성물의 형태가 이후 공정(환원 제련, 매트 용련, 습식 침출)을 결정하므로 목적에 맞게 배소 조건을 고른다."},
+  {"h": "2. 반응식", "body": "**(1) 산화배소(사배소, dead roasting)**\n- 2ZnS + 3O2 = 2ZnO + 2SO2\n- 2PbS + 3O2 = 2PbO + 2SO2\n- 4FeS2 + 11O2 = 2Fe2O3 + 8SO2\n- 일반식: MeS + 3/2 O2 = MeO + SO2 (발열)\n\n**(2) 황산화배소(sulfation roasting)**\n- ZnS + 2O2 = ZnSO4,  2SO2 + O2 = 2SO3,  MeO + SO3 = MeSO4\n\n**(3) 부분배소(구리 정광)**\n- 2CuFeS2 + 4O2 = Cu2S + 2FeO + 3SO2 (Fe 우선 산화 → 매트 품위 조정용)\n\n**(4) 우세영역도(Kellogg도) 개략**\n```\n log pSO2\n   ↑   ┌─────────┬───────────┐\n   │   │  MeS    │  MeSO4    │  ← pSO2·pO2 높음: 황산염\n   │   │         ├───────────┤\n   │   ├─────────┤   MeO     │  ← pO2 높고 pSO2 낮음: 산화물\n   │   │  Me     │           │\n   └───┴─────────┴───────────┴──→ log pO2\n         (일정 온도)\n```\n- 고온·저pSO2 → 산화물, 저온·고pSO2·고pO2 → 황산염 안정"},
+  {"h": "3. 목적", "body": "| 배소 종류 | 목적 | 후속 공정 |\n|---|---|---|\n| 산화배소(사배소) | S를 거의 완전히 제거해 산화물로 → 탄소 환원 가능 | Zn·Pb 건식 환원, 아연 중성침출 |\n| 부분배소 | Fe 일부만 산화·S 일부 제거로 Cu:S 비·매트 품위 조정 | 구리 매트 용련 |\n| 황산화배소 | 수용성 황산염 생성 → 물·묽은 산으로 선택 침출 | 습식 제련(Cu·Ni·Co 등) |\n| 휘발배소 | As·Sb 등을 산화물로 휘발 제거 | 정광 정제 |\n| 공통 | SO2 회수 → 황산 제조, 정광 다공질화로 반응성↑ | 환경·부산물 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 아연 정광은 유동배소로에서 자열 산화배소 후 침출, 구리 정광은 부분배소 또는 직접 용련, 발생 SO2는 황산으로 회수하는 것이 일반적이다.\n- 기술사 의견: 배소 생성물은 온도·pO2·pSO2로 결정되므로 우세영역도로 조건을 정하고, 과열에 의한 소결·페라이트(ZnO·Fe2O3) 생성 같은 부작용을 함께 관리해야 한다."}
+ ],
+ "keywords": ["황화물 배소", "산화배소(사배소)", "황산화배소", "부분배소", "우세영역도(Kellogg도)", "SO2 회수"],
+ "books": "비철금속 고온제련 원리 / 제선기능장(원료 처리)",
+ "review_notes": "우세영역도에서 각 상(MeS·MeO·MeSO4) 영역 배치와 CuFeS2 부분배소 반응식 계수를 교재로 대조할 것.",
+ "theories": [
+  {"name": "배소의 종류", "summary": "산화·황산화·휘발 배소 등 배소 방식 개요.", "links": [
+   {"title": "위키백과: Roasting (metallurgy)", "url": "https://en.wikipedia.org/wiki/Roasting_(metallurgy)", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "산화배소와 황산화배소(실험 연구)", "summary": "니켈 황화 정광의 유동층 산화배소(Part I)·황산화배소(Part II) — 조건에 따른 생성물 변화.", "links": [
+   {"title": "Fluidized Bed Selective Oxidation-Sulfation Roasting of Nickel Sulfide Concentrate: Part I. Oxidation Roasting (2013)", "url": "https://utoronto.scholaris.ca/bitstreams/197d102b-40d4-4132-954f-74eada389196/download", "source": "University of Toronto 저장소", "verified": "2026-10-03"},
+   {"title": "Fluidized Bed Selective Oxidation-Sulfation Roasting of Nickel Sulfide Concentrate: Part II. Sulfation Roasting (2013)", "url": "https://utoronto.scholaris.ca/bitstreams/29d07a08-aff8-4802-a05d-d3fa9a27cd6d/download", "source": "University of Toronto 저장소", "verified": "2026-10-03"}
+  ]},
+  {"name": "황산화배소 반응 모사", "summary": "황산화배소 반응의 공학적 시뮬레이션.", "links": [
+   {"title": "Engineering Simulation of Sulfation Roasting Reactions (1999, Materials Transactions JIM)", "url": "https://www.jstage.jst.go.jp/article/matertrans1989/40/10/40_10_1166/_pdf", "source": "Materials Transactions (J-STAGE)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "'목적'과 '반응식'을 둘 다 써야 하며, 목적은 배소 종류별로 나눠 표로 쓰면 분량이 잡힌다. 율속단계 → 97-1-6, 자열배소 → 133-1-9, 유동배소로 → 112-1-11 답안 참고."
+}
