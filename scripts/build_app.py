@@ -44,6 +44,9 @@ def main():
     (pages / "index.html").write_text(html, encoding="utf-8")
     (pages / "data.js").write_text(js, encoding="utf-8")
     (pages / ".nojekyll").write_text("", encoding="utf-8")
+    import shutil
+    shutil.copy2(ROOT / "app" / "manifest.webmanifest", pages / "manifest.webmanifest")
+    shutil.copytree(ROOT / "app" / "icons", pages / "icons", dirs_exist_ok=True)
     sys.stdout.reconfigure(encoding="utf-8")
     print(f"answers {len(answers)}, dist {len((out / 'index.html').read_bytes()) // 1024} KB")
 
