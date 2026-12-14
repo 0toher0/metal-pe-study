@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>금속제련기술사 학습</title>
+<meta name="claude:search" content="금속제련기술사 시험 대비 개인 학습 앱. 기출 465문항 분석, 하루 3문항 커리큘럼, 문항별 답안 뼈대와 모범답안, 이론별 학습 링크, D-day가 있는 공부 달력을 제공한다. 기술사 답안 노트이자 학습 플래너 형태.">
+<style>
+:root[data-theme=dark]{--bg:#16171a;--card:#1f2125;--ink:#ecebe7;--sub:#a3a6ad;--line:#33363c;--accent:#e08a5c;--accent-2:#5fb3bb;--chip:#2a2c31;--ok:#5cb37f;--warn:#e0ac4f;--miss:#e07272;--shadow:none}
+:root{
+  --bg:#f6f5f1;--card:#fff;--ink:#1d1f23;--sub:#5f646d;--line:#e3e1da;--accent:#b4532a;--accent-2:#1f6f78;
+  --ok:#2f7d4f;--warn:#b7791f;--miss:#b23b3b;--chip:#efece4;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.04);
+  --c1:#7a6fb0;--c2:#9a7b4f;--c3:#c0622f;--c4:#1f6f78;--c5:#3d7fb8;--c6:#5e8f3e;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:#16171a;--card:#1f2125;--ink:#ecebe7;--sub:#a3a6ad;--line:#33363c;--accent:#e08a5c;--accent-2:#5fb3bb;--chip:#2a2c31;
+  --ok:#5cb37f;--warn:#e0ac4f;--miss:#e07272;--shadow:none}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+a{color:var(--accent-2)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:17px}
+.brand small{font-weight:500;color:var(--sub);margin-left:6px;font-size:12px}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav button{border:0;background:transparent;color:var(--sub);padding:7px 11px;border-radius:8px;font:inherit;font-size:14px;cursor:pointer}
+nav button.on{background:var(--ink);color:var(--bg);font-weight:700}
+main{max-width:1100px;margin:0 auto;padding:18px 16px 90px}
+h1{font-size:22px;margin:0 0 4px;letter-spacing:-.02em}
+h2{font-size:17px;margin:26px 0 10px;letter-spacing:-.01em}
+h3{font-size:15px;margin:16px 0 6px}
+.muted{color:var(--sub);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:12px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.dday{display:flex;flex-direction:column;gap:2px}
+.dday .n{font-size:30px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.dday.pe .n{color:var(--accent)} .dday.jg .n{color:var(--accent-2)}
+.chip{display:inline-block;background:var(--chip);border-radius:999px;padding:1px 9px;font-size:12px;color:var(--sub);margin:0 4px 4px 0;white-space:nowrap}
+.chip.hot{background:var(--accent);color:#fff}
+.chip.p25{background:var(--ink);color:var(--bg)}
+.q{display:flex;gap:12px;align-items:flex-start}
+.q .body{flex:1;min-width:0}
+.q .txt{font-weight:600;margin:4px 0 8px}
+.check{appearance:none;width:24px;height:24px;border:2px solid var(--line);border-radius:7px;cursor:pointer;flex:none;margin-top:4px;display:grid;place-content:center;background:var(--card)}
+.check:checked{background:var(--ok);border-color:var(--ok)}
+.check:checked::after{content:"✓";color:#fff;font-weight:800;font-size:15px}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:9px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.progress{height:8px;background:var(--chip);border-radius:9px;overflow:hidden}
+.progress>i{display:block;height:100%;background:var(--ok)}
+/* calendar */
+.cal-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal .dow{font-size:12px;color:var(--sub);text-align:center;padding:4px 0}
+.cell{min-height:78px;border:1px solid var(--line);border-radius:9px;padding:5px 6px;background:var(--card);cursor:pointer;font-size:11.5px;position:relative;overflow:hidden}
+.cell.out{opacity:.35}
+.cell .d{font-weight:700;font-size:13px}
+.cell.today{outline:2px solid var(--accent);outline-offset:-2px}
+.cell.done{background:color-mix(in srgb,var(--ok) 16%,var(--card))}
+.cell.part{background:color-mix(in srgb,var(--warn) 16%,var(--card))}
+.cell.miss{background:color-mix(in srgb,var(--miss) 12%,var(--card))}
+.cell .k{color:var(--sub)}
+.cell .ev{display:block;margin-top:2px;padding:1px 4px;border-radius:4px;font-size:10.5px;line-height:1.35;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ev.pe{background:var(--accent)} .ev.jegang{background:var(--accent-2)}
+.legend span{display:inline-flex;align-items:center;gap:5px;margin-right:14px;font-size:12px;color:var(--sub)}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+/* study view */
+.study{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media (min-width:900px){.study.two{grid-template-columns:340px minmax(0,1fr)}}
+.frame{border-left:4px solid var(--accent-2)}
+.frame ol{padding-left:0;list-style:none;margin:8px 0}
+.frame li{padding:8px 0;border-bottom:1px dashed var(--line)}
+.frame li b{display:block}
+.ans section{margin-bottom:16px}
+.ans h3{border-bottom:2px solid var(--ink);padding-bottom:3px;display:inline-block}
+.md p{margin:.35em 0}
+.md ul{margin:.3em 0;padding-left:1.2em}
+.md table{border-collapse:collapse;margin:.6em 0;font-size:13.5px;width:100%;display:block;overflow-x:auto}
+.md th,.md td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.md th{background:var(--chip)}
+.md pre{background:var(--chip);border-radius:8px;padding:10px 12px;overflow-x:auto;font:12.5px/1.45 "D2Coding","Consolas",monospace}
+.locked{position:relative;filter:blur(5px);user-select:none;pointer-events:none;max-height:260px;overflow:hidden}
+.theory{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0}
+.theory a{display:block;font-size:13.5px;margin-top:3px}
+.src{font-size:11.5px;color:var(--sub)}
+.banner{background:color-mix(in srgb,var(--warn) 14%,var(--card));border:1px solid color-mix(in srgb,var(--warn) 40%,var(--line));border-radius:10px;padding:9px 12px;font-size:13px}
+textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:9px;padding:9px;font:inherit;font-size:14px;background:var(--card);color:var(--ink)}
+input[type=search],select{border:1px solid var(--line);border-radius:9px;padding:7px 10px;font:inherit;font-size:14px;background:var(--card);color:var(--ink)}
+table.list{border-collapse:collapse;width:100%;font-size:13.5px}
+table.list td,table.list th{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.list tr.click{cursor:pointer} table.list tr.click:hover{background:var(--chip)}
+.bars .bar{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:12.5px}
+.bars .bar .lab{width:64px;color:var(--sub);flex:none;font-variant-numeric:tabular-nums}
+.bars .stack{flex:1;display:flex;height:18px;border-radius:5px;overflow:hidden;background:var(--chip)}
+.bars .stack i{display:block;height:100%}
+.phase{display:grid;grid-template-columns:150px 1fr 70px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.tabbar{display:none}
+.modal{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.45);display:flex;align-items:flex-start;justify-content:center;padding:4vh 12px;overflow:auto}
+.modal .win{background:var(--card);border-radius:14px;max-width:560px;width:100%;padding:18px;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+.toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:9px;font-size:13px;z-index:30}
+.sync{font-size:11.5px;color:var(--sub)}
+@media (max-width:720px){
+  nav{display:none}
+  .tabbar{display:flex;position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);z-index:6;justify-content:space-around;padding:4px 0 calc(4px + env(safe-area-inset-bottom))}
+  .tabbar button{border:0;background:none;color:var(--sub);font:inherit;font-size:11px;padding:6px 4px;display:flex;flex-direction:column;align-items:center}
+  .tabbar button.on{color:var(--accent);font-weight:700}
+  .tabbar b{font-size:17px;line-height:1}
+  .cell{min-height:58px;font-size:10px;padding:3px}
+  .cell .ev{font-size:9px}
+  .phase{grid-template-columns:110px 1fr 54px}
+}
+</style>
+</head>
+<body>
+<header><div class="top">
+  <div class="brand">금속제련기술사 <small>142회 필기 대비 · 기출 465문항</small> <span class="sync" id="sync"></span></div>
+  <nav id="nav"></nav>
+</div></header>
+<main id="main"></main>
+<div class="tabbar" id="tabbar"></div>
+<script src="data.js"></script>
+<script>
+"use strict";
+const D = window.DATA;
+const Q = Object.fromEntries(D.questions.map(q => [q.id, q]));
+const TOPIC = Object.fromEntries(D.topics.map(t => [t.name, t]));
+const DAYS = D.curriculum.days;
+const DAYMAP = Object.fromEntries(DAYS.map(d => [d.date, d]));
+const CAT_COLOR = {"1. 금속재료 일반":"var(--c1)","2. 일반 야금":"var(--c2)","3. 제선":"var(--c3)","4. 제강":"var(--c4)","5. 연속주조·조괴":"var(--c5)","6. 비철제련":"var(--c6)"};
+const KIND = {study:"학습일",review:"복습·모의",final:"총정리",exam:"시험"};
+const TABS = [["today","오늘","◎"],["cal","달력","▦"],["plan","커리큘럼","☰"],["bank","기출분석","▤"],["guide","답안뼈대","✎"],["sched","시험일정","⏱"]];
+
+/* ---------- storage ---------- */
+const KEY = "mpe.v1";
+let S = load();
+function load(){ try { return Object.assign({done:{}, frameRead:{}, notes:{}, dayDone:{}}, JSON.parse(localStorage.getItem(KEY)||"{}")); } catch(e){ return {done:{},frameRead:{},notes:{},dayDone:{}}; } }
+let DB = null, saveTimer = null, SYNC = "이 기기에 저장";
+function save(){
+  S.updated = Date.now();
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){}
+  if (DB) { clearTimeout(saveTimer); saveTimer = setTimeout(() => DB.set(S).then(() => setSync("서버에 저장됨"), () => setSync("서버 저장 실패 — 이 기기에만 저장")), 800); }
+}
+function setSync(t){ SYNC = t; const el = document.getElementById("sync"); if (el) el.textContent = t; }
+function toast(t){ const el = document.createElement("div"); el.className = "toast"; el.textContent = t; document.body.appendChild(el); setTimeout(() => el.remove(), 2200); }
+const SYNC_URL = "https://metal-study-sync.st4gi720.workers.dev";
+const PASS_KEY = "mpe.pass";
+function adopt(remote){
+  if (remote && (remote.updated||0) > (S.updated||0)) {
+    S = Object.assign({done:{},frameRead:{},notes:{},dayDone:{}}, remote);
+    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){}
+    render(); return true;
+  }
+  return false;
+}
+function workerAdapter(pass){
+  const call = (method, body) => fetch(SYNC_URL + "/progress", {method, headers: {"Content-Type":"application/json","X-Sync-Pass":pass}, body, cache:"no-store"});
+  return {
+    worker: true,
+    async get(){ const r = await call("GET"); if (r.status === 401) throw new Error("암호가 맞지 않습니다"); if (!r.ok) throw new Error("서버 오류 " + r.status); return r.json(); },
+    async set(obj){ const r = await call("PUT", JSON.stringify(obj));
+      if (r.status === 409) { const remote = await this.get(); adopt(remote); return; }
+      if (!r.ok) throw new Error("서버 오류 " + r.status); }
+  };
+}
+async function connectWorker(pass, quiet){
+  try {
+    const ad = workerAdapter(pass);
+    const remote = await ad.get();
+    DB = ad;
+    if (!adopt(remote) && S.updated && (S.updated||0) > (remote.updated||0)) await ad.set(S);
+    try { localStorage.setItem(PASS_KEY, pass); } catch(e){}
+    setSync("서버와 동기화됨 (모든 기기)");
+    if (!quiet) { toast("동기화를 연결했습니다"); render(); }
+  } catch(e) { DB = null; setSync("동기화 실패 — 이 기기에 저장"); if (!quiet) toast(e.message || "연결 실패"); }
+}
+async function initDb(){
+  if (window.claude && window.claude.use) {
+    try {
+      const db = await window.claude.use("db");
+      if (db) {
+        const ref = db.doc("progress/main");
+        const timer = setTimeout(() => setSync("서버 응답 없음 — 이 기기에 저장"), 10000);
+        const snap = await ref.get(); clearTimeout(timer);
+        if (snap.metadata && snap.metadata.fromCache && !snap.exists) { setSync("서버 응답 없음 — 이 기기에 저장"); return; }
+        DB = ref;
+        if (snap.exists) { const remote = JSON.parse(JSON.stringify(snap.data())); if (!adopt(remote) && (S.updated||0) > (remote.updated||0)) DB.set(S); }
+        else if (S.updated) DB.set(S);
+        setSync("서버와 동기화됨 (모든 기기)");
+        return;
+      }
+    } catch(e) { setSync("서버 연결 실패 — 이 기기에 저장"); return; }
+  }
+  let pass = null; try { pass = localStorage.getItem(PASS_KEY); } catch(e){}
+  if (pass) connectWorker(pass, true);
+}
+// 다른 기기에서 바꾼 기록을 앱으로 돌아올 때 반영
+document.addEventListener("visibilitychange", async () => {
+  if (document.visibilityState !== "visible" || !DB || !DB.worker) return;
+  try { adopt(await DB.get()); } catch(e){}
+});
+
+/* ---------- dates ---------- */
+const pad = n => String(n).padStart(2,"0");
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const TODAY = iso(new Date());
+const diff = (a,b) => Math.round((parse(b)-parse(a))/86400000);
+const fmt = s => { const d = parse(s); return `${d.getMonth()+1}/${d.getDate()}(${"일월화수목금토"[d.getDay()]})`; };
+function studyDate(){ if (TODAY < D.curriculum.start) return D.curriculum.start; if (TODAY > D.curriculum.exam) return D.curriculum.exam; return TODAY; }
+
+/* ---------- progress ---------- */
+function dayStatus(d){
+  if (d.kind === "study") { const n = d.qids.filter(i => S.done[i]).length; return n === d.qids.length && n ? "done" : n ? "part" : "none"; }
+  if (d.kind === "review" || d.kind === "final") return S.dayDone[d.date] ? "done" : "none";
+  return "none";
+}
+function stats(){
+  const past = DAYS.filter(d => d.date <= TODAY && d.kind !== "exam");
+  const done = past.filter(d => dayStatus(d) === "done").length;
+  let streak = 0;
+  for (let i = past.length-1; i >= 0; i--) { const st = dayStatus(past[i]); if (st === "done") streak++; else if (past[i].date === TODAY) continue; else break; }
+  const sched = DAYS.flatMap(d => d.qids);
+  return { sched: sched.length, learned: sched.filter(i => S.done[i]).length, totalDone: Object.keys(S.done).filter(k=>S.done[k]).length, pastDays: past.length, doneDays: done, streak };
+}
+
+/* ---------- markdown-lite ---------- */
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function inline(s){ return esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>"); }
+function md(src){
+  const lines = String(src||"").split("\n"); let out = "", i = 0;
+  while (i < lines.length) {
+    const l = lines[i];
+    if (l.trim().startsWith("```")) { let buf=[]; i++; while (i<lines.length && !lines[i].trim().startsWith("```")) buf.push(lines[i++]); i++; out += `<pre>${esc(buf.join("\n"))}</pre>`; continue; }
+    if (l.trim().startsWith("|")) { let rows=[]; while (i<lines.length && lines[i].trim().startsWith("|")) rows.push(lines[i++]);
+      const cells = r => r.trim().replace(/^\||\|$/g,"").split("|").map(c=>c.trim());
+      const body = rows.filter(r => !cells(r).every(c => /^:?-{2,}:?$/.test(c)));
+      out += "<table>" + body.map((r,ri) => "<tr>" + cells(r).map(c => ri===0 ? `<th>${inline(c)}</th>` : `<td>${inline(c)}</td>`).join("") + "</tr>").join("") + "</table>"; continue; }
+    if (/^\s*- /.test(l)) { let items=[]; while (i<lines.length && /^\s*- /.test(lines[i])) items.push(lines[i++].replace(/^\s*- /,"")); out += "<ul>" + items.map(x=>`<li>${inline(x)}</li>`).join("") + "</ul>"; continue; }
+    if (l.trim()) out += `<p>${inline(l)}</p>`;
+    i++;
+  }
+  return out;
+}
+
+/* ---------- question helpers ---------- */
+function qType(q){
+  const a = D.answers[q.id]; if (a && a.type) return D.guide.types.find(t => t.key === a.type) || D.guide.types.at(-1);
+  for (const t of D.guide.types) if (t.match.some(m => q.text.includes(m))) return t;
+  return D.guide.types.at(-1);
+}
+function chips(q){
+  const t = q.topic ? `<span class="chip ${q.topic_count>=6?"hot":""}">빈출 ${esc(q.topic)} ×${q.topic_count}</span>` : "";
+  return `<span class="chip">${q.round}회 ${q.period}교시 ${q.no}번</span><span class="chip ${q.points==25?"p25":""}">${q.points}점</span><span class="chip" style="border-left:4px solid ${CAT_COLOR[q.category]}">${esc(q.category)}</span>${t}<span class="chip">${esc(qType(q).label)}</span>${D.answers[q.id]?'<span class="chip" style="color:var(--ok)">모범답안 ✓</span>':""}`;
+}
+function qCard(id, opts={}){
+  const q = Q[id];
+  return `<div class="card q"><input type="checkbox" class="check" data-done="${id}" ${S.done[id]?"checked":""} title="학습 완료">
+    <div class="body">${chips(q)}<div class="txt">${esc(q.text)}</div>
+    <div class="row"><button class="btn" data-pop="${id}">① 뼈대 창 열기</button><button class="btn pri" data-open="${id}">학습 화면</button>
+    ${opts.day ? `<span class="muted">${fmt(opts.day)}</span>`:""}</div></div></div>`;
+}
+
+/* ---------- views ---------- */
+let VIEW = "today", ARG = null, calMonth = null;
+function go(v, arg){ VIEW = v; ARG = arg ?? null; render(); window.scrollTo(0,0); }
+
+function vToday(){
+  const sd = studyDate(), day = DAYMAP[sd] || DAYS[0], st = stats();
+  const ev = D.curriculum.events.filter(e => e.major && e.date >= TODAY).slice(0,3);
+  let h = `<div class="grid g3">` + ev.map(e => { const n = diff(TODAY, e.date); return `<div class="card dday ${e.exam==="pe"?"pe":"jg"}"><span class="muted">${esc(e.title)}</span><span class="n">D-${n===0?"DAY":n}</span><span class="muted">${fmt(e.date)}${e.end?" ~ "+fmt(e.end):""}</span></div>`; }).join("") + `</div>`;
+  h += `<div class="card" style="margin-top:12px"><div class="row" style="justify-content:space-between"><b>전체 진도</b><span class="muted">${st.learned}/${st.sched} 문항 · 연속 ${st.streak}일 · 지난 학습일 ${st.doneDays}/${st.pastDays}일 완료</span></div>
+    <div class="progress" style="margin-top:8px"><i style="width:${(st.learned/st.sched*100).toFixed(1)}%"></i></div></div>`;
+  const label = TODAY < D.curriculum.start ? `학습 시작일 미리보기 — ${fmt(sd)}` : `${fmt(sd)} · ${KIND[day.kind]}`;
+  h += `<h2>오늘의 학습 <span class="muted">${label}${day.phase?" · "+esc(day.phase):""}</span></h2>`;
+  h += dayBody(day);
+  return h;
+}
+function dayBody(day){
+  let h = "";
+  if (day.kind === "study") {
+    h += `<p class="muted">순서: ① 문제를 보고 1분간 목차를 떠올린다 → ② 뼈대(안)를 읽는다 → ③ 모범답안을 읽는다 → ④ 키워드만 보고 백지에 다시 써 본다 → 체크.</p><div class="grid">` + day.qids.map(i => qCard(i)).join("") + `</div>`;
+  } else if (day.kind === "review") {
+    h += `<div class="card"><b>복습·실전 쓰기의 날</b><p class="muted">이번 주 문항을 키워드만 보고 목차를 다시 써 보고, 아래 25점 1문항은 시계를 25분 맞춰 실제 답안지 분량(약 3쪽)으로 손으로 써 봅니다.</p>
+      ${day.mock?`<h3>실전 쓰기(25분)</h3>${qCard(day.mock)}`:""}
+      <h3>이번 주 복습 목록</h3><div class="grid">${(day.review||[]).map(i=>`<div class="row"><input type="checkbox" class="check" data-done="${i}" ${S.done[i]?"checked":""}><a href="#" data-open="${i}">${esc(Q[i].text)}</a></div>`).join("")}</div>
+      <div class="row" style="margin-top:12px"><label class="row"><input type="checkbox" class="check" data-daydone="${day.date}" ${S.dayDone[day.date]?"checked":""}> 복습·모의 완료</label></div></div>`;
+  } else if (day.kind === "final") {
+    h += `<div class="card"><b>총정리</b><p class="muted">빈출 주제 답안을 목차만으로 재구성하고, 최근 회차 1개 교시를 100분 모의로 씁니다.</p>
+      ${(day.focus_topics||[]).map(n => { const t = TOPIC[n]; return `<div class="theory"><b>${esc(n)}</b> <span class="chip">×${t.count}</span><div class="md">${md(t.points)}</div></div>`; }).join("")}
+      <label class="row"><input type="checkbox" class="check" data-daydone="${day.date}" ${S.dayDone[day.date]?"checked":""}> 총정리 완료</label></div>`;
+  } else h += `<div class="card"><b>시험일</b> — 제142회 금속제련기술사 필기. 수험표·신분증·검정 필기구·자를 챙기세요.</div>`;
+  return h;
+}
+
+function vStudy(){
+  const q = Q[ARG]; if (!q) return "문항 없음";
+  const a = D.answers[q.id], read = S.frameRead[q.id];
+  const frame = a ? a.frame : autoFrame(q);
+  const typ = qType(q);
+  let h = `<div class="row" style="margin-bottom:8px"><button class="btn" data-back>← 뒤로</button>${q.day?`<span class="muted">배정일 ${fmt(q.day)}</span>`:`<span class="muted">여유 학습 문항</span>`}</div>`;
+  h += `<div class="card">${chips(q)}<div class="txt" style="font-size:17px">${esc(q.text)}</div>
+    <div class="muted">원문 파일: ${esc(q.source_file)} · 참고 교재(추정): ${esc(q.books)}</div></div>`;
+  h += `<div class="study two" style="margin-top:14px"><div>
+    <div class="card frame"><div class="row" style="justify-content:space-between"><b>① 답안 뼈대(안)</b><button class="btn" data-pop="${q.id}">별도 창</button></div>
+      <div class="muted">${esc(D.guide.layouts[String(q.points)].label)} · ${esc(typ.label)}</div>
+      <ol>${frame.map(f=>`<li><b>${esc(f.h)}</b><span class="muted">${esc(f.guide)}</span></li>`).join("")}</ol>
+      <div class="banner">${esc(typ.tip)}</div>
+      ${!a?`<p class="muted" style="margin-top:8px">이 문항은 아직 전용 모범답안이 없어, 유형·배점에 맞춘 자동 뼈대를 보여 줍니다.</p>`:""}
+      <h3>내 목차 메모</h3><textarea data-note="${q.id}" placeholder="뼈대를 보고 떠오르는 내 목차·키워드를 적어 두세요 (이 기기에 저장)">${esc(S.notes[q.id]||"")}</textarea>
+      <div class="row" style="margin-top:10px"><button class="btn pri" data-readframe="${q.id}" ${read?"disabled":""}>${read?"뼈대 확인 완료 ✓":"뼈대를 읽었어요 → 답안 열기"}</button></div>
+    </div></div><div>`;
+  h += `<div class="card ans"><b>② 모범답안</b> ${a?`<span class="chip">${esc(a.author)}</span>`:""}`;
+  if (a) {
+    if (a.review_notes) h += `<div class="banner" style="margin:8px 0"><b>교재 대조 필요</b> — ${esc(a.review_notes)}</div>`;
+    h += `<div class="${read?"":"locked"}">` + a.answer.map(s => `<section><h3>${esc(s.h)}</h3><div class="md">${md(s.body)}</div></section>`).join("") + `</div>`;
+    if (read) h += `<div class="banner"><b>채점 포인트</b> — ${esc(a.pitfalls)}</div><p><b>키워드</b> ${a.keywords.map(k=>`<span class="chip">${esc(k)}</span>`).join("")}</p>`;
+  } else {
+    const t = q.topic && TOPIC[q.topic];
+    h += `<p class="muted">전용 모범답안은 커리큘럼 순서대로 추가됩니다. 그 전까지는 아래 빈출 주제 학습 포인트와 학습 링크로 답안을 직접 구성해 보세요.</p>`;
+    if (t) h += `<div class="theory"><b>빈출 주제: ${esc(t.name)} (×${t.count})</b><div class="md">${md(t.points)}</div></div>`;
+  }
+  h += `</div>`;
+  h += `<div class="card" style="margin-top:14px"><b>③ 이론별 학습 링크</b><p class="muted">링크는 무료로 전문을 볼 수 있는 자료만 담았습니다. 검증일은 링크가 실제로 열리는 것을 확인한 날짜입니다.</p>`;
+  if (a && a.theories) h += a.theories.map(t => `<div class="theory"><b>${esc(t.name)}</b><div class="muted">${esc(t.summary)}</div>${t.links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">↗ ${esc(l.title)}</a><div class="src">출처: ${esc(l.source)} · 검증 ${esc(l.verified)}</div>`).join("")}</div>`).join("");
+  const extra = q.links.filter(l => !(a && a.theories && a.theories.some(t => t.links.some(x => x.url === l.url))));
+  if (extra.length) h += `<h3>이 문항 관련 자료 (기출 정리본에서 검증된 링크)</h3>` + extra.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener" style="display:block;font-size:13.5px;margin:4px 0">↗ ${l.kind==="wiki"?"[해설]":"[논문·무료PDF]"} ${esc(l.title)}</a>`).join("") + `<div class="src">검증 2026-10-03 (위키백과 문서 실재 확인 / OpenAlex 오픈액세스 PDF 실접속 확인)</div>`;
+  if (!(a && a.theories) && !extra.length) h += `<p class="muted">검증을 통과한 무료 자료가 없는 문항입니다 — 참고 교재(${esc(q.books)})로 학습하세요.</p>`;
+  h += `</div>`;
+  h += `<div class="row" style="margin-top:14px"><label class="row"><input type="checkbox" class="check" data-done="${q.id}" ${S.done[q.id]?"checked":""}> 이 문항 학습 완료</label></div></div></div>`;
+  return h;
+}
+function autoFrame(q){
+  const typ = qType(q), lay = D.guide.layouts[String(q.points)].sections.map(s => ({...s}));
+  const mid = lay[q.points==25 ? 2 : 2];
+  const extra = {compare:"비교표(원리·설비·장단점·적용) 중심", calc:"주어진 값 → 식 → 대입 → 단위 포함 답 → 의미", cause:"발생 기구 그림 → 원인표(원료·조업·설비) → 대책표", factor:"지배식에서 인자 도출 → 인자별 ↑/↓ 효과표", mechanism:"반응식·단계별 기구 그림 → 율속단계", process:"공정 흐름도 → 설비·기능표 → 조업 변수", concept:"정의 → 원리 그림 → 특징 3~4개"}[typ.key];
+  mid.guide = extra + " · " + mid.guide;
+  return lay;
+}
+function popFrame(id){
+  const q = Q[id], a = D.answers[id], frame = a ? a.frame : autoFrame(q), typ = qType(q);
+  closeModal();
+  const m = document.createElement("div"); m.className = "modal"; m.id = "modal";
+  m.innerHTML = `<div class="win frame"><div class="row" style="justify-content:space-between"><span class="muted">${q.round}회 ${q.period}교시 ${q.no}번 · ${q.points}점 · ${esc(typ.label)}</span><button class="btn" data-close>닫기 ✕</button></div>
+    <h2 style="margin-top:8px">${esc(q.text)}</h2><div class="muted">${esc(D.guide.layouts[String(q.points)].label)}</div>
+    <ol>${frame.map(f=>`<li><b>${esc(f.h)}</b><span class="muted">${esc(f.guide)}</span></li>`).join("")}</ol><div class="banner">${esc(typ.tip)}</div>
+    <div class="row" style="margin-top:12px"><button class="btn pri" data-gostudy="${id}">뼈대 읽음 → 모범답안 보기</button></div></div>`;
+  m.addEventListener("click", e => { if (e.target === m) closeModal(); });
+  document.body.appendChild(m);
+}
+function closeModal(){ const m = document.getElementById("modal"); if (m) m.remove(); }
+
+function vCal(){
+  const base = calMonth || (() => { const d = parse(studyDate()); return new Date(d.getFullYear(), d.getMonth(), 1); })();
+  calMonth = base;
+  const y = base.getFullYear(), m = base.getMonth();
+  const first = new Date(y, m, 1), startDow = first.getDay();
+  let h = `<div class="cal-head"><button class="btn" data-mon="-1">◀</button><h1 style="margin:0">${y}년 ${m+1}월</h1><button class="btn" data-mon="1">▶</button><button class="btn" data-mon="0">오늘</button></div>
+  <div class="legend"><span><i style="background:color-mix(in srgb,var(--ok) 40%,transparent)"></i>완료</span><span><i style="background:color-mix(in srgb,var(--warn) 40%,transparent)"></i>일부</span><span><i style="background:color-mix(in srgb,var(--miss) 35%,transparent)"></i>지난 미완료</span><span><i style="background:var(--accent)"></i>기술사</span><span><i style="background:var(--accent-2)"></i>제강기능장</span></div><div class="cal" style="margin-top:8px">`;
+  h += "일월화수목금토".split("").map(c => `<div class="dow">${c}</div>`).join("");
+  for (let i = 0; i < 42; i++) {
+    const d = new Date(y, m, 1 - startDow + i), s = iso(d), day = DAYMAP[s];
+    if (i >= 35 && d.getMonth() !== m) break;
+    let cls = "cell" + (d.getMonth()!==m ? " out":"") + (s===TODAY?" today":"");
+    if (day && day.kind !== "exam") { const st = dayStatus(day); if (st==="done") cls+=" done"; else if (st==="part") cls+=" part"; else if (s < TODAY) cls+=" miss"; }
+    const evs = D.curriculum.events.filter(e => s >= e.date && s <= (e.end||e.date));
+    h += `<div class="${cls}" data-day="${s}"><div class="d">${d.getDate()}</div>${day?`<div class="k">${KIND[day.kind]}${day.qids.length?` · ${day.qids.filter(i=>S.done[i]).length}/${day.qids.length}`:""}</div>`:""}${evs.map(e=>`<span class="ev ${e.exam}" title="${esc(e.title)}">${esc(e.title.replace("금속제련기술사","").replace("(제강기능장)",""))}</span>`).join("")}</div>`;
+  }
+  h += `</div>`;
+  if (ARG && DAYMAP[ARG]) { const day = DAYMAP[ARG]; h += `<h2>${fmt(ARG)} · ${KIND[day.kind]}${day.phase?" · "+esc(day.phase):""}</h2>` + dayBody(day); }
+  else if (ARG) h += `<p class="muted" style="margin-top:12px">${fmt(ARG)}은 커리큘럼 기간(${fmt(D.curriculum.start)}~${fmt(D.curriculum.exam)}) 밖입니다.</p>`;
+  return h;
+}
+
+function vPlan(){
+  const c = D.curriculum, st = stats();
+  let h = `<h1>학습 커리큘럼</h1><p class="muted">${fmt(c.start)} 시작 → ${fmt(c.exam)} 제142회 필기. 월~토 하루 ${c.per_day}문항, 일요일은 복습+25점 실전 쓰기, 시험 직전 6일은 총정리.</p>`;
+  h += `<div class="card"><h3 style="margin-top:0">설계 근거</h3><div class="md">${md([
+    "- **전 범위를 기출로 학습**: 15개 회차 465문항 중 우선순위(빈출 주제 출제 횟수 ×3, 최근 5회 +2, 25점 +1) 상위 "+st.sched+"문항을 학습일에 배정, 나머지 "+c.optional.length+"문항은 '여유 학습'으로 둠.",
+    "- **단원 순서 = 제강 → 연속주조 → 제선 → 일반야금 → 비철 → 재료일반**: 제강·연주를 먼저 하면 2027 제강기능장 필기(1/23)·실기(3월) 준비와 그대로 겹친다. 비철제련은 출제 비중 1위(141문항, 30%)라 시험 직전 기억이 남도록 후반에 가장 긴 기간을 배정.",
+    "- **같은 주제는 연달아**: 빈출 주제(예: 용선 예비처리·탈황 13회)를 묶어 10점 개념 → 25점 응용 순으로 배치해, 같은 이론을 여러 각도로 반복한다.",
+    "- **매주 일요일 손으로 쓰기**: 합격수기 공통 조언(쓰기 연습이 핵심, 100분 쉬지 않고 쓰기)을 반영해 주 1회 25점 1문항을 25분 실전 분량으로 쓴다."
+  ].join("\n"))}</div></div>`;
+  h += `<h2>단원별 일정·진도</h2><div class="card">`;
+  for (const p of c.phases) {
+    const ds = DAYS.filter(d => d.phase === p); if (!ds.length) continue;
+    const ids = ds.flatMap(d => d.qids), dn = ids.filter(i => S.done[i]).length;
+    h += `<div class="phase"><div><b style="border-left:5px solid ${CAT_COLOR[p]};padding-left:7px">${esc(p.replace(/^\d\. /,""))}</b><div class="muted">${fmt(ds[0].date)} ~ ${fmt(ds.at(-1).date)}</div></div><div class="progress"><i style="width:${dn/ids.length*100}%"></i></div><div class="muted" style="text-align:right">${dn}/${ids.length}</div></div>`;
+  }
+  h += `</div><h2>주차별 상세</h2><div class="card"><table class="list"><tr><th>주차</th><th>기간</th><th>단원</th><th>주요 주제</th><th>완료</th></tr>`;
+  const weeks = []; let cur = null;
+  for (const d of DAYS) { const dt = parse(d.date); if (!cur || dt.getDay() === 1) { cur = {from:d.date, days:[]}; weeks.push(cur); } cur.days.push(d); }
+  weeks.forEach((w,i) => { const ids = w.days.flatMap(d=>d.qids); const topics = [...new Set(ids.map(x=>Q[x].topic||"기타"))].slice(0,4); const phases=[...new Set(w.days.map(d=>d.phase).filter(Boolean))];
+    const kinds = [...new Set(w.days.map(d=>d.kind))];
+    h += `<tr class="click" data-calday="${w.days.find(d=>d.kind==="study")?.date||w.from}"><td>${i+1}</td><td>${fmt(w.from)}~${fmt(w.days.at(-1).date)}</td><td>${phases.map(p=>esc(p.replace(/^\d\. /,""))).join(", ")||esc(kinds.map(k=>KIND[k]).join(", "))}</td><td class="muted">${topics.map(esc).join(" · ")}</td><td>${ids.filter(x=>S.done[x]).length}/${ids.length}</td></tr>`; });
+  h += `</table></div>`;
+  h += `<h2>여유 학습 문항 (${c.optional.length})</h2><p class="muted">우선순위가 낮아 학습일에 배정하지 않은 문항입니다. 진도가 앞설 때나 시험 후 면접 대비로 보세요.</p><div class="card"><table class="list">${c.optional.map(i=>`<tr class="click" data-open="${i}"><td>${Q[i].round}회 ${Q[i].period}-${Q[i].no}</td><td>${esc(Q[i].text)}</td><td>${S.done[i]?"✓":""}</td></tr>`).join("")}</table></div>`;
+  return h;
+}
+
+function vBank(){
+  const cats = Object.keys(CAT_COLOR), rounds = [...new Set(D.questions.map(q=>q.round))].sort((a,b)=>a-b);
+  let h = `<h1>기출 분석</h1><p class="muted">Q-net 공개 금속제련기술사 기출 전체: 15개 회차(97~139회, 2012~2026) × 31문항 = 465문항. 1~96회는 Q-net 게시판에 없음.</p>`;
+  const tot = cats.map(c => D.questions.filter(q=>q.category===c).length);
+  h += `<div class="card"><b>출제기준 분류별 비중</b><div class="bars">` + cats.map((c,i)=>`<div class="bar"><span class="lab" style="width:120px">${esc(c.replace(/^\d\. /,""))}</span><div class="stack"><i style="width:${tot[i]/141*100}%;background:${CAT_COLOR[c]}"></i></div><span class="lab" style="width:70px;text-align:right">${tot[i]} (${(tot[i]/465*100).toFixed(0)}%)</span></div>`).join("") + `</div>`;
+  h += `<h3>회차별 분류 구성</h3><div class="bars">` + rounds.map(r => { const qs = D.questions.filter(q=>q.round===r); return `<div class="bar"><span class="lab">${r}회</span><div class="stack">${cats.map(c=>{const n=qs.filter(q=>q.category===c).length;return n?`<i title="${esc(c)} ${n}" style="width:${n/31*100}%;background:${CAT_COLOR[c]}"></i>`:""}).join("")}</div></div>`; }).join("");
+  h += `<div class="legend" style="margin-top:6px">${cats.map(c=>`<span><i style="background:${CAT_COLOR[c]}"></i>${esc(c.replace(/^\d\. /,""))}</span>`).join("")}</div></div></div>`;
+  h += `<h2>빈출 주제 Top ${D.topics.length}</h2><div class="card"><table class="list"><tr><th>#</th><th>주제</th><th>횟수</th><th>분류</th></tr>${D.topics.map(t=>`<tr class="click" data-topic="${esc(t.name)}"><td>${t.rank}</td><td><b>${esc(t.name)}</b></td><td>${t.count}</td><td class="muted">${esc(t.category)}</td></tr>`).join("")}</table></div>`;
+  h += `<h2>전체 문항 검색</h2><div class="row"><input type="search" id="qs" placeholder="키워드 (예: 탈황, RH, 침출)" value="${esc(ARG&&ARG.q||"")}"><select id="qc"><option value="">전체 분류</option>${cats.map(c=>`<option ${ARG&&ARG.c===c?"selected":""}>${esc(c)}</option>`).join("")}</select><select id="qp"><option value="">전체 배점</option><option ${ARG&&ARG.p==="10"?"selected":""} value="10">10점</option><option ${ARG&&ARG.p==="25"?"selected":""} value="25">25점</option></select></div><div class="card" style="margin-top:8px" id="qlist"></div>`;
+  return h;
+}
+function fillList(){
+  const el = document.getElementById("qlist"); if (!el) return;
+  const s = document.getElementById("qs").value.trim(), c = document.getElementById("qc").value, p = document.getElementById("qp").value;
+  ARG = {q:s, c, p};
+  const rows = D.questions.filter(q => (!s || (q.text+" "+(q.topic||"")).includes(s)) && (!c || q.category===c) && (!p || String(q.points)===p));
+  el.innerHTML = `<div class="muted">${rows.length}문항</div><table class="list">` + rows.slice(0,300).map(q => `<tr class="click" data-open="${q.id}"><td style="white-space:nowrap">${q.round}회 ${q.period}-${q.no}</td><td>${esc(q.text)} ${D.answers[q.id]?'<span class="chip" style="color:var(--ok)">답안</span>':""}</td><td>${q.points}</td><td class="muted" style="white-space:nowrap">${q.day?fmt(q.day):"여유"}</td><td>${S.done[q.id]?"✓":""}</td></tr>`).join("") + `</table>`;
+}
+function vTopic(){
+  const t = TOPIC[ARG]; if (!t) return "";
+  return `<button class="btn" data-back>← 뒤로</button><h1 style="margin-top:10px">${esc(t.name)} <span class="chip hot">${t.count}회 출제</span></h1><div class="card"><b>학습 포인트</b><div class="md">${md(t.points)}</div></div><h2>출제 문항</h2><div class="grid">${t.qids.filter(i=>Q[i]).map(i=>qCard(i,{day:Q[i].day})).join("")}</div>`;
+}
+
+function vGuide(){
+  const g = D.guide;
+  let h = `<h1>${esc(g.title)}</h1><div class="banner">${esc(g.basis)}</div><h2>공통 원칙</h2><div class="card"><ul>${g.principles.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`;
+  for (const k of ["10","25"]) { const L = g.layouts[k]; h += `<h2>${esc(L.label)}</h2><div class="card frame"><ol>${L.sections.map(s=>`<li><b>${esc(s.h)}</b><span class="muted">${esc(s.guide)}</span></li>`).join("")}</ol></div>`; }
+  h += `<h2>문제 유형별 본론 전개</h2><div class="card"><table class="list">${g.types.map(t=>`<tr><td style="white-space:nowrap"><b>${esc(t.label)}</b></td><td>${esc(t.tip)}</td></tr>`).join("")}</table></div>`;
+  h += `<h2>근거(수기·공식 자료)</h2><div class="card">${g.sources.map(s=>`<div class="theory"><a href="${esc(s.url)}" target="_blank" rel="noopener">↗ ${esc(s.title)}</a><div class="muted">${esc(s.used_for)}</div></div>`).join("")}</div>`;
+  return h;
+}
+
+function vSched(){
+  const S2 = D.schedule;
+  let h = `<h1>시험 일정</h1><div class="banner">${esc(S2.note)}</div>`;
+  for (const ex of S2.exams) {
+    h += `<h2>${esc(ex.name)}</h2><div class="card"><table class="list">${ex.rows.map(r=>`<tr><td style="white-space:nowrap"><b>${esc(r.label)}</b></td><td>${esc(r.value)}</td><td>${r.date && r.date >= TODAY ? `<span class="chip">D-${diff(TODAY,r.date)}</span>`:""}</td></tr>`).join("")}</table><p class="muted">${esc(ex.memo||"")}</p></div>`;
+  }
+  h += `<h2>출처</h2><div class="card">${S2.sources.map(s=>`<div class="theory"><a href="${esc(s.url)}" target="_blank" rel="noopener">↗ ${esc(s.title)}</a><div class="muted">${esc(s.note)}</div></div>`).join("")}</div>`;
+  h += `<h2>기출 원문(raw data)</h2><div class="card"><p class="muted">${esc(S2.raw)}</p></div>`;
+  h += `<h2>학습 기록 백업</h2><div class="card"><p class="muted">체크·메모는 이 브라우저에 저장되고, 동기화를 연결하면 서버에도 저장됩니다. 가끔 내보내 두면 더 안전합니다.</p><div class="row"><button class="btn" id="exp">기록 내보내기(JSON)</button><label class="btn">기록 가져오기<input type="file" id="imp" accept=".json" hidden></label></div>
+    ${window.claude ? "" : `<h3>폰·PC 기록 동기화</h3><p class="muted">동기화 암호를 한 번 입력하면 이 기기의 체크·메모가 서버(Cloudflare)에 저장되고 다른 기기와 맞춰집니다. 암호는 이 기기에만 기억됩니다.</p>
+    <form class="row" id="syncform"><input type="password" id="syncpass" autocomplete="current-password" placeholder="동기화 암호" style="border:1px solid var(--line);border-radius:9px;padding:7px 10px;font:inherit;font-size:16px;background:var(--card);color:var(--ink)"><button class="btn pri" type="submit">연결</button>${DB?`<button class="btn" type="button" id="syncoff">연결 해제</button>`:""}</form>`}</div>`;
+  return h;
+}
+
+/* ---------- render ---------- */
+function render(){
+  const nav = TABS.map(([k,l]) => `<button class="${VIEW===k||(k==="bank"&&VIEW==="topic")?"on":""}" data-go="${k}">${l}</button>`).join("");
+  document.getElementById("nav").innerHTML = nav;
+  document.getElementById("tabbar").innerHTML = TABS.map(([k,l,ic]) => `<button class="${VIEW===k?"on":""}" data-go="${k}"><b>${ic}</b>${l}</button>`).join("");
+  const V = {today:vToday, cal:vCal, plan:vPlan, bank:vBank, guide:vGuide, sched:vSched, study:vStudy, topic:vTopic}[VIEW];
+  document.getElementById("main").innerHTML = V();
+  if (VIEW === "bank") { fillList(); ["qs","qc","qp"].forEach(id => document.getElementById(id).addEventListener("input", fillList)); }
+}
+let HIST = [];
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-go],[data-open],[data-pop],[data-back],[data-readframe],[data-mon],[data-day],[data-topic],[data-calday],[data-close],[data-gostudy],#exp");
+  if (!t) return;
+  if (t.hasAttribute("data-close")) { closeModal(); return; }
+  if (t.dataset.gostudy) { closeModal(); S.frameRead[t.dataset.gostudy] = true; save(); if (!(VIEW==="study" && ARG===t.dataset.gostudy)) HIST.push([VIEW, ARG]); go("study", t.dataset.gostudy); return; }
+  if (t.dataset.go) { HIST = []; calMonth = t.dataset.go==="cal" ? null : calMonth; go(t.dataset.go); }
+  else if (t.dataset.open) { e.preventDefault(); HIST.push([VIEW, ARG]); go("study", t.dataset.open); }
+  else if (t.dataset.pop) popFrame(t.dataset.pop);
+  else if (t.hasAttribute("data-back")) { const [v,a] = HIST.pop() || ["today", null]; go(v, a); }
+  else if (t.dataset.readframe) { S.frameRead[t.dataset.readframe] = true; save(); render(); }
+  else if (t.dataset.mon) { const n = +t.dataset.mon; calMonth = n===0 ? null : new Date(calMonth.getFullYear(), calMonth.getMonth()+n, 1); ARG = null; render(); }
+  else if (t.dataset.day) { ARG = t.dataset.day; render(); }
+  else if (t.dataset.topic) { HIST.push([VIEW, ARG]); go("topic", t.dataset.topic); }
+  else if (t.dataset.calday) { calMonth = (d=>new Date(d.getFullYear(), d.getMonth(),1))(parse(t.dataset.calday)); go("cal", t.dataset.calday); }
+  else if (t.id === "exp") { const txt = JSON.stringify(S); try { const b = new Blob([txt], {type:"application/json"}); const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = `금속제련_학습기록_${TODAY}.json`; a.click(); } catch(err){} if (navigator.clipboard) navigator.clipboard.writeText(txt).then(() => toast("기록을 클립보드에도 복사했습니다"), () => {}); }
+});
+document.addEventListener("change", e => {
+  const t = e.target;
+  if (t.dataset.done) { S.done[t.dataset.done] = t.checked; save(); render(); }
+  else if (t.dataset.daydone) { S.dayDone[t.dataset.daydone] = t.checked; save(); render(); }
+  else if (t.id === "imp" && t.files[0]) { t.files[0].text().then(x => { try { S = Object.assign(load(), JSON.parse(x)); save(); render(); toast("가져왔습니다"); } catch(err){ toast("파일을 읽지 못했습니다"); } }); }
+});
+document.addEventListener("submit", e => { if (e.target.id === "syncform") { e.preventDefault(); const v = document.getElementById("syncpass").value.trim(); if (v) connectWorker(v, false); } });
+document.addEventListener("click", e => { if (e.target.id === "syncoff") { try { localStorage.removeItem(PASS_KEY); } catch(err){} DB = null; setSync("이 기기에 저장"); render(); } });
+document.addEventListener("input", e => { const t = e.target; if (t.dataset && t.dataset.note) { S.notes[t.dataset.note] = t.value; save(); } });
+render();
+setSync(SYNC);
+initDb();
+</script>
+</body>
+</html>

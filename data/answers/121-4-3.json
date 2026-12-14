@@ -1,0 +1,107 @@
+{
+ "id": "121-4-3",
+ "type": "compare",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "Cr 산화 없이 탈탄해야 하는 이유 + AOD/VOD 정의"
+  },
+  {
+   "h": "2. 관련 이론",
+   "guide": "Hilty식, P_CO = P_total × x_CO → Ar 희석 vs 감압"
+  },
+  {
+   "h": "3. 본론 — 비교",
+   "guide": "개략도 + 비교표(원리·장입C·종점C/N·탈황·생산성·원가)"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "guide": "공정별 약점과 보완(조합 공정)"
+  },
+  {
+   "h": "5. 최신 기술·동향",
+   "guide": "triplex, N2/Ar 전환, 동적 제어"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "강종별 선택 기준"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "스테인리스강 정련의 핵심은 **Cr을 산화시키지 않고 C만 선택적으로 제거**하는 것이다. 이를 위해 P_CO를 낮추며,\n- AOD는 **Ar 희석(대기압)**, VOD는 **진공 감압**으로 P_CO를 낮추는 대표 2차 정련법이다."
+  },
+  {
+   "h": "2. 관련 이론",
+   "body": "- 2[C] + O2 = 2CO(g),  (Cr3O4) + 4[C] = 3[Cr] + 4CO(g)\n- 선택산화 평형(대표형, Hilty식): log([%Cr]·P_CO/[%C]) ≈ −13,800/T + 8.76  (Cr3O4 평형, T[K], P_CO[atm]; 교재별 상수 차이 있음)\n- 해석: 같은 [%Cr]에서 [%C]를 낮추려면 **P_CO↓(진공·Ar 희석)** 또는 **T↑**가 필요하다.\n- P_CO = P_total × x_CO → AOD는 x_CO↓(Ar 희석), VOD는 P_total↓(진공)\n- 저C 영역은 양쪽 모두 C 물질이동 율속 → 교반 강도가 말기 효율 결정"
+  },
+  {
+   "h": "3. 본론 — 비교",
+   "body": "```\n   [AOD — 대기압, Ar 희석]          [VOD — 진공, 레이들]\n        배가스 ↑                        O2 랜스 ↓   → 진공 배기\n     ┌──────────┐                ┌──────║────────┐\n    ╱  용강(Cr강) ╲               │  ┌───║───┐    │ 진공 탱크\n   │  ~~~~~~~~~~  │              │  │ 용강  │    │\n ══▶ O2+Ar(측취 풍구)│              │  └───▲───┘    │\n    ╲____________╱               └──────│────────┘\n   P_CO↓ = Ar로 희석                    Ar 저취   P_CO↓ = 감압\n```\n\n| 항목 | AOD법 | VOD법 |\n|---|---|---|\n| 원리 | Ar 희석(대기압) | 진공 감압 |\n| 설비 | 전로형 용기 + 측벽 풍구 | 레이들 + 진공 탱크 + 상취 랜스 |\n| 장입 [C] | 고C 가능(통상 약 1.5~2.5% 전후) | 저C(통상 1% 미만) |\n| 종점 C·N | 극저C에는 Ar 다량 필요 | 극저 C·N 유리 |\n| 탈황 | 우수(강교반·환원 슬래그) | 상대적으로 불리 |\n| 탈가스 | 제한적 | 우수 |\n| 생산성 | 높음 | 낮음 |\n| 원가 | Ar 소비 큼, 저가 고C FeCr 사용 | 진공설비비 큼, Ar 적음 |\n| 적용 강종 | 범용 오스테나이트계 대량 | 고순도 페라이트계·고합금 |"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "body": "| 공정 | 문제점 | 대책 |\n|---|---|---|\n| AOD | Ar 원가·풍구 용손 | N2 대체(초기), 풍구 관리 |\n| AOD | 극저 C·N 한계 | VOD와 조합(triplex) |\n| VOD | 생산성 낮음·슬로핑 | 예비탈탄 분담, 단계적 감압 |\n| VOD | 탈황 불리 | 환원 슬래그 염기도·Ar 교반 강화 |"
+  },
+  {
+   "h": "5. 최신 기술·동향",
+   "body": "- 전기로–AOD–VOD 3단 공정, 배가스 기반 동적 탈탄 제어, Ar 절감용 N2/Ar 전환 최적화"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- 같은 원리(P_CO↓)의 두 구현 — 생산성은 AOD, 극저 C·N 품질은 VOD.\n- 강종 구성에 따라 단독·조합 공정을 선택하고 Cr 회수율·가스 원단위를 관리 지표로 삼는다."
+  }
+ ],
+ "keywords": [
+  "AOD",
+  "VOD",
+  "Ar 희석",
+  "진공",
+  "P_CO",
+  "선택산화"
+ ],
+ "theories": [
+  {
+   "name": "Cr–C 선택산화 열역학",
+   "summary": "P_CO·온도와 C/Cr 산화 우선순위.",
+   "links": [
+    {
+     "title": "Wikipedia — Ellingham diagram",
+     "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Wikipedia — Stainless steel",
+     "url": "https://en.wikipedia.org/wiki/Stainless_steel",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "AOD·VOD 공정",
+   "summary": "Ar 희석 탈탄과 진공 탈탄의 설비·조업.",
+   "links": [
+    {
+     "title": "Wikipedia — Argon oxygen decarburization",
+     "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Wikipedia — Vacuum degassing",
+     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "→ 동일 주제 115회 3교시 4번(115-3-4) 답안 참고. 비교표 첫 행에 'P_CO 저하 수단'을, 마지막에 강종별 선택 기준을 반드시 쓴다.",
+ "books": "제강기능장 / 제철제강공학(양훈영)"
+}

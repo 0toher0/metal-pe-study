@@ -1,0 +1,120 @@
+{
+ "id": "103-4-4",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "전기로 용해 + 레이들 정련(VOD·MVOD) 분업 구조와 목적"
+  },
+  {
+   "h": "2. 관련 이론",
+   "guide": "진공 하 Cr–C 선택산화(Hilty식), 탈가스 Sieverts 관계"
+  },
+  {
+   "h": "3. 본론 — 주요 효과 3가지",
+   "guide": "① Cr 손실 없는 극저C화 ② 탈가스·청정화 ③ 탈황·성분/온도 정밀 조정 + 전기로 생산성 — 각 효과의 원리·수치·그림"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "guide": "생산성·슬로핑·탈황 한계·내화물 → 대책 표"
+  },
+  {
+   "h": "5. 최신 기술·동향",
+   "guide": "AOD-VOD triplex, 동적 제어"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "고순도 스테인리스의 필수 공정"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "스테인리스강을 전기로에서 용해한 뒤 **VOD(Vacuum Oxygen Decarburization)** 및 MVOD 등 VOD 계열 레이들 정련을 적용하면, 전기로는 '용해'만 담당하고 탈탄·탈가스·성분조정을 레이들 진공 정련에서 수행하는 **분업 공정**이 된다.\n- 핵심: 감압으로 P_CO를 낮춰 Cr 산화 없이 탈탄, 동시에 진공 탈가스·청정화\n- (MVOD 등 변형 공정은 설비·송산 방식을 개량한 것으로 원리는 VOD와 같다 — 세부 사양은 교재 확인)"
+  },
+  {
+   "h": "2. 관련 이론",
+   "body": "- 탈탄: 2[C] + O2 = 2CO(g),  Cr 환원: (Cr3O4) + 4[C] = 3[Cr] + 4CO(g)\n- 선택산화 평형(대표형, Hilty식): log([%Cr]·P_CO/[%C]) ≈ −13,800/T + 8.76  (Cr3O4 평형, T[K], P_CO[atm]; 교재별 상수 차이 있음)\n- 해석: 같은 [%Cr]에서 [%C]를 낮추려면 **P_CO↓(진공·Ar 희석)** 또는 **T↑**가 필요하다.\n- 탈가스(Sieverts 법칙): [%H] = K_H·√P_H2,  [%N] = K_N·√P_N2 → 감압할수록 용해도↓\n- 진공 하 C–O 반응: [C] + [O] = CO(g), [%C][%O] ∝ P_CO → 감압 시 C 탈산 능력↑"
+  },
+  {
+   "h": "3. 본론 — 주요 효과 3가지",
+   "body": "**효과 ① Cr 손실을 억제한 극저탄소화 (Cr 회수율 향상)**\n- 감압으로 P_CO를 낮춰 C를 우선 산화 → 극저C(예: 고순도 페라이트계 극저 C+N 수준) 달성\n- 전기로에서 무리하게 탈탄하지 않으므로 전기로 슬래그로의 Cr 산화 손실 감소\n- 저가 고C FeCr 사용 가능 → 원료비 절감\n\n**효과 ② 탈가스·청정화 (H·N·O 저감, 개재물 감소)**\n- 진공(Sieverts 법칙)과 CO 기포 발생에 의한 H·N 제거\n- 진공 하 C에 의한 탈산(생성물 CO는 기체 → 산화물 개재물 미생성)으로 탈산제 사용량·개재물 감소\n- Ar 교반으로 개재물 부상 분리 촉진\n\n**효과 ③ 탈황·성분·온도의 정밀 조정 + 전기로 생산성 향상**\n- 환원기: FeSi·Al + CaO 슬래그로 Cr 회수와 동시에 탈황\n- 진공 탱크 내 합금 투입으로 산화 손실 적은 성분 미세조정, 레이들 내 온도 균일화\n- 전기로는 용해 전용 → tap-to-tap 단축, 전력·전극 원단위 개선\n\n```\n [전기로] 용해·예비탈탄 ──▶ [VOD 레이들]\n   (고C, Cr 산화 최소)       ├ O2 blowing → 극저C   (효과①)\n                             ├ 고진공·Ar → 탈가스·청정 (효과②)\n                             └ 환원·탈황·합금 → 성분·온도 (효과③)\n```\n\n| 효과 | 원리 | 결과 |\n|---|---|---|\n| 극저C·Cr 회수 | P_CO↓ 선택산화 | Cr 손실↓, 저가 FeCr 사용 |\n| 탈가스·청정 | Sieverts·C 탈산·Ar 교반 | H·N·O·개재물↓ |\n| 정밀 조정·생산성 | 레이들 환원·합금 투입, 전기로 분업 | 성분 적중률↑, 전기로 생산성↑ |"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 처리시간·생산성 | 레이들 진공 처리 장시간 | 전기로/AOD 예비탈탄 분담, 송산 패턴 최적화 |\n| 슬로핑 | 급감압·장입 [C] 과다 | 출강 [C] 관리, 단계적 감압 |\n| 탈황 능력 한계 | AOD보다 교반 약함 | 환원 슬래그 염기도·Ar 유량 관리 |\n| 레이들 내화물 용손 | 고온·장시간·산화성 슬래그 | 슬래그라인 내화물 관리, 온도 상한 |"
+  },
+  {
+   "h": "5. 최신 기술·동향",
+   "body": "- 전기로–AOD–VOD 3단 공정으로 대량 생산성과 극저 C·N 품질 동시 확보\n- 배가스 분석 기반 탈탄 종점 동적 제어, 데이터 기반 Cr 회수율·환원제 원단위 최적화"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- VOD계 레이들 정련은 '극저C·Cr 회수', '탈가스·청정', '정밀 조정·생산성'의 세 효과로 고순도 스테인리스 제조의 필수 공정이다.\n- 현장에서는 전기로 출강 [C]·[Si]·슬래그 관리가 VOD 효과를 좌우하므로 두 공정을 하나의 시스템으로 관리해야 한다."
+  }
+ ],
+ "keywords": [
+  "VOD",
+  "MVOD",
+  "레이들 정련",
+  "극저탄소",
+  "탈가스",
+  "Cr 회수율"
+ ],
+ "theories": [
+  {
+   "name": "Cr–C 선택산화",
+   "summary": "감압 하 C 우선 산화 — Ellingham 도표의 CO선 이동.",
+   "links": [
+    {
+     "title": "Wikipedia — Ellingham diagram",
+     "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Wikipedia — Vacuum degassing",
+     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "레이들 정련 일반·청정도",
+   "summary": "레이들 정련 방식별 특징과 개재물 저감 조업 변수.",
+   "links": [
+    {
+     "title": "Modernization of ladle refining area ... Methods of ladle refining of steel (무료 PDF)",
+     "url": "https://lim.bntu.by/jour/article/download/3602/3503",
+     "source": "Litiyo i Metallurgiya (BNTU)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Influence of Technological Parameters of Stainless Steel Ladle Refining on Non-Metallic Inclusions (2015, 무료 PDF)",
+     "url": "http://journals.pan.pl/Content/88625/PDF/01_paper.pdf",
+     "source": "Archives of Foundry Engineering",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "AOD와의 관계",
+   "summary": "AOD 전/후 조합 공정 이해.",
+   "links": [
+    {
+     "title": "Wikipedia — Argon oxygen decarburization",
+     "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "효과 '3가지'를 번호로 분명히 나눠 써야 한다. MVOD의 세부 설비 사양은 교재마다 설명이 다르므로 교재로 확인한 내용만 쓴다.",
+ "books": "제강기능장 / 제철제강공학(양훈영)",
+ "review_notes": "MVOD 세부 설비 사양은 확인하지 못해 원리 수준으로만 적음 — 교재 확인 필요."
+}

@@ -1,0 +1,119 @@
+{
+ "id": "97-4-4",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "VOD 정의 한 줄 + 공정 흐름"
+  },
+  {
+   "h": "2. 관련 이론",
+   "guide": "Cr–C 선택산화, Hilty식, 탈탄 발열·CO 발생량 관계"
+  },
+  {
+   "h": "3. 본론 ① VOD 주요 용도·특징",
+   "guide": "용도(극저C·N 스테인리스 등) + 특징(장단점) 표 + 설비 그림"
+  },
+  {
+   "h": "3-2. 본론 ② 출강 [C] 정밀 조절 이유",
+   "guide": "[C] 과다 시(슬로핑·처리시간·내화물) / 과소 시(전기로 Cr 손실·열 부족) / 종점 제어 정확도"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "guide": "출강 [C] 편차 원인·대책 표"
+  },
+  {
+   "h": "5~6. 동향·결론",
+   "guide": "동적 제어 + 기술사 의견"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "VOD(Vacuum Oxygen Decarburization)법은 레이들 용강을 진공 탱크에 넣고 **감압 하에서 상부 랜스로 산소를 취입**하여, Cr 산화를 억제하면서 탈탄하고 이어서 탈가스·환원·탈황까지 수행하는 **레이들 정련법**이다.\n- 흐름: 전기로(전로) 용해·예비탈탄 → 레이들 출강·제재 → VOD(O2 blowing → free decarb → 환원·탈황·성분조정) → 연주"
+  },
+  {
+   "h": "2. 관련 이론",
+   "body": "- 2[C] + O2 = 2CO(g)  (발열),  [Si] + O2 = (SiO2)  (큰 발열)\n- (Cr3O4) + 4[C] = 3[Cr] + 4CO(g)\n- 선택산화 평형(대표형, Hilty식): log([%Cr]·P_CO/[%C]) ≈ −13,800/T + 8.76  (Cr3O4 평형, T[K], P_CO[atm]; 교재별 상수 차이 있음)\n- 해석: 같은 [%Cr]에서 [%C]를 낮추려면 **P_CO↓(진공·Ar 희석)** 또는 **T↑**가 필요하다.\n- CO 발생량: C 0.1% 제거 시 용강 1 t당 C 1 kg → CO 약 1.87 Nm³ (22.4/12) → 장입 [C]가 클수록 가스 발생·boiling 규모가 커진다."
+  },
+  {
+   "h": "3. 본론 ① VOD 주요 용도·특징",
+   "body": "```\n        O2 랜스 ↓        → 진공 배기(이젝터/펌프)\n   ┌────────║─────────────┐  ← 진공 탱크(뚜껑)\n   │   ┌────║────┐        │\n   │   │ ~슬래그~ │        │\n   │   │  용강    │ ← 레이들(freeboard 확보)\n   │   │  (Cr강)  │        │\n   │   └────▲────┘        │\n   └────────│─────────────┘\n         Ar 저취(다공질 플러그)\n```\n\n**주요 용도**\n- 극저 C·N 고순도 페라이트계 스테인리스강(고Cr·Mo 강 포함)\n- 저C 오스테나이트계·고합금강의 탈탄·탈가스\n- 일부 탄소강·특수강의 극저탄소화·탈가스(진공 탈가스 겸용)\n\n| 구분 | 내용 |\n|---|---|\n| 장점 | 진공으로 Cr 손실 적은 극저C·N 달성, 탈가스(H·N)·청정화 우수, Ar 소비 적음, 레이들 내 성분·온도 조정 |\n| 단점 | 처리시간 길어 생산성 낮음, 고C 장입 불가(예비탈탄 필요), 슬로핑 위험·freeboard 제약, 탈황 능력 AOD보다 약함, 진공설비비 |"
+  },
+  {
+   "h": "3-2. 본론 ② 출강 [C]를 정확히 조절해야 하는 이유",
+   "body": "**(1) [C]가 너무 높을 때**\n- O2 blowing 시간·산소량 증가 → 처리시간·생산성 악화\n- CO 발생량 급증 → 감압 중 **boiling·슬로핑(레이들 넘침)**, 레이들 freeboard·진공 배기능력 초과\n- 장시간 고온 취련 → 레이들 내화물 용손, 과잉 승온, Cr 산화 증가\n\n**(2) [C]가 너무 낮을 때(전기로에서 과탈탄)**\n- 전기로(대기압)에서 저C까지 탈탄하면 **Cr이 먼저 산화**되어 전기로 슬래그로 Cr 손실 → VOD 도입 의미 상실\n- VOD에서 C·Si 산화열이 부족해 온도 확보가 어렵고, CO 기포에 의한 교반·탈가스 효과 감소\n\n**(3) 종점 제어 정확도**\n- VOD 송산량·O2 차단 시점은 장입 [C]를 기준으로 물질수지로 계산 → 장입 [C] 오차가 곧 종점 [C]·Cr 손실·환원제량 오차\n\n```\n 장입 [C]   낮음 ←──────── 적정 ────────→ 높음\n 문제     전기로 Cr 손실   (VOD 효율 최적)   슬로핑·장시간\n          열 부족                          내화물 손상\n```"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 출강 [C] 편차 | 원료(FeCr·스크랩) 성분 변동, 전기로 송산 편차 | 출강 전 신속 분석, 장입 배합 관리 |\n| 슬로핑 | 장입 [C]·[Si] 과다, 급감압 | 단계적 감압, 송산 속도 제한, freeboard 확보 |\n| Cr 손실 | 전기로 과탈탄, VOD 과잉 송산 | 전기로 탈탄 상한 설정, 배가스 기반 O2 차단 |\n| 출강 슬래그 유입 | 산화성 전기로 슬래그 → VOD 산소 소비·복인 | 슬래그 컷(제재) 철저 |"
+  },
+  {
+   "h": "5~6. 동향·결론(기술사 의견)",
+   "body": "- 동향: 배가스 분석 기반 동적 탈탄 모델, AOD–VOD 조합 공정으로 VOD 장입 [C]를 표준화\n- 결론: VOD는 고순도 스테인리스의 핵심 공정이며, 그 성패는 **전기로 출강 [C]를 'VOD가 처리하기 좋은 범위'로 맞추는 공정 간 연계**에 달려 있다. 현장에서는 출강 [C]·[Si]·슬래그를 VOD 투입 조건으로 표준화해 관리해야 한다."
+  }
+ ],
+ "keywords": [
+  "VOD",
+  "출강 탄소",
+  "슬로핑",
+  "Cr 산화 손실",
+  "freeboard",
+  "극저 C·N"
+ ],
+ "theories": [
+  {
+   "name": "진공 탈탄·탈가스",
+   "summary": "감압 하 탈탄·탈질 동시 반응 모델 — 장입 조건이 처리 거동에 주는 영향.",
+   "links": [
+    {
+     "title": "Wikipedia — Vacuum degassing",
+     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Mathematical Model for Nitrogen Desorption and Decarburization Reaction in Vacuum Degasser (1996, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/4/36_4_395/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "Cr–C 선택산화",
+   "summary": "대기압 전기로에서 저C까지 탈탄하면 Cr이 산화되는 열역학적 이유.",
+   "links": [
+    {
+     "title": "Wikipedia — Ellingham diagram",
+     "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "AOD와의 비교",
+   "summary": "고C 장입이 가능한 AOD와의 역할 분담.",
+   "links": [
+    {
+     "title": "Wikipedia — Argon oxygen decarburization",
+     "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Production of Nitrogen-Alloyed Stainless Steels in AOD Converter: Kinetics and Modeling (2023, 무료 PDF)",
+     "url": "https://aaltodoc.aalto.fi/bitstreams/75c45bf0-72c2-4bd3-a4bd-19b17e950bf8/download",
+     "source": "steel research international (Aalto 저장소)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "'[C]를 정확히 조절하는 이유'를 높을 때·낮을 때 양쪽으로 나누어 써야 만점. 용도·특징만 쓰고 두 번째 질문을 짧게 넘기는 것이 흔한 실수.",
+ "books": "제강기능장 / 제철제강공학(양훈영)"
+}

@@ -1,0 +1,91 @@
+{
+ "id": "115-1-2",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "고체 탈황제 CaO·CaC2 — 용선 예비처리용 대표 탈황제"
+  },
+  {
+   "h": "2. CaO의 반응식",
+   "guide": "기본식 + Si·C·Al에 의한 [O] 소비 반응식, 2CaO·SiO2 피막 문제"
+  },
+  {
+   "h": "3. CaC2의 반응식",
+   "guide": "CaC2 + [S] = CaS + 2[C], 특징(강력·빠름, 안전·환경 문제)"
+  },
+  {
+   "h": "4. 비교표·결론",
+   "guide": "탈황능·가격·안전·슬래그 처리 비교, 현재는 CaO계 주류"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "용선 탈황용 고체 탈황제의 대표는 **CaO(생석회)** 와 **CaC2(칼슘카바이드)** 이며, 둘 다 용선 중 [S]를 고체 **CaS**로 고정하여 슬래그로 제거한다.\n- 탈황은 환원 반응이므로 생성되는 [O]를 무엇이 소비하느냐가 반응식의 차이를 만든다."
+  },
+  {
+   "h": "2. CaO의 반응",
+   "body": "**(1) 기본 반응**\n- CaO(s) + [S] = CaS(s) + [O]\n- 생성된 [O]가 쌓이면 평형이 막히므로 용선 중 환원 원소가 [O]를 소비해야 진행된다.\n\n**(2) 용선 중 실제 반응(산소 소비 원소 포함)**\n- Si 공존: 2CaO(s) + [S] + ½[Si] = CaS(s) + ½(2CaO·SiO2)(s)\n- C 공존: CaO(s) + [S] + [C] = CaS(s) + CO(g)\n- Al 첨가 시: 3CaO(s) + 3[S] + 2[Al] = 3CaS(s) + Al2O3\n\n**(3) 반응 계면 모식도**\n```\n   용선 [S] ─▶ │ CaS 층 │ 2CaO·SiO2 피막 │ CaO 미반응 핵 │\n               └── 생성층이 S 확산을 방해 → 이용효율 저하\n```\n- CaO 입자 표면에 2CaO·SiO2·CaS 층이 생겨 내부 CaO가 반응하지 못하므로, CaF2·Al 첨가나 미분화·강교반(KR)으로 이용률을 높인다."
+  },
+  {
+   "h": "3. CaC2의 반응",
+   "body": "- CaC2(s) + [S] = CaS(s) + 2[C]\n- 생성물이 [O]가 아니라 [C]이므로(용선은 C 포화에 가까워 일부 흑연으로 석출) 산소 포텐셜을 높이지 않아 **탈황능이 매우 크다**.\n- 반응 생성 C가 입자 주위에 흑연 층을 만들 수 있다.\n- 주로 토페도카·레이들 **분체 인젝션**에 사용."
+  },
+  {
+   "h": "4. 비교·결론",
+   "body": "| 항목 | CaO | CaC2 |\n|---|---|---|\n| 반응 생성물 | CaS + [O](Si·C가 소비) | CaS + [C] |\n| 탈황능·속도 | 보통(교반·조재제 필요) | 큼·빠름 |\n| 가격 | 저렴 | 고가 |\n| 안전 | 흡습 시 발열 | 물과 반응해 아세틸렌(C2H2) 발생 → 폭발 위험 |\n| 슬래그 처리 | 비교적 용이 | 잔류 CaC2로 슬래그 처리·보관 문제 |\n\n- 현재는 원가·안전·환경 이유로 **CaO계(KR법) + 필요 시 Mg** 조합이 주류이고, CaC2 사용은 줄어드는 추세다.\n- 기술사 의견: 반응식에서 '생성되는 [O]를 누가 소비하는가'를 쓰면 두 탈황제의 차이가 명확해진다."
+  }
+ ],
+ "keywords": [
+  "CaO 탈황",
+  "CaC2 탈황",
+  "CaS",
+  "2CaO·SiO2 피막",
+  "아세틸렌",
+  "분체 인젝션"
+ ],
+ "theories": [
+  {
+   "name": "탈황 반응",
+   "summary": "CaO·CaC2·Mg에 의한 황 제거 반응의 기본.",
+   "links": [
+    {
+     "title": "Wikipedia — Desulfurization",
+     "url": "https://en.wikipedia.org/wiki/Desulfurization",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "칼슘카바이드의 제강 용도",
+   "summary": "CaC2는 선철·주철·강의 탈황제로 쓰이며 물과 반응해 아세틸렌을 낸다.",
+   "links": [
+    {
+     "title": "Wikipedia — Calcium carbide",
+     "url": "https://en.wikipedia.org/wiki/Calcium_carbide",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "고체 CaO 탈황 반응 기구",
+   "summary": "고체 CaO와 액상 슬래그가 용선 탈황에 미치는 영향 — 생성층·이용효율.",
+   "links": [
+    {
+     "title": "Influence of Solid CaO and Liquid Slag on Hot Metal Desulfurization (ISIJ International, 2012, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/1/52_1_10/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "CaC2 반응식을 CaC2 + [S] = CaS + 2[C]로 정확히 쓰는 것이 채점 포인트. CaO 식은 [O] 소비 원소(Si·C)를 포함한 식까지 써야 완전하다.",
+ "books": "제강기능장 / 제철제강공학(양훈영)"
+}

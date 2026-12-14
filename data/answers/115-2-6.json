@@ -1,0 +1,114 @@
+{
+ "id": "115-2-6",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "슬래그-메탈 탈황 이온 반응 [S]+(O²⁻)=[O]+(S²⁻), Ls 정의. 그래프는 시험지 그래프를 가정(염기도·FeO·온도 축)"
+  },
+  {
+   "h": "2. 관련 이론",
+   "guide": "평형상수 K, 활동도·활동도계수 표현, 황화물 용량 C_S와 광학염기도"
+  },
+  {
+   "h": "3. 본론: Ls 식 유도와 그래프 해석",
+   "guide": "Ls = K·a_O²⁻·f_S/(γ_S²⁻·a_O) 유도 → 그래프(Ls–염기도↑, Ls–FeO↓, Ls–온도↑) 각각 식의 항과 연결"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "guide": "고염기도→융점↑·유동성↓, FeO 혼입, 복황 — 원인→대책 표"
+  },
+  {
+   "h": "5. 최신 기술·동향",
+   "guide": "광학염기도 기반 C_S 예측, F-free 슬래그 설계"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "Ls↑ = 고염기도·저산소·고온·고 f_S, 그래프는 이 식의 각 항을 시각화한 것"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "용철 탈황은 슬래그-메탈 계면에서의 이온 교환 반응이다.\n- [S] + (O²⁻) = [O] + (S²⁻)\n- 황 분배계수(분배비) Ls = (%S)/[%S] 가 클수록 탈황 능력이 크다.\n- ※ 시험지의 그래프는 확인할 수 없으므로, 탈황 문제에 통상 제시되는 **Ls(또는 C_S)–염기도, Ls–슬래그 FeO(산소 포텐셜), Ls–온도** 관계를 기준으로 연관 지어 설명한다. 실제 답안에서는 제시된 그래프의 축을 먼저 읽고 아래 해당 항목을 쓴다."
+  },
+  {
+   "h": "2. 관련 이론",
+   "body": "**(1) 평형상수**\n- K = (a_S²⁻ · a_O) / (a_S · a_O²⁻)\n\n**(2) 활동도 표현**\n- 메탈 중(헨리 기준, 1 mass% 표준): a_S = f_S·[%S],  a_O = f_O·[%O]\n- 슬래그 중: a_S²⁻ = γ_S²⁻·(%S),  a_O²⁻ = 슬래그 염기도(유리 산소이온 활동도)\n- log f_S = Σ e_S^j·[%j]  (e_S^C·e_S^Si > 0 → C·Si가 f_S↑)\n\n**(3) 황화물 용량(sulfide capacity)**\n- ½S2(g) + (O²⁻) = ½O2(g) + (S²⁻)\n- C_S = (%S)·(P_O2/P_S2)^½ — 슬래그 조성·온도만의 함수(염기도가 클수록 큼)\n- 광학염기도 Λ와의 관계(Sosinsky–Sommerville 식, 문헌식): log C_S = (22690 − 54640Λ)/T + 43.6Λ − 25.2"
+  },
+  {
+   "h": "3. 본론 — Ls 식 유도와 그래프 해석",
+   "body": "**(1) Ls를 활동도·활동도계수로 표현**\n- K = γ_S²⁻·(%S)·a_O / (f_S·[%S]·a_O²⁻)\n- ∴ **Ls = (%S)/[%S] = K · a_O²⁻ · f_S / (γ_S²⁻ · a_O)**\n- C_S로 쓰면: log Ls = log C_S + log f_S − log a_O + (온도 항)  — 문헌식 예: 온도 항 약 −935/T + 1.375\n\n**(2) 식의 각 항이 말하는 것**\n\n| 항 | 증가시키는 조건 | Ls 영향 |\n|---|---|---|\n| a_O²⁻ (염기도) | CaO↑, CaO/SiO2↑ (MgO 일부) | ↑ |\n| γ_S²⁻ | 슬래그 조성에 의존(실무는 C_S로 묶어 다룸) | ↓일수록 Ls↑ |\n| f_S | 메탈 중 C·Si↑ (용선) | ↑ |\n| a_O | 슬래그 FeO↓, 강탈산(Al) → a_O↓ | a_O↓일수록 ↑ |\n| K (온도) | 흡열 반응 → 고온 | 대체로 ↑ |\n\n**(3) 그래프 해석(일반형)**\n```\n Ls                    Ls                    Ls\n ↑        ___          ↑ \\                   ↑        /\n │      /              │   \\                 │      /\n │    /                │     \\___            │    /\n │__/                  │         ‾‾‾         │__/\n └──────▶ 염기도        └──────▶ (%FeO)       └──────▶ 온도\n  (a)                   (b)                   (c)\n```\n- (a) 염기도↑ → 유리 O²⁻(a_O²⁻)↑ → 반응이 오른쪽으로 → Ls↑. 단, CaO 포화 이후 고상 석출로 증가가 둔화\n- (b) 슬래그 FeO↑ → 메탈 a_O↑ → 반응식 우변 [O]가 커져 역반응 → Ls 급감 (전로 탈황이 어려운 이유)\n- (c) 온도↑ → 흡열 반응의 K↑, 슬래그 유동성↑로 반응·물질이동 촉진 → Ls↑\n- 광학염기도(Λ)–log C_S 그래프가 주어진 경우: Λ↑ → C_S 직선적 증가 → 동일 a_O·f_S에서 Ls↑"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 고염기도 슬래그의 고융점·저유동성 | CaO 과다 → 고상 석출 | Al2O3·CaF2(대체재) 조재로 유동성 확보, 처리 온도 관리 |\n| 산소 포텐셜 상승 | 슬래그 FeO·MnO 혼입, 대기 재산화 | 전로 슬래그 유출 억제, Al 탈산, 슬래그 환원제 투입 |\n| 복황 | 고S 슬래그 잔류 후 산화 분위기 | 처리 후 제재, 슬래그 개질 |\n| 물질이동 지연 | 교반 부족 | Ar 교반·KR 강교반, 처리 시간 확보 |\n| 환경 | 형석 사용 시 불소 용출 | F-free(Al2O3계) 슬래그 설계 |"
+  },
+  {
+   "h": "5. 최신 기술·동향",
+   "body": "- 광학염기도·열역학 DB(계산열역학)를 이용한 C_S·Ls 예측으로 슬래그 조성 최적화\n- 형석 없는 CaO–Al2O3계 탈황 슬래그, 2차정련(LF) 극저S 처리와 연계"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- Ls = K·a_O²⁻·f_S/(γ_S²⁻·a_O) 한 식이 모든 그래프를 설명한다: **고염기도·저산소 포텐셜·고 f_S·고온** 이 탈황 조건이다.\n- 현장에서는 '염기도↑'와 '유동성 확보'의 상충을 슬래그 설계로 풀고, 산소 포텐셜(FeO·탈산)을 철저히 관리하는 것이 핵심이다."
+  }
+ ],
+ "keywords": [
+  "황 분배계수 Ls",
+  "황화물 용량 C_S",
+  "광학염기도",
+  "활동도계수",
+  "산소 포텐셜",
+  "슬래그 염기도"
+ ],
+ "theories": [
+  {
+   "name": "황화물 용량과 광학염기도",
+   "summary": "CaO–Al2O3–SiO2–MgO 슬래그의 C_S를 광학염기도 모델로 예측 — 염기도와 Ls의 관계.",
+   "links": [
+    {
+     "title": "Relationship between the common optical basicity models and the sulphide capacities of CaO-Al2O3-SiO2-MgO slag (Metallic Materials, 2012)",
+     "url": "http://www.kovmat.sav.sk/full.php?rr=50&cc=3&ss=185",
+     "source": "Kovové materiály (Metallic Materials)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "활동도·활동도계수",
+   "summary": "a = f·[%], a = γ·x — 비이상 용액의 열역학 표현.",
+   "links": [
+    {
+     "title": "Wikipedia — Activity coefficient",
+     "url": "https://en.wikipedia.org/wiki/Activity_coefficient",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "슬래그-메탈 탈황",
+   "summary": "용철 탈황 반응과 슬래그 역할.",
+   "links": [
+    {
+     "title": "Wikipedia — Desulfurization",
+     "url": "https://en.wikipedia.org/wiki/Desulfurization",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Hot Metal Desulfurization Kinetics by CaO–Al2O3–SiO2–MgO–TiO2–Na2O Slags (ISIJ International, 2016, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/57/2/57_ISIJINT-2016-414/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "Ls 식에서 a_O가 분모에 온다는 것(산소 포텐셜↑ → Ls↓)을 놓치면 그래프 해석이 틀린다. 그래프는 반드시 '식의 어느 항'과 연결해서 설명할 것. → 유사 주제 109회 3-5 답안 참고.",
+ "books": "제강기능장 / 제철제강공학(양훈영)",
+ "review_notes": "문제에 제시된 그래프를 볼 수 없어 Ls–염기도·FeO·온도의 일반적 형태를 가정해 해석함 — 원문(115회 PDF) 그래프와 대조 필요."
+}

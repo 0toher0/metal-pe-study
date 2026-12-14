@@ -1,0 +1,92 @@
+{
+ "id": "124-1-6",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "탈산 = 용존 [O]를 산화물로 고정·제거. '반응 + 생성물 제거'까지가 탈산임을 한 줄"
+  },
+  {
+   "h": "2. 원리(반응식)",
+   "guide": "xM + y[O] = MxOy, 평형상수 + 과포화도"
+  },
+  {
+   "h": "3. 5단계(흐름도·표)",
+   "guide": "①용해·확산 ②반응 ③핵생성 ④성장 ⑤부상분리 — 단계별 내용·율속 인자 표"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "실제 율속은 ④⑤ → 교반·Killing time 확보"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "탈산은 용강 중 용존 산소를 Al·Si·Mn 등 탈산제와 반응시켜 산화물로 만들고, 그 산화물을 **슬래그로 분리**하는 과정이다. 산화물이 강 중에 남으면 개재물이 되므로, 탈산은 '반응'뿐 아니라 '생성물 제거'까지 5단계로 본다."
+  },
+  {
+   "h": "2. 원리",
+   "body": "- 일반식: x[M] + y[O] = MxOy(s, l),  K = a(MxOy) / ([%M]^x·[%O]^y)\n- 과포화도 S = [%M]^x·[%O]^y / ([%M]^x·[%O]^y)_eq > 1 이어야 생성물이 핵생성 가능\n- 예: 2[Al] + 3[O] = Al2O3(s) — 탈산력이 커 과포화가 크고 핵생성이 빠름"
+  },
+  {
+   "h": "3. 탈산 5단계",
+   "body": "```\n 탈산제 투입\n    │ ① 용해·확산(균일화)\n    ▼\n [M]+[O] 과포화 ─ ② 탈산 반응\n    │\n    ▼ ③ 핵생성 (r > r* 인 산화물 핵)\n    ▼ ④ 성장 (확산 성장 → 충돌·응집)\n    ▼ ⑤ 부상·분리 → 슬래그 흡수\n```\n\n| 단계 | 내용 | 지배 인자 |\n|---|---|---|\n| ① 용해·확산 | 탈산제가 녹아 용강 중으로 분산 | 탈산제 융점·밀도, 교반 |\n| ② 탈산 반응 | [M]과 [O]의 화학반응, 과포화 형성 | 탈산력(ΔG°), 온도 |\n| ③ 핵생성 | 임계반경 r* 이상 산화물 핵 생성(균일·불균일) | 과포화도, 계면에너지 |\n| ④ 성장 | 확산 성장, 충돌·응집(난류·Stokes), 액상은 합체 | 교반 강도, 생성물 상태 |\n| ⑤ 부상·분리 | Stokes 부상, 기포 부착, 슬래그 흡수 | 크기(r²), 밀도차, 슬래그 조성 |"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- ①~③은 수 초 단위로 빠르고, 실제 청정도를 좌우하는 율속은 **④ 성장과 ⑤ 분리**이다.\n- 따라서 탈산 후 적정 교반과 충분한 진정 시간(Killing time), 흡수능 좋은 슬래그가 필요하다. 기술사 의견: 탈산은 '넣는 것'이 아니라 '떼어내는 것'까지 관리해야 완성된다."
+  }
+ ],
+ "keywords": [
+  "탈산 5단계",
+  "과포화도",
+  "핵생성",
+  "충돌·응집",
+  "부상분리",
+  "Killing time"
+ ],
+ "theories": [
+  {
+   "name": "탈산생성물 핵생성·성장·제거",
+   "summary": "가스 교반 레이들에서 탈산 개재물의 핵생성→성장→제거를 한 모델로 다룬 연구 — 5단계 근거.",
+   "links": [
+    {
+     "title": "A CFD-based Nucleation-growth-removal Model for Inclusion Behavior in a Gas-agitated Ladle during Molten Steel Deoxidation (2008, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/7/48_7_891/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "Stokes 부상",
+   "summary": "⑤단계 부상 속도 ∝ r² — 성장 단계가 중요한 이유.",
+   "links": [
+    {
+     "title": "Wikipedia — Stokes' law",
+     "url": "https://en.wikipedia.org/wiki/Stokes%27_law",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "킬드강(탈산강)",
+   "summary": "탈산제(Al·Si)와 탈산강 개념.",
+   "links": [
+    {
+     "title": "Wikipedia — Killed steel (→ Deoxidized steel)",
+     "url": "https://en.wikipedia.org/wiki/Killed_steel",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "단계 이름만 5개 나열하면 절반 — 각 단계의 내용과 지배 인자, 그리고 율속이 성장·분리라는 점을 표로 쓴다. 순서(용해→반응→핵생성→성장→분리)를 뒤바꾸지 않는다.",
+ "books": "제강기능장 / 제철제강공학(양훈영)",
+ "review_notes": "탈산 5단계 명칭(용해·확산→반응→핵생성→성장→부상분리)은 교재 표현과 대조 필요."
+}

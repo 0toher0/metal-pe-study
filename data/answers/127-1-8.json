@@ -1,0 +1,104 @@
+{
+ "id": "127-1-8",
+ "type": "cause",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요(정의)",
+   "guide": "붕소강 = ppm B로 경화능 증대. 효과는 용존 B만 → 제강 단계 제어가 관건"
+  },
+  {
+   "h": "2. 원리 — 문제 발생 기구(반응식)",
+   "guide": "B 산화(B2O3)·질화(BN) 반응식 + 유효 B 식, Ti/N = 3.42"
+  },
+  {
+   "h": "3. 문제점과 대책(표)",
+   "guide": "산화 손실·BN·과잉 B·미량 적중 → 탈산·Ti 고정·저N·첨가시기/방법"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "첨가 순서 Al→Ti→B, 연주 실링, 분석 피드백"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "붕소강은 B를 수 ppm~수십 ppm(통상 약 0.0005~0.003%) 첨가해 **경화능(담금질성)을 크게 높인 강**이다. B가 오스테나이트 입계에 편석해 페라이트 핵생성을 억제하기 때문인데, 이 효과는 **산화물·질화물로 묶이지 않은 용존(free) B**만 낸다.\n- 따라서 제강 단계의 과제는 미량 B를 '얼마나 넣느냐'보다 '얼마나 용존 상태로 남기느냐'이다."
+  },
+  {
+   "h": "2. 원리 — 문제 발생 기구",
+   "body": "- 산화: 2[B] + 3[O] = (B2O3)  → 탈산 불충분·슬래그 FeO·대기 재산화 시 손실\n- 질화: [B] + [N] = BN(s)  → 유효 B 감소, 입계 BN 석출\n- 질소 고정(대책): [Ti] + [N] = TiN(s)  (Ti는 B보다 N 친화력이 커서 먼저 결합)\n- 용존(유효) B ≈ 총 B − (10.8/14.0)×[BN으로 결합한 N] ≈ 총 B − 0.77×N_BN\n- N을 모두 TiN으로 고정하는 화학양론: Ti/N = 47.9/14.0 ≈ **3.42**\n\n```\n 경화능 증가 효과\n   │          ___\n   │        ／   ＼\n   │      ／       ＼     ← 과잉 B: 입계 붕화물 석출\n   │    ／\n   │  ／   ← 용존 B 수 ppm부터 급증\n   └───────────────────── 용존 B 함량(ppm)\n          적정 범위(통상 약 10~30 ppm)\n```"
+  },
+  {
+   "h": "3. 문제점과 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 산화 손실·수율 변동 | B의 강한 산소 친화력, 탈산 부족, 슬래그 FeO·재산화 | Al로 충분히 탈산한 **후** 첨가, 슬래그 저FeO화, 연주 롱노즐 Ar 실링 |\n| BN 형성 → 유효 B 감소 | 용강 [N] 높음, 출강·주조 중 흡질 | **Ti 첨가로 N을 TiN 선고정**(Ti ≥ 약 3.42×N), 저N 조업(RH 탈가스, 흡질 방지) |\n| 열간 연성 저하·크랙 | 입계 BN 석출 | 상동(N 고정·저N) |\n| 과잉 B → 취화 | 입계 붕화물(Fe2B 등) 석출, 경화능 오히려 저하 | 상한 관리, 정밀 분석·피드백 |\n| ppm 단위 적중 어려움 | 미량 첨가, 첨가 위치·시기 변동 | 정련 말기 Fe-B **와이어 피딩**으로 정량 첨가, 수율 실적 기반 첨가량 계산 |"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 첨가 순서 원칙: **탈산(Al) → 탈질·N 관리 → Ti(N 고정) → B(최후)** → 진정 후 실링 주조\n```\n 전로 출강 → 탈산(Al) → RH/LF 성분조정 → Ti 첨가 → B 첨가 → 진정 → 연주\n              [O]↓        [N]↓ 흡질 방지      N 고정     최후 첨가       실링 주조\n```\n- 기술사 의견: 용존 B 안정화는 B 자체보다 '[O]·[N]을 먼저 잡는 것'이 핵심이며, Ti 과잉은 조대 TiN 개재물(피로 기점)이 되므로 Ti/N 비를 함께 관리해야 한다."
+  }
+ ],
+ "keywords": [
+  "붕소강",
+  "용존(free) B",
+  "BN",
+  "Ti/N 비 3.42",
+  "TiN 질소 고정",
+  "Fe-B 와이어 피딩"
+ ],
+ "theories": [
+  {
+   "name": "붕소강과 경화능",
+   "summary": "ppm 수준 B가 오스테나이트 입계에 편석해 페라이트 핵생성을 억제 → 경화능 증대. 용존(free) B만 효과.",
+   "links": [
+    {
+     "title": "Wikipedia — Boron",
+     "url": "https://en.wikipedia.org/wiki/Boron",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Wikipedia — Hardenability",
+     "url": "https://en.wikipedia.org/wiki/Hardenability",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "BN·TiN 생성(질소 고정)",
+   "summary": "B는 N과 결합해 BN을 만들어 유효 B를 잃음 → N과 더 강하게 결합하는 Ti로 N을 TiN으로 먼저 고정(Ti/N ≈ 3.42).",
+   "links": [
+    {
+     "title": "Wikipedia — Boron nitride",
+     "url": "https://en.wikipedia.org/wiki/Boron_nitride",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Wikipedia — Titanium nitride",
+     "url": "https://en.wikipedia.org/wiki/Titanium_nitride",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "B 첨가강 사례",
+   "summary": "단조 부품용 강에서 B 첨가 효과 분석 — 경화능·기계적 성질 변화 감 잡기용.",
+   "links": [
+    {
+     "title": "Analysis of the effect of boron addition on steels for forged components (2021, Advanced Materials Proceedings, 무료 PDF)",
+     "url": "https://amp.iaamonline.org/article_16169_52fc3f76869a6a754f9e787902756a7c.pdf",
+     "source": "Advanced Materials Proceedings (오픈액세스)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "'문제점'만 쓰고 끝내지 말고 반드시 '용존 B 안정화 대책'(탈산→Ti→B 순서, 저N)을 짝지어 쓴다. → 동일 주제 133-2-3, 109-4-3 답안 참고.",
+ "books": "제강기능장 / 제철제강공학(양훈영)",
+ "review_notes": "적정 용존 B 범위(약 10~30 ppm)와 과잉 B 시 석출상(Fe2B·Fe23(C,B)6) 명칭은 교재에서 확인 필요."
+}

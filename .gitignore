@@ -1,0 +1,12 @@
+# 빌드 산출물(개발용·단일 파일) — 배포본은 docs/
+app/data.js
+dist/
+__pycache__/
+
+# Q-net 문제지 원본·추출본·정리 엑셀은 한국산업인력공단 저작물(139회 이전)이라 공개 저장소에 올리지 않는다 — 로컬에만 둔다
+raw/qnet_original/
+raw/qnet_text/
+raw/*.xlsx
+
+# wrangler 로컬 캐시(계정 정보) — 올리지 않는다
+worker/.wrangler/

@@ -1,0 +1,15 @@
+# 학습 기록 동기화 Worker. 이 폴더에서: npx wrangler@4.162.0 deploy
+# 비밀값 SYNC_PASS는 여기 넣지 않는다 — 사용자가 직접: npx wrangler@4.162.0 secret put SYNC_PASS --name metal-study-sync
+name = "metal-study-sync"
+main = "worker.js"
+compatibility_date = "2026-07-29"
+workers_dev = true
+keep_vars = true
+
+# 학습 메모가 요청 본문에 실리므로 로그 수집 끔
+[observability]
+enabled = false
+
+[[kv_namespaces]]
+binding = "STUDY_KV"
+id = "dc4865954cc949f6ae4d691a9de38c3d"

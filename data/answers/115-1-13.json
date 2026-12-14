@@ -1,0 +1,104 @@
+{
+ "id": "115-1-13",
+ "type": "concept",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요(정의)",
+   "guide": "슬래그 포밍 = CO 기포로 슬래그를 부풀려 아크를 감싸는 조업"
+  },
+  {
+   "h": "2. 원리(반응식·그림)",
+   "guide": "FeO+C=Fe+CO, C 취입·O2 취입 + 아크가 묻힌 그림"
+  },
+  {
+   "h": "3. 효과(표)",
+   "guide": "열효율·노체 보호·장아크(역률·전극)·아크 안정·질소 흡수 억제·반응 촉진 6행"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "C·O2 취입 밸런스, 과포밍 주의, 대체 탄재 동향"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "슬래그 포밍(slag foaming)은 전기로 산화기·평탕기에 **탄재와 산소를 취입해 CO 가스를 발생시키고, 그 기포로 슬래그를 부풀려(거품 슬래그) 아크를 슬래그 속에 묻는 조업** 이다.\n- 노벽이 드러나는 용해 후반에 아크 열을 용강 쪽으로 가두는 것이 핵심 목적이다."
+  },
+  {
+   "h": "2. 원리",
+   "body": "- (FeO) + [C] = [Fe] + CO(g)  … 슬래그 중 FeO와 용강 C\n- (FeO) + C(분탄) = Fe + CO(g)  … 취입 탄재와 슬래그 FeO\n- [C] + ½O2 = CO(g)  … 산소 취입 탈탄\n→ 발생한 CO 기포가 점성 있는 슬래그에 갇혀 슬래그 부피가 수 배로 부풀어 오른다.\n```\n                 ║ 전극\n  ░░░░░░░░░░░░░░░║░░░░░░░░░░░░░░   ← 포밍 슬래그(아크를 감쌈)\n  ░░ ○  ○ ░░░ ○ ┃ ○ ░░ ○  ○ ░░░      CO 기포\n  ░░░ ○ ░░ ○ ░░ ┃ ░░ ○ ░░░ ○ ░░\n  ~~~~~~~~~~~~~~~┃~~~~~~~~~~~~~~~   ← 용강\n       ↗ C 분탄 취입        ↖ O2 취입\n```"
+  },
+  {
+   "h": "3. 효과",
+   "body": "| 효과 | 내용 | 근거 |\n|---|---|---|\n| ① 열효율 향상 | 전력원단위↓, 승온·용해시간 단축 | 아크 방사열이 슬래그·용강에 흡수 |\n| ② 노체 보호 | 노벽·천정(수냉 패널) 열부하↓, 내화물 수명↑, 냉각수 열손실↓ | 아크 차폐 |\n| ③ 장아크 운전 가능 | 고전압·저전류 → 역률↑, 전극 원단위↓ | 아크가 길어도 슬래그 속에 있음 |\n| ④ 아크 안정 | 전류 변동·플리커·소음 감소 | 아크 주위 분위기 안정 |\n| ⑤ 질소 흡수 억제 | 아크부 용강의 [N] 픽업↓ | 대기와 아크·탕면 차단 |\n| ⑥ 정련 반응 촉진 | 탈P 등 슬래그-메탈 반응 계면↑ | 기포·액적 분산으로 계면적 증가 |"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 포밍 높이는 탄재 취입량과 산소 취입량의 균형, 슬래그 염기도·FeO·온도로 조절하며, 과포밍은 슬래그 넘침·노문 유출을 일으키므로 관리가 필요하다.\n- 최근에는 폐타이어·바이오차 등 대체 탄재로 포밍과 CO2 저감을 함께 노린다. 기술사 의견: 포밍은 '전기로 아크를 덮는 뚜껑'으로, 전력·전극·내화물 원가를 동시에 낮추는 가장 경제적인 조업 기술이다."
+  }
+ ],
+ "keywords": [
+  "슬래그 포밍",
+  "CO 기포",
+  "아크 차폐",
+  "열효율",
+  "장아크·역률",
+  "전극 원단위",
+  "질소 흡수 억제"
+ ],
+ "theories": [
+  {
+   "name": "전기로 조업과 슬래그",
+   "summary": "전기로 산화기 조업과 슬래그의 역할.",
+   "links": [
+    {
+     "title": "Wikipedia — Electric arc furnace",
+     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Wikipedia — Slag",
+     "url": "https://en.wikipedia.org/wiki/Slag",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "포밍의 에너지 절감 효과",
+   "summary": "탄산염 첨가 포밍으로 전력 절감 효과를 정량화한 연구.",
+   "links": [
+    {
+     "title": "Energy Saving Effect of Slag Foaming by Carbonate Additions in EAF Process (2010, Archives of Metallurgy and Materials, 무료 PDF)",
+     "url": "http://journals.pan.pl/Content/85171/PDF/10172%20Volume55%20Issue1-11%20paper.pdf",
+     "source": "Archives of Metallurgy and Materials",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "포밍 슬래그 물성",
+   "summary": "포밍 슬래그 점도·유변학 측정 — 점도가 포밍 안정성을 좌우함을 확인.",
+   "links": [
+    {
+     "title": "Viscosity Measurement of CaO–SiO2–FexO Foaming Slag at 1673 K (2024, ISIJ International) (무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/64/15/64_ISIJINT-2024-222/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Rheological Behavior and Empirical Model of Simulated Foaming Slag (2014, ISIJ International) (무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/54/9/54_2064/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "'효과'를 묻는 문제이므로 반응식은 짧게, 효과는 표로 6개 내외를 채운다. 역률·전극 원단위 개선(장아크 가능)을 빠뜨리기 쉽다. → 동일 주제 109-1-7·121-2-5·106-3-1 답안 참고.",
+ "books": "제강기능장 / 제철제강공학(양훈영)"
+}

@@ -1,0 +1,121 @@
+{
+ "id": "115-3-4",
+ "type": "compare",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "스테인리스 정련의 핵심 과제 = Cr 산화 없이 탈탄. AOD·VOD 각 정의 한 줄"
+  },
+  {
+   "h": "2. 관련 이론",
+   "guide": "Cr–C 선택산화 반응식 + Hilty식 → P_CO 낮추는 두 방법(Ar 희석 vs 진공)"
+  },
+  {
+   "h": "3. 본론 — 공정 비교",
+   "guide": "설비 개략도 + 12행 비교표(원리·설비·장입C·종점C/N·Cr 회수·탈황·탈가스·생산성·원가·내화물)"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "guide": "AOD(Ar 원가·풍구 용손) / VOD(생산성·슬로핑) 각 대책 + 공정 선택 기준"
+  },
+  {
+   "h": "5. 최신 기술·동향",
+   "guide": "AOD-VOD 3단 공정, 전로형 대량 스테인리스, 동적 제어"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "대량·범용 = AOD, 극저 C·N 고순도 = VOD(또는 조합)"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "스테인리스강은 Cr을 약 11% 이상(통상 16~18% 등) 함유하므로, 일반 탈탄 조건에서는 C보다 Cr이 먼저 산화되어 Cr 손실이 커진다. 따라서 **CO 분압(P_CO)을 낮추어 C를 우선 산화**시키는 특수 정련이 필요하다.\n- **AOD(Argon Oxygen Decarburization)**: 전로형 용기에서 O2와 Ar 혼합가스를 측벽 풍구로 취입, **Ar 희석으로 P_CO 저하**\n- **VOD(Vacuum Oxygen Decarburization)**: 레이들 용강을 진공 탱크에 넣고 상취 O2 취입, **감압으로 P_CO 저하**"
+  },
+  {
+   "h": "2. 관련 이론",
+   "body": "- 탈탄: 2[C] + O2 = 2CO(g)\n- Cr 산화/환원: 3[Cr] + 2O2 = Cr3O4,  (Cr3O4) + 4[C] = 3[Cr] + 4CO(g)\n- 선택산화 평형(대표형, Hilty식): log([%Cr]·P_CO/[%C]) ≈ −13,800/T + 8.76  (Cr3O4 평형, T[K], P_CO[atm]; 교재별 상수 차이 있음)\n- 해석: 같은 [%Cr]에서 [%C]를 낮추려면 **P_CO↓(진공·Ar 희석)** 또는 **T↑**가 필요하다.\n- P_CO를 낮추는 방법\n  ① AOD: P_CO = P_total × (CO 몰분율) → O2:Ar 비를 단계적으로 낮춤(예: 3:1 → 1:1 → 1:3)\n  ② VOD: P_total 자체를 낮춤(진공)\n- 저C 영역에서는 두 공정 모두 C 물질이동 율속 → 교반이 탈탄 말기 효율을 좌우"
+  },
+  {
+   "h": "3. 본론 — 공정 비교",
+   "body": "```\n   [AOD — 대기압, Ar 희석]          [VOD — 진공, 레이들]\n        배가스 ↑                        O2 랜스 ↓   → 진공 배기\n     ┌──────────┐                ┌──────║────────┐\n    ╱  용강(Cr강) ╲               │  ┌───║───┐    │ 진공 탱크\n   │  ~~~~~~~~~~  │              │  │ 용강  │    │\n ══▶ O2+Ar(측취 풍구)│              │  └───▲───┘    │\n    ╲____________╱               └──────│────────┘\n   P_CO↓ = Ar로 희석                    Ar 저취   P_CO↓ = 감압\n```\n\n| 항목 | AOD법 | VOD법 |\n|---|---|---|\n| P_CO 저하 수단 | Ar(또는 N2) 희석 — 대기압 | 진공 감압 |\n| 설비 | 전용 전로형 용기 + 측벽(저부) 풍구 | 레이들 + 진공 탱크 + 상취 랜스 |\n| 산소 공급 | O2+Ar 혼합가스를 용강 내부로 취입 | 상부 랜스 O2 + 저취 Ar 교반 |\n| 장입 [C] | 고C 처리 가능(통상 약 1.5~2.5% 전후) | 저C 장입(통상 1% 미만) |\n| 종점 C·N | 저C 가능하나 극저C에는 Ar 다량 소비 | 극저 C·N(고순도 페라이트계) 유리 |\n| Cr 산화 | 말기 Ar 비율↑로 억제, 환원으로 회수 | 진공으로 억제, 손실 상대적으로 적음 |\n| 탈황 | 강교반·고염기도 환원 슬래그로 우수 | 상대적으로 불리(교반 약함) |\n| 탈가스(H·N) | 제한적(N2 사용 시 N 합금화도 가능) | 우수 |\n| 생산성 | 처리시간 짧고 대량생산 유리 | 처리시간 길고 생산성 낮음 |\n| 원료 | 저가 고C FeCr 다량 사용 가능 | 전기로 단계 예비탈탄 필요 |\n| 가스·원가 | Ar 소비 많음, 설비 단순 | Ar 적음, 진공설비비·유지비 큼 |\n| 내화물 | 풍구 주변 용손 큼 | 레이들 슬래그라인 용손 |\n\n**공정 흐름 비교**\n- AOD: 전기로 용해(고C) → AOD 탈탄(단계별 O2:Ar) → 환원(FeSi·CaO) → 탈황 → 출강\n- VOD: 전기로 용해·예비탈탄(저C) → VOD O2 blowing → free decarb·탈가스 → 환원·탈황 → 출강"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "body": "| 공정 | 문제점 | 대책 |\n|---|---|---|\n| AOD | Ar 원단위 과다(극저C일수록) | 초기 N2 대체 사용, 말기만 Ar, 필요 시 VOD와 조합 |\n| AOD | 풍구 주변 내화물 용손 | 풍구 냉각가스 관리, 내화물 보수, 온도 상한 |\n| AOD | 저C 마무리 시 Cr 산화 증가 | 말기 Ar 비율↑, 환원기 Cr 회수 |\n| VOD | 생산성 낮음·처리시간 김 | 전기로/AOD에서 고C 구간 처리 후 VOD는 마무리만 |\n| VOD | 슬로핑·freeboard 제약 | 단계적 감압, 장입 [C]·[Si] 관리 |\n| VOD | 탈황 능력 부족 | 환원기 슬래그 염기도·Ar 교반 강화, 사전 탈황 |\n\n**선택 기준**: 대량·범용 오스테나이트계(304 등) → AOD, 극저 C·N 고순도 페라이트계·고합금 → VOD 또는 AOD+VOD"
+  },
+  {
+   "h": "5. 최신 기술·동향",
+   "body": "- AOD(고C 탈탄) → VOD(극저C·N 마무리)의 **3단(triplex) 공정**으로 생산성과 품질 동시 확보\n- 용선 기반 전로형 스테인리스 정련(대량 생산) 확대, Ar 원가 절감을 위한 N2/Ar 전환 제어\n- 배가스 분석·동적 모델 기반 종점 제어로 Cr 회수율·가스 원단위 개선"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- 두 공정은 'P_CO를 낮춘다'는 같은 원리를 **Ar 희석(AOD) vs 진공(VOD)**으로 구현한 것이며, 생산성은 AOD, 극저 C·N 품질은 VOD가 우위다.\n- 현장에서는 강종 포트폴리오에 맞춰 단독·조합 공정을 선택하고, Ar·환원제·Cr 회수율을 핵심 원가 지표로 관리해야 한다."
+  }
+ ],
+ "keywords": [
+  "AOD",
+  "VOD",
+  "Ar 희석",
+  "진공 탈탄",
+  "P_CO",
+  "Hilty식",
+  "triplex 공정"
+ ],
+ "theories": [
+  {
+   "name": "Cr–C 선택산화 열역학",
+   "summary": "P_CO와 온도에 따라 C·Cr 산화 우선순위가 바뀜 — 두 공정의 공통 원리.",
+   "links": [
+    {
+     "title": "Wikipedia — Ellingham diagram",
+     "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Wikipedia — Stainless steel",
+     "url": "https://en.wikipedia.org/wiki/Stainless_steel",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "AOD 공정",
+   "summary": "O2·Ar 혼합 취입, 단계별 가스비, 질소 합금화·탈질 속도.",
+   "links": [
+    {
+     "title": "Wikipedia — Argon oxygen decarburization",
+     "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Production of Nitrogen-Alloyed Stainless Steels in AOD Converter: Kinetics and Modeling (2023, 무료 PDF)",
+     "url": "https://aaltodoc.aalto.fi/bitstreams/75c45bf0-72c2-4bd3-a4bd-19b17e950bf8/download",
+     "source": "steel research international (Aalto 저장소)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "VOD·진공 탈가스",
+   "summary": "감압 하 탈탄·탈질, 진공 탈가스 설비.",
+   "links": [
+    {
+     "title": "Wikipedia — Vacuum degassing",
+     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "'P_CO를 낮추는 수단'의 차이(Ar 희석 vs 진공)를 비교표 첫 행에 두어야 한다. 표만 쓰고 Hilty식 등 원리를 빠뜨리거나, 선택 기준(강종) 결론이 없으면 감점.",
+ "books": "제강기능장 / 제철제강공학(양훈영)",
+ "review_notes": "Hilty식 상수는 교재별 차이가 있음 — 수치 대조 필요."
+}

@@ -1,0 +1,91 @@
+{
+ "id": "106-1-7",
+ "type": "concept",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {
+   "h": "1. 개요(정의)",
+   "guide": "예비처리 = 전로 장입 전 용선 정련. 제거 원소 Si·P·S"
+  },
+  {
+   "h": "2. 제거 원소별 반응식·방법(표)",
+   "guide": "원소 / 반응식 / 약제 / 설비 / 목표 수준"
+  },
+  {
+   "h": "3. 예비처리의 목적",
+   "guide": "품질·전로 부하·원가·생산성·원료 유연성"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "Si→P→S 순서, 중간 제재, 온도 저하 관리"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "용선 예비처리는 고로 용선을 전로에 장입하기 전에 **규소(Si)·인(P)·황(S)** 을 미리 제거하는 노외 처리이다.\n- 저온·환원성인 용선 단계에서 유리한 반응(탈P·탈S)을 끝내고, 전로는 탈탄·승온에 집중시키는 **정련 기능 분담**이 핵심 개념이다."
+  },
+  {
+   "h": "2. 제거 원소와 방법",
+   "body": "| 원소 | 반응식 | 약제 | 설비·방법 | 목표(통상) |\n|---|---|---|---|---|\n| Si | [Si] + 2(FeO) = (SiO2) + 2Fe | 산화철(밀스케일·소결분), O2 | 고로 주상 투입, 토페도카·레이들 | 약 0.15% 이하(탈P 전처리) |\n| P | 2[P] + 5(FeO) + 3(CaO) = (3CaO·P2O5) + 5Fe | CaO + 산화철 (+CaF2) | 토페도카·레이들 인젝션, 전로형 탈인 | 약 0.02% 이하 |\n| S | CaO + [S] = CaS + [O] / CaC2 + [S] = CaS + 2[C] / Mg + [S] = MgS | CaO, CaC2, Mg | KR, 분체 인젝션 | 약 0.005% 이하 |\n\n```\n 고로 → 탈Si → (제재) → 탈P → (제재) → 탈S → (제재) → 전로\n        산화        산화·저온·고염기도   환원(저 a_O)\n```\n- 탈Si 선행 이유: Si가 남으면 SiO2가 염기도를 낮추고 산소를 먼저 소비해 탈P를 방해한다.\n- 탈P(산화)와 탈S(환원)는 조건이 상반되므로 분리하고 사이에 제재한다."
+  },
+  {
+   "h": "3. 예비처리의 목적",
+   "body": "- ① **품질**: 극저 P·S강(라인파이프·후판·고장력강) 안정 생산\n- ② **전로 부하 경감**: 소량 슬래그 취련 → 석회 원단위·철손 감소, 내화물 수명 연장\n- ③ **원가**: 저온 탈P가 열역학적으로 유리해 약제 절감, 전로에서 Mn 광석 환원으로 합금철 절감\n- ④ **생산성**: 전로 취련시간 단축, 종점 적중률 향상\n- ⑤ **원료 유연성**: 고P·고S 저가 원료 사용 가능"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 처리마다 온도가 떨어져 전로 열여유(고철 배합)가 줄어드는 점을 관리해야 한다.\n- 기술사 의견: 원소별로 '산화/환원·저온/고온' 유리 조건에 맞춰 공정을 나누는 것이 예비처리의 본질이다."
+  }
+ ],
+ "keywords": [
+  "탈규(Si)",
+  "탈인(P)",
+  "탈황(S)",
+  "3탈 처리",
+  "소량 슬래그 취련",
+  "제재"
+ ],
+ "theories": [
+  {
+   "name": "용선 탈인 슬래그 상평형",
+   "summary": "CaO–SiO2–FeO–P2O5계에서 저온·고FeO 조건의 탈인 원리.",
+   "links": [
+    {
+     "title": "Phase Equilibrium for the CaO–SiO2–FeO–5mass%P2O5–5mass%Al2O3 System for Dephosphorization of Hot Metal Pretreatment (ISIJ International, 2013, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/8/53_1381/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "탈황 반응",
+   "summary": "CaO·CaC2·Mg 탈황 반응.",
+   "links": [
+    {
+     "title": "Wikipedia — Desulfurization",
+     "url": "https://en.wikipedia.org/wiki/Desulfurization",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "전로 제강 흐름",
+   "summary": "용선 예비처리 → BOF의 공정 흐름.",
+   "links": [
+    {
+     "title": "Wikipedia — Basic oxygen steelmaking",
+     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "제거 원소를 Si·P·S 세 가지 모두 반응식과 함께 쓰는 것이 기본. 목적만 나열하고 원소별 반응식을 빠뜨리면 감점. → 유사 주제 121회 1-6 답안 참고.",
+ "books": "제강기능장 / 제철제강공학(양훈영)"
+}
