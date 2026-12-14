@@ -1,0 +1,121 @@
+{
+ "id": "139-3-6",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "review_notes": "최적 [CN⁻]/[O2] 몰비(약 4~6), NaCN 농도·pH 범위, 탄소 용리(Zadra·AARL) 조건은 기억에 의존한 대략치이므로 습식제련 원서(Habashi 등)에서 확인할 것.",
+ "frame": [
+  {
+   "h": "1. 개요",
+   "guide": "청화법 = 시안화물 알칼리 용액 + 산소로 Au·Ag를 착이온으로 침출하는 습식법, 의의 한 줄"
+  },
+  {
+   "h": "2. 관련 이론",
+   "guide": "Elsner 식, 전기화학 기구(양극 용해·산소 환원), 율속(CN⁻·O2 확산), pH와 HCN"
+  },
+  {
+   "h": "3. 본론 — 청화법 공정",
+   "guide": "분쇄 → 침출(교반·퇴적) → 고액분리 → 회수(Merrill-Crowe / CIP·CIL) → 용리·전해 → 도레, 흐름도 + 회수법 비교표"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "guide": "난처리광(황화물 피포·탄질물), 시안 소비 원소, 시안 독성·폐수 → 대책 표"
+  },
+  {
+   "h": "5. 최신 기술·동향",
+   "guide": "전처리(가압산화·생물산화), 비시안 침출제(티오황산 등), 시안 관리 코드"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "경제성 최강 공정이나 환경 관리가 전제"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "청화법(cyanidation)은 분쇄한 금·은 광석을 **묽은 시안화나트륨(NaCN) 알칼리 용액**에 접촉시키고 **산소(공기)**를 공급하여 Au·Ag를 안정한 시안 착이온 [Au(CN)2]⁻·[Ag(CN)2]⁻로 녹여낸 뒤, 아연 치환 또는 활성탄 흡착으로 회수하는 **습식제련법**이다.\n- 저품위(수 g/t) 광석에서도 경제적으로 금을 회수할 수 있어, 아말감법을 대체하여 현재 금 생산의 주류 공정이다."
+  },
+  {
+   "h": "2. 관련 이론",
+   "body": "**(1) 용해 반응(Elsner 식)**\n- 4Au + 8NaCN + O2 + 2H2O → 4Na[Au(CN)2] + 4NaOH\n- 4Ag + 8NaCN + O2 + 2H2O → 4Na[Ag(CN)2] + 4NaOH\n- 은 황화물: Ag2S + 4NaCN ⇌ 2Na[Ag(CN)2] + Na2S (가역 → 생성 S²⁻ 산화 필요, 은광은 시안 농도·시간을 더 크게)\n\n**(2) 전기화학적 기구(국부전지)**\n```\n  산소 환원(음극부)            금 용해(양극부)\n  O2 + 2H2O + 2e⁻ → H2O2 + 2OH⁻   Au + 2CN⁻ → [Au(CN)2]⁻ + e⁻\n            ↖  금 입자 표면에서 전자 이동  ↗\n  용액 ──▶ CN⁻ 확산 ──▶ │ Au 표면 │ ◀── O2 확산 ◀── 용액\n```\n- 상온·묽은 용액에서는 **CN⁻ 또는 O2의 표면 확산이 율속** → 두 확산 속도가 맞을 때 최대 속도: 이론상 [CN⁻]/[O2] 몰비 약 4~6 부근에서 최적(교재값 확인)\n- 시안 농도를 아무리 올려도 용존 O2(상온 약 8 mg/L)가 부족하면 속도가 오르지 않음 → 공기·산소 취입이 중요\n\n**(3) pH 관리(보호 알칼리)**\n- CN⁻ + H2O ⇌ HCN + OH⁻ (HCN pKa 약 9.2) → pH가 낮으면 맹독성 HCN 가스 휘발·시안 손실\n- 석회(CaO)로 pH 약 10~11 유지. 너무 높으면(약 12 이상) 금 용해 속도 저하"
+  },
+  {
+   "h": "3. 본론 — 청화법 공정",
+   "body": "**(1) 공정 흐름도**\n```\n 광석 ─▶ 파쇄·분쇄(통상 -75 μm 내외) ─▶ (난처리광: 배소·가압산화·생물산화)\n                │\n                ▼\n 침출: 교반조(NaCN 통상 0.02~0.05%, 석회 pH 10~11, 공기 취입, 24~48 h)\n       또는 퇴적침출(heap, 저품위)\n                │\n       ┌────────┴──────────┐\n       ▼                    ▼\n 고액분리·세척(농축기)      펄프 그대로 활성탄 투입(CIP·CIL)\n       ▼                    ▼\n Merrill-Crowe              탄 분리 → 용리(고온 알칼리 시안) → 재생 후 재사용\n (탈기 + Zn 분말 치환)        ▼\n       ▼                  전해채취(강철울 음극)\n 침전물 ─────────┬─────────┘\n                 ▼\n        용해·정련(용제) → 도레(Au-Ag 합금) → 전해·염소화 정련\n```\n\n**(2) 단계별 요점**\n1. **분쇄**: 금 입자를 노출시키는 단계. 자연금 굵은 입자는 중력선별로 먼저 회수(청화 시간 단축)\n2. **침출 방식**: 고품위·미립 → 교반 침출, 저품위·대량 → 퇴적(heap) 침출(분무 살포, 수주~수개월)\n3. **산소 공급**: 공기 취입, 필요 시 순산소·과산화수소 보조 → 속도·시안 원단위 개선\n4. **Merrill-Crowe 법(아연 치환)**: 2[Au(CN)2]⁻ + Zn → 2Au + [Zn(CN)4]²⁻\n   - 용존 O2가 있으면 Au 재용해·Zn 소모 → **진공 탈기** 후 Zn 분말 + 소량 Pb 염 첨가\n5. **CIP/CIL(활성탄 흡착)**: 펄프 중 [Au(CN)2]⁻를 활성탄에 흡착 → 고액분리 생략, 미세 점토질 광석에 유리\n   - 용리: 고온(약 100℃ 이상) NaOH·NaCN 용액으로 탈착 → 전해채취\n6. **정련**: 용제(붕사·초석·규사)와 용해해 도레 → 전해정련 또는 염소화(Miller)로 고순도화\n\n**(3) 회수법 비교**\n| 항목 | Merrill-Crowe(Zn 치환) | CIP / CIL(활성탄) |\n|---|---|---|\n| 전처리 | 고액분리·청징·탈기 필수 | 고액분리 불필요(펄프 처리) |\n| 적합 광석 | 은 함량 높은 광석(Ag/Au 큼) | 점토질·미립, 저품위 금광 |\n| 설비 | 농축·여과 설비 큼 | 흡착조·용리·재생로 |\n| 탄질물(preg-robbing) | 취약 | CIL로 경쟁 흡착 → 유리 |\n| 비용 | Zn·여과 비용 | 활성탄 손실·재생 비용 |"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 난처리광(낮은 회수율) | 황철석·유비철석 속 금 피포(invisible gold) | 산화배소, 가압산화(POX), 생물산화(BIOX) 전처리 |\n| 금 재흡착(preg-robbing) | 광석 중 탄질물이 [Au(CN)2]⁻ 흡착 | CIL, 등유 등 차단제, 배소로 탄질물 제거 |\n| 시안 과소비(cyanicide) | Cu·Zn 광물, 피로타이트(S²⁻·Fe²⁺) 반응 | 예비 통기(pre-aeration), 납 염 첨가, 선별로 Cu 제거 |\n| 용해 속도 저하 | 용존 O2 부족, 금 표면 피막(과석회·황화물) | 산소·H2O2 보조, pH 적정, 분쇄 입도 관리 |\n| 시안 독성·HCN 가스 | 산성화, 폐수·광미 유출 | pH ≥ 10 유지, SO2/공기(INCO)·H2O2 분해, 광미댐 관리, 누출 감시 |\n| 수은·비소 동반 | 광석 내 Hg·As | 탄소 재생로 배가스 처리, 비소 고정(스코로다이트) |"
+  },
+  {
+   "h": "5. 최신 기술·동향",
+   "body": "- 난처리광 증가로 **가압산화·생물산화 전처리 + CIL** 조합이 확대되고, 산소·H2O2 강화 침출로 체류시간을 줄인다.\n- 시안 독성 문제로 **티오황산염·글리신·할로겐계 침출제** 연구가 진행 중이며, 국제 시안관리 코드(ICMC)에 따른 운반·폐수 관리가 요구된다.\n- 전자폐기물(PCB) 등 도시광산 금 회수에도 시안·비시안 습식법이 응용된다(→ 127-4-1 답안 참고)."
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- 거시: 청화법은 저품위 금·은 자원을 경제적으로 처리하는 가장 확립된 공정이지만, 시안 관리 실패가 곧 사회적 허가(license to operate) 상실로 이어지므로 환경 관리가 공정 설계의 전제다.\n- 현장: 광석 특성(피포·탄질물·시안 소비 원소)을 먼저 진단하여 전처리·회수 방식(Merrill-Crowe vs CIL)을 고르고, pH·시안·용존 산소 세 변수를 동시에 관리하는 것이 회수율과 원단위의 핵심이다."
+  }
+ ],
+ "keywords": [
+  "Elsner 식",
+  "[Au(CN)2]⁻ 착이온",
+  "보호 알칼리(pH 10~11)",
+  "Merrill-Crowe",
+  "CIP·CIL",
+  "난처리광",
+  "시안 분해"
+ ],
+ "theories": [
+  {
+   "name": "금 시안화 침출 반응과 공정",
+   "summary": "Elsner 식, 산소·시안 확산 율속, 아연 치환·활성탄 흡착 회수와 시안 독성 관리의 전체 개요.",
+   "links": [
+    {
+     "title": "위키백과: Gold cyanidation",
+     "url": "https://en.wikipedia.org/wiki/Gold_cyanidation",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Review of gold cyanide leaching and the main factors affecting gold dissolution rate (2024, Naturalis Scientias)",
+     "url": "http://dx.doi.org/10.62252/nss.2024.1004",
+     "source": "Naturalis Scientias",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "아연 치환 회수(Merrill-Crowe)",
+   "summary": "탈기한 귀액에 Zn 분말을 넣어 금을 치환 석출하는 회수법 — 탈기가 필요한 이유와 연결.",
+   "links": [
+    {
+     "title": "Wikipedia — Merrill–Crowe process",
+     "url": "https://en.wikipedia.org/wiki/Merrill%E2%80%93Crowe_process",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "난처리 금·은광 전처리",
+   "summary": "마이크로파 배소 등 전처리 후 청화 효율 변화, 하소물 오염원 제거 사례.",
+   "links": [
+    {
+     "title": "Investigation of the effect of cyanidation after microwave roasting treatment on refractory gold/silver ores by characterization studies (2022, Physicochemical Problems of Mineral Processing)",
+     "url": "https://dbc.wroc.pl/Content/142199/Investigation%20of%20the.pdf",
+     "source": "오픈액세스 논문(무료 PDF)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Hermetic Oxidization/Cyanidation Leaching and Elimination of Contaminants from the Calcine for the Recovery of Gold and Silver by Electrocoagulation Technology (2025, Aspects in Mining &amp; Mineral Science)",
+     "url": "http://crimsonpublishers.com/amms/pdf/AMMS.000804.pdf",
+     "source": "오픈액세스 논문(무료 PDF)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "반응식(Elsner)과 pH 관리(HCN) 없이 공정만 나열하면 감점 — 산소의 역할과 회수법(Zn 치환·활성탄) 비교까지 써야 한다. 금 정련 건식·습식 선택 요인은 115-1-7, 판아말감법은 109-2-3 문항과 구분.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

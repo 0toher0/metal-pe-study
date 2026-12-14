@@ -1,0 +1,38 @@
+{
+ "id": "97-3-2",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "조연 정련 순서 속에서 (1)연화 (2)탈동 (3)Parkes의 위치 한 줄"},
+  {"h": "2. 관련 이론", "guide": "산화 친화력 순서·용해도·Zn-Ag 친화력 — 세 공정의 공통 원리 그림"},
+  {"h": "3. 본론 — (1) 연화 (2) 탈동 (3) Parkes", "guide": "소문항별 원리·반응식·조건·생성물, Parkes 흐름(크러스트→증류→회취)"},
+  {"h": "4. 문제점 및 대책", "guide": "Pb 손실, As 흄, Zn 잔류·소비 → 대책 표"},
+  {"h": "5. 최신 기술·동향", "guide": "Harris 연속 연화, 진공 탈아연·Zn 재순환, Betts 전해"},
+  {"h": "6. 결론(기술사 의견)", "guide": "제거와 회수를 동시에 — 순서 관리가 원가"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "조연(lead bullion)에는 Cu·Sn·As·Sb·Te·Bi 같은 불순물과 Au·Ag 같은 유가금속이 함께 있다. 건식정련은 **탈동 → 연화 → 탈은(Parkes) → 탈아연 → 탈Bi** 순으로 진행된다.\n- 본 문항: (1) Te·As·Sn·Sb 제거의 **연화법**, (2) **탈동**, (3) Au·Ag 분리의 **Parkes법**."},
+  {"h": "2. 관련 이론", "body": "- Te·As·Sn·Sb는 Pb보다 산소(또는 Na염 형성) 친화력이 커서 **선택 산화**로 제거 가능.\n- Cu는 Pb보다 산화되기 어려움 → **냉각 시 용해도 감소**와 **황화**로 제거.\n- Ag·Au는 Pb보다 **Zn에 대한 친화력·용해도가 훨씬 큼** → Zn과 화합물을 만들어 분리.\n\n```\n  친화력/거동      Te·As·Sn·Sb   │  Pb  │   Cu        Ag·Au\n  제거 원리         선택 산화     │      │  용리·황화   Zn 화합물(Parkes)\n```"},
+  {"h": "3. 본론", "body": "**(1) 연화법(softening) — Te·As·Sn·Sb 제거**\n- Sb 등이 많은 연은 단단해(경연) '연하게 만든다'는 뜻.\n- **반사로 산화 연화**: 약 700~800℃ 연욕에 공기(또는 O2)를 불어 산화 → PbO와 함께 연화 슬래그 형성\n  - 2Sb + 3PbO → Sb2O3 + 3Pb,  Sn + 2PbO → SnO2 + 2Pb\n- **Harris법(알칼리 연화)**: 약 450~500℃에서 NaOH + NaNO3 용융염과 접촉 → 나트륨염으로 흡수, Pb 산화 손실이 적고 Te도 Na2TeO3 형태로 제거·회수\n  - 2As + 2NaNO3 + 4NaOH → 2Na3AsO4 + N2 + 2H2O\n  - 5Sn + 4NaNO3 + 6NaOH → 5Na2SnO3 + 2N2 + 3H2O\n- 염은 수침출로 분리해 Sb·Sn·As 회수, NaOH 재생.\n\n**(2) 탈동 공정(decopperizing)**\n- 1차: 조연을 약 330~350℃까지 서냉 → Cu(및 Cu-As·Cu-Sb 화합물, 황화물) 석출·부상 → 드로스 스키밍(Cu 약 0.06% 수준까지)\n- 2차: 분말 유황 첨가·교반 → 2Cu + S → Cu2S, 잔류 Cu를 약 0.005% 수준 이하로\n- 드로스는 소다·철과 용해해 Cu 매트·스파이스로 회수\n\n**(3) Parkes법 — Au·Ag 분리**\n```\n 연화된 연 ─(Zn 투입, 약 450~480℃ 교반)─▶ 서냉(약 330~340℃)\n      ─▶ Zn-Ag-Au 크러스트 부상·스키밍 ─▶ 용리(Pb 분리)\n      ─▶ Zn 증류(레토르트, Zn 재사용) ─▶ 회취(cupellation) ─▶ Ag·Au(도레)\n 탈은 연 ─▶ 탈아연(잔류 Zn 약 0.5%)\n```\n- 원리: Ag는 Pb보다 Zn에 훨씬 잘 녹고(수천 배 수준), Zn은 Pb와 거의 섞이지 않으며, Zn-Ag(·Au) 화합물은 고융점·저밀도 → 냉각 시 고체 크러스트로 부상.\n- Au는 Ag보다 먼저(소량 Zn으로) 크러스트에 들어가므로, 1차 크러스트(Au 풍부)·2차 크러스트(Ag)로 나눠 걷기도 한다.\n- 연화를 먼저 해야 하는 이유: Sb·As가 남아 있으면 Zn을 소모하고 크러스트 분리를 방해한다.\n\n| 소문항 | 원리 | 시약·조건 | 산물 |\n|---|---|---|---|\n| 연화 | 선택 산화 | 공기 700~800℃ / NaOH+NaNO3 450~500℃ | Sb·As·Sn·Te 산화물·Na염 |\n| 탈동 | 용해도 감소·황화 | 서냉 330~350℃, 유황 | Cu 드로스 |\n| Parkes | Zn-Ag·Au 화합물 | Zn 투입 후 냉각 | Ag·Au 크러스트 → 도레 |"},
+  {"h": "4. 문제점 및 대책", "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 연화 슬래그 Pb 손실 | 반사로 Pb 과산화 | Harris법 전환, 슬래그 환원 회수 |\n| As 흄·독성 잔재 | 고온 산화 | 집진·밀폐, 안정화 처분 |\n| 탈은 불완전 | Zn 부족·냉각 부적정·Sb 잔류 | Zn 다단 투입, 서냉, 연화 완료 확인 |\n| Zn 손실·잔류 | 과잉 투입 | 진공 탈아연으로 회수·재사용 |\n| 드로스 Pb 동반 | 급냉 | 서냉·교반, 재용해 |"},
+  {"h": "5. 최신 기술·동향", "body": "- Harris 연속 연화, 진공 탈아연과 Zn 재순환이 표준화.\n- 귀금속·Bi가 많은 원료는 Betts 전해정련으로 양극 슬라임에서 일괄 회수하는 선택지."},
+  {"h": "6. 결론(기술사 의견)", "body": "- 거시: 조연 정련은 불순물 제거와 Ag·Au·Sb·Cu 회수를 한 흐름에서 수행하는 자원 회수 공정이다.\n- 현장: 탈동 → 연화 → Parkes 순서를 지켜 앞 단계 잔류물이 Zn을 소모하지 않게 하고, 연화는 Pb 손실·흄이 적은 알칼리법을 우선 검토한다."}
+ ],
+ "keywords": ["연화(softening)", "Harris법", "탈동(드로싱)", "Parkes법", "Zn-Ag 크러스트", "회취법"],
+ "theories": [
+  {"name": "Parkes 탈은", "summary": "Ag·Au가 Pb보다 Zn에 잘 녹는 성질을 이용, 크러스트로 분리 후 Zn 증류.", "links": [
+   {"title": "위키백과: Parkes process", "url": "https://en.wikipedia.org/wiki/Parkes_process", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "드로싱(탈동)", "summary": "용탕 표면 부유물을 걷어내는 조작.", "links": [
+   {"title": "Wikipedia — Dross", "url": "https://en.wikipedia.org/wiki/Dross", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "납 제련 흐름", "summary": "조연 생산과 정련 단계 전체.", "links": [
+   {"title": "Wikipedia — Lead smelting", "url": "https://en.wikipedia.org/wiki/Lead_smelting", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "소문항 (1)(2)(3)을 번호대로 구분해 쓰고, Parkes는 크러스트 이후(증류·회취)까지 써야 '분리'가 완결된다. 형제 → 106-4-4, 100-2-5, 133-1-13 답안 참고.",
+ "review_notes": "Harris법 처리 온도, Parkes Zn 투입·냉각 온도와 Au/Ag 크러스트 분할 여부, Te 제거 형태를 교재에서 확인.",
+ "books": "비철금속 고온제련 원리"
+}

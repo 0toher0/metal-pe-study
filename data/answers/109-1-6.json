@@ -1,0 +1,35 @@
+{
+ "id": "109-1-6",
+ "type": "compare",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "전해정련 = 가용성 조동 양극, 전해채취 = 불용성 Pb 합금 양극 — 한 줄 대비"},
+  {"h": "2. 원리(양극 반응식·그림)", "guide": "Cu 용해 vs O2 발생 반응식, 셀 전압 차이의 근원"},
+  {"h": "3. 양극 비교표", "guide": "재질·제조·반응·소모·전압·부산물·수명 관리 6~7행"},
+  {"h": "4. 현장 적용·결론", "guide": "Co²⁺ 첨가·Mn 관리, DSA(Ti-IrO2) 동향"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "구리 전해에서 양극은 공정 목적에 따라 근본적으로 다르다.\n- **전해정련(electrorefining)**: 건식정련한 **조동(약 99.5% Cu)을 주조한 가용성(소모성) 양극** — 양극 자체가 Cu 공급원\n- **전해채취(electrowinning)**: 침출·용매추출로 얻은 전해액에서 Cu를 뽑아내므로 **불용성 양극(주로 Pb-Ca-Sn 압연판)** — 양극에서는 물이 분해되어 O2가 발생"},
+  {"h": "2. 원리", "body": "**(1) 양극 반응**\n- 정련: Cu → Cu²⁺ + 2e⁻ (E° 약 +0.34 V, 음극 반응의 역반응)\n- 채취: 2H2O → O2↑ + 4H⁺ + 4e⁻ (E° 약 +1.23 V) + 산소 과전압\n\n**(2) 셀 전압 차이**\n- 정련: 양극·음극 반응이 같은 반응의 정·역이므로 이론분해전압 ≈ 0 → 실제 약 0.2~0.3 V(과전압 + IR)\n- 채취: 이론분해전압 약 0.9 V(1.23 − 0.34) + O2 과전압 + IR → 실제 약 1.8~2.2 V\n\n```\n  정련 셀                          채취 셀\n  (+)조동 양극 ── Cu²⁺ ──→ (−)음극   (+)Pb-Ca-Sn ── Cu²⁺ ──→ (−)음극\n   Cu → Cu²⁺ + 2e⁻   Cu²⁺ → Cu      H2O → ½O2↑ + 2H⁺   Cu²⁺ → Cu\n   ↓ 슬라임 침전                     → H2SO4 재생\n```"},
+  {"h": "3. 양극 비교", "body": "| 항목 | 전해정련 양극 | 전해채취 양극 |\n|---|---|---|\n| 성격 | 가용성(소모성) | 불용성(비소모성) |\n| 재질 | 조동(정련동, 약 99.5% Cu, Au·Ag·Se·Te·Ni 등 함유) | Pb-Ca-Sn 합금 압연판(과거 Pb-Sb), 일부 Ti 기반 DSA |\n| 제조 | 양극로에서 주조(아노드 몰드) | 압연·가공, 수년 사용 |\n| 양극 반응 | Cu 용해 | O2 발생, H2SO4 재생 |\n| 셀 전압 | 약 0.2~0.3 V | 약 1.8~2.2 V |\n| 부산물 | 양극슬라임(귀금속 회수원), 잔여 양극 스크랩 재용해 | 산소 기포(산 미스트), PbO2 피막 |\n| 관리 포인트 | 양극 품위·형상(평탄도·수직도), 부동태화 방지 | 부식·PbO2 박리에 의한 음극 Pb 오염, Mn 피해 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 채취 양극은 전해액에 Co²⁺(통상 약 100~200 mg/L)을 넣어 산소 과전압과 Pb 부식을 낮추고, Mn²⁺가 많으면 MnO2·과망간산 생성으로 양극 부식이 커지므로 관리한다.\n- 정련 양극은 용해 후 약 15~20%가 잔여 양극(scrap)으로 남아 전로·양극로로 재순환된다.\n- 동향: 전력 절감을 위해 산소 과전압이 낮은 **치수안정성 양극(Ti 기판 + IrO2계 코팅)** 적용이 확대되고 있다.\n- 기술사 의견: 양극의 가용/불용 여부가 셀 전압(약 10배 차이)과 에너지 원단위를 결정하는 핵심 차이다."}
+ ],
+ "review_notes": "Co²⁺ 첨가 농도와 잔여 양극 비율(약 15~20%) 수치를 습식·전해 원서(Extractive Metallurgy of Copper 등)로 확인할 것.",
+ "keywords": ["가용성 양극", "불용성 Pb-Ca-Sn 양극", "산소 발생", "셀 전압", "Co²⁺ 첨가", "잔여 양극"],
+ "theories": [
+  {"name": "전해채취와 불용성 양극", "summary": "전해채취는 불용성 양극에서 O2를 발생시키며, 전해정련은 불순 금속 양극을 용해시킨다.", "links": [
+   {"title": "위키백과: Electrowinning", "url": "https://en.wikipedia.org/wiki/Electrowinning", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "Pb 합금 양극의 특성", "summary": "Pb 기반 양극의 결정립 크기·부식 거동과 Sb 등 이온이 부식에 미치는 영향.", "links": [
+   {"title": "Lead-Based Anodes for Copper Electrowinning: Effect of Grain Size on Mechanical and Anticorrosion Properties (2018, MATERIALS TRANSACTIONS)", "url": "https://www.jstage.jst.go.jp/article/matertrans/59/4/59_M2017356/_pdf", "source": "J-STAGE (오픈액세스)", "verified": "2026-10-03"},
+   {"title": "Effect of Aqueous Antimony Species on Corrosion of Pb–Sn–Ca Alloy in Copper Electrowinning (2020, MATERIALS TRANSACTIONS)", "url": "https://www.jstage.jst.go.jp/article/matertrans/61/8/61_M-M2020831/_pdf", "source": "J-STAGE (오픈액세스)", "verified": "2026-10-03"}
+  ]},
+  {"name": "과전압", "summary": "실제 전해 전압이 이론값보다 커지는 이유 — 산소 발생 과전압이 채취 셀 전압의 큰 부분.", "links": [
+   {"title": "Wikipedia — Overpotential", "url": "https://en.wikipedia.org/wiki/Overpotential", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "양극 '재질'만 비교하지 말고 반응식과 셀 전압 차이까지 연결해야 한다. 공정 전체 비교는 → 106-3-3·97-3-3, 전극반응은 → 103-3-4 답안 참고.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

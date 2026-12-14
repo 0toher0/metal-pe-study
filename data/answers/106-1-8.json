@@ -1,0 +1,35 @@
+{
+ "id": "106-1-8",
+ "type": "concept",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "동 전해정련 중 양극의 불용 성분이 셀 바닥에 침전한 것, 귀금속 농축물"},
+  {"h": "2. 생성 원리(불순물 3분류)", "guide": "전위 기준 ①귀한 금속·불용 화합물→슬라임 ②卑한 금속→용액 ③As·Sb·Bi→양쪽 분배. 반응식"},
+  {"h": "3. 특성·영향과 관리(표)", "guide": "성분·부유 슬라임 문제·관리 방법 표"},
+  {"h": "4. 현장 적용·결론", "guide": "회수 공정 한 줄 + 부산물 가치"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "**양극슬라임**은 동 전해정련에서 조동 양극이 전기화학적으로 용해될 때 **녹지 않는 성분(귀금속, 셀렌화물·텔루르화물, 황산연 등)이 양극에서 떨어져 전해조 바닥에 쌓인 침전물**이다.\n- 조동 중 미량 성분이 농축되므로 Au·Ag·Se·Te·백금족의 주요 원료가 된다."},
+  {"h": "2. 생성 원리", "body": "**(1) 양극에서 불순물의 3가지 거동(전위 기준)**\n\n| 구분 | 원소 | 거동 | 이유 |\n|---|---|---|---|\n| ① 슬라임 | Au, Ag, Pt족, Se·Te(화합물), Pb | 불용 → 침전 | Cu보다 귀하거나 불용성 화합물(Cu2Se, Ag2Se, PbSO4) |\n| ② 용액 | Ni, Fe, Co, Zn | 용해 → 전해액 축적 | Cu보다 卑해 용해되지만 음극 석출은 안 됨 |\n| ③ 양쪽 분배 | As, Sb, Bi | 일부 용해, 일부 슬라임 | 전해액 중 가수분해·화합물 형성 → 부유 슬라임 |\n\n**(2) 관련 반응**\n- 주반응: Cu → Cu²⁺ + 2e⁻\n- 황산연 침전: Pb → Pb²⁺ + 2e⁻,  Pb²⁺ + SO4²⁻ → PbSO4↓\n- Cu⁺ 불균화: 2Cu⁺ → Cu(미분) + Cu²⁺\n- 은의 재침전: Ag⁺ + Cl⁻ → AgCl↓ (전해액 Cl⁻이 Ag 음극 혼입을 막음)\n\n```\n  (+)양극 ── Cu²⁺, Ni²⁺ → 전해액\n    │\n    ├─ As·Sb·Bi 화합물 → 부유 슬라임(음극 오염원)\n    ↓\n  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒   ← 바닥 슬라임(Au·Ag·Se·Te·PbSO4)\n```"},
+  {"h": "3. 특성·영향과 관리", "body": "| 항목 | 내용 | 관리 |\n|---|---|---|\n| 입자 특성 | 미세·저밀도 입자 일부가 부유 | 전해액 순환 속도·여과 |\n| 부유 슬라임 | 음극에 포착 → Ag·Se·Sb 오염, 노듈·단락 | 첨가제(아교·티오요소), 순환 조정 |\n| 양극 부동태화 | 슬라임 피막이 양극을 덮음 | 전류밀도 상한, 양극 품위(Ni·Pb·Se) 관리 |\n| 발생량 | 조동 불순물 함량에 비례 | 건식정련 품위 관리 |\n| 회수 | 셀 청소 시 슬라임 수거 | 탈동 → Se 회수 → 도레 → Ag·Au 전해 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 슬라임은 정기 셀 청소 때 회수해 탈동(가압 황산 침출) 후 Se·Te 회수, 도레 용련, Ag·Au 전해로 처리한다.\n- 기술사 의견: 슬라임은 음극 품질 측면에서는 '오염원', 경제성 측면에서는 '고가 부산물'이므로, 부유 슬라임 억제와 회수율 극대화를 함께 관리해야 한다."}
+ ],
+ "review_notes": "As·Sb·Bi의 슬라임/용액 분배 거동과 Cl⁻에 의한 Ag 침전 설명을 습식·전해 원서(Extractive Metallurgy of Copper)로 확인할 것.",
+ "keywords": ["양극슬라임", "불순물 3분류", "부유 슬라임", "PbSO4 침전", "Cu2Se·Ag2Se", "귀금속 회수"],
+ "theories": [
+  {"name": "슬라임 처리 공정", "summary": "탈동·Se 회수·귀금속 회수 등 양극슬라임 처리 기술의 리뷰.", "links": [
+   {"title": "Copper Anode Slime Processing with a Focus on Gold Recovery: A Review of Traditional and Recent Technologies (2024, Processes)", "url": "https://espace2.etsmtl.ca/id/eprint/30363/1/Moosavi-Khoonsari-E-2024-30363.pdf", "source": "ÉTS espace (오픈액세스)", "verified": "2026-10-03"}
+  ]},
+  {"name": "슬라임의 산화 침출", "summary": "질산-염화나트륨 용액에서의 슬라임 산화 침출과 Ag 회수 — 성분 거동 이해용.", "links": [
+   {"title": "Oxidative Leaching Treatment of Copper Anode Slime in a Nitric Acid Solution Containing Sodium Chloride (1989, Materials Transactions JIM)", "url": "https://www.jstage.jst.go.jp/article/matertrans1989/30/10/30_10_781/_pdf", "source": "J-STAGE (오픈액세스)", "verified": "2026-10-03"},
+   {"title": "Silver Recovery from the Oxidative Leaching Residue of Copper Anode Slime (1989, Materials Transactions JIM)", "url": "https://www.jstage.jst.go.jp/article/matertrans1989/30/3/30_3_165/_pdf", "source": "J-STAGE (오픈액세스)", "verified": "2026-10-03"}
+  ]},
+  {"name": "표준전극전위와 불순물 거동", "summary": "Cu보다 귀한 금속은 슬라임, 卑한 금속은 용액 — 전위 서열로 판단.", "links": [
+   {"title": "Wikipedia — Standard electrode potential (data page)", "url": "https://en.wikipedia.org/wiki/Standard_electrode_potential_(data_page)", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "성분 나열에 그치지 말고 '왜 슬라임으로 가는가(전위·불용 화합물)'를 3분류 표로 보여야 한다. 같은 주제 → 97-1-12, Se·Te 회수는 → 109-3-2 답안 참고.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

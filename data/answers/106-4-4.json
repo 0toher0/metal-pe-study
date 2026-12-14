@@ -1,0 +1,39 @@
+{
+ "id": "106-4-4",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "조연 조성(불순물·귀금속) + 건식정련은 단계별 선택 제거라는 한 줄"},
+  {"h": "2. 관련 이론", "guide": "제거 원리 3가지: 용해도 차(용리), 산화 친화력 차, 금속간화합물 형성 — 반응식"},
+  {"h": "3. 본론 — 5단계 공정", "guide": "① 탈동 ② 연화(Sn·As·Sb) ③ 탈은(Parkes) ④ 탈아연 ⑤ 탈Bi — 흐름도 + 단계별 표(온도·첨가제·생성물)"},
+  {"h": "4. 문제점 및 대책", "guide": "순서 위반, 드로스 Pb 손실, 첨가제 잔류, 환경(As·Cl2) → 대책 표"},
+  {"h": "5. 최신 기술·동향", "guide": "연속 연화, 진공 탈아연, 전해(Betts) 병행, 2차 연(폐배터리) 정련"},
+  {"h": "6. 결론(기술사 의견)", "guide": "순서가 곧 원리 — 앞 단계 잔류물이 다음 단계 시약을 소모"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "용광로(또는 직접제련로)에서 나온 조연(lead bullion)에는 Pb 외에 **Cu, Sn, As, Sb, Au·Ag, Bi** 등이 수 % 이하로 들어 있다. 건식정련은 정련 케틀·반사로에서 **불순물마다 다른 원리로 한 가지씩 순서대로 제거**하며, 표준 5단계는 다음과 같다.\n- **① 탈동(드로싱) → ② 연화(Sn·As·Sb 제거) → ③ 탈은(Parkes, Au·Ag 회수) → ④ 탈아연 → ⑤ 탈비스무트(Kroll-Betterton)** → 최종 정제·주조"},
+  {"h": "2. 관련 이론 — 제거 원리", "body": "| 원리 | 해당 단계 | 대표 반응 |\n|---|---|---|\n| 냉각 시 용해도 감소(용리) | 탈동 | 고온 용해 Cu → 냉각 석출, 2Cu + S → Cu2S |\n| 산소 친화력 차(선택 산화) | 연화 | 2As + 5PbO → As2O5 + 5Pb (Sb·Sn도 동일 형식) |\n| 금속간화합물 형성 | 탈은·탈Bi | Ag·Au + Zn → Zn-Ag·Zn-Au 화합물, 2Bi + Ca + 2Mg → CaMg2Bi2 |\n| 증기압 차 | 탈아연(진공) | Zn(l) → Zn(g) |\n\n- 산화 순서 판단: Pb보다 산소 친화력이 큰 Sn·As·Sb는 PbO에 의해 산화되어 슬래그로, Cu·Ag·Bi는 산화되지 않으므로 다른 원리로 제거해야 한다."},
+  {"h": "3. 본론 — 5단계 공정", "body": "```\n 조연 → [①탈동] → [②연화] → [③탈은] → [④탈아연] → [⑤탈Bi] → [최종정제] → 정연(약 99.99%)\n          │          │          │          │           │\n        Cu드로스  연화슬래그   Zn-Ag크러스트  Zn회수    Bi드로스\n        (매트화)  (Sb·As·Sn)  (회취법→Ag·Au)          (Bi 회수)\n```\n\n| 단계 | 온도(약) | 방법·첨가제 | 제거·회수 |\n|---|---|---|---|\n| ① 탈동 | 냉각 330~350℃ | 서냉 드로싱 + 유황 첨가 | Cu(Fe·Ni·S) 드로스 |\n| ② 연화 | 반사로 700~800℃ 또는 Harris 450~500℃ | 공기/O2 산화 또는 NaOH+NaNO3 | Sn·As·Sb 산화물/나트륨염 |\n| ③ 탈은 | 450~480℃ 투입 → 냉각 | 금속 Zn(Parkes) | Au·Ag를 Zn 크러스트로 |\n| ④ 탈아연 | 550~600℃(진공) | 진공 증류, 알칼리, Cl2 | 잔류 Zn(금속 회수) |\n| ⑤ 탈Bi | 380~420℃ → 냉각 | Ca·Mg(Kroll-Betterton) | Bi 화합물 드로스 |\n| 최종 정제 | 약 450℃ | NaOH(+NaNO3) | 잔류 Ca·Mg·Zn·Sb |\n\n**단계별 요점**\n1. **탈동**: Cu 용해도가 온도 저하로 급감 → 부유물 스키밍, 잔여 Cu는 유황으로 Cu2S화.\n2. **연화**: 경연(hard lead)을 '연하게' 하는 공정. Harris법 예 — 2As + 2NaNO3 + 4NaOH → 2Na3AsO4 + N2 + 2H2O.\n3. **탈은**: Ag·Au는 Pb보다 Zn에 훨씬 잘 녹고 Zn-Ag 화합물은 고융점·저밀도 → 냉각 시 크러스트로 부상. 크러스트는 Zn 증류 후 회취(cupellation)로 Ag·Au 회수.\n4. **탈아연**: 탈은 후 잔류 Zn(약 0.5% 수준)을 진공 증류로 금속 회수(재사용) — 알칼리·염소법 대체 가능.\n5. **탈Bi**: Ca·Mg와 CaMg2Bi2 등 고융점 화합물 생성 → 드로스로 제거, 과잉 Ca·Mg는 최종 정제에서 산화 제거."},
+  {"h": "4. 문제점 및 대책", "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 시약 과소비 | 앞 단계 불순물 잔류(예: Sb가 남은 채 Zn 투입) | 단계별 중간 분석, 순서 준수 |\n| 드로스에 Pb 동반 손실 | 급냉·교반 부족 | 서냉·교반, 드로스 재용해 회수 |\n| As 함유 슬래그·흄 | 연화 공정 | 밀폐·집진, 안정화 처리 후 처분 |\n| Cl2·ZnCl2 흄 | 염소 탈아연 | 진공 탈아연 전환, 스크러버 |\n| Bi 목표 미달 | Ca·Mg 부족·온도 부적정 | 첨가량·냉각 온도 관리, 고Bi 원료는 전해 병행 |"},
+  {"h": "5. 최신 기술·동향", "body": "- 연화·탈은을 연속식으로 운전하는 설비, 진공 탈아연의 표준화.\n- 고Bi·고귀금속 원료는 Betts 전해정련으로 일괄 처리하는 선택지.\n- 폐납축전지 2차 연 비중 증가 → 원료 불순물(Sb·Sn·Ca 합금)에 맞춘 단계 축소·조정."},
+  {"h": "6. 결론(기술사 의견)", "body": "- 거시: 조연 건식정련은 'Pb에 섞인 금속들의 물성 차이(용해도·산화성·화합물·증기압)'를 하나씩 이용하는 공정으로, 동시에 Ag·Au·Bi·Cu를 회수하는 자원 회수 공정이다.\n- 현장: 5단계의 순서 자체가 원리이므로, 각 단계 종점 분석으로 잔류물을 다음 단계로 넘기지 않는 것이 시약·Pb 손실을 줄이는 핵심이다."}
+ ],
+ "keywords": ["조연 건식정련 5단계", "탈동", "연화(softening)", "Parkes 탈은", "탈아연", "Kroll-Betterton 탈Bi"],
+ "theories": [
+  {"name": "납 제련·정련 흐름", "summary": "조연 생산과 단계별 정련의 전체 흐름.", "links": [
+   {"title": "Wikipedia — Lead smelting", "url": "https://en.wikipedia.org/wiki/Lead_smelting", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "위키백과: Pyrometallurgy", "url": "https://en.wikipedia.org/wiki/Pyrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "Parkes 탈은", "summary": "Zn에 대한 Ag·Au의 높은 용해도를 이용한 귀금속 회수.", "links": [
+   {"title": "Wikipedia — Parkes process", "url": "https://en.wikipedia.org/wiki/Parkes_process", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "Kroll-Betterton 탈Bi", "summary": "Ca·Mg로 Bi를 화합물 드로스화.", "links": [
+   {"title": "Wikipedia — Betterton–Kroll process", "url": "https://en.wikipedia.org/wiki/Betterton%E2%80%93Kroll_process", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "5단계 순서를 바꿔 쓰면 치명적 — 특히 연화를 탈은 앞에 둬야 하는 이유(Sb·As가 Zn을 소모)를 한 줄 넣는다. 형제 문항 → 100-2-5, 97-3-2, 133-1-13, 133-3-6, 115-1-5 답안 참고.",
+ "review_notes": "단계별 처리 온도·잔류 농도와 '5단계'의 교재 표기(최종 정제를 포함하는지)를 교재에서 확인.",
+ "books": "비철금속 고온제련 원리"
+}

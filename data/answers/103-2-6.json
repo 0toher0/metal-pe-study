@@ -1,0 +1,40 @@
+{
+ "id": "103-2-6",
+ "type": "compare",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "조동 건식정련 = 산화정련 + 환원(폴링). Poling down/up = 용동 O를 내리고(환원) 올리는(재산화 보정) 방향의 조작"},
+  {"h": "2. 관련 이론", "guide": "Cu–O 평형, Cu2O 환원 반응식, O–H 공존 평형([H]²[O]=K·pH2O) 그림"},
+  {"h": "3. 본론 — Poling down과 Poling up", "guide": "각각 목적·조작·반응·종점 판정 + 세트(set) 형상 그림 + 비교표"},
+  {"h": "4. 문제점 및 대책", "guide": "부족·과폴링, H 기공, 환원제 원단위, 매연 표"},
+  {"h": "5. 최신 기술·동향", "guide": "천연가스·암모니아·H2 폴링, O 센서 종점 제어"},
+  {"h": "6. 결론(기술사 의견)", "guide": "O를 낮추되 H를 올리지 않는 '세트 관리'"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "전로에서 나온 조동(blister copper, Cu 약 98.5~99.5%)은 정제로(양극로)에서 **① 공기 취입 산화정련**으로 S·Fe·Zn·Pb 등을 제거한 뒤, 과잉으로 녹아든 산소(Cu2O)를 **② 생목·탄화수소로 환원하는 폴링(poling)** 을 거쳐 양극으로 주조된다.\n- **Poling down**: 폴링으로 용동의 산소 농도를 **낮추어(down)** 터프피치(tough pitch) 수준까지 탈산하는 정상 환원 조작\n- **Poling up**: 과폴링(over-poled)으로 O가 지나치게 낮고 H가 높아진 용동에 공기를 다시 불어 넣어 산소를 **올려(up)** 적정 세트로 되돌리는 보정 조작\n- 둘 다 목적은 주조 시 표면이 평탄한(level set) 건전한 양극·터프피치동을 얻는 것이다."},
+  {"h": "2. 관련 이론", "body": "**(1) 산화정련 단계(폴링 전)**\n- 4Cu + O2 → 2Cu2O,  Cu2O + [M] → 2Cu + MO(슬래그), [S] + 2[O] → SO2\n- 산화 말기 용동 O는 통상 약 0.6~1% 수준(Cu2O 과포화에 가까움)\n\n**(2) 폴링(환원) 반응**\n- 생목 열분해 가스(H2·CO·CH4)와 C가 환원제\n- Cu2O + H2 → 2Cu + H2O,  Cu2O + CO → 2Cu + CO2\n- (현대) CH4 + 4Cu2O → 8Cu + CO2 + 2H2O\n\n**(3) O–H 공존 평형 — 왜 두 방향 조작이 필요한가**\n- 2[H] + [O] = H2O(g),  K = pH2O / ([H]²·[O])\n```\n [H]\n  ↑ ＼  과폴링 영역 : O↓ → H↑ → 응고 시 H2O·H2 기공\n  │   ＼\n  │     ＼  ← 적정(tough pitch) 영역\n  │       ＼____ 부족폴링 영역 : O↑ → Cu2O 취성\n  └──────────────────→ [O]\n```\n- O를 지나치게 내리면 H 용해도가 커져 기공이 생기므로, O는 '낮추되 너무 낮추지 않는' 범위로 관리해야 한다."},
+  {"h": "3. 본론 — Poling down과 Poling up", "body": "**(1) Poling down(환원·탈산 폴링)**\n- 시기: 산화정련·슬래그 제거 직후\n- 조작: 생목 막대를 용탕 깊숙이 넣거나 송풍구로 천연가스·LPG·암모니아를 취입 → 강한 교반 + Cu2O 환원\n- 효과: O를 양극·터프피치 목표 수준(통상 약 0.05~0.2%)으로 낮춤, 잔류 SO2 가스 방출(교반)\n- 종점: 시료 주괴의 응고 표면이 오목·주름(under-poled)에서 평탄(level set)으로 바뀌는 시점, 파단면 색·조직, O 분석\n\n**(2) Poling up(재산화 보정)**\n- 시기: 과폴링으로 시료 표면이 볼록하게 부풀고(기포) 파단면이 다공질일 때\n- 조작: 환원제 공급 중지 → 공기(산소) 송풍·래블링(rabbling)으로 용동을 약하게 재산화\n- 반응: 4Cu + O2 → 2Cu2O (O 회복),  2[H] + [O] → H2O↑ (H 제거)\n- 효과: O를 적정치로 되올리고 H를 날려 기공 원인 제거 → 다시 level set 확보\n\n**(3) 세트(set) 형상으로 본 판정(시료 주형 단면)**\n```\n 부족폴링(O 과다)      적정(tough pitch)     과폴링(O 과소, H 과다)\n  ＼____／ 오목·주름      ______ 평탄           ／‾‾‾＼ 볼록·기공\n   → Poling down 계속     → 주조              → Poling up 보정\n```\n\n**(4) 비교표**\n| 항목 | Poling down | Poling up |\n|---|---|---|\n| 목적 | O 저감(탈산) | 과폴링 보정(O 회복·H 제거) |\n| 매체 | 생목·천연가스·LPG·NH3·H2(환원) | 공기·산소(산화) |\n| 반응 | Cu2O → Cu (환원) | Cu → Cu2O, [H]+[O] → H2O |\n| 시점 | 산화정련 직후(정상 공정) | 과폴링 발생 시(보정 공정) |\n| O 변화 | 약 0.6~1% → 적정 | 과소 → 적정 |\n| 실패 시 결함 | 부족: Cu2O 취성, 오목 세트 | 지나치면 다시 O 과다 |"},
+  {"h": "4. 문제점 및 대책", "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 과폴링 → H 기공·볼록 세트 | 환원제 과다, 종점 지연 | O 센서·시료 주기 단축, Poling up 보정 |\n| 부족폴링 → Cu2O 취성 | 환원 부족, 교반 불량 | 취입 랜스 위치·유량 관리 |\n| 양극 표면 불량 → 전해 단락·스크랩 증가 | 세트 불량 | level set 확인 후 주조, 주형 관리 |\n| 매연·흑연 배출 | 생목·탄화수소 불완전 연소 | 후연소·집진, 가스 환원제로 전환 |\n| 환원제 원단위 증가 | 산화정련 과다(O 과잉) | 산화 종점 관리로 O 과잉 억제 |\n| 내화물 손상 | Cu2O의 내화물 침식 | 고크롬 마그네시아 내화물, 슬래그 관리 |"},
+  {"h": "5. 최신 기술·동향", "body": "- 생목 대신 천연가스·LPG·암모니아를 다공 플러그·송풍구로 취입하는 방식이 주류이며, **수소 폴링** 실증(대형 정제로 시험)으로 CO2 저감을 시도하고 있다.\n- 산소 센서·배가스 분석으로 폴링 종점을 자동 판정해 과·부족 폴링을 줄이는 방향이다."},
+  {"h": "6. 결론(기술사 의견)", "body": "- 거시: 폴링은 양극 품질을 결정해 전해정련의 전류효율·스크랩률까지 좌우하므로, 환원제의 저탄소화와 함께 관리해야 할 핵심 공정이다.\n- 현장: Poling down으로 O를 내리되 H가 오르지 않도록 종점을 지키고, 과폴링 시에는 Poling up으로 즉시 보정하는 '세트 관리'가 핵심이다."}
+ ],
+ "keywords": ["Poling down", "Poling up", "조동 정제(산화·환원)", "Cu2O 환원", "level set", "과폴링·부족폴링", "O–H 평형"],
+ "review_notes": "Poling down/up의 정의는 공개 자료에서 확인하지 못해 'O를 내리는 환원 폴링/과폴링 후 O를 올리는 재산화 보정'으로 해석했으므로, '비철금속 고온제련 원리' 동 정제 장에서 두 용어의 정확한 정의와 산화 말기·종점 O 농도를 반드시 확인할 것.",
+ "theories": [
+  {"name": "폴링(Poling)", "summary": "생목 가스로 Cu2O를 환원하는 정제의 환원 단계와 세트(set) 판정.", "links": [
+   {"title": "Wikipedia — Poling (metallurgy)", "url": "https://en.wikipedia.org/wiki/Poling_(metallurgy)", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "동 정제(fire refining) 모델링", "summary": "정제로 산화·환원 단계의 O 농도 변화와 환원 반응을 수치로 모델링한 연구.", "links": [
+   {"title": "Modeling of Metallurgical Process of Copper Fire Refining (2018, KnE Engineering)", "url": "https://knepublishing.com/index.php/KnE-Engineering/article/download/2676/5719", "source": "KnE Engineering", "verified": "2026-10-03"},
+   {"title": "Numerical Modeling of Copper Reduction in Fire Refining Process (2016, AMM)", "url": "http://journals.pan.pl/Content/91823/PDF/10172%20Volume%2061%20Issue%202-10%20paper.%20pdf.pdf", "source": "Archives of Metallurgy and Materials", "verified": "2026-10-03"}
+  ]},
+  {"name": "동 제련 전체 흐름", "summary": "매트 용련 → 전로 → 정제로 → 양극 → 전해의 흐름에서 정제의 위치.", "links": [
+   {"title": "Wikipedia — Copper extraction", "url": "https://en.wikipedia.org/wiki/Copper_extraction", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "위키백과: Pyrometallurgy", "url": "https://en.wikipedia.org/wiki/Pyrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "두 용어를 같은 뜻으로 쓰거나 산화정련만 길게 쓰면 감점 — O를 '내리는' 조작과 '올리는' 보정 조작의 방향·매체·세트 형상을 대비해 쓴다. 폴링 탈산 자체는 133-1-11, P 탈산은 130-2-5 답안 참고.",
+ "books": "비철금속 고온제련 원리"
+}

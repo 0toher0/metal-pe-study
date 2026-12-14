@@ -1,0 +1,35 @@
+{
+ "id": "97-1-12",
+ "type": "concept",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "구리 전해정련 시 양극에서 녹지 않고 침전하는 불용성 잔류물 = 귀금속·Se·Te 회수원"},
+  {"h": "2. 생성 원리(전위·반응)", "guide": "Cu보다 귀한 금속·불용성 화합물이 남는 원리, 대표 반응식, 전해조 그림"},
+  {"h": "3. 성분과 회수 공정(표·흐름)", "guide": "성분 표(존재 형태) + 탈동→Se 회수→도레 용련→Ag·Au 전해 흐름"},
+  {"h": "4. 현장 적용·결론", "guide": "부유 슬라임 관리, 귀금속 부산물 수익"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "**양극슬라임(anode slime, 양극 니)**은 구리 **전해정련** 시 조동 양극이 녹을 때 **용해되지 않은 불순물이 양극 아래 전해조 바닥에 가라앉은 미세 침전물**이다.\n- 조동(약 99.5% Cu)에 미량 포함된 Au·Ag·백금족·Se·Te 등이 여기에 농축되어, 동 제련소의 **귀금속·희유원소 부산물 회수원**이 된다."},
+  {"h": "2. 생성 원리", "body": "**(1) 전위에 의한 분리**\n- 양극 주반응: Cu → Cu²⁺ + 2e⁻ (E° 약 +0.34 V)\n- Cu보다 귀한(E°가 높은) Au·Ag·Pt족은 양극 전위에서 녹지 않고 금속 입자로 탈락\n- Se·Te는 Cu2Se·Ag2Se·Cu2Te 등 불용성 화합물로 존재해 그대로 침전\n- Pb는 녹더라도 Pb²⁺ + SO4²⁻ → PbSO4↓ 로 즉시 침전\n- 1가 Cu 불균화: 2Cu⁺ → Cu + Cu²⁺ → 미세 Cu 분말도 슬라임에 혼입\n\n**(2) 전해조 개략**\n```\n   (+)조동 양극        (−)음극\n     ║  Cu→Cu²⁺ ──────→ ║  Cu²⁺→Cu\n     ║                  ║\n     ↓ ↓ 불용 입자 침강\n  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒   ← 양극슬라임(셀 바닥)\n```"},
+  {"h": "3. 성분과 회수 공정", "body": "**(1) 주요 성분**\n\n| 성분 | 존재 형태 | 비고 |\n|---|---|---|\n| Cu | Cu 분말·Cu2Se·CuSO4 | 대개 가장 많음 → 먼저 탈동 |\n| Ag·Au | 금속, Ag2Se | 핵심 회수 대상 |\n| Se·Te | Cu2Se·Ag2Se·Cu2Te | 희유원소 회수 |\n| Pb | PbSO4 | 양극 Pb 유래 |\n| As·Sb·Bi | 산화물·비산염 | 일부만 슬라임 |\n| Ni | NiO(불용성 산화물) | 대부분 Ni는 용액으로 |\n| Pt·Pd | 금속 | 미량 고가 |\n\n**(2) 처리 흐름(대표)**\n```\n 양극슬라임 → 탈동(H2SO4 + O2 가압 침출)\n          → Se 회수(산화 배소로 SeO2 휘발 → SO2 환원 → 조Se)\n          → 도레(Doré) 용련(Pb·Sb 등 슬래그 제거) → Ag-Au 합금 양극\n          → Ag 전해(질산은 욕) → 음극 Ag / 양극 슬라임 → Au 전해(염화금 욕)\n```"},
+  {"h": "4. 현장 적용·결론", "body": "- 슬라임이 떠다니면(부유 슬라임) 음극에 혼입되어 Ag·Se 오염·노듈을 만든다 → 양극 품위 관리, 전해액 여과, 과도한 전류밀도 회피\n- 슬라임 발생량과 귀금속 함량은 조동 품위에 따라 크게 달라지며, 귀금속 부산물은 동 제련소 수익의 중요한 부분이다.\n- 기술사 의견: 전해정련은 Cu 정제와 귀금속 분리를 한 번에 하는 공정이므로, 슬라임 회수율이 곧 제련소 경제성이다."}
+ ],
+ "review_notes": "슬라임 처리 공정 순서(탈동→Se 회수→도레→Ag·Au 전해)와 Ag·Au 전해법 명칭(Moebius·Wohlwill 등)을 원서로 확인할 것.",
+ "keywords": ["양극슬라임", "귀금속 회수", "Cu2Se·Ag2Se", "PbSO4", "탈동 가압침출", "도레(Doré)"],
+ "theories": [
+  {"name": "양극슬라임의 성분과 처리", "summary": "구리 양극슬라임에서 Au·Ag·Se·Te·Pb를 회수하는 전통·최신 공정 리뷰.", "links": [
+   {"title": "Copper Anode Slime Processing with a Focus on Gold Recovery: A Review of Traditional and Recent Technologies (2024, Processes)", "url": "https://espace2.etsmtl.ca/id/eprint/30363/1/Moosavi-Khoonsari-E-2024-30363.pdf", "source": "ÉTS espace (오픈액세스)", "verified": "2026-10-03"},
+   {"title": "Recovery of lead from copper anode slime and study of kinetics of lead dissolution (2024, Indian Journal of Chemical Technology)", "url": "https://or.niscpr.res.in/index.php/IJCT/article/download/4519/2625", "source": "NIScPR (오픈액세스)", "verified": "2026-10-03"}
+  ]},
+  {"name": "Ag 회수", "summary": "Pb·Au 분리 후 슬라임에서 은을 추출하는 공정 사례.", "links": [
+   {"title": "Extracting silver from anode slime after lead and gold separations (2017, Indonesian Mining Journal)", "url": "https://jurnal.tekmira.esdm.go.id/index.php/imj/article/download/180/111", "source": "Indonesian Mining Journal", "verified": "2026-10-03"}
+  ]},
+  {"name": "전해정련과 슬라임 생성", "summary": "불순 양극이 녹을 때 불용성 불순물이 양극 아래 슬라임으로 침전한다.", "links": [
+   {"title": "위키백과: Electrowinning (Anode slime 항목 포함)", "url": "https://en.wikipedia.org/wiki/Electrowinning", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "슬라임을 전해채취에서 생긴다고 쓰면 오답 — 가용성 양극을 쓰는 전해정련의 산물이다. 같은 주제 → 106-1-8, Se·Te 회수는 → 109-3-2 답안 참고.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "103-3-4",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "H2SO4-CuSO4 전해액에서 같은 음극 반응, 다른 양극 반응 — 두 공정 정의"},
+  {"h": "2. 관련 이론", "guide": "표준전위·Nernst식, 셀 전압 구성, 전해액 조성(Cu·H2SO4·온도)"},
+  {"h": "3. 전극반응과 특성", "guide": "(1) 전해정련 양극·음극·부반응 + 불순물 거동 (2) 전해채취 양극·음극·전체반응·부반응 (3) 셀 그림 2개 (4) 특성 비교표"},
+  {"h": "4. 문제점 및 대책", "guide": "Fe³⁺ 순환·Pb 오염·불순물 축적·노듈 — 원인→대책 표"},
+  {"h": "5. 최신 기술·동향", "guide": "영구 음극, DSA, 첨가제 제어"},
+  {"h": "6. 결론(기술사 의견)", "guide": "양극 반응 차이가 전압·용액변화·순도를 모두 결정"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "구리는 황산-황산동(H2SO4-CuSO4) 전해액에서 두 가지 방식으로 전해된다.\n- **전해정련**: 조동 양극(약 99.5% Cu)을 녹여 음극에 전기동(약 99.99%)을 석출 — 건식 제련 루트의 마지막 단계\n- **전해채취**: 침출·용매추출로 얻은 CuSO4 용액에서 불용성 양극을 써서 Cu를 석출 — 습식(SX-EW) 루트의 마지막 단계\n- 두 공정은 **음극 반응은 같고 양극 반응이 달라** 전압·용액 변화·에너지가 크게 달라진다."},
+  {"h": "2. 관련 이론", "body": "**(1) 관련 전극전위(25℃, 표준)**\n- Cu²⁺ + 2e⁻ = Cu  E° ≈ +0.34 V\n- O2 + 4H⁺ + 4e⁻ = 2H2O  E° ≈ +1.23 V\n- Fe³⁺ + e⁻ = Fe²⁺  E° ≈ +0.77 V (부반응)\n- Nernst식: E = E° + (RT/nF)·ln(a_Cu²⁺) → Cu²⁺ 농도가 낮아지면 석출 전위가 卑해짐\n\n**(2) 셀 전압 구성**\n- V = E_d + η_a + |η_c| + IR\n- 정련: E_d ≈ 0 (같은 반응의 정·역) → 약 0.2~0.3 V\n- 채취: E_d ≈ 1.23 − 0.34 ≈ 0.89 V, 여기에 큰 O2 과전압 + IR → 약 1.8~2.2 V\n\n**(3) 전해액 조건(통상)**\n- 정련: Cu 약 40~50 g/L, H2SO4 약 150~200 g/L, 약 60~65℃, 첨가제(아교·티오요소·Cl⁻)\n- 채취: Cu 약 35~50 g/L, H2SO4 약 150~180 g/L, 약 45~50℃, 첨가제(구아검·Co²⁺)"},
+  {"h": "3. 전극반응과 특성", "body": "**(1) 전해정련의 전극반응**\n- 양극: Cu → Cu²⁺ + 2e⁻\n- 음극: Cu²⁺ + 2e⁻ → Cu\n- 전체: Cu(조동, 양극) → Cu(전기동, 음극)  — 물질의 이동만 있고 화학적 순변화 없음\n- 불순물 거동\n  - Cu보다 귀한 Au·Ag·Pt족, 불용성 화합물(Cu2Se·Ag2Se·Cu2Te), PbSO4 → **양극슬라임**으로 침전\n  - Cu보다 卑한 Ni·Fe·Zn·Co → 용해되어 **전해액에 축적**(음극 석출 안 됨)\n  - As·Sb·Bi → 일부 용해, 일부 슬라임(부유 슬라임이 음극 오염원)\n  - 양극의 Cu2O 화학 용해: Cu2O + H2SO4 → CuSO4 + Cu + H2O → 용액 Cu 증가 요인\n\n**(2) 전해채취의 전극반응**\n- 양극: H2O → ½O2↑ + 2H⁺ + 2e⁻\n- 음극: Cu²⁺ + 2e⁻ → Cu\n- 전체: **CuSO4 + H2O → Cu + H2SO4 + ½O2**  — Cu 1 mol 석출마다 H2SO4 1 mol 재생\n- 부반응: 음극 Fe³⁺ + e⁻ → Fe²⁺, 양극 Fe²⁺ → Fe³⁺ + e⁻ (순환하며 전류만 소비 → 전류효율 저하), Mn²⁺ 산화(MnO4⁻·MnO2) → 양극 부식\n\n**(3) 셀 개략**\n```\n [전해정련]  (+)조동 ══ Cu²⁺ ══▶ (−)음극\n   양극: Cu → Cu²⁺ (Ni²⁺ 등 卑금속도 용해 → 용액 축적)\n   ↓ 귀금속·Se·Te 화합물 → 슬라임 침전\n\n [전해채취]  (+)Pb-Ca-Sn      (−)음극 ◀══ Cu²⁺\n   양극: H2O → ½O2↑ + 2H⁺ (H2SO4 재생)\n   음극: Cu²⁺ → Cu (용액 Cu 감소)\n```\n\n**(4) 특성 비교**\n\n| 특성 | 전해정련 | 전해채취 |\n|---|---|---|\n| 양극 | 가용성 조동 | 불용성 Pb 합금 |\n| 셀 전압 | 약 0.2~0.3 V | 약 1.8~2.2 V |\n| 전력원단위 | 약 0.3 kWh/kg 전후 | 약 2 kWh/kg 전후 |\n| 전류효율 | 약 95% 이상 | 약 85~95% |\n| 용액 변화 | Cu 소폭↑, 불순물 축적 | Cu↓, H2SO4↑ |\n| 음극 순도 | 약 99.99% 이상 | 약 99.9~99.99% |\n| 부산물 | 슬라임(귀금속) | O2, 재생 황산 |"},
+  {"h": "4. 문제점 및 대책", "body": "| 공정 | 문제점 | 원인 | 대책 |\n|---|---|---|---|\n| 정련 | 용액 Cu·불순물 증가 | Cu2O 화학용해, Ni·As 축적 | 일부 전해액 인출 → 탈동전해(불용성 양극) 및 Ni 회수 |\n| 정련 | 음극 노듈·단락 | 부유 슬라임, 첨가제 불균형 | 아교·티오요소·Cl⁻ 최적화, 여과 |\n| 채취 | 전류효율 저하 | Fe³⁺/Fe²⁺ 순환 | SX 단계에서 Fe 이월 억제, Fe 농도 상한 관리 |\n| 채취 | 음극 Pb 오염 | Pb 양극 부식·PbO2 박리 | Co²⁺ 첨가, Mn 제거, DSA |\n| 채취 | 산 미스트·작업환경 | O2 기포가 황산 비산 | 미스트 억제제, 후드 배기 |"},
+  {"h": "5. 최신 기술·동향", "body": "- 정련·채취 모두 영구 스테인리스 음극 + 자동 박리기 보편화\n- 채취 양극의 Ti-IrO2계 DSA 적용으로 셀 전압·Pb 오염 동시 저감\n- 전해액 첨가제 온라인 측정과 단락 감지 자동화"},
+  {"h": "6. 결론(기술사 의견)", "body": "- 동일한 H2SO4-CuSO4 전해액이라도 **양극 반응(Cu 용해 vs 물 분해)**이 셀 전압·용액 조성 변화·순도·부산물을 모두 결정한다.\n- 현장 관점: 정련은 불순물 축적 관리(전해액 인출·정액), 채취는 Fe·Mn 관리와 양극 수명이 품질과 원가를 좌우한다."}
+ ],
+ "review_notes": "전해액 Cu·H2SO4 농도, 온도, 첨가제 종류와 Fe³⁺ 순환에 의한 전류효율 손실 설명을 습식·전해 원서와 대조할 것.",
+ "keywords": ["H2SO4-CuSO4 전해액", "Cu→Cu²⁺ 양극 용해", "산소 발생 양극", "CuSO4+H2O→Cu+H2SO4+½O2", "Fe³⁺/Fe²⁺ 순환", "불순물 거동"],
+ "theories": [
+  {"name": "전해채취·전해정련 원리", "summary": "같은 음극 반응, 다른 양극 반응 — 전해채취는 O2 발생, 전해정련은 양극 금속 용해.", "links": [
+   {"title": "위키백과: Electrowinning", "url": "https://en.wikipedia.org/wiki/Electrowinning", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "Electrowinning of Copper Using Rotating Cylinder Electrode Utilizing Lead Anode (2011, Engineering)", "url": "http://www.scirp.org/journal/PaperDownload.aspx?paperID=4594", "source": "SCIRP (오픈액세스)", "verified": "2026-10-03"}
+  ]},
+  {"name": "전해정련 첨가제", "summary": "첨가제가 전석 형태(평활성)에 주는 영향 — 정련 음극 품질 관리.", "links": [
+   {"title": "The Use of Rotating Cylinder Electrode to Study the Effect of 1,3-Dihydroxypropane on Copper Electrorefining (2006, Portugaliae Electrochimica Acta)", "url": "https://doi.org/10.4152/pea.200604415", "source": "Portugaliae Electrochimica Acta", "verified": "2026-10-03"}
+  ]},
+  {"name": "표준전극전위", "summary": "Cu²⁺/Cu, O2/H2O, Fe³⁺/Fe²⁺ 전위로 이론분해전압과 부반응을 판단.", "links": [
+   {"title": "Wikipedia — Standard electrode potential (data page)", "url": "https://en.wikipedia.org/wiki/Standard_electrode_potential_(data_page)", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "전극반응은 양극·음극·전체 반응을 공정별로 각각 써야 하고, 채취의 H2SO4 재생을 빠뜨리지 않는다. 일반 비교는 → 106-3-3·97-3-3, 양극 차이는 → 109-1-6 답안 참고.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

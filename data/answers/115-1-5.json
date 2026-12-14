@@ -1,0 +1,31 @@
+{
+ "id": "115-1-5",
+ "type": "concept",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "답: 칼슘(Ca)·마그네슘(Mg) — Kroll-Betterton 탈Bi법"},
+  {"h": "2. 원리(반응식·그림)", "guide": "Bi와 고융점 금속간화합물(CaMg2Bi2) 형성 → 드로스로 부상"},
+  {"h": "3. 특징(표)", "guide": "Ca·Mg 역할, 온도, 잔류 Ca·Mg 제거, 전해법(Betts)과 비교"},
+  {"h": "4. 현장 적용·결론", "guide": "탈은·탈아연 이후 마지막 단계, 저Bi 요구"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "조연 중 Bi는 Pb와 성질이 비슷해 산화·용리로 잘 빠지지 않는다. 건식 탈Bi에는 **칼슘(Ca)과 마그네슘(Mg)**을 첨가하는 **Kroll-Betterton법**을 쓴다.\n- 첨가 원소 2가지: **① Ca, ② Mg** (Ca·Pb 합금, 금속 Mg 형태로 투입)\n- 위치: 탈동 → 연화 → 탈은(Parkes) → 탈아연 **다음** 단계."},
+  {"h": "2. 원리", "body": "- Ca·Mg는 Bi와 Pb보다 강하게 결합해 **융점이 높은 금속간화합물**을 만든다.\n- 2Bi + Ca + 2Mg → CaMg2Bi2 (고체)   (Mg3Bi2, Ca3Bi2도 형성)\n- 화합물은 Pb보다 가볍고 고체이므로 냉각 시 표면으로 떠올라 **드로스로 스키밍**된다.\n\n```\n  Ca·Mg 투입 ↓   (약 380~420℃ 용해·교반)\n ┌──────────────────┐\n │ ▒▒ Bi 드로스 ▒▒  │ ← 냉각(약 340℃ 부근) 후 스키밍\n │                  │\n │   탈Bi 연(Pb)    │\n └──────────────────┘\n     정련 케틀\n```"},
+  {"h": "3. 특징", "body": "| 항목 | 내용 |\n|---|---|\n| 첨가 원소 | Ca, Mg (Ca 단독보다 병용이 효과적) |\n| 생성물 | CaMg2Bi2 등 Bi 금속간화합물 드로스 |\n| 도달 Bi | 통상 약 0.01% 이하(조건에 따라 더 낮게) |\n| 후처리 | 잔류 Ca·Mg를 NaOH·NaNO3 또는 Cl2로 산화·염화 제거(최종 정제) |\n| Bi 회수 | 드로스를 재용해·염화 처리해 Bi 회수 |\n| 대안 | 전해정련(Betts법) — Bi가 양극 슬라임으로 남아 고Bi 원료에 유리 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 첨가량은 Bi 함량과 목표 잔류값으로 정하며, 과잉 Ca·Mg는 최종 정제 부담이 된다.\n- 기술사 의견: Bi는 축전지용 연 등에서 엄격히 관리되므로, 저Bi 요구가 크고 원료 Bi가 높으면 건식(Ca·Mg)과 전해(Betts) 중 경제성을 비교해 선택한다."}
+ ],
+ "keywords": ["탈비스무트", "Kroll-Betterton법", "Ca·Mg 첨가", "CaMg2Bi2", "드로스", "Betts 전해"],
+ "theories": [
+  {"name": "Kroll-Betterton 탈Bi법", "summary": "Ca·Mg를 넣어 Bi를 고융점 화합물 드로스로 제거.", "links": [
+   {"title": "Wikipedia — Betterton–Kroll process", "url": "https://en.wikipedia.org/wiki/Betterton%E2%80%93Kroll_process", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "납 정련 전체 흐름", "summary": "조연의 단계별 정련 속 탈Bi의 위치.", "links": [
+   {"title": "Wikipedia — Lead smelting", "url": "https://en.wikipedia.org/wiki/Lead_smelting", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "원소 2개(Ca, Mg)를 첫 줄에 명확히 쓰고 반응식을 붙인다. Kroll-Betterton을 Ti의 Kroll법과 혼동하지 말 것. 전체 정련 순서는 → 106-4-4 답안 참고.",
+ "review_notes": "탈Bi 처리 온도와 도달 Bi 농도, 생성 화합물(CaMg2Bi2) 표기를 교재에서 확인.",
+ "books": "비철금속 고온제련 원리"
+}

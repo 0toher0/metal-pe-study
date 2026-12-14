@@ -1,0 +1,39 @@
+{
+ "id": "109-4-2",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "Mg 용탕은 비보호성 MgO막 + 높은 증기압 → 산화·연소. 억제 수단 = 플럭스·보호가스·합금원소·조업관리"},
+  {"h": "2. 관련 이론", "guide": "Pilling–Bedworth 비(MgO < 1), 산화 반응식, 보호막(MgF2·MgS) 형성 반응"},
+  {"h": "3. 산화 억제 방안", "guide": "① 플럭스 ② 보호가스(SF6·SO2·HFC·FK) ③ 합금원소(Be·Ca·RE) ④ 설비·조업 — 표+그림"},
+  {"h": "4. 문제점 및 대책", "guide": "플럭스 개재물, SF6 온난화, SO2 독성, 불화가스 부식 → 대책 표"},
+  {"h": "5. 최신 기술·동향", "guide": "SF6 대체가스, Ca 첨가 난연 Mg 합금"},
+  {"h": "6. 결론(기술사 의견)", "guide": "무플럭스·저GWP 보호가스 + 난연 합금 조합"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "마그네슘은 산소 친화력이 크고, 표면에 생기는 MgO 막이 치밀하지 않아 산화가 계속 진행되며, 증기압이 높아 고온에서 Mg 증기가 연소한다. 용탕 산화는 **용해 손실(드로스), 산화물 개재물, 화재 위험**을 일으키므로 다음 수단으로 억제한다.\n- 플럭스 피복, 보호가스, 합금원소(Be·Ca 등) 첨가, 설비·조업 관리"},
+  {"h": "2. 관련 이론", "body": "**(1) 산화 반응과 막의 보호성**\n- 2Mg(l) + O2 → 2MgO\n- Pilling–Bedworth 비(PBR) = V(산화물) / V(금속) → MgO는 약 0.8로 1보다 작음 → 막에 균열·다공 → **비보호성**\n- 비교: Al2O3(PBR > 1)은 치밀한 보호막\n\n**(2) 보호가스에 의한 막 개질**\n- SF6 계: Mg + 불소 성분 → MgF2 포함 MgO 막 → 치밀화\n- SO2 계: MgS·MgSO4 포함 막 형성\n```\n   보호가스(희석 SF6/HFC + CO2·공기)\n   ↓ ↓ ↓\n  ═══════════════  ← MgO + MgF2 복합 보호막(치밀)\n   용융 Mg 합금\n  └─────────────┘\n```"},
+  {"h": "3. 산화 억제 방안", "body": "| 방안 | 방법 | 원리 | 장점 | 단점 |\n|---|---|---|---|---|\n| ① 플럭스 피복 | MgCl2–KCl계(+BaCl2·CaF2 등) 염을 용탕 위에 덮음 | 용융염 층이 공기 차단 | 간단·저렴, 정련 효과 | 염화물 개재물→부식, 흡습, 염화 흄 |\n| ② 보호가스 | 저농도 SF6(희석가스: 공기·CO2·N2), SO2, HFC-134a·HFC-125, 불화케톤(FK) 등 | 표면에 MgF2·MgS 함유 치밀막 형성 | 무플럭스 청정 용해 | SF6 고GWP, SO2 독성, 불화가스 장비 부식 |\n| ③ 합금원소 | Be 미량(ppm 수준), Ca, RE(Y 등) 첨가 | BeO·CaO·Y2O3 등 치밀 산화막 형성, 발화온도 상승 | 보호가스 사용량 감소 | Be 독성·결정립 조대화, Ca 과다 시 주조성 저하 |\n| ④ 설비·조업 | 밀폐형 용해로, 적정 온도, 표면 교란·난류 억제, 수분 차단, 신속 작업 | 산소·수분 접촉 최소화 | 기본 대책 | 관리 의존 |\n\n- Ca 첨가 난연 Mg 합금: CaO가 MgO 막에 섞여 치밀해지면서 발화 저항이 커지는 개념(국내에서도 개발 사례)"},
+  {"h": "4. 문제점 및 대책", "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 플럭스 개재물·부식 | 염화물이 주물에 혼입 | 무플럭스 보호가스 용해로 전환, 정치·여과 |\n| 지구온난화 | SF6의 매우 큰 GWP | HFC-134a·불화케톤 등 저GWP 대체가스, 가스 농도·유량 최적화 |\n| 독성·악취 | SO2 사용 | 밀폐·배기, 대체가스 |\n| 장비 부식·유해 부산물 | 불화가스 분해 시 HF 등 | 농도 관리, 내식 재료, 배기 처리 |\n| 화재·폭발 | 보호 실패, 수분 | 가스 공급 이상 감지·인터록, Mg 화재용 소화설비 |"},
+  {"h": "5. 최신 기술·동향", "body": "- SF6는 Mg 주조에서 보호가스로 널리 쓰였으나 온난화지수가 매우 커 규제 대상이 되었고, HFC·불화케톤계 또는 CO2 기반 대체가스로 전환 중이다.\n- Ca·Y 첨가 **난연(발화저항) Mg 합금**으로 보호가스 의존도를 낮추는 연구·적용이 진행 중이다."},
+  {"h": "6. 결론(기술사 의견)", "body": "- 거시: 산화 억제 기술의 방향은 '플럭스 → SF6 → 저GWP 대체가스 + 난연 합금'으로 이동하고 있으며, 탄소중립 규제 대응이 핵심이다.\n- 현장: 밀폐 용해로와 보호가스 농도·유량 관리, 수분 차단을 기본으로 하고, 가스 공급 이상 시 인터록 등 안전설비를 함께 갖춰야 한다."}
+ ],
+ "keywords": ["Mg 산화", "Pilling–Bedworth 비", "플럭스", "SF6 보호가스", "대체 보호가스", "Ca 첨가 난연 Mg", "Be 첨가"],
+ "theories": [
+  {"name": "불소계 보호가스와 막 형성", "summary": "불소 함유 보호가스가 Mg 용탕 표면에 형성하는 보호막 거동 연구.", "links": [
+   {"title": "Investigation of Protective Surface Film Behavior of Fluorine Containing Cover Gas Parameters on Molten Magnesium Alloy (2020, PAJES)", "url": "https://jag.journalagent.com/z4/download_fulltext.asp?pdir=pajes&plng=eng&un=PAJES-78026", "source": "Pamukkale Univ. J. Eng. Sci.", "verified": "2026-10-03"},
+   {"title": "Corrosivity of HFC125 as Shielding Gas for Magnesium Melt under High Temperature (2011, Materials Transactions)", "url": "https://www.jstage.jst.go.jp/article/matertrans/52/6/52_MC201024/_pdf", "source": "J-STAGE", "verified": "2026-10-03"}
+  ]},
+  {"name": "SF6의 환경 문제", "summary": "Mg 주조용 보호가스로 쓰인 SF6의 높은 지구온난화지수와 규제 배경.", "links": [
+   {"title": "Wikipedia — Sulfur hexafluoride", "url": "https://en.wikipedia.org/wiki/Sulfur_hexafluoride", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "MgO의 성질", "summary": "Mg 산화물 특성 — 비보호성 산화막 이해의 기초.", "links": [
+   {"title": "Wikipedia — Magnesium oxide", "url": "https://en.wikipedia.org/wiki/Magnesium_oxide", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "review_notes": "MgO의 PBR 값, Be 첨가량(ppm), Mg용 플럭스 조성, SF6 대체가스 종류를 교재에서 확인할 것.",
+ "pitfalls": "보호가스만 쓰면 단조롭다 — 플럭스·가스·합금원소·조업 4축으로 나누고 SF6 환경 문제를 대책에 넣는다. 같은 주제 → 103-1-5(용해 유의점), 139-3-5(수소 흡수) 답안 참고.",
+ "books": "실전 금속재료 기술사(비철재료) — 용해·용탕처리 실무는 일부만"
+}

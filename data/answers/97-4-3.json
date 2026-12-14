@@ -1,0 +1,39 @@
+{
+ "id": "97-4-3",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "매트 용련·컨버팅의 목적 한 줄씩 — 둘 다 'Fe를 먼저, Cu는 나중'의 선택 산화"},
+  {"h": "2. 관련 이론(산소·황 친화력)", "guide": "엘링감 관점: FeO가 Cu2O보다 안정, 평형상수 K 표현"},
+  {"h": "3. 본론 — 지배식과 의미", "guide": "(1) 용련 지배식 FeS+Cu2O=Cu2S+FeO (2) 컨버팅 조재기·조동기 식 + Cu2S+2Cu2O=6Cu+SO2, 각 식의 의미"},
+  {"h": "4. 문제점 및 대책", "guide": "Fe3O4, Cu 손실, 과산화(Cu2O), SO2 → 대책 표"},
+  {"h": "5. 최신 기술·동향", "guide": "연속 컨버팅·플래시 컨버팅, 산소 포텐셜 모니터링"},
+  {"h": "6. 결론(기술사 의견)", "guide": "두 식 모두 친화력 차이에 의한 선택 산화 — 산소 공급 시점·양 관리가 핵심"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "황화동 정광의 건식제련은 **매트 용련(smelting)** → **컨버팅(converting)** 2단계로 Fe와 S를 단계적으로 제거한다.\n- 매트 용련: 정광 중 Fe의 일부를 산화·조재해 Cu2S-FeS 매트로 Cu를 농축\n- 컨버팅: 매트에 공기를 불어 남은 FeS를 먼저 산화(조재기), 이어서 Cu2S를 산화해 조동(약 98~99% Cu)을 얻음(조동기)\n- 두 단계를 지배하는 원리는 **Fe와 Cu의 산소·황 친화력 차이에 따른 선택 산화**다."},
+  {"h": "2. 관련 이론 — 친화력 차이와 평형", "body": "- 엘링감 도에서 FeO의 생성 ΔG°는 Cu2O보다 훨씬 음(−) → Fe가 먼저 산화된다.\n- 황화물 쪽에서는 Cu2S가 FeS에 비해 상대적으로 안정 → Cu는 황화물로 남으려 한다.\n- 따라서 Cu2O가 생겨도 FeS가 있으면 즉시 Cu2S로 되돌아간다(교환반응).\n\n```\n  ΔG°(산화물 생성)\n   0 ┤─────────────────────────\n     │   Cu2O  ───────────  (덜 안정)\n     │\n     │   FeO   ───────────  (더 안정)\n   − ┤\n     └───────────────────────→ T\n   → FeO 쪽이 아래 = Fe 우선 산화\n```"},
+  {"h": "3. 본론 — 지배식과 그 의미", "body": "**(1) 매트 용련의 지배식**\n- FeS(매트) + Cu2O(슬래그) = Cu2S(매트) + FeO(슬래그)\n- K = (a_Cu2S · a_FeO) / (a_Cu2O · a_FeS)  — 1200℃ 전후에서 K가 매우 큼\n- **의미**: ① 매트에 FeS가 남아 있는 한 Cu는 산화물이 아닌 황화물로 매트에 머문다 → Cu 회수율 확보. ② Fe는 FeO로 슬래그에 간다. ③ 슬래그 중 Cu(화학적 손실)는 a_FeS가 낮아질수록(=매트품위↑) 커진다 — 고품위 매트의 Cu 손실 증가 원인.\n- 보조 반응: 2FeS + 3O2 = 2FeO + 2SO2,  2FeO + SiO2 = 2FeO·SiO2\n\n**(2) 컨버팅의 지배식**\n| 단계 | 지배식 | 의미 |\n|---|---|---|\n| 조재기(slag blow) | 2FeS + 3O2 + SiO2 = 2FeO·SiO2 + 2SO2 | FeS를 우선 산화·조재, Cu2S(백매트, white metal)만 남김 |\n| 조동기(copper blow) | Cu2S + O2 = 2Cu + SO2 | Cu2S를 직접 금속 Cu로 — S는 SO2로 |\n| 조동기 내부 기구 | 2Cu2S + 3O2 = 2Cu2O + 2SO2, Cu2S + 2Cu2O = 6Cu + SO2 | 생성된 Cu2O가 남은 Cu2S와 반응해 Cu 생성 |\n\n- **조재기의 의미**: FeS가 존재하는 동안 Cu2O는 생겨도 FeS + Cu2O → Cu2S + FeO로 환원되므로 Cu는 손실되지 않는다. 이때 SiO2가 부족하면 FeO가 Fe3O4로 과산화된다(3FeO + ½O2 = Fe3O4).\n- **조동기의 의미**: Cu2S + O2 = 2Cu + SO2 는 발열반응이며 K = a_Cu²·p_SO2/(a_Cu2S·p_O2). Cu와 Cu2S는 서로 잘 섞이지 않아 금속 Cu가 별도 상으로 가라앉는다. 종점을 지나 과취하면 Cu2O가 생겨 조동 산소↑·슬래그 Cu 손실↑.\n\n```\n  매트(Cu2S·FeS) ─[조재기: FeS→FeO·SiO2]→ 백매트(Cu2S) ─[조동기: Cu2S→Cu]→ 조동\n                       ↘ 전로 슬래그(용련로로 반송)        ↘ SO2 → 황산공장\n```"},
+  {"h": "4. 문제점 및 대책", "body": "| 문제점 | 원인(지배식 관점) | 대책 |\n|---|---|---|\n| Fe3O4 생성 | SiO2 부족·과산화 | 규석 적정 투입, 온도 확보 |\n| 슬래그 Cu 손실 | a_FeS↓ 시 Cu2O 안정 | 매트품위 상한 관리, 전로 슬래그 반송·회수 |\n| 조동 과산화 | 조동기 종점 초과 | 종점 판정(불꽃·SO2 농도), 정제로에서 폴링 |\n| SO2 누출 | 회분식 전로 장입·출탕 | 후드 밀폐, 연속 컨버팅 전환 |"},
+  {"h": "5. 최신 기술·동향", "body": "- 회분식 Peirce-Smith 전로 → 연속 컨버팅(Mitsubishi, 플래시 컨버팅)으로 SO2 포집률 향상.\n- 산소 포텐셜·온도 실시간 측정으로 종점 판정 자동화."},
+  {"h": "6. 결론(기술사 의견)", "body": "- 거시: 매트 용련과 컨버팅은 모두 'Fe가 먼저 산화되고 Cu는 황화물로 남는다'는 하나의 열역학 원리를 2단계로 나눠 쓴 것이다.\n- 현장: 두 식의 균형을 깨는 것은 산소 과잉과 SiO2 부족이므로, 산소 공급량·시점과 용제 투입을 함께 관리해 Cu 손실과 Fe3O4를 동시에 억제해야 한다."}
+ ],
+ "keywords": ["매트 용련", "컨버팅", "FeS+Cu2O=Cu2S+FeO", "조재기·조동기", "선택 산화", "Fe3O4"],
+ "theories": [
+  {"name": "매트와 컨버팅", "summary": "Cu2S-FeS 매트 생성과 전로에서의 단계적 산화.", "links": [
+   {"title": "위키백과: Matte (metallurgy)", "url": "https://en.wikipedia.org/wiki/Matte_(metallurgy)", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "Wikipedia — Copper extraction", "url": "https://en.wikipedia.org/wiki/Copper_extraction", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "컨버팅 생성물 품질 사례", "summary": "고황 정광과 Cu-Pb 매트 공동 용련 시 컨버팅 생성물 품질 개선 연구.", "links": [
+   {"title": "Improving the quality of converting products by the joint smelting of high-sulfur copper concentrate with copper-lead matte (2023, Complex Use of Mineral Resources)", "url": "http://kims-imio.com/index.php/main/article/download/308/391/1339", "source": "KIMS (무료 PDF)", "verified": "2026-10-03"}
+  ]},
+  {"name": "엘링감 도", "summary": "산화물 생성 ΔG° 비교로 산화 순서를 판단.", "links": [
+   {"title": "Wikipedia — Ellingham diagram", "url": "https://en.wikipedia.org/wiki/Ellingham_diagram", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "식만 나열하면 절반 점수 — 각 식의 '의미'(FeS가 있는 한 Cu 비산화, 매트품위↑ 시 Cu 손실↑)를 반드시 붙인다. 매트 자체는 → 118-3-5, 플래시 발열 관점은 → 127-4-5, 조동 공정은 → 139-2-5 답안 참고.",
+ "review_notes": "FeS+Cu2O 교환반응 평형상수의 크기(교재 수치)와 조동 순도 범위를 확인.",
+ "books": "비철금속 고온제련 원리"
+}

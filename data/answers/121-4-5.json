@@ -1,0 +1,40 @@
+{
+ "id": "121-4-5",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-14",
+ "frame": [
+  {"h": "1. 개요", "guide": "보크사이트 → (가) 습식제련 Bayer법 → 알루미나 → (나) Hall–Héroult 전해 → Al. 2단 구조인 이유"},
+  {"h": "2. 관련 이론", "guide": "Al2O3 양쪽성(NaOH 용해), Al의 높은 산소친화력 → 탄소환원 불가·수용액 전해 불가 → 용융염 전해"},
+  {"h": "3-1. 본론 가. 습식제련법(Bayer법)", "guide": "분쇄→증해→적니 분리→종자 석출→하소 흐름도 + 반응식 + 조건"},
+  {"h": "3-2. 본론 나. 전해환원법(Hall–Héroult)", "guide": "빙정석 욕, 전극반응, 전해조 그림, 조업조건 표"},
+  {"h": "4. 문제점 및 대책", "guide": "적니, 양극효과(PFC), 전력원단위, 불화물 배출 → 표"},
+  {"h": "5. 결론(기술사 의견)·동향", "guide": "불활성 양극·저탄소 전력, 적니 재활용"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "알루미늄은 산소친화력이 매우 커서 탄소환원(건식)이나 수용액 전해로는 얻을 수 없으므로, ① **습식제련(Bayer법)**으로 보크사이트에서 순수 알루미나(Al2O3)를 추출하고, ② **용융염 전해환원(Hall–Héroult법)**으로 금속 Al을 얻는 2단 공정을 쓴다.\n- 원단위 감각(통상): 보크사이트 약 4~5 t → 알루미나 약 2 t → Al 약 1 t\n- 전해 전력원단위가 통상 약 13~15 MWh/t-Al로 커서 '전기의 통조림'이라 불린다."},
+  {"h": "2. 관련 이론", "body": "**(1) Al2O3의 양쪽성** — 강알칼리에 녹아 알루민산나트륨이 되고, 불순물 Fe2O3·TiO2는 녹지 않음 → 선택 용해(습식 분리)의 근거\n- Al(OH)3 + NaOH ⇌ NaAl(OH)4 (가열·고농도 → 정반응, 냉각·희석 → 역반응)\n\n**(2) 전해가 필요한 이유**\n- Ellingham 도표상 Al2O3는 매우 안정 → 탄소환원에 2,000℃ 이상 필요하고 Al4C3 생성\n- Al 표준전극전위 약 −1.66 V → 수용액에선 H2가 먼저 발생 → **용융염(빙정석) 전해** 필요\n\n**(3) 빙정석의 역할** — Al2O3 융점 약 2,050℃ → 빙정석(Na3AlF6) 욕에 Al2O3 수 %를 녹이면 약 950~970℃에서 전해 가능"},
+  {"h": "3-1. 본론 가. 습식제련법(Bayer법)", "body": "**(1) 공정 흐름**\n```\n 보크사이트 → 분쇄 → 증해(NaOH, 가압·가열) → 희석·침강 → 적니(red mud) 배출\n                                        ↓ 청액(NaAl(OH)4)\n                     종자 첨가·냉각 → 석출(Al(OH)3) → 하소(약 1,000~1,200℃) → Al2O3\n                                        ↓ 모액(NaOH)\n                              증발·농축 → 증해로 재순환\n```\n**(2) 단계별 반응·조건(통상 범위)**\n| 단계 | 반응·내용 | 조건 |\n|---|---|---|\n| 증해(digestion) | Al(OH)3 + NaOH → NaAl(OH)4 (깁사이트), AlOOH + NaOH + H2O → NaAl(OH)4 (보에마이트) | 깁사이트 약 140~150℃, 보에마이트 약 220~250℃, 오토클레이브 |\n| 고액분리 | Fe2O3·TiO2·탈규산 생성물(Na–Al 규산염) → 적니 | 응집제·침강조, 세척 |\n| 석출(decomposition) | NaAl(OH)4 → Al(OH)3 + NaOH | 냉각(약 50~70℃), Al(OH)3 종자, 장시간 교반 |\n| 하소(calcination) | 2Al(OH)3 → Al2O3 + 3H2O | 회전로·유동층 하소로 |\n\n- 반응성 SiO2는 NaOH와 Al을 손실시키므로 고규산 보크사이트는 소결법·병합법 대상(→ 136-2-5)"},
+  {"h": "3-2. 본론 나. 전해환원법(Hall–Héroult)", "body": "**(1) 전극 반응**\n- 음극: Al³⁺ + 3e⁻ → Al(l)\n- 양극(탄소 소모): 2O²⁻ + C → CO2 + 4e⁻\n- 전체: 2Al2O3 + 3C → 4Al + 3CO2 (이론 분해전압 약 1.2 V, 실제 셀 전압 약 4~4.5 V)\n\n**(2) 전해조 개략**\n```\n        Al2O3 투입(점식 공급기)   ↑ 배가스(CO2, HF) → 건식 세정\n   ┌──────────[탄소 양극]──────────┐\n   │ ~~~~~ 빙정석 욕(약 960℃) ~~~~~ │\n   │ ===== 용융 Al(음극 역할) ===== │\n   │▓▓▓▓▓ 탄소 음극 블록 ▓▓▓▓▓▓▓▓▓▓│ ← 집전봉\n   └──────────────────────────────┘\n```\n- 욕 밀도(약 2.1 g/cm³) < 용융 Al(약 2.3 g/cm³) → Al이 바닥에 고임\n\n**(3) 조업조건(통상)**\n| 항목 | 범위 | 비고 |\n|---|---|---|\n| 욕 조성 | Na3AlF6 + AlF3 과잉 + CaF2, Al2O3 약 2~5% | 빙정석비(NaF/AlF3) 약 2.2~2.5 |\n| 온도 | 약 950~970℃ | 과열도 약 5~10℃ |\n| 전류 | 약 300~600 kA급 대형조 | |\n| 전류효율 | 약 92~96% | 역반응(Al 재산화) 손실 |\n| 양극 소모 | 약 0.4~0.45 t-C/t-Al | 프리베이크 양극 |\n| 극간거리(ACD) | 약 4~5 cm | 전압·효율 균형 |"},
+  {"h": "4. 문제점 및 대책", "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 적니(red mud) 대량 발생 | 강알칼리·Fe 산화물 잔재 | 건식 적치(dry stacking), 중화, 철·희토류 회수·건자재 활용 |\n| 양극효과(PFC 배출) | Al2O3 농도 저하 → 가스막 | 점식 공급·농도 제어, 자동 양극효과 억제(→ 127-3-2) |\n| 높은 전력원단위 | 높은 셀 전압·낮은 전류효율 | ACD 최적화, 대형 고전류 셀, 슬롯 양극 |\n| 불화물·HF 배출 | 욕 증발·수분 반응 | Al2O3 흡착식 건식 세정(반응 알루미나 재투입) |\n| 탄소 양극 소모·CO2 | 양극 반응 자체 | 불활성 양극 개발, 저탄소 전력 사용 |"},
+  {"h": "5. 결론(기술사 의견)·동향", "body": "- 동향: **불활성(비소모) 양극**(O2 발생, CO2 제로) 실증, 재생에너지 전력 기반 '그린 알루미늄', 적니 재활용 연구\n- 거시: Al 제조의 환경 부담은 전력(간접 CO2)과 탄소 양극(직접 CO2)·적니에 집중되므로, 전력원 전환과 스크랩 재용해(1차 대비 에너지 약 5% 수준) 확대가 핵심이다.\n- 현장: Bayer법은 증해 온도·가성소다 회수율, 전해는 Al2O3 농도·빙정석비·ACD 관리가 원가를 좌우한다."}
+ ],
+ "keywords": ["Bayer법", "증해(digestion)", "적니(red mud)", "Hall–Héroult법", "빙정석(Na3AlF6)", "양극효과", "전력원단위"],
+ "theories": [
+  {"name": "Bayer법(습식 알루미나 제조)", "summary": "NaOH 증해 → 적니 분리 → 종자 석출 → 하소. Al2O3 양쪽성 이용.", "links": [
+   {"title": "위키백과: Bayer process", "url": "https://en.wikipedia.org/wiki/Bayer_process", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "위키백과: Hydrometallurgy", "url": "https://en.wikipedia.org/wiki/Hydrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "Hall–Héroult 전해", "summary": "빙정석 욕에 Al2O3를 녹여 탄소 양극으로 전해. 전극반응·조업조건.", "links": [
+   {"title": "위키백과: Hall–Héroult process", "url": "https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "Wikipedia — Aluminium smelting", "url": "https://en.wikipedia.org/wiki/Aluminium_smelting", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "양극효과", "summary": "Al2O3 고갈 시 양극 가스막·PFC 발생 메커니즘.", "links": [
+   {"title": "A Study of Bubble Behavior and Anode Effect on the Graphite and Industrial Carbon Anode in a See-Through Furnace During Aluminium Electrolysis (2022, Metallurgical and Materials Transactions B)", "url": "https://link.springer.com/content/pdf/10.1007/s11663-022-02583-6.pdf", "source": "Springer (오픈액세스)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "review_notes": "Bayer 증해 온도·석출 온도, 빙정석비·양극 소모량·전력원단위 수치를 교재에서 확인할 것.",
+ "pitfalls": "가·나 두 항목을 대제목으로 분리하지 않으면 감점 — 습식은 '알루미나까지', 전해는 '금속 Al'까지임을 명확히. 관련 → 100-4-6, 136-2-5, 106-2-6, 103-2-5, 139-4-5 답안 참고.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}
