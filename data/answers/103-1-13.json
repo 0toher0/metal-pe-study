@@ -1,0 +1,35 @@
+{
+ "id": "103-1-13",
+ "type": "concept",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "부동태 = 열역학적으로 활성인 금속이 표면 피막으로 용해가 극히 느려진 상태"},
+  {"h": "2. 원리(양극 분극곡선)", "guide": "활성태–부동태–과부동태 곡선, Flade 전위·임계 전류밀도. 피막 생성 반응식"},
+  {"h": "3. 원인 이론·영향 인자(표)", "guide": "산화피막설·흡착설, 인자(산화제·pH·Cl⁻·합금원소·온도) 표"},
+  {"h": "4. 현장 적용·결론", "guide": "제련: 전해정련 양극 부동태(해), 내식·양극산화(이용) 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "부동태(passivity)는 전해질 용액 중에서 열역학적으로는 용해(부식)될 수 있는 금속이, 표면에 생긴 **얇고 치밀한 산화물(또는 흡착) 피막** 때문에 용해 속도가 극히 작아진 상태다.\n- 예: Fe는 묽은 질산에는 녹지만 진한 질산에서는 부동태가 되어 거의 녹지 않는다. Cr·Al·Ti·Ni·스테인리스강(Cr 약 11% 이상)이 쉽게 부동태화된다."},
+  {"h": "2. 원리 — 양극 분극곡선", "body": "```\n 전위 E\n  ↑            과부동태(피막 파괴·O2 발생) ╱\n  │  ─────────────────────────────╱\n  │  부동태 영역(ipass: 매우 작은 전류)\n  │  ─────────┐\n  │  Flade 전위 Ef ←─ icrit(임계 전류밀도)\n  │          ╱\n  │   활성태╱ (전위↑ → 용해 전류↑)\n  │      ╱\n  └──────────────────────────────── log i(전류밀도)\n```\n- 활성태: M → Mⁿ⁺ + ne⁻ 로 전위가 오를수록 용해 증가\n- 임계 전류밀도(icrit) 이상 흘려 Flade 전위를 넘으면 피막 생성 → 전류 급감\n  - 2Fe + 3H2O → Fe2O3 + 6H⁺ + 6e⁻,  2Cr + 3H2O → Cr2O3 + 6H⁺ + 6e⁻\n- 과부동태: 더 높은 전위에서 피막이 녹거나(CrO4²⁻) 산소 발생으로 전류 재증가"},
+  {"h": "3. 원인 이론과 영향 인자", "body": "**(1) 원인 이론**\n- 산화피막설: 수 nm 두께의 치밀한 산화물 피막이 이온 이동을 막는다(주류 설명).\n- 흡착설: 산소·OH가 표면에 화학흡착해 활성점을 덮어 용해를 억제한다.\n\n**(2) 영향 인자**\n| 인자 | 부동태화 촉진 | 부동태 파괴 |\n|---|---|---|\n| 산화제 | 진한 HNO3, 용존 O2, 크롬산염 | 환원성 분위기 |\n| 할로겐 이온 | — | Cl⁻ 등 → 공식(pitting) |\n| pH | 중성~알칼리(금속별 상이) | 강산·착이온 형성 |\n| 합금원소 | Cr, Ni, Mo 첨가 | — |\n| 온도·유속 | 저온 | 고온, 마모·침식 |\n| 전위·전류 | 양극 분극(icrit 초과) | 과부동태 전위 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 해로운 경우: 전해정련 시 양극 부동태 — Cu 양극(슬라임·불순물 피막), Au 양극(AgCl 피막), Ni 양극 등에서 셀 전압 상승·양극 용해 정지 → 전류밀도 제한, Cl⁻ 첨가, 주기적 전류 역전으로 대처.\n- 이용하는 경우: 스테인리스강 내식성, Al 양극산화(anodizing), 전해채취용 불용성 Pb 합금 양극.\n- 기술사 의견: 부동태는 내식에는 이점, 가용성 양극 전해에는 장애이므로 전위·용액 조성(Cl⁻·산화제)으로 '켜고 끄는' 관리가 핵심이다."}
+ ],
+ "keywords": ["부동태", "Flade 전위", "임계 전류밀도", "양극 분극곡선", "산화피막", "공식(Cl⁻)"],
+ "theories": [
+  {"name": "부동태화", "summary": "표면 피막에 의한 금속의 부동태화 — 원인·예·파괴 조건.", "links": [
+   {"title": "위키백과: Passivation (chemistry)", "url": "https://en.wikipedia.org/wiki/Passivation_(chemistry)", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "Anodic dissolution of aluminum and anodic passivation in [EMIm]Cl-based ionic liquids (2020)", "url": "https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00049259/1388-2481_115_2020_106720.pdf", "source": "Electrochemistry Communications", "verified": "2026-10-03"}
+  ]},
+  {"name": "전위–pH(Pourbaix) 도표", "summary": "부식·부동태·불활성(immunity) 영역을 전위와 pH로 구분하는 도표.", "links": [
+   {"title": "Wikipedia — Pourbaix diagram", "url": "https://en.wikipedia.org/wiki/Pourbaix_diagram", "source": "Wikipedia (영문)", "verified": "2026-12-15"}
+  ]},
+  {"name": "스테인리스강의 부동태 피막", "summary": "Cr2O3 피막에 의한 스테인리스강 내식성.", "links": [
+   {"title": "Wikipedia — Stainless steel", "url": "https://en.wikipedia.org/wiki/Stainless_steel", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "정의만 쓰지 말고 양극 분극곡선(활성–부동태–과부동태)을 반드시 그린다. 전해 양극 관련은 → 109-1-6, 양극 슬라임은 → 106-1-8 답안 참고.",
+ "review_notes": "스테인리스강 부동태에 필요한 최소 Cr 함량 기재값(약 10.5~12%)과 교재의 부동태 원인 이론 명칭을 확인할 것.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

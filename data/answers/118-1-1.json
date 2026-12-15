@@ -1,0 +1,105 @@
+{
+ "id": "118-1-1",
+ "type": "cause",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {
+   "h": "1. 개요(정의)",
+   "guide": "입계부식 = 예민화(Cr 탄화물 입계 석출)로 Cr 결핍층이 선택 부식"
+  },
+  {
+   "h": "2. 발생 기구(반응식·그림)",
+   "guide": "약 450~850℃ Cr23C6 석출 → 입계 인접 Cr < 약 12% 그림"
+  },
+  {
+   "h": "3. 방지 대책(표)",
+   "guide": "저C(L강)·안정화(Ti·Nb)·용체화·안정화 열처리·용접 관리·δ페라이트 6행"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "평가 시험(옥살산·Strauss 등), 나이프라인 어택 주의"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "오스테나이트계 스테인리스강(18Cr-8Ni)을 약 **450~850℃**에 가열·서냉(용접 열영향부 등)하면 결정립계에 Cr 탄화물이 석출되어 입계 인접부에 Cr 결핍층이 생긴다(**예민화, sensitization**). 이 결핍층이 부식 환경에서 선택적으로 침식되는 현상이 **입계부식**이다."
+  },
+  {
+   "h": "2. 발생 기구",
+   "body": "- 석출 반응: 23Cr + 6C → Cr23C6 (입계 우선 석출)\n- C는 확산이 빨라 입내에서 공급되지만 Cr은 확산이 느려 입계 주변 Cr이 부동태 유지 한계(약 12%) 이하로 떨어짐\n- 결과: 입계 = 활성(양극), 입내 = 부동태(음극) → 국부 전지 형성\n\n```\n Cr 농도(%)\n  18 ─────╮         ╭───── 입내\n          │         │\n  12 - - -│- - - - -│- - -  부동태 한계\n          ╰──╮   ╭──╯   ← Cr 결핍층\n             ▼ ▼\n        Cr23C6 (입계)\n```"
+  },
+  {
+   "h": "3. 방지 대책",
+   "body": "| 대책 | 내용 | 원리 |\n|---|---|---|\n| ① 저탄소화 | C 약 0.03% 이하 L강(304L, 316L) 사용 | Cr23C6 생성량 자체를 줄임 |\n| ② 안정화 원소 첨가 | Ti(321), Nb(347) 첨가 — 통상 Ti ≥ 5×C, Nb ≥ 10×C | C를 TiC·NbC로 먼저 고정 |\n| ③ 용체화 처리 | 약 1,010~1,120℃ 가열 후 **급랭(수랭)** | 석출 탄화물 재고용, 예민화 구간 통과 단축 |\n| ④ 안정화 열처리 | 321·347강을 약 850~900℃ 유지 | TiC·NbC 우선 석출로 Cr 탄화물 억제 |\n| ⑤ 용접 관리 | 저입열·층간온도 제한, 냉각 촉진 | HAZ의 예민화 구간 체류시간 단축 |\n| ⑥ 조직 제어 | δ페라이트 일부 함유·듀플렉스강 적용 | 입계 연속성 차단, Cr 확산 빠른 α상에서 결핍 회복 |"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 평가: 옥살산 에칭 시험(스크리닝), 황산-황산동 시험(Strauss), 질산 시험(Huey) 등으로 예민화 여부를 판정한다.\n- 주의: 안정화강도 용접 시 용융선 바로 옆이 고온에서 TiC가 재고용된 뒤 재예민화되는 **나이프라인 어택**이 생길 수 있어 용접 후 안정화 열처리가 필요하다.\n- 기술사 의견: 제강 단계에서 VOD/AOD로 극저C를 확보하는 것이 가장 근본적이고 경제적인 대책이다."
+  }
+ ],
+ "keywords": [
+  "예민화",
+  "Cr23C6",
+  "Cr 결핍층",
+  "L강(304L)",
+  "안정화강(321·347)",
+  "용체화 처리",
+  "나이프라인 어택"
+ ],
+ "theories": [
+  {
+   "name": "입계부식과 예민화",
+   "summary": "Cr 탄화물 입계 석출 → Cr 결핍층 → 선택 부식. 저C·안정화·용체화가 대표 대책.",
+   "links": [
+    {
+     "title": "Wikipedia — Intergranular corrosion",
+     "url": "https://en.wikipedia.org/wiki/Intergranular_corrosion",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Effect of The Degree of Cold Work and Sensitization Time on Intergranular Corrosion Behavior in Austenitic Stainless Steel (2019, Advances in Materials Science)",
+     "url": "https://content.sciendo.com/downloadpdf/journals/adms/19/1/article-p32.pdf",
+     "source": "Advances in Materials Science (오픈액세스)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "예민화 정도의 결정학적 평가",
+   "summary": "입계 성격(대응 입계 등)에 따라 예민화 민감도가 달라진다 — 입계 엔지니어링 대책의 근거.",
+   "links": [
+    {
+     "title": "Crystallographic Evaluation of Susceptibility to Intergranular Corrosion in Austenitic Stainless Steel (2020, Materials)",
+     "url": "https://shizuoka.repo.nii.ac.jp/record/12251/files/200327001.pdf",
+     "source": "Materials (기관 리포지터리)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "스테인리스강·AOD 저탄소 정련",
+   "summary": "L강 제조를 가능하게 한 저 PCO 탈탄 정련.",
+   "links": [
+    {
+     "title": "Wikipedia — Stainless steel",
+     "url": "https://en.wikipedia.org/wiki/Stainless_steel",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Wikipedia — Argon oxygen decarburization",
+     "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "원인(예민화 기구)을 그림으로 먼저 보여야 대책표가 설득력을 갖는다. 스테인리스 분류 → 124-1-1, 오스테나이트계 일반 → 106-1-4 답안 참고.",
+ "review_notes": "예민화 온도 범위, 용체화 온도, Ti·Nb 첨가 비율(5×C, 10×C)과 시험법 명칭(ASTM A262 Practice)을 교재로 확인할 것.",
+ "books": "실전 금속재료 기술사"
+}

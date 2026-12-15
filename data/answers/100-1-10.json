@@ -1,0 +1,35 @@
+{
+ "id": "100-1-10",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "시멘테이션 = 비(卑)한 금속으로 용액 중 귀한 금속 이온을 치환 석출시키는 습식 회수·정액법"},
+  {"h": "2. 원리(반응식·전위차·ΔG)", "guide": "Cu²⁺ + Fe → Cu + Fe²⁺, ΔE°=0.78V, ΔG°=−nFΔE°. 국부전지 그림"},
+  {"h": "3. 속도·영향 인자·적용 예(표)", "guide": "물질이동 율속 1차 속도식, 부반응(H2 발생·Fe³⁺), 적용 예(Cu–Fe, Au–Zn, Zn 정액)"},
+  {"h": "4. 현장 적용·결론", "guide": "Fe 소비 원단위, 제품 순도 한계 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "치환 침전(시멘테이션, cementation)은 침출액에 **이온화 경향이 큰(전위가 낮은) 금속**을 넣어, 용액 중 **더 귀한 금속 이온을 금속으로 석출**시키고 넣은 금속은 대신 용해되는 반응이다.\n- 용도: ① 금속 회수(Cu 침출액 → 고철로 시멘트 구리, 시안 용액 → Zn으로 금), ② 정액(Zn 전해액 중 Cu·Cd·Co를 Zn 분말로 제거)."},
+  {"h": "2. 원리", "body": "**(1) 반응식**\n- 전체: Cu²⁺ + Fe → Cu + Fe²⁺\n- 음극 반응(석출): Cu²⁺ + 2e⁻ → Cu   E° = +0.34 V\n- 양극 반응(용해): Fe → Fe²⁺ + 2e⁻   E° = −0.44 V\n\n**(2) 구동력**\n- ΔE° = 0.34 − (−0.44) = 0.78 V\n- ΔG° = −nFΔE° = −2 × 96,485 C/mol × 0.78 V ≈ −150 kJ/mol → 자발 반응\n- 전위차가 클수록 평형이 거의 완전히 오른쪽으로 치우친다(통상 0.3~0.4 V 이상이면 실용적).\n\n**(3) 국부전지 모델(그림)**\n```\n   용액: Cu²⁺ ──▶ (석출부, 음극)  Cu 석출\n                     │ 전자 이동 e⁻ ↑\n   Fe 표면  ─────────┴──────────  Fe → Fe²⁺ (용해부, 양극)\n   → 하나의 금속 표면 위에 미세 음극·양극이 생겨 단락된 전지처럼 반응\n```"},
+  {"h": "3. 속도·영향 인자·적용 예", "body": "**(1) 속도식** — 대부분 용액 중 귀금속 이온의 확산(물질이동) 율속, 1차 반응\n- ln(C0/C) = k·(A/V)·t   (A: 침전제 표면적, V: 용액량)\n\n**(2) 영향 인자**\n| 인자 | 영향 |\n|---|---|\n| 전위차 | 클수록 구동력·완결도 증가 |\n| 침전제 표면적·입도 | 분말·박판일수록 빠름(A/V↑) |\n| 교반·유속 | 확산층 축소 → 속도 증가 |\n| pH·Fe³⁺·용존 O2 | 부반응으로 침전제 낭비: Fe + 2H⁺ → Fe²⁺ + H2, Fe + 2Fe³⁺ → 3Fe²⁺ |\n| 석출물 피복 | 치밀하게 덮이면 반응 저하 → 다공성 석출 유리 |\n\n**(3) 적용 예**\n| 계 | 반응 | 용도 |\n|---|---|---|\n| Cu–Fe | Cu²⁺ + Fe → Cu + Fe²⁺ | 저품위 침출액에서 시멘트 구리 회수 |\n| Au–Zn | 2Au(CN)2⁻ + Zn → 2Au + Zn(CN)4²⁻ | Merrill–Crowe 금 회수 |\n| Cu·Cd–Zn | Cd²⁺ + Zn → Cd + Zn²⁺ | 아연 전해액 정액 |"},
+  {"h": "4. 현장 적용·결론", "body": "- Fe 이론 소비량은 Cu 1 kg당 55.85/63.55 ≈ 0.88 kg이지만, 산·Fe³⁺ 부반응 때문에 실제로는 그보다 상당히 많이 든다(통상 수 배 이내).\n- 시멘트 구리는 Fe 등이 섞여 순도가 낮아 건식 용련에 재투입하며, 대규모에서는 SX–EW로 대체되는 추세다.\n- 기술사 의견: 시멘테이션은 설비가 간단해 회수·정액에 유용하나, 침전제 원단위와 제품 순도가 한계이므로 용액 산도·Fe³⁺ 관리가 경제성의 핵심이다."}
+ ],
+ "keywords": ["시멘테이션", "치환 석출", "표준전극전위", "ΔG° = −nFE°", "국부전지", "Merrill–Crowe"],
+ "theories": [
+  {"name": "시멘테이션(치환 석출)", "summary": "덜 귀한 금속으로 귀한 금속 이온을 환원·석출하는 습식 회수법.", "links": [
+   {"title": "Wikipedia — Cementation (metallurgy)", "url": "https://en.wikipedia.org/wiki/Cementation_(metallurgy)", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Wikipedia — Single displacement reaction", "url": "https://en.wikipedia.org/wiki/Single_displacement_reaction", "source": "Wikipedia (영문)", "verified": "2026-12-15"}
+  ]},
+  {"name": "표준전극전위와 구동력", "summary": "E° 차이로 치환 가능 여부와 ΔG°를 판단.", "links": [
+   {"title": "Wikipedia — Standard electrode potential (data page)", "url": "https://en.wikipedia.org/wiki/Standard_electrode_potential_(data_page)", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "Zn 분말에 의한 금 회수", "summary": "시안 용액에서 Zn 분말로 금을 치환 석출하는 Merrill–Crowe 공정.", "links": [
+   {"title": "Wikipedia — Merrill–Crowe process", "url": "https://en.wikipedia.org/wiki/Merrill%E2%80%93Crowe_process", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "위키백과: Hydrometallurgy", "url": "https://en.wikipedia.org/wiki/Hydrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "강의 침탄(cementation, 표면 탄소 침투)과 혼동하지 말 것 — 습식제련의 치환 석출이다. 아연 정액 공정은 → 136-1-4 답안 참고.",
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+}

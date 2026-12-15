@@ -1,0 +1,37 @@
+{
+ "id": "118-1-10",
+ "type": "compare",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "환원제련 = 산화물·염화물에서 환원제로 금속을 얻는 건식제련. 환원제 종류로 3가지 구분"},
+  {"h": "2. 원리(엘링감 도표)", "guide": "ΔG° 선의 상하 관계 = 환원 가능 조건. 엘링감 개략도 1개"},
+  {"h": "3. 3가지 방법(비교표)", "guide": "탄소(C·CO) 환원 / 수소 환원 / 금속열 환원 — 반응식·대상 금속·장단점"},
+  {"h": "4. 현장 적용·결론", "guide": "환원제 선택 기준(친화력·순도·원가), 수소환원 탄소중립 동향 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "환원제련은 광석(또는 배소로 얻은 산화물·염화물)을 고온에서 **환원제**와 반응시켜 금속을 얻는 건식제련이다.\n- 환원제의 종류에 따라 ① **탄소(C·CO) 환원**, ② **수소 환원**, ③ **금속열 환원**의 3가지로 구분한다.\n- 어느 환원제를 쓸지는 대상 금속의 산소 친화력(산화물의 안정도)으로 결정된다."},
+  {"h": "2. 원리 — 엘링감 도표", "body": "- 일반식: MO + R = M + RO,  ΔG° = ΔG°(RO 생성) − ΔG°(MO 생성) < 0 이면 환원 가능\n- 엘링감 도표에서 **아래쪽 선의 원소가 위쪽 산화물을 환원**한다.\n```\n ΔG°(kJ/mol O2)\n   0 ┤ Cu2O ─────────────────\n     │ NiO ──────────────\n     │ FeO ───────────\n     │ ZnO ─────────        ╲  2C+O2=2CO (온도↑ 하강)\n     │ Cr2O3 ─────────        ╲\n     │ TiO2 ─────────           ╲\n     │ Al2O3 ────────            \n     │ MgO / CaO ───── (가장 안정)\n     └────────────────────────── T(℃)\n```\n- 2C + O2 = 2CO 선은 온도가 오를수록 내려가므로, 고온일수록 C가 더 안정한 산화물까지 환원할 수 있다. Ti·Al·Mg처럼 C로 환원 시 탄화물이 생기거나 너무 고온이 필요한 금속은 금속열 환원·전해를 쓴다."},
+  {"h": "3. 3가지 환원제련 방법", "body": "| 구분 | ① 탄소(C·CO) 환원 | ② 수소 환원 | ③ 금속열 환원 |\n|---|---|---|---|\n| 대표 반응 | Fe2O3 + 3CO → 2Fe + 3CO2 / ZnO + C → Zn(g) + CO | WO3 + 3H2 → W + 3H2O / MoO3 + 3H2 → Mo + 3H2O | Cr2O3 + 2Al → 2Cr + Al2O3 / TiCl4 + 2Mg → Ti + 2MgCl2 |\n| 대상 금속 | Fe, Zn, Pb, Sn, Cu, Ni 등 | W, Mo, Co, Ge 등 고순도 분말 | Cr, Ti, Zr, U, 희토류, Mg(Si 환원) |\n| 장점 | 환원제·연료 겸용, 가장 저렴, 대량생산 | 탄소 오염 없음, 고순도 분말 | 매우 안정한 산화물·염화물도 환원, 발열반응 |\n| 단점 | 탄소 흡수(선철 C 약 4%), CO2 배출 | H2 원가, 평형상 H2O 제거 필요, 폭발 위험 | 환원제(Al·Mg·Ca) 고가, 회분식 |\n| 대표 설비 | 고로, 레토르트, ISP로 | 관상로(보트) | 반응 용기(테르밋·Kroll 반응기) |\n\n- 탄소 환원은 다시 **직접 환원**(고체 C와 반응)과 **간접 환원**(CO 가스와 반응)으로 나눠 쓰면 가점 요소가 된다."},
+  {"h": "4. 현장 적용·결론", "body": "- 환원제 선택 기준: ① 대상 산화물보다 산소 친화력이 클 것, ② 제품 오염(탄화물·잔류 환원제)이 적을 것, ③ 원가·생산성.\n- 동향: 탄소중립을 위해 철광석 수소환원(DRI·수소환원제철)과 바이오탄 활용이 확대되고 있다.\n- 기술사 의견: 엘링감 도표 한 장으로 '어떤 금속에 어떤 환원제'가 결정되므로, 답안에 도표와 반응식을 함께 제시하는 것이 핵심이다."}
+ ],
+ "keywords": ["환원제련", "엘링감 도표", "탄소 환원", "수소 환원", "금속열 환원", "직접·간접 환원"],
+ "theories": [
+  {"name": "엘링감 도표와 환원 조건", "summary": "산화물 생성 ΔG°–T 선으로 환원 가능 여부와 필요 온도를 판단. C→CO 선의 음의 기울기가 탄소 환원의 근거.", "links": [
+   {"title": "Wikipedia — Ellingham diagram", "url": "https://en.wikipedia.org/wiki/Ellingham_diagram", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "위키백과: Pyrometallurgy", "url": "https://en.wikipedia.org/wiki/Pyrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "탄소 열환원", "summary": "탄소·CO에 의한 산화물 환원(제철·아연 등)의 일반 원리.", "links": [
+   {"title": "Wikipedia — Carbothermic reaction", "url": "https://en.wikipedia.org/wiki/Carbothermic_reaction", "source": "Wikipedia (영문)", "verified": "2026-12-15"},
+   {"title": "Wikipedia — Smelting", "url": "https://en.wikipedia.org/wiki/Smelting", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "금속열 환원", "summary": "Al·Mg 등 활성 금속으로 안정 산화물·염화물을 환원(테르밋, Kroll법).", "links": [
+   {"title": "Wikipedia — Aluminothermic reaction", "url": "https://en.wikipedia.org/wiki/Aluminothermic_reaction", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Wikipedia — Kroll process", "url": "https://en.wikipedia.org/wiki/Kroll_process", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "교재에 따라 '3가지'를 탄소·수소·금속열 대신 '직접환원·간접환원·금속열환원' 등으로 나누기도 하므로 표 아래 보충 한 줄로 양쪽을 모두 커버한다. 납의 환원반응은 → 109-2-1 답안 참고.",
+ "review_notes": "교재(비철금속 고온제련 원리)가 환원제련 3가지를 어떤 기준(환원제 종류 vs 직접·간접)으로 분류하는지 확인할 것.",
+ "books": "비철금속 고온제련 원리"
+}

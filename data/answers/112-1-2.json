@@ -1,0 +1,110 @@
+{
+ "id": "112-1-2",
+ "type": "factor",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {
+   "h": "1. 개요(정의)",
+   "guide": "응고 = 핵생성 + 성장. 결정립 크기·형태(주상정/등축정)는 두 속도의 비로 결정"
+  },
+  {
+   "h": "2. 원리(핵생성 식·N·G 곡선)",
+   "guide": "ΔG*, r* 식 + 과냉도에 따른 핵생성속도 N·성장속도 G 곡선(Tammann)"
+  },
+  {
+   "h": "3. 영향 요인(표)",
+   "guide": "과냉도·냉각속도·이질핵·합금조성(조성적 과냉)·온도구배·유동·주입온도 6~7행"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "접종(결정립 미세화제), EMS, 저과열 주조로 등축정 확대"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "금속의 응고는 액상 속에 고상의 **핵이 생성(핵생성)**되고 그 핵이 **성장**하는 과정이다. 응고 후 결정립의 크기와 형태(칠정·주상정·등축정)는 **핵생성속도(N)와 성장속도(G)의 비**로 결정되며, N이 클수록 미세한 결정립을 얻는다."
+  },
+  {
+   "h": "2. 원리",
+   "body": "**(1) 균질 핵생성**\n- 임계 핵 반경 r* = 2γSL/ΔGv, 핵생성 장벽 ΔG* = 16πγSL³ / (3ΔGv²)\n- ΔGv ≈ ΔHf·ΔT/Tm → **과냉도 ΔT가 클수록** r*·ΔG*가 작아져 핵생성이 쉬워짐\n- 불균질 핵생성: ΔG*het = ΔG*hom·f(θ), f(θ) = (2+cosθ)(1−cosθ)²/4 → 접촉각 θ가 작을수록(주형벽·접종제) 유리\n\n**(2) 과냉도와 N·G (Tammann)**\n```\n 속도\n  ↑      N(핵생성)\n  │        ╱‾‾╲\n  │  G   ╱      ╲\n  │  ╱‾‾╲╱        ╲\n  │ ╱    ╳          ╲\n  └──────────────────────→ 과냉도 ΔT\n   소ΔT: G>N → 조대립   대ΔT: N>G → 미세립\n```"
+  },
+  {
+   "h": "3. 결정 형성에 영향을 주는 요인",
+   "body": "| 요인 | 영향 |\n|---|---|\n| ① 과냉도(ΔT) | ΔT↑ → 핵생성속도 급증 → 결정립 미세화 |\n| ② 냉각속도 | 빠를수록 과냉 증가 → 미세립(금형·수랭 주형), 느리면 조대립(사형) |\n| ③ 이질핵(불균질 핵) | 주형벽, 개재물, 접종제(Al의 Ti-B, 주철의 Fe-Si)가 핵생성 장벽을 낮춤 |\n| ④ 합금 조성·용질 | 용질 농화 → **조성적 과냉** 발생, G/R < ΔT0/D 이면 평활계면 → 셀·수지상 → 등축정 |\n| ⑤ 온도구배(G)·성장속도(R) | G/R↓ → 주상정에서 등축정 천이(CET), G·R↑ → 미세 수지상(2차 수지상 간격↓) |\n| ⑥ 유동·교반 | 수지상 가지 절단·이동(EMS, 기계 진동) → 등축정 핵 공급 |\n| ⑦ 주입온도(과열도) | 과열도↓ → 핵 잔존·조기 과냉 → 등축정 증가, 과열도↑ → 주상정 발달 |"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 강괴·연주: 저과열 주조 + 전자기 교반(EMS)으로 등축정율을 높여 중심편석·중심공극을 줄인다.\n- 비철 주조: Al 합금에 Ti-B 미세화제, Al-Si에 Na·Sr 개량처리로 조직 제어.\n- 기술사 의견: 결정립 제어의 핵심은 '과냉을 언제·어디서 만들고 핵을 얼마나 공급하느냐'이며, 연주에서는 과열도·냉각수량·EMS 조건을 함께 관리해야 한다."
+  }
+ ],
+ "keywords": [
+  "핵생성·성장",
+  "과냉도",
+  "불균질 핵생성",
+  "조성적 과냉",
+  "G/R",
+  "등축정 천이(CET)",
+  "접종"
+ ],
+ "theories": [
+  {
+   "name": "핵생성 이론",
+   "summary": "임계 반경·핵생성 장벽과 과냉도의 관계, 균질/불균질 핵생성의 차이.",
+   "links": [
+    {
+     "title": "Wikipedia — Classical nucleation theory",
+     "url": "https://en.wikipedia.org/wiki/Classical_nucleation_theory",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Undercooling and Nucleation during Solidification. (1995, ISIJ International)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/35/6/35_6_580/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "수지상 성장과 등축정",
+   "summary": "조성적 과냉에 의한 수지상 성장, 주상정→등축정 천이 조건.",
+   "links": [
+    {
+     "title": "Wikipedia — Dendrite (metal)",
+     "url": "https://en.wikipedia.org/wiki/Dendrite_(metal)",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    },
+    {
+     "title": "Wikipedia — Equiaxed crystals",
+     "url": "https://en.wikipedia.org/wiki/Equiaxed_crystals",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "name": "응고와 결정립 미세화",
+   "summary": "응고 일반과 접종에 의한 결정립 미세화 실무.",
+   "links": [
+    {
+     "title": "Wikipedia — Freezing",
+     "url": "https://en.wikipedia.org/wiki/Freezing",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Wikipedia — Grain refinement",
+     "url": "https://en.wikipedia.org/wiki/Grain_refinement",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "요인만 나열하지 말고 핵생성식(ΔG*·r*)에서 과냉도·이질핵 효과를 끌어낸다. 등축정 생성기구 → 103-1-2, 강의 응고 과정 → 97-1-1 답안 참고.",
+ "books": "실전 금속재료 기술사"
+}

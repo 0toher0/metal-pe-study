@@ -1,0 +1,35 @@
+{
+ "id": "109-1-5",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "조동 산화정련(정제로) 목적과, As·Sb·Bi가 산화만으로 잘 안 빠지는 이유"},
+  {"h": "2. 원리(반응식)", "guide": "산화 → 산성 산화물(As2O5·Sb2O5) → 염기성 플럭스와 결합해 비산염·안티몬산염 슬래그"},
+  {"h": "3. 첨가 화합물의 종류(표)", "guide": "Na2CO3(소다회), CaO(석회석), 필요 시 NaNO3 등 산화제·CaF2 — 대상 원소·생성물·주의점"},
+  {"h": "4. 현장 적용·결론", "guide": "Bi는 건식 제거 한계 → 전해정련 의존, 원료 단계 As 관리 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "조동(약 98.5~99.5% Cu)의 산화정련은 정제로(양극로)에서 공기를 불어넣어 S·Fe·Zn·Pb 등 Cu보다 산소 친화력이 큰 불순물을 산화·슬래그화한 뒤, 환원(포울링)하여 양극동을 만드는 공정이다.\n- **As·Sb·Bi**는 Cu와 산소 친화력이 비슷하거나 Cu에 잘 녹아 공기 산화만으로는 제거가 어렵다. 그래서 산화물을 화학적으로 붙잡는 **염기성 플럭스(화합물)** 를 첨가한다."},
+  {"h": "2. 원리", "body": "**(1) 산화** — 용동 중 산소(Cu2O 형태)로 산화\n- 2[As] + 5[O] → As2O5,  2[Sb] + 5[O] → Sb2O5 (일부는 As2O3·Sb2O3로 휘발)\n\n**(2) 염기성 플럭스와 결합(고정)**\n- Na2CO3 → Na2O + CO2\n- As2O5 + 3Na2O → 2Na3AsO4 (비산나트륨)\n- Sb2O5 + 3Na2O → 2Na3SbO4 (안티몬산나트륨)\n- As2O5 + 3CaO → Ca3(AsO4)2 (비산칼슘)\n- 산성 산화물을 염기성 산화물과 결합시켜 슬래그 중 활동도를 낮춤 → 평형이 제거 쪽으로 이동\n\n```\n   플럭스(Na2CO3·CaO) 투입 ↓      공기 ↓(랜스)\n   ┌──────────────────────────────┐\n   │ ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒ │ ← 염기성 슬래그: Na3AsO4·Na3SbO4 포집\n   │ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~ │ ← 용동(약 1,150~1,200℃): [As][Sb][Bi] + [O]\n   └──────────────────────────────┘\n```"},
+  {"h": "3. 첨가 화합물의 종류", "body": "| 첨가 화합물 | 대상 | 생성물·작용 | 주의점 |\n|---|---|---|---|\n| 탄산나트륨(Na2CO3, 소다회) | As, Sb (주력) | 비산·안티몬산 나트륨 슬래그 | 내화물(산성) 침식, 소량 반복 첨가 |\n| 산화칼슘(CaO)·석회석(CaCO3) | As, Sb | 비산칼슘·안티몬산칼슘 | 슬래그 융점 상승 → 소다회와 혼용 |\n| 산화제(NaNO3 등) | As, Sb 산화 촉진 | 산소 공급으로 5가 산화물 생성 | 과산화 시 Cu2O 손실 증가 |\n| 형석(CaF2) 등 | 슬래그 유동성 | 염기성 슬래그 융점 저하 | 노재 침식 |\n| 규산(SiO2) | Pb(참고) | 규산납 슬래그 | As·Sb에는 효과 작음 |\n\n- **Bi**: 산소 친화력이 Cu와 비슷하고 휘발·슬래그화가 모두 어려워 산화정련에서는 염기성 플럭스로 일부만 제거된다. 대부분은 용련·전로 단계의 휘발과 **전해정련**(슬라임·전해액 정액)에서 처리한다."},
+  {"h": "4. 현장 적용·결론", "body": "- As가 많으면 전해정련에서 전해액 오염·부유 슬라임(As–Sb–Bi 산화물)으로 음극 품질이 나빠지므로, 정제로 단계 소다 처리와 전해액 탈동·탈비소 정액을 함께 운영한다.\n- 기술사 의견: 고As 정광이 늘어나는 추세라 정제로 플럭스 처리만으로는 한계가 있으며, 배소·용련 단계에서 As를 먼저 휘발·고정하는 원료 단계 관리가 함께 필요하다."}
+ ],
+ "keywords": ["산화정련", "소다회(Na2CO3)", "석회(CaO)", "비산나트륨", "안티몬산염", "염기성 플럭스"],
+ "theories": [
+  {"name": "조동 정제(산화–포울링)", "summary": "정제로에서 공기 산화로 불순물을 슬래그화하고 환원제(포울링)로 산소를 제거해 양극동 제조.", "links": [
+   {"title": "Wikipedia — Poling (metallurgy)", "url": "https://en.wikipedia.org/wiki/Poling_(metallurgy)", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Numerical Modeling of Copper Reduction in Fire Refining Process (2016, AMM)", "url": "http://journals.pan.pl/Content/91823/PDF/10172%20Volume%2061%20Issue%202-10%20paper.%20pdf.pdf", "source": "Archives of Metallurgy and Materials", "verified": "2026-10-03"}
+  ]},
+  {"name": "동 제련 중 비소 거동", "summary": "고비소 동정광에서 As 제거 방법(배소 휘발·고정 등)을 정리한 리뷰.", "links": [
+   {"title": "Discussion on arsenic removal in arsenic-containing copper concentrate (2024, Discover Minerals)", "url": "https://link.springer.com/content/pdf/10.1007/s44346-024-00003-y.pdf", "source": "Discover Minerals", "verified": "2026-10-03"}
+  ]},
+  {"name": "매트·조동 단계", "summary": "매트 → 전로 → 조동으로 이어지는 흐름에서 불순물 분배.", "links": [
+   {"title": "Wikipedia — Matte (metallurgy)", "url": "https://en.wikipedia.org/wiki/Matte_(metallurgy)", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "조연(Pb)의 Bi 제거(Ca·Mg 첨가, Kroll–Betterton)와 혼동하지 말 것 — 그건 납 정련이다(→ 115-1-5 답안 참고). 전해정련 단계 처리는 → 106-1-8 답안 참고.",
+ "review_notes": "조동 산화정련에서 Bi 제거용으로 교재가 제시하는 첨가 화합물(소다회·석회 외 별도 화합물 여부)을 확인할 것.",
+ "books": "비철금속 고온제련 원리"
+}

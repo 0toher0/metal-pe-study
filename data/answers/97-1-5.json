@@ -1,0 +1,105 @@
+{
+ "id": "97-1-5",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-16",
+ "frame": [
+  {
+   "h": "1. 개요(정의)",
+   "guide": "시효경화 = 용체화·급랭한 과포화 고용체에서 시간 경과에 따라 미세 석출물이 생겨 경화"
+  },
+  {
+   "h": "2. 원리(상태도·석출 순서)",
+   "guide": "Al-Cu 상태도 개략, SSSS → GP대 → θ'' → θ' → θ(CuAl2)"
+  },
+  {
+   "h": "3. 시효 곡선·특징(그림·표)",
+   "guide": "경도-시효시간 곡선(과시효), 자연/인공시효, 2xxx·6xxx·7xxx 비교"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "T4·T6 조질, 급랭 민감도, 항공·자동차 적용"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "Al 합금의 시효경화(age hardening)는 고온에서 용질을 충분히 고용시킨 뒤(**용체화 처리**) 급랭하여 **과포화 고용체**를 만들고, 이를 상온(자연시효) 또는 약 100~200℃(인공시효)에 유지하면 시간이 지남에 따라 미세한 석출물(또는 GP대)이 생겨 강도·경도가 증가하는 현상이다. 1906년 Wilm이 Al-Cu-Mg 합금(두랄루민)에서 발견했다."
+  },
+  {
+   "h": "2. 원리",
+   "body": "**(1) 성립 조건**: 온도가 내려갈수록 고용도가 크게 감소할 것 (Al-Cu: 공정온도 약 548℃에서 Cu 최대 약 5.6% 고용 → 상온 부근 극소)\n\n```\n 온도(℃)\n   ↑        L\n 548 ─ α ──●───── 공정선\n   │  α   ╲  α + θ(CuAl2)\n   │  ↑ 용체화 ╲ 고용한도선\n   │  ↓ 급랭    ╲\n   │  시효(석출)\n   └──┬───────────→ Cu(wt%)\n     약 4 (2xxx 조성)\n```\n\n**(2) 석출 순서 (Al-Cu)**\n- SSSS(과포화 고용체) → GP대(GP I, Cu 원자 판상 집합) → θ''(GP II, 정합) → θ'(반정합) → θ(CuAl2, 비정합 평형상)\n- 정합 석출물은 주변에 **정합 변형장**을 만들어 전위 이동을 강하게 방해 → 최고 경도는 θ''~θ' 단계"
+  },
+  {
+   "h": "3. 시효 곡선과 특징",
+   "body": "```\n 경도\n  ↑            최고(peak) 시효\n  │          ╱‾‾‾‾╲\n  │        ╱        ╲  과시효(연화)\n  │      ╱            ╲___\n  │ ___╱ 아시효(underaged)\n  └────────────────────────→ log 시효시간\n```\n- 아시효: 전위가 미세 석출물을 **절단(cutting)**\n- 과시효: 석출물 조대화(Ostwald ripening)·간격 증가 → 전위가 **우회(Orowan bypass)**, Δτ ≈ Gb/L 로 강화량 감소\n\n| 계열 | 주 합금원소 | 주 강화상(예) | 대표 합금·용도 |\n|---|---|---|---|\n| 2xxx | Cu(-Mg) | θ'(Al2Cu), S'(Al2CuMg) | 2024 — 항공기 동체 |\n| 6xxx | Mg-Si | β''(Mg-Si계) | 6061·6063 — 압출재·자동차 |\n| 7xxx | Zn-Mg(-Cu) | η'(MgZn2계) | 7075 — 항공 구조재(최고 강도) |\n\n- 시효 조건: 자연시효(T4), 인공시효 최고 경도(T6), 과시효(T7: 응력부식 저항 향상)"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 급랭 지연(급랭 민감도)이 크면 입계에 조대 석출·무석출대(PFZ)가 생겨 강도·내식성이 떨어지므로 담금질 이송 시간을 짧게 관리한다.\n- 7xxx계는 최고 강도(T6)보다 약간 과시효(T73 등)로 응력부식균열 저항을 확보하는 것이 실무다.\n- 기술사 의견: 경량화 수요로 6xxx·7xxx 판재 적용이 확대되고 있으며, 스크랩 재활용 시 Fe·Si 불순물 증가가 석출 거동을 바꾸므로 용탕 정련·성분 관리가 중요해지고 있다."
+  }
+ ],
+ "keywords": [
+  "시효경화",
+  "용체화 처리",
+  "과포화 고용체",
+  "GP대",
+  "θ''·θ'",
+  "과시효(Orowan)",
+  "T4·T6"
+ ],
+ "theories": [
+  {
+   "name": "석출경화 원리",
+   "summary": "용체화-급랭-시효, 정합 석출물에 의한 강화와 과시효 연화.",
+   "links": [
+    {
+     "title": "Wikipedia — Precipitation hardening",
+     "url": "https://en.wikipedia.org/wiki/Precipitation_hardening",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Wikipedia — Ostwald ripening",
+     "url": "https://en.wikipedia.org/wiki/Ostwald_ripening",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "6xxx계 석출강화",
+   "summary": "Al-Mg-Si계의 석출 순서와 공정·석출강화 리뷰, 급랭 민감도.",
+   "links": [
+    {
+     "title": "Processing and precipitation strengthening of 6xxx series aluminium alloys: A review (2020, International Journal of Materials Science)",
+     "url": "https://www.mechanicaljournals.com/materials-science/article/10/1-1-11-481.pdf",
+     "source": "International Journal of Materials Science (오픈액세스)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Relating Quench Sensitivity to Microstructure in 6000 Series Aluminium Alloys (2011, MATERIALS TRANSACTIONS)",
+     "url": "https://www.jstage.jst.go.jp/article/matertrans/52/5/52_L-MZ201111/_pdf",
+     "source": "MATERIALS TRANSACTIONS (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "강화 기구(절단·Orowan)",
+   "summary": "석출물 절단과 Orowan 우회 기구, 강화량과 석출물 간격의 관계.",
+   "links": [
+    {
+     "title": "Wikipedia — Strengthening mechanisms of materials",
+     "url": "https://en.wikipedia.org/wiki/Strengthening_mechanisms_of_materials",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-15"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "석출 순서(GP대 → θ'' → θ' → θ)와 시효 곡선(과시효) 그림이 핵심 득점 요소다. Mg 석출경화 원소 → 109-1-1, 석출경화·분산강화 비교 → 121-2-1 답안 참고.",
+ "review_notes": "Al-Cu 공정온도·최대 고용도(약 548℃, 5.6%)와 계열별 강화상 명칭, 조질 기호(T73 등)를 교재로 확인할 것.",
+ "books": "실전 금속재료 기술사"
+}

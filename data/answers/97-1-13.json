@@ -1,0 +1,36 @@
+{
+ "id": "97-1-13",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(해리압 정의)", "guide": "해리압 = 탄산염이 분해 평형에 있을 때의 CO2 분압. 결론(일정 T → pCO2 일정)을 먼저 선언"},
+  {"h": "2. 평형상수에 의한 설명", "guide": "K = a_CaO·pCO2/a_CaCO3 → 고체 순물질 a=1 → K = pCO2 = f(T)만"},
+  {"h": "3. 상률에 의한 설명·수치 예(표·그림)", "guide": "F = C − P + 2 = 1 → T를 정하면 p 결정. 주어진 식으로 온도별 pCO2 표, pCO2=1 atm 온도"},
+  {"h": "4. 현장 의미(결론)", "guide": "석회 소성로 온도·CO2 분압 관리 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "해리압(분해압)이란 CaCO3가 CaO와 CO2로 분해하는 반응이 평형일 때 기상의 **CO2 분압**이다.\n- CaCO3(s) = CaO(s) + CO2(g),  log K = −8800/T + 7.52\n- 결론: 고체 CaCO3·CaO가 공존하는 한, **해리압은 온도만으로 정해지고 CaCO3·CaO의 양과 무관하게 일정**하다."},
+  {"h": "2. 평형상수에 의한 설명", "body": "- K = (a_CaO · p_CO2) / a_CaCO3\n- CaCO3와 CaO는 서로 거의 고용하지 않는 **순수 고체** → 표준상태 활동도 a_CaO = a_CaCO3 = 1\n- 따라서 **K = p_CO2** (atm 기준)\n- K는 ΔG° = −RT ln K 로 정해지며 ΔG°는 온도만의 함수 → 일정 온도에서 K 일정 → **p_CO2(해리압) 일정**\n- 식의 기울기에서 ΔH° ≈ 2.303 × 8.314 × 8800 ≈ 168 kJ/mol (흡열) → 온도가 오르면 해리압이 급격히 증가"},
+  {"h": "3. 상률에 의한 설명·수치 예", "body": "**(1) Gibbs 상률**\n- 성분 수 C = 2 (CaO, CO2),  상 수 P = 3 (CaCO3 고체, CaO 고체, 가스)\n- 자유도 F = C − P + 2 = 2 − 3 + 2 = **1** → 온도를 정하면 압력은 자동으로 결정(1변계)\n\n**(2) 주어진 식으로 계산**\n| T(K) | log p_CO2 = −8800/T + 7.52 | p_CO2(atm) |\n|---|---|---|\n| 1,000 | −1.28 | 약 0.052 |\n| 1,100 | −0.48 | 약 0.33 |\n| 1,170 | ≈ 0 | **1.0** (약 897℃) |\n| 1,273 | +0.61 | 약 4.0 |\n\n```\n log p_CO2\n   +1 ┤          ╱  CaO 안정(분해)\n    0 ┼ ─ ─ ─ ─╳─ ─ ─  p = 1 atm @ 약 1,170 K\n   −1 ┤     ╱   CaCO3 안정\n      └────┴────┴────▶ 1/T 감소(온도↑)\n```\n- 실제 기상 p_CO2 < 해리압 → 분해 진행, p_CO2 > 해리압 → 역반응(재탄산화)"},
+  {"h": "4. 현장 의미(결론)", "body": "- 석회 소성로(샤프트 킬른·로터리 킬른)는 노내 CO2 분압이 높으므로 해리압이 1 atm을 넘는 약 900℃ 이상, 실제로는 전열·속도를 위해 그보다 높은 온도로 운전한다.\n- 기술사 의견: 해리압 개념은 석회석 하소뿐 아니라 MgCO3·탄산염 광석 배소, 고로 내 석회석 분해 위치를 판단하는 공통 도구이며, 생석회를 직접 장입하면 노내 흡열을 줄일 수 있다."}
+ ],
+ "keywords": ["해리압", "CaCO3 하소", "평형상수 K = pCO2", "순수 고체 활동도 1", "Gibbs 상률 F=1", "석회 소성"],
+ "review_notes": "주어진 logK 식의 압력 단위(atm 기준 여부)를 문제지 원문으로 확인할 것.",
+ "theories": [
+  {"name": "탄산염 해리 평형", "summary": "CaCO3–CaO–CO2 평형에서 CO2 분압이 온도만의 함수임(소성 평형).", "links": [
+   {"title": "Wikipedia — Calcium carbonate", "url": "https://en.wikipedia.org/wiki/Calcium_carbonate", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Limestone in flue gas desulphurization in oxygen-enriched atmospheres — Part I: The effect of CO2 on limestone calcination (2012)", "url": "http://journals.pan.pl/Content/84717/PDF/05-paper-Kochel.pdf", "source": "Chemical and Process Engineering", "verified": "2026-10-03"}
+  ]},
+  {"name": "Gibbs 상률", "summary": "F = C − P + 2. 3상 공존 2성분계는 1변계라 온도가 압력을 결정한다.", "links": [
+   {"title": "Wikipedia — Phase rule", "url": "https://en.wikipedia.org/wiki/Phase_rule", "source": "Wikipedia (영문)", "verified": "2026-12-15"}
+  ]},
+  {"name": "석회 소성로", "summary": "샤프트·병류 축열식(PFR) 킬른의 하소 모델링과 운전 온도.", "links": [
+   {"title": "Wikipedia — Lime kiln", "url": "https://en.wikipedia.org/wiki/Lime_kiln", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Modelling of Limestone Calcination for Optimisation of PFR Kiln (2023, Archives of Mining Sciences)", "url": "http://journals.pan.pl/Content/123702/PDF/Archiwum-67-2-01-Noaparast.pdf", "source": "Archives of Mining Sciences", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "'고체 활동도 = 1 → K = pCO2'와 '상률 F = 1' 두 근거를 모두 쓰면 완성도가 높다. 광석 배소(예비처리)는 → 106-1-6 답안 참고.",
+ "books": "제철제강공학(양훈영) / 비철금속 고온제련 원리(제련 열역학)"
+}

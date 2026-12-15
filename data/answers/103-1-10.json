@@ -1,0 +1,35 @@
+{
+ "id": "103-1-10",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "ZnO 탄소 환원 = Zn 비점(907℃) 이상에서 Zn 증기로 환원 → 응축. 증류제련"},
+  {"h": "2. 환원과정(화학식)", "guide": "직접환원, 간접환원(CO), Boudouard 재생 3식 + 전체식. 재산화 역반응"},
+  {"h": "3. 열역학 조건·특징(표·그림)", "guide": "고온·고CO/CO2 필요, 재산화 방지 급랭 응축. 레토르트 개략도와 단계표"},
+  {"h": "4. 현장 적용·결론", "guide": "레토르트·전열증류·ISP 비교, 습식 RLE와 비교 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "산화아연(ZnO, 배소광)의 건식제련은 탄소(코크스)로 ZnO를 환원하는 방법이다.\n- 환원 온도(약 1,000~1,300℃)가 Zn의 **비점(약 907℃)** 보다 높으므로 Zn은 **증기**로 생성되고, 이를 응축기에서 액체 Zn으로 회수한다(증류제련).\n- 따라서 '환원'과 함께 '증기 Zn의 재산화 방지'가 공정의 핵심이다."},
+  {"h": "2. 환원과정(화학식)", "body": "**(1) 직접환원** (고체 C와 접촉)\n- ZnO(s) + C(s) → Zn(g) + CO(g)\n\n**(2) 간접환원** (실제 주 반응 — CO 가스 매개)\n- ZnO(s) + CO(g) → Zn(g) + CO2(g)\n\n**(3) CO 재생(Boudouard 반응)**\n- CO2(g) + C(s) → 2CO(g)  (흡열, 고온에서 우세)\n\n**(4) 전체 반응** = (2) + (3) → ZnO + C → Zn(g) + CO (강한 흡열 → 외부 가열 필요)\n\n**(5) 재산화(역반응, 냉각 시)**\n- Zn(g) + CO2(g) → ZnO(s) + CO(g)\n- 온도가 떨어지면 역반응이 진행해 ZnO 분말(블루 파우더)이 생기므로, CO2를 적게 하고 응축기에서 급랭한다."},
+  {"h": "3. 열역학 조건과 특징", "body": "```\n  ZnO + 코크스\n   ┌──────────────┐        ┌──────────┐\n   │ ░░░░░░░░░░░░ │═══════▶│          │═══▶ CO 가스(연소)\n   │ ░░░░░░░░░░░░ │ Zn(g)  │          │\n   └──────────────┘ + CO   └────┬─────┘\n    ↑ 레토르트(약 1,100~1,300℃,   ↓ 액체 Zn(약 420~500℃)\n      외부 가열)                  응축기\n```\n| 조건 | 이유 |\n|---|---|\n| 고온(ZnO + C 반응이 약 950℃ 이상에서 자발) | 흡열 반응, ΔG° < 0 되는 온도 확보 |\n| 높은 CO/CO2 비 | 간접환원 평형이 Zn 쪽으로, 재산화 억제 |\n| 과잉 탄소 | Boudouard 반응으로 CO2를 CO로 계속 재생 |\n| 급랭 응축 | Zn(g) + CO2 재산화·블루 파우더 방지 |\n| 밀폐 용기 | 공기 혼입 시 Zn 증기 연소·손실 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 공정: 수평·수직 레토르트(외열), 전열 증류, ISP(용광로 + 납 스플래시 응축기 — 연소열 이용, Pb–Zn 동시 생산).\n- 현재 아연은 대부분 습식(배소–침출–전해, RLE)으로 생산되며, 건식은 ISP와 전기로 분진(웰츠 킬른) 처리 등에 남아 있다.\n- 기술사 의견: ZnO 환원의 본질은 '흡열 환원 + 기상 생성물의 재산화'이므로 열 공급과 CO/CO2 비·응축 설계가 회수율을 결정한다."}
+ ],
+ "keywords": ["ZnO 탄소 환원", "Zn 증기", "Boudouard 반응", "재산화(블루 파우더)", "레토르트", "ISP"],
+ "theories": [
+  {"name": "아연 건식제련", "summary": "ZnO 탄소 환원 → Zn 증기 응축. 레토르트·ISP 등 공정 비교.", "links": [
+   {"title": "Wikipedia — Zinc smelting", "url": "https://en.wikipedia.org/wiki/Zinc_smelting", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "위키백과: Pyrometallurgy", "url": "https://en.wikipedia.org/wiki/Pyrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "Boudouard 반응과 CO 재생", "summary": "CO2 + C = 2CO 평형은 고온일수록 CO 쪽 — 탄소 환원의 기체 매개 원리.", "links": [
+   {"title": "Wikipedia — Boudouard reaction", "url": "https://en.wikipedia.org/wiki/Boudouard_reaction", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "엘링감 도표", "summary": "ZnO 선과 2C+O2=2CO 선의 교차 온도로 탄소 환원 개시 온도를 판단.", "links": [
+   {"title": "Wikipedia — Ellingham diagram", "url": "https://en.wikipedia.org/wiki/Ellingham_diagram", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "생성물을 Zn(l)로 쓰면 감점 — 환원 온도에서는 Zn(g)다. 레토르트 증류조업 25점형은 → 115-2-4 답안 참고.",
+ "review_notes": "ZnO + C 반응의 ΔG° = 0 온도(약 950℃ 전후로 기재)와 레토르트·응축기 온도 범위를 교재 값으로 확인할 것.",
+ "books": "비철금속 고온제련 원리"
+}

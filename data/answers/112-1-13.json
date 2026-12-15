@@ -1,0 +1,36 @@
+{
+ "id": "112-1-13",
+ "type": "factor",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "Al2O3 용출 = 바이어법 가성소다 침출(digestion). 추출시간은 회수율·생산성을 정하는 변수"},
+  {"h": "2. 원리(반응식·속도식)", "guide": "Al(OH)3·AlOOH + NaOH → NaAl(OH)4, 탈규 반응. 미반응핵 모델 속도식"},
+  {"h": "3. 추출시간의 영향(곡선·표)", "guide": "초기 급증 → 평형 근접 포화 → 과다 시 손실·생산성 저하. 시간–추출률 곡선 + 광물형별 표"},
+  {"h": "4. 현장 적용·결론", "guide": "온도·NaOH 농도·입도와 함께 최적 체류시간 설정 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "알루미늄 제련의 원료인 알루미나(Al2O3)는 보크사이트를 **바이어(Bayer)법**으로 가성소다(NaOH) 용액에 고온 침출(digestion)하여 얻는다.\n- **추출(침출) 시간**은 Al2O3 용출률(회수율)과 설비 생산성, 그리고 실리카 제거(탈규) 정도를 동시에 좌우하는 조업 변수다."},
+  {"h": "2. 원리", "body": "**(1) 용출 반응**\n- 깁사이트: Al(OH)3 + NaOH → NaAl(OH)4 (통상 약 140~150℃)\n- 보에마이트·다이어스포어: AlOOH + NaOH + H2O → NaAl(OH)4 (통상 약 200~250℃ 이상, 더 느림)\n- 탈규(부반응): 반응성 SiO2(카올리나이트)가 녹은 뒤 소달라이트계 **DSP**(Na2O·Al2O3·2SiO2·nH2O 등)로 재침전 → Al2O3·Na2O 일부 손실\n\n**(2) 속도식(미반응핵 모델, 화학반응 율속 가정)**\n- 1 − (1 − X)^(1/3) = k·t   (X: 추출률, k: 온도·NaOH 농도·입도에 의존하는 속도상수)\n- 생성물층 확산 율속이면 1 − 3(1 − X)^(2/3) + 2(1 − X) = k'·t"},
+  {"h": "3. 추출시간의 영향", "body": "```\n Al2O3 추출률(%)\n 100 ┤                 ┌───────────── 평형(포화) 추출률\n     │           ......           ↘ 과다 시간: 손실·생산성↓\n     │       ..                   \n     │    .        ① 초기: 표면 반응, 급속 증가\n     │  .          ② 중기: 증가율 감소(입자 축소·농도 상승)\n     │ .           ③ 후기: 평형 근접 → 포화\n   0 ┼──────────────────────────────── 시간(t)\n```\n| 구간 | 현상 | 조업상 의미 |\n|---|---|---|\n| 시간 부족 | 미반응 Al2O3가 적니(red mud)로 손실, 탈규 미완 → 액 중 SiO2 높음 | 회수율·제품 품질(SiO2) 저하 |\n| 적정 시간 | 평형 추출률 근접, DSP 생성으로 SiO2 제거 완료 | 최적 — 통상 깁사이트는 짧고(수십 분 내외) 다이어스포어는 길다 |\n| 시간 과다 | 추출률 증가 거의 없음, DSP 추가 생성으로 Na2O·Al2O3 손실, 냉각 구간에서 조기 가수분해(역석출) 위험 | 생산성·에너지 원단위 악화 |\n\n- 광물형 영향: 깁사이트 < 보에마이트 < 다이어스포어 순으로 용해가 어려워 같은 추출률에 더 긴 시간 또는 더 높은 온도가 필요하다.\n- 시간 효과는 온도·NaOH 농도·입도와 상호작용한다 — 고온·고농도·미분일수록 같은 추출률에 필요한 시간이 짧아진다."},
+  {"h": "4. 현장 적용·결론", "body": "- 실조업은 광석 광물형에 맞춰 온도·NaOH 농도를 정하고, 그 조건에서 추출률이 포화되는 최소 체류시간으로 digester 용량을 설계한다.\n- 기술사 의견: 추출시간은 '길수록 좋다'가 아니라 평형 추출률 도달과 탈규 완료 시점이 최적점이며, 그 이후는 손실과 생산성 저하만 남는다."}
+ ],
+ "keywords": ["바이어법", "digestion", "추출시간", "미반응핵 모델", "DSP(탈규)", "적니"],
+ "theories": [
+  {"name": "바이어법 침출", "summary": "보크사이트를 NaOH로 고온 침출해 알루민산나트륨 용액을 만들고 수산화알루미늄을 석출·하소.", "links": [
+   {"title": "위키백과: Bayer process", "url": "https://en.wikipedia.org/wiki/Bayer_process", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "Aluminum: Bauxite-Alumina-Carbon Reduction (2014, JOM)", "url": "https://link.springer.com/content/pdf/10.1007/s11837-013-0856-0.pdf", "source": "JOM", "verified": "2026-10-03"}
+  ]},
+  {"name": "추출률 계산·시간 의존성", "summary": "보크사이트 잔재 침출의 알루미나 추출률 계산식과 침출 조건(시간 포함) 영향 실험.", "links": [
+   {"title": "Implementation of mathematical equation for calculating alumina extraction from bauxite tailing digestion (2017)", "url": "https://jurnal.tekmira.esdm.go.id/index.php/imj/article/download/363/237", "source": "Indonesian Mining Journal", "verified": "2026-10-03"},
+   {"title": "Alpha-Alumina Extraction from Al-Ga'ara Bauxite (2007)", "url": "https://ijcpe.uobaghdad.edu.iq/index.php/ijcpe/article/download/475/477", "source": "Iraqi Journal of Chemical and Petroleum Engineering", "verified": "2026-10-03"}
+  ]},
+  {"name": "Al 제련 전체 흐름", "summary": "알루미나 → 빙정석 용융염 전해로 이어지는 흐름에서 침출의 위치.", "links": [
+   {"title": "위키백과: Hall–Héroult process", "url": "https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "시간–추출률 곡선(포화형)을 반드시 그리고, '과다 시간의 손실' 쪽까지 써야 영향 설명이 완결된다. 일반 침출속도 인자는 → 112-1-10 답안 참고.",
+ "review_notes": "교재가 다루는 추출시간 영향이 바이어 침출 기준인지, 광물형별 표준 침출 시간·온도 값을 교재에서 확인할 것.",
+ "books": "비철금속 고온제련 원리"
+}

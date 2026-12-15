@@ -1,0 +1,98 @@
+{
+ "id": "112-1-1",
+ "type": "cause",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {
+   "h": "1. 개요(정의)",
+   "guide": "2차 재결정 = 1차 재결정 후 소수 결정립만 비정상적으로 거대 성장(이상 입성장)"
+  },
+  {
+   "h": "2. 원리(구동력·Zener 식·그림)",
+   "guide": "입계 에너지 감소가 구동력, 정상 성장 억제 + 소수 입자 우위 조건"
+  },
+  {
+   "h": "3. 원인 3가지(표)",
+   "guide": "① 석출물(억제제) 피닝 해제 ② 1차 재결정 집합조직 ③ 표면에너지·판두께 효과"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "방향성 전기강판 Goss 집합조직, 억제제(MnS·AlN) 관리"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "2차 재결정(secondary recrystallization)은 1차 재결정이 끝난 뒤 고온 풀림을 계속할 때, **대부분 결정립의 정상 성장은 억제된 상태에서 일부 결정립만 주변을 잠식하며 수십~수백 배로 거대 성장**하는 현상(이상 입성장, abnormal grain growth)이다. 새 핵생성이 아니라 기존 결정립의 선택적 성장이며, 방향성 전기강판 제조에 적극 이용된다."
+  },
+  {
+   "h": "2. 원리",
+   "body": "- 구동력: 입계 면적 감소에 따른 입계에너지 감소 (P ≈ 2γb/R, γb: 입계에너지, R: 입자 반경)\n- 미세 석출물의 입계 고정(Zener 피닝) 한계 입경: D_lim ≈ 4r/(3f)  (r: 석출물 반경, f: 체적분율)\n- 조건: ① 기지 결정립의 정상 성장이 막혀 있고 ② 일부 결정립만 크기·방위·입계 이동도에서 우위를 가질 때 발생\n\n```\n 1차 재결정 직후          2차 재결정(이상 입성장)\n ┌─┬─┬─┬─┬─┐           ┌─┬─────────┬─┐\n ├─┼─┼─┼─┼─┤           ├─┤         ├─┤\n ├─┼─┼─┼─┼─┤    →      ├─┤  거대립   ├─┤\n ├─┼─┼─┼─┼─┤           ├─┤         ├─┤\n └─┴─┴─┴─┴─┘           └─┴─────────┴─┘\n (미세 균일립 + 석출물)   (Goss 방위 등 소수립이 잠식)\n```"
+  },
+  {
+   "h": "3. 2차 재결정이 일어나는 원인 3가지",
+   "body": "| 원인 | 내용 | 대표 예 |\n|---|---|---|\n| ① 제2상 입자(억제제)에 의한 정상 성장 억제와 해제 | 미세 석출물이 입계를 고정해 정상 입성장을 막다가, 고온에서 일부 석출물이 고용·조대화되면 피닝이 먼저 풀린 입계를 가진 결정립이 급성장 | Fe-3%Si의 MnS·AlN 억제제 |\n| ② 1차 재결정 집합조직(방위 차) | 기지가 강한 단일 집합조직이면 같은 방위끼리의 입계는 이동도가 낮고, 방위가 다른 소수 결정립은 이동도 높은 고경각 입계를 가져 우선 성장 | Goss {110}<001> 립의 선택 성장 |\n| ③ 표면에너지·판두께 효과(크기 우위) | 결정립이 판두께 수준에 이르면 정상 성장이 정체(열에칭 홈 고정)되고, 표면에너지가 낮은 방위의 결정립이나 처음부터 큰 결정립이 우선 성장 | 박판·박막의 3차 재결정 |\n\n- 추가 요인: 가열 속도·풀림 분위기(N2·H2), 1차 재결정립 크기 분포의 불균일"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 방향성 전기강판: 냉간압연 → 탈탄 1차 재결정 → 고온 상자 풀림(약 1,100~1,200℃)에서 Goss 방위만 2차 재결정시켜 압연방향 자기특성(철손↓, 자속밀도↑)을 얻는다.\n- 일반 구조용강·스테인리스에서는 이상 입성장이 혼립을 만들어 인성·성형성을 떨어뜨리므로 풀림 온도·시간을 제한한다.\n- 기술사 의견: 억제제 MnS·AlN의 크기·분포는 제강의 S·Al·N 성분과 슬래브 재가열 조건으로 정해지므로 제강-열연-풀림의 일관 관리가 품질의 핵심이다."
+  }
+ ],
+ "keywords": [
+  "2차 재결정",
+  "이상 입성장",
+  "Zener 피닝",
+  "억제제(MnS·AlN)",
+  "Goss 집합조직",
+  "방향성 전기강판"
+ ],
+ "theories": [
+  {
+   "name": "재결정과 입성장",
+   "summary": "회복 → 1차 재결정 → 정상 입성장 → 이상 입성장(2차 재결정)의 단계와 구동력.",
+   "links": [
+    {
+     "title": "Wikipedia — Recrystallization (metallurgy)",
+     "url": "https://en.wikipedia.org/wiki/Recrystallization_(metallurgy)",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "Goss 립의 선택적 이상 성장",
+   "summary": "Fe-Si 강판에서 Goss 방위 결정립이 이상 성장하는 입계 기구 연구 — 원인 ①·② 근거.",
+   "links": [
+    {
+     "title": "Grain Boundary Deformation Phenomena and Secondary Growth of Goss Grains in a Fe-3.5%Si Steel (2017, ISIJ International)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/57/10/57_ISIJINT-2017-119/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Selective Abnormal Growth Behavior of Goss Grains in Magnetostrictive Fe-Ga Alloy Sheets (2016, MATERIALS TRANSACTIONS)",
+     "url": "https://www.jstage.jst.go.jp/article/matertrans/57/12/57_M2016152/_pdf",
+     "source": "MATERIALS TRANSACTIONS (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "입자 조대화(Ostwald ripening)",
+   "summary": "억제제 석출물이 고온에서 조대화되며 피닝력이 약해지는 원리.",
+   "links": [
+    {
+     "title": "Wikipedia — Ostwald ripening",
+     "url": "https://en.wikipedia.org/wiki/Ostwald_ripening",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "2차 재결정을 '새 핵생성에 의한 재결정'으로 쓰면 오답 — 기존 결정립의 이상 성장이다. 원인은 정확히 3개를 번호로 제시한다.",
+ "review_notes": "Zener 한계 입경식의 계수(4r/3f)와 방향성 전기강판 고온 풀림 온도를 교재로 확인할 것.",
+ "books": "실전 금속재료 기술사"
+}

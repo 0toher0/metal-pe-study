@@ -1,0 +1,34 @@
+{
+ "id": "121-1-11",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "용련(matte smelting) = 황화 정광을 녹여 매트(Cu2S·FeS)와 슬래그로 나누는 공정. 동 제련 흐름 속 위치 한 줄"},
+  {"h": "2. 원리(반응식·노내 그림)", "guide": "CuFeS2 분해 → FeS 선택 산화 → FeO 슬래그화, Cu2O + FeS 교환반응. 매트/슬래그 2층 그림"},
+  {"h": "3. 작업 목적(표)", "guide": "Cu 농축, 맥석·Fe 분리, S 일부 제거·SO2 회수, 귀금속 포집, 전로 부하 경감 — 5행 표"},
+  {"h": "4. 현장 적용·결론", "guide": "매트 품위·슬래그 중 Cu 손실·마그네타이트 관리, 자용로 동향 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "동 제련의 용련(matte smelting)은 부유선별로 얻은 황화 동정광(통상 Cu 약 25~30%)을 규산질 용제와 함께 약 1,200~1,300℃에서 녹여, **Cu를 매트(Cu2S·FeS 용체)** 로 모으고 **Fe·맥석을 슬래그(FeO·SiO2계)** 로 분리하는 공정이다.\n- 공정 위치: 정광(건조·배소) → **용련(매트)** → 전로(조동) → 정제로(양극동) → 전해정련(전기동)"},
+  {"h": "2. 원리", "body": "**(1) 주요 반응**\n- 열분해: 2CuFeS2 → Cu2S + 2FeS + S\n- FeS 선택 산화: 2FeS + 3O2 → 2FeO + 2SO2\n- 슬래그화: 2FeO + SiO2 → 2FeO·SiO2 (파이알라이트)\n- 교환반응: Cu2O + FeS → Cu2S + FeO\n  → Cu는 O보다 S와, Fe는 S보다 O와 친화력이 커서 Cu는 황화물(매트)로, Fe는 산화물(슬래그)로 갈라진다(이것이 용련의 핵심 원리).\n\n**(2) 노내 상 분리(그림)**\n```\n   정광 + 규석 + 산소부화 공기 ↓        ↑ SO2 가스 → 황산공장\n   ┌──────────────────────────┐\n   │                          │  ← 가스 공간\n   │~~~~~~~~~~~~~~~~~~~~~~~~~~│\n   │                          │  ← 슬래그(가벼움, 약 3.3~3.7)\n   │──────────────────────────│\n   │                          │  ← 매트(무거움, 약 4.5~5.5)\n   └──────────────────────────┘\n   (괄호 = 비중 g/cm3, 통상 범위)\n```"},
+  {"h": "3. 작업 목적", "body": "| 목적 | 내용 |\n|---|---|\n| ① Cu 농축 | 정광 Cu 약 25~30% → 매트 Cu 약 45~65%(자용로는 더 높게) |\n| ② Fe·맥석 분리 | FeO·SiO2·CaO·Al2O3를 슬래그로 배출, 슬래그 중 Cu 손실 최소화 |\n| ③ 황의 일부 제거 | S를 SO2로 산화·회수(황산 제조) → 전로 취련량 감소 |\n| ④ 귀금속 포집 | Au·Ag는 매트(황화물)에 녹아 들어가 최종적으로 양극 슬라임으로 회수 |\n| ⑤ 후속 공정 준비 | 균질한 용융 매트를 전로로 보내 산화열로 자급 조업 가능 |\n\n- 매트 품위를 너무 높이면(과산화) Cu2O가 슬래그로 손실되고 Fe3O4가 늘어나며, 너무 낮으면 전로 부하·SO2 처리량이 증가한다 → 적정 품위 관리가 핵심 조업 포인트다."},
+  {"h": "4. 현장 적용·결론", "body": "- 반사로 → 자용로(플래시)·바스 용련(노란다·미쓰비시 등)으로 바뀌며 산소부화로 고품위 매트·고농도 SO2(황산 회수율↑)를 얻는다.\n- 슬래그는 완속 냉각·부선 또는 전기로 처리로 Cu를 재회수한다.\n- 기술사 의견: 용련은 '산소 친화력 차이에 의한 Cu–Fe 분리'가 본질이므로 산소/정광 비와 SiO2 첨가량으로 매트 품위·Fe3O4를 함께 관리하는 것이 수율과 노 수명을 좌우한다."}
+ ],
+ "keywords": ["매트 용련", "Cu2S·FeS", "파이알라이트 슬래그", "교환반응", "매트 품위", "SO2 회수"],
+ "theories": [
+  {"name": "매트의 성질과 용련", "summary": "매트는 Cu2S–FeS 중심의 황화물 용체로 귀금속을 포집한다. 슬래그와 비중 차로 분리된다.", "links": [
+   {"title": "Wikipedia — Matte (metallurgy)", "url": "https://en.wikipedia.org/wiki/Matte_(metallurgy)", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Wikipedia — Copper extraction", "url": "https://en.wikipedia.org/wiki/Copper_extraction", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "자용로·현대 용련법", "summary": "산소부화 플래시 용련으로 정광의 산화열을 이용해 연료를 줄이고 고품위 매트를 얻는다.", "links": [
+   {"title": "위키백과: Flash smelting", "url": "https://en.wikipedia.org/wiki/Flash_smelting", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "매트-전로 산물 품질", "summary": "고황 정광과 Cu–Pb 매트를 함께 용련할 때의 전로 산물 품질 개선 연구 — 매트 조성 관리의 중요성.", "links": [
+   {"title": "Improving the quality of converting products by the joint smelting of high-sulfur copper concentrate with copper-lead matte (2023)", "url": "http://kims-imio.com/index.php/main/article/download/308/391/1339", "source": "Complex Use of Mineral Resources", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "'용련 = 조동 생산'으로 쓰면 틀린다 — 조동은 전로 단계 산물이고 용련의 산물은 매트다. Fe3O4 문제는 → 112-1-12 답안, 4상 분리는 → 106-1-10 답안 참고.",
+ "books": "비철금속 고온제련 원리"
+}

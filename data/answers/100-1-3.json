@@ -1,0 +1,33 @@
+{
+ "id": "100-1-3",
+ "type": "compare",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "기본계 = 슬래그 성질을 지배하는 주성분 조합. 제선 CaO-SiO2-Al2O3(-MgO), 제강 CaO-SiO2-FeO(-MgO)를 첫머리에 선언"},
+  {"h": "2. 생성 원리(반응식·흐름 그림)", "guide": "제선=맥석+회분+석회석(환원성), 제강=용선 성분 산화물+생석회(산화성) 반응식 + 공정 흐름 그림"},
+  {"h": "3. 기본계 비교표", "guide": "기본계·염기도·FeO·역할·온도·처리/용도 5~6행"},
+  {"h": "4. 결론", "guide": "기본계가 다른 이유(환원 vs 산화 분위기) 한 줄 + 재활용 차이 한 줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "슬래그의 **기본계**란 그 슬래그의 융점·점도·정련능을 지배하는 주성분 산화물의 조합(상태도 계)을 말한다.\n- **제선(고로) 슬래그**: **CaO–SiO2–Al2O3** 3원계(+MgO 4원계) — 환원 분위기, FeO 거의 없음\n- **제강(전로·전기로) 슬래그**: **CaO–SiO2–FeO** 3원계(+MgO·MnO·P2O5) — 산화 분위기, FeO 높음"},
+  {"h": "2. 생성 원리", "body": "**(1) 제선 슬래그 — 맥석·회분 + 용제**\n- CaCO3 = CaO + CO2 (석회석 분해)\n- CaO + SiO2 → CaO·SiO2 , Al2O3(맥석·코크스 회분)이 들어가 CaO–SiO2–Al2O3계 형성\n- 노내가 강한 환원 분위기 → FeO는 Fe로 환원되어 슬래그 중 FeO는 통상 1% 미만\n\n**(2) 제강 슬래그 — 용선 성분 산화 + 생석회**\n- [Si] + 2[O] = (SiO2),  [Fe] + [O] = (FeO),  2[P] + 5(FeO) + 3(CaO) = (3CaO·P2O5) + 5[Fe]\n- 생석회(CaO)를 다량 투입 → 고염기도 CaO–SiO2–FeO계\n\n```\n 철광석+코크스+석회석 → [고로] → 용선 + 고로슬래그(CaO-SiO2-Al2O3-MgO)\n                             │\n 용선+고철+생석회+O2 → [전로] → 용강 + 제강슬래그(CaO-SiO2-FeO-MgO)\n```"},
+  {"h": "3. 기본계 비교", "body": "| 항목 | 제선(고로) 슬래그 | 제강(전로) 슬래그 |\n|---|---|---|\n| 기본계 | CaO–SiO2–Al2O3(–MgO) | CaO–SiO2–FeO(–MgO, MnO, P2O5) |\n| 분위기 | 환원성 | 산화성 |\n| 염기도 CaO/SiO2 | 통상 약 1.1~1.3 | 통상 약 3~4 |\n| FeO | 매우 낮음(약 1% 미만) | 높음(통상 약 10~25%) |\n| 주 역할 | 맥석 제거, 탈황(고온·환원) | 탈인·탈황·탈Si, 산화 정련 |\n| 처리·용도 | 수재(유리질) → 시멘트 혼화재, 서냉 → 골재 | 서냉·에이징 → 골재 등(팽창성 관리 필요) |\n\n- 공통점: 두 계 모두 CaO–SiO2가 골격이며, MgO는 내화물 보호·유동성 조정 목적으로 함께 관리한다."},
+  {"h": "4. 결론", "body": "- 기본계의 차이는 **분위기(환원 vs 산화)** 에서 나온다: 고로는 Fe를 환원해 회수하므로 FeO가 없고 Al2O3가 맥석에서 들어오며, 전로는 산화 정련이므로 FeO가 핵심 성분이 된다.\n- 기술사 의견: 이 차이 때문에 고로 슬래그는 재활용이 쉽고 제강 슬래그는 free CaO·FeO 관리가 과제로 남는다."}
+ ],
+ "keywords": ["슬래그 기본계", "CaO-SiO2-Al2O3", "CaO-SiO2-FeO", "환원성·산화성", "염기도", "MgO"],
+ "theories": [
+  {"name": "슬래그 일반", "summary": "제선·제강 슬래그의 생성 위치와 조성 차이, 재활용 경로.", "links": [
+   {"title": "위키백과: Slag", "url": "https://en.wikipedia.org/wiki/Slag", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "고로 수재슬래그 활용", "summary": "급랭 유리질 고로슬래그가 잠재수경성으로 시멘트 혼화재가 되는 원리.", "links": [
+   {"title": "Wikipedia — Ground granulated blast-furnace slag", "url": "https://en.wikipedia.org/wiki/Ground_granulated_blast-furnace_slag", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "전로 산화 정련", "summary": "용선 중 Si·Fe·P가 산화되어 FeO가 많은 제강 슬래그가 만들어지는 과정.", "links": [
+   {"title": "Wikipedia — Basic oxygen steelmaking", "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "기본계를 3원계로 먼저 정확히 쓰고 FeO 유무를 '분위기'로 설명해야 한다. 같은 주제 + 재사용률 비교는 → 139-1-8 답안 참고.",
+ "books": "제철제강공학(양훈영) / 비철금속 고온제련 원리(슬래그)"
+}

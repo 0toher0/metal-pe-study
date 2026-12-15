@@ -1,0 +1,111 @@
+{
+ "id": "97-1-4",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {
+   "h": "1. 개요(정의)",
+   "guide": "TTT(항온변태) 곡선 = γ를 일정 온도에 급랭·유지할 때 변태 시작·종료 시간을 온도-log시간으로 나타낸 그림"
+  },
+  {
+   "h": "2. TTT 곡선(그림)·속도식",
+   "guide": "공석강 C곡선, 노즈 약 550℃, Ms·Mf + Avrami식"
+  },
+  {
+   "h": "3. 온도 구간별 항온변태(표)",
+   "guide": "조대·미세 펄라이트 / 상부·하부 베이나이트 / 마르텐사이트 — 생성 기구·경도"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "오스템퍼링·마르템퍼링·항온풀림, 합금원소의 곡선 이동(경화능)"
+  }
+ ],
+ "answer": [
+  {
+   "h": "1. 개요",
+   "body": "항온변태곡선(TTT: Time-Temperature-Transformation, S곡선·C곡선)은 강을 오스테나이트화한 뒤 A1 이하 **일정 온도로 급랭하여 그 온도에서 유지(항온)**할 때, 오스테나이트가 변태를 시작·완료하는 시간을 온도-대수시간 좌표에 나타낸 그림이다. **항온변태**란 이렇게 일정 온도에서 시간 경과에 따라 일어나는 확산형 변태(펄라이트·베이나이트)를 말한다."
+  },
+  {
+   "h": "2. TTT 곡선(공석강)",
+   "body": "```\n 온도(℃)\n  727 ─────────────────────────────── A1\n      │  γ(불안정)   ╲  ╲   조대 P\n      │               ╲  ╲  미세 P\n  약550 ─ ─ ─ ─ ─ ─ ─ ─ ●  ● ← 노즈(변태 가장 빠름, 약 1초)\n      │              ╱  ╱   상부 B\n      │            ╱  ╱     하부 B\n  Ms(약 220) ─────────────────────── 마르텐사이트 시작\n      │   M + γ\n  Mf ───────────────────────────────\n      └──────────────────────────→ log 시간\n        (왼쪽 곡선: 변태 시작 1%, 오른쪽: 종료 99%)\n```\n- 변태 분율(Johnson-Mehl-Avrami): f = 1 − exp(−k·tⁿ)\n- C곡선이 되는 이유: 고온은 과냉도↓(구동력 부족), 저온은 확산속도↓ → 중간 온도(노즈)에서 가장 빠름"
+  },
+  {
+   "h": "3. 온도 구간별 항온변태",
+   "body": "| 항온 온도(공석강, 약) | 생성 조직 | 생성 기구·특징 |\n|---|---|---|\n| A1 ~ 약 650℃ | 조대 펄라이트 | 과냉도 작아 층간 간격 넓음, 연함 |\n| 약 650 ~ 550℃ | 미세 펄라이트(소르바이트) | 층간 간격 좁음, 강도·경도 증가 |\n| 약 550 ~ 350℃ | 상부 베이나이트 | 래스 페라이트 사이에 Fe3C가 막대상 석출, 깃털 모양, 인성 다소 낮음 |\n| 약 350℃ ~ Ms | 하부 베이나이트 | 페라이트 내부에 미세 탄화물 석출, 침상, 강도·인성 우수 |\n| Ms ~ Mf | 마르텐사이트 | **무확산 전단변태** — 시간이 아니라 온도에 의존(비항온), 최고 경도 |"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 오스템퍼링: Ms 바로 위 염욕에서 항온 유지 → 하부 베이나이트(인성↑, 변형·균열↓)\n- 마르템퍼링: Ms 직상에서 내외 온도 균일화 후 공랭 → 마르텐사이트(변형 감소)\n- 항온풀림: 노즈 위 온도에서 유지 → 단시간 연화\n- 합금원소(Mn·Cr·Mo·Ni 등)는 곡선을 오른쪽으로 이동시켜 **경화능**을 높이고, 실제 연속냉각 조업에는 CCT 곡선을 쓴다.\n- 기술사 의견: TTT 곡선은 성분(C·합금량)과 오스테나이트 결정립 크기에 따라 달라지므로, 정련 단계의 성분 적중이 열처리 품질의 전제다."
+  }
+ ],
+ "keywords": [
+  "TTT 곡선",
+  "노즈",
+  "펄라이트·베이나이트",
+  "Ms·Mf",
+  "Avrami식",
+  "오스템퍼링",
+  "경화능"
+ ],
+ "theories": [
+  {
+   "name": "항온변태 선도",
+   "summary": "TTT 곡선의 구성, 노즈의 의미, 온도별 생성 조직.",
+   "links": [
+    {
+     "title": "Wikipedia — Isothermal transformation diagram",
+     "url": "https://en.wikipedia.org/wiki/Isothermal_transformation_diagram",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Time-Temperature-Transformation Diagram within the Bainitic Temperature Range in a Medium Carbon Steel (2004, MATERIALS TRANSACTIONS)",
+     "url": "https://www.jstage.jst.go.jp/article/matertrans/45/12/45_12_3272/_pdf",
+     "source": "MATERIALS TRANSACTIONS (J-STAGE)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "베이나이트·펄라이트 조직",
+   "summary": "상부/하부 베이나이트와 펄라이트의 생성 기구 차이.",
+   "links": [
+    {
+     "title": "Wikipedia — Bainite",
+     "url": "https://en.wikipedia.org/wiki/Bainite",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-15"
+    },
+    {
+     "title": "Wikipedia — Pearlite",
+     "url": "https://en.wikipedia.org/wiki/Pearlite",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "name": "경화능과 TTT",
+   "summary": "TTT 선도로부터 경화능을 예측 — 합금원소가 곡선을 이동시키는 효과.",
+   "links": [
+    {
+     "title": "Prediction of Hardenability from Isothermal Transformation Diagrams (1982, Transactions ISIJ)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/22/8/22_8_629/_pdf",
+     "source": "Transactions ISIJ (J-STAGE)",
+     "verified": "2026-10-03"
+    },
+    {
+     "title": "Wikipedia — Hardenability",
+     "url": "https://en.wikipedia.org/wiki/Hardenability",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-14"
+    }
+   ]
+  }
+ ],
+ "pitfalls": "마르텐사이트를 '항온변태 생성물'로 쓰면 감점 — 무확산·비항온 변태다. 곡선 그림에 노즈·Ms·Mf와 조직명을 반드시 표기한다. 공석 변태 과정 → 100-1-1 답안 참고.",
+ "review_notes": "공석강 노즈 온도·시간과 Ms(약 220℃), 상·하부 베이나이트 경계 온도(약 350℃)를 교재로 확인할 것.",
+ "books": "실전 금속재료 기술사"
+}

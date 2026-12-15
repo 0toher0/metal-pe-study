@@ -1,0 +1,38 @@
+{
+ "id": "124-1-10",
+ "type": "mechanism",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요", "guide": "용융염 전해 정의 + 에너지 소모가 큰 이유 한 줄 + '그래도 쓰는 이유'를 결론부터"},
+  {"h": "2. 원리(전위·산화물 안정성)", "guide": "표준전극전위 비교(수소 발생) + 엘링검 관점(탄소환원 곤란) + 대표 전해 반응식, 전해조 그림"},
+  {"h": "3. 다른 방법과 비교(표)", "guide": "수용액 전해·탄소 열환원·금속열환원 대비 가능 여부·순도·연속성 표"},
+  {"h": "4. 현장 적용·결론", "guide": "Al·Mg·Li 공정 예 + 에너지 절감 동향 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "용융염 전해는 금속 염화물·불화물(또는 산화물을 녹인 용융염)을 수백~약 1,000℃로 녹여 전해질로 쓰고 직류 전류로 금속을 석출시키는 방법이다.\n- 에너지 소모가 큰 이유: 염을 녹여 유지하는 열 + 높은 분해전압·저항 손실(Al의 경우 통상 약 13~15 kWh/kg).\n- 그럼에도 Li·Mg·Al·Na·Ca 같은 경금속에 쓰는 이유: **① 수용액 전해로는 금속 대신 수소가 나오고 ② 산화물이 너무 안정해 탄소 환원이 사실상 불가능하며 ③ 고순도 금속을 대량·연속 생산할 수 있는 거의 유일한 경로**이기 때문이다."},
+  {"h": "2. 원리", "body": "**(1) 표준전극전위 — 수용액에서는 H2가 먼저 나온다**\n| 반응 | E°(V, vs SHE) |\n|---|---|\n| Li⁺ + e⁻ = Li | 약 −3.04 |\n| Mg²⁺ + 2e⁻ = Mg | 약 −2.37 |\n| Al³⁺ + 3e⁻ = Al | 약 −1.66 |\n| 2H2O + 2e⁻ = H2 + 2OH⁻ | 약 −0.83 |\n→ 수용액에서는 물이 먼저 환원되고, 석출되더라도 경금속은 물과 반응: 2Li + 2H2O → 2LiOH + H2\n\n**(2) 산화물 안정성 — 탄소 환원 곤란**\n- 엘링검 도표에서 Al2O3·MgO·Li2O 선은 CO 선보다 훨씬 아래 → 탄소 환원에 매우 높은 온도 필요\n- 고온에서는 탄화물 생성(Al4C3), 금속 증기의 재산화(Mg + CO → MgO + C) 문제\n\n**(3) 대표 전해 반응**\n- Al(Hall–Héroult, 빙정석 용융염 약 950~970℃): 2Al2O3 + 3C → 4Al + 3CO2\n- Mg: MgCl2(l) → Mg(l) + Cl2(g)\n- Li(LiCl–KCl 공정염, 약 450℃): 2LiCl → 2Li + Cl2\n\n```\n      (+) 양극(C)        (−) 음극\n        │  ↑Cl2/CO2       │\n   ┌────┼─────────────────┼────┐\n   │    ▓   용융염 전해질   ▓    │  ← 수백~약 1,000℃\n   │         M⁺ ───────▶  ●●● 금속\n   └─────────────────────────────┘\n```"},
+  {"h": "3. 다른 방법과 비교", "body": "| 방법 | 경금속 적용성 | 한계 |\n|---|---|---|\n| 수용액 전해 | 불가 | H2 우선 발생, 석출 금속이 물과 반응 |\n| 탄소 열환원 | 매우 어려움 | 초고온 필요, 탄화물·재산화, 순도 낮음 |\n| 금속열환원(Pidgeon법 Mg 등) | 일부 가능 | 회분식·환원제 비용·생산성 낮음 |\n| **용융염 전해** | **가능(주력)** | 전력·열 소모 큼, 전극 소모·가스 처리 |\n\n- 용융염의 장점: 물이 없어 넓은 전위창, 높은 이온전도도, 고온이라 반응·물질이동 빠름, 금속을 액상으로 회수(Al·Mg)해 연속 조업 가능, 제품 순도 높음(Al 통상 99.5% 이상)"},
+  {"h": "4. 현장 적용·결론", "body": "- 전력 비용이 원가의 큰 몫이므로 값싼 전력(수력 등) 지역에 제련소가 입지하고, 셀 전압·전류효율 개선, 불활성 양극(CO2 무배출) 개발이 진행 중이다.\n- 기술사 의견: 에너지 소모는 '열역학적으로 안정한 산화물·염을 깨는 비용'이며, 경금속은 다른 대안이 없으므로 재생에너지 전력과 결합한 용융염 전해 + 스크랩 재활용 확대가 탄소중립의 현실적 해법이다."}
+ ],
+ "keywords": ["용융염 전해", "표준전극전위", "수소 우선 발생", "엘링검 도표", "Hall–Héroult법", "LiCl–KCl 전해"],
+ "review_notes": "Al 전해 전력원단위(kWh/kg)와 Li 전해 욕 조성·온도를 비철제련 교재로 확인할 것.",
+ "theories": [
+  {"name": "표준전극전위와 석출 순서", "summary": "경금속은 수소보다 전위가 훨씬 낮아 수용액 전해로 석출할 수 없다.", "links": [
+   {"title": "Wikipedia — Standard electrode potential (data page)", "url": "https://en.wikipedia.org/wiki/Standard_electrode_potential_(data_page)", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "Al 용융염 전해", "summary": "알루미나를 빙정석 용융염에 녹여 탄소 양극으로 전해하는 공정.", "links": [
+   {"title": "Wikipedia — Hall–Héroult process", "url": "https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "Mg·Li 생산", "summary": "MgCl2 전해와 Pidgeon 열환원 비교, LiCl–KCl 공정염 전해로 Li 금속 생산.", "links": [
+   {"title": "Wikipedia — Magnesium", "url": "https://en.wikipedia.org/wiki/Magnesium", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Wikipedia — Lithium", "url": "https://en.wikipedia.org/wiki/Lithium", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "산화물 안정성", "summary": "엘링검 도표에서 Al2O3·MgO가 CO보다 안정 → 탄소 환원 곤란.", "links": [
+   {"title": "위키백과: Ellingham diagram", "url": "https://en.wikipedia.org/wiki/Ellingham_diagram", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "pitfalls": "'전위가 낮아서'만 쓰지 말고 수용액 불가 + 탄소환원 불가 + 고순도·연속생산 세 축으로 답한다. 알칼리토금속 용융염 이유는 → 139-1-10, Al 전해욕 조건은 → 103-2-5 답안 참고.",
+ "books": "비철금속 고온제련 원리(용융염 전해 — 수록 여부 확인 필요)"
+}
