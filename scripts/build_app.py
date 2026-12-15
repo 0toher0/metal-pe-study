@@ -110,6 +110,7 @@ def main():
     (pages / ".nojekyll").write_text("", encoding="utf-8")
     import shutil
     shutil.copy2(ROOT / "app" / "manifest.webmanifest", pages / "manifest.webmanifest")
+    shutil.copy2(ROOT / "app" / "sw.js", pages / "sw.js")
     shutil.copytree(ROOT / "app" / "icons", pages / "icons", dirs_exist_ok=True)
     sys.stdout.reconfigure(encoding="utf-8")
     print(f"answers {len(answers)}, memory {len(memory)}, dist {len((out / 'index.html').read_bytes()) // 1024} KB")
