@@ -1,91 +1,91 @@
 {
- "id": "109-1-11",
- "type": "mechanism",
- "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
- "frame": [
-  {
-   "h": "1. 개요",
-   "guide": "탈황은 환원 반응 → 가장 환원적인 용선 단계(전로 장입 전)가 유리"
-  },
-  {
-   "h": "2. 열역학적 이유(반응식)",
-   "guide": "CaO + [S] = CaS + [O], Ls ∝ f_S/a_O, C·Si 효과"
-  },
-  {
-   "h": "3. 공정·경제적 이유(표)",
-   "guide": "전로 부하·슬래그량·원가·품질·조업 안정 5행"
-  },
-  {
-   "h": "4. 현장 적용·결론",
-   "guide": "제재로 복황 방지, 공정 분업"
-  }
- ],
- "answer": [
-  {
-   "h": "1. 개요",
-   "body": "황(S)은 강의 열간취성(FeS)·HIC·연성 저하의 원인이므로 제거해야 하며, 탈황은 **환원 반응**이다.\n- 산소를 불어넣는 전로는 산화 분위기라 탈황에 불리하므로, **환원성이 강한 용선 단계(전로 장입 전)** 에서 처리하는 것이 열역학·경제적으로 유리하다."
-  },
-  {
-   "h": "2. 열역학적 이유",
-   "body": "- 탈황 반응: CaO(s) + [S] = CaS(s) + [O]\n- 황 분배비: (%S)/[%S] ∝ a_CaO·f_S / a_O\n- ① **a_O가 낮다**: 용선의 [C] 약 4~4.5%, [Si] 약 0.3~0.6%가 [O]를 소비\n  · 2CaO + [S] + ½[Si] = CaS + ½(2CaO·SiO2)\n- ② **f_S가 크다**: log f_S = e_S^C[%C] + e_S^Si[%Si] … (C·Si의 상호작용계수 양수) → 같은 [%S]에서도 S 활동도가 크다\n- ③ 슬래그에 FeO가 거의 없다(전로 슬래그는 FeO 다량 → Ls 작음)\n\n```\n  [S] 평형 도달 수준(개념)\n  용선 탈황(CaO, 환원성)   : ███ 낮음 (통상 0.005% 이하 가능)\n  전로 취련(산화성)        : █████████ 높음 (탈황량 제한적)\n```"
-  },
-  {
-   "h": "3. 공정·경제적 이유",
-   "body": "| 관점 | 용선 단계 탈황의 이점 |\n|---|---|\n| 전로 부하 | 전로는 탈탄·(탈인)·승온에 전념, 탈황용 석회·슬래그 불필요 |\n| 슬래그·철손 | 전로 슬래그량 감소 → 철 수율 향상, 내화물 수명 연장 |\n| 약제 원가 | 저가 CaO로 높은 탈황률 달성 |\n| 품질 | 극저S강 안정 생산, 2차정련 탈황 부담 경감 |\n| 원료 | 고S 원료(석탄·코크스) 사용 허용 폭 확대 → 고로 조업 자유도↑ |"
-  },
-  {
-   "h": "4. 현장 적용·결론",
-   "body": "- 처리 후 고S 슬래그를 제재하지 않으면 전로에서 복황하므로 제재율이 관리 핵심이다(KR·인젝션 공통).\n- 기술사 의견: '탈S는 용선, 탈C는 전로, 극저S 마무리는 2차정련'의 분업이 원가·품질 최적 배분이다."
-  }
- ],
- "keywords": [
-  "용선 탈황",
-  "환원 반응",
-  "산소 포텐셜",
-  "f_S",
-  "전로 부하 경감",
-  "제재(skimming)"
- ],
- "theories": [
-  {
-   "name": "탈황 반응 열역학",
-   "summary": "CaO 탈황은 환원 반응 — 저 a_O·고 f_S 조건이 유리.",
-   "links": [
+  "id": "109-1-11",
+  "type": "mechanism",
+  "status": "draft",
+  "author": "Claude 작성 초안 — 교재 대조 전",
+  "updated": "2026-12-14",
+  "frame": [
     {
-     "title": "Wikipedia — Desulfurization",
-     "url": "https://en.wikipedia.org/wiki/Desulfurization",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "활동도계수",
-   "summary": "a = f·[%] — C·Si가 S의 활동도계수를 키우는 원리.",
-   "links": [
+      "h": "1. 개요",
+      "guide": "탈황은 환원 반응 → 가장 환원적인 용선 단계(전로 장입 전)가 유리"
+    },
     {
-     "title": "Wikipedia — Activity coefficient",
-     "url": "https://en.wikipedia.org/wiki/Activity_coefficient",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "BOF 공정과 외부 탈황",
-   "summary": "BOF 장입 전 외부 탈황(분말 Mg 등)이 표준 공정으로 자리잡은 배경.",
-   "links": [
+      "h": "2. 열역학적 이유(반응식)",
+      "guide": "CaO + [S] = CaS + [O], Ls ∝ f_S/a_O, C·Si 효과"
+    },
     {
-     "title": "Wikipedia — Basic oxygen steelmaking",
-     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+      "h": "3. 공정·경제적 이유(표)",
+      "guide": "전로 부하·슬래그량·원가·품질·조업 안정 5행"
+    },
+    {
+      "h": "4. 현장 적용·결론",
+      "guide": "제재로 복황 방지, 공정 분업"
     }
-   ]
-  }
- ],
- "pitfalls": "→ 동일 주제 127회 1-5 답안 참고. 열역학(저 a_O·고 f_S)과 공정·경제(전로 부하·원가) 두 축을 모두 써야 만점.",
- "books": "제강기능장 / 제철제강공학(양훈영)"
+  ],
+  "answer": [
+    {
+      "h": "1. 개요",
+      "body": "황(S)은 강의 열간취성(FeS)·HIC·연성 저하의 원인이므로 제거해야 하며, 탈황은 **환원 반응**이다.\n- 산소를 불어넣는 전로는 산화 분위기라 탈황에 불리하므로, **환원성이 강한 용선 단계(전로 장입 전)** 에서 처리하는 것이 열역학·경제적으로 유리하다."
+    },
+    {
+      "h": "2. 열역학적 이유",
+      "body": "- 탈황 반응: CaO(s) + [S] = CaS(s) + [O]\n- 황 분배비(이온론): [S] + (O²⁻) = (S²⁻) + [O] → L_S = (%S)/[%S] = K'·C_S·f_S / a_O  (C_S: 슬래그의 sulfide capacity, 염기도·CaO가 높을수록 큼)\n- ① **a_O가 낮다**: 용선의 [C] 약 4~4.5%, [Si] 약 0.3~0.6%가 [O]를 소비\n  · 2CaO + [S] + ½[Si] = CaS + ½(2CaO·SiO2)\n- ② **f_S가 크다**: log f_S = e_S^C[%C] + e_S^Si[%Si] … (C·Si의 상호작용계수 양수) → 같은 [%S]에서도 S 활동도가 크다\n- ③ 슬래그에 FeO가 거의 없다(전로 슬래그는 FeO 다량 → Ls 작음)\n\n```\n  [S] 평형 도달 수준(개념)\n  용선 탈황(CaO, 환원성)   : ███ 낮음 (통상 0.005% 이하 가능)\n  전로 취련(산화성)        : █████████ 높음 (탈황량 제한적)\n```"
+    },
+    {
+      "h": "3. 공정·경제적 이유",
+      "body": "| 관점 | 용선 단계 탈황의 이점 |\n|---|---|\n| 전로 부하 | 전로는 탈탄·(탈인)·승온에 전념, 탈황용 석회·슬래그 불필요 |\n| 슬래그·철손 | 전로 슬래그량 감소 → 철 수율 향상, 내화물 수명 연장 |\n| 약제 원가 | 저가 CaO로 높은 탈황률 달성 |\n| 품질 | 극저S강 안정 생산, 2차정련 탈황 부담 경감 |\n| 원료 | 고S 원료(석탄·코크스) 사용 허용 폭 확대 → 고로 조업 자유도↑ |"
+    },
+    {
+      "h": "4. 현장 적용·결론",
+      "body": "- 처리 후 고S 슬래그를 제재하지 않으면 전로에서 복황하므로 제재율이 관리 핵심이다(KR·인젝션 공통).\n- 기술사 의견: '탈S는 용선, 탈C는 전로, 극저S 마무리는 2차정련'의 분업이 원가·품질 최적 배분이다."
+    }
+  ],
+  "keywords": [
+    "용선 탈황",
+    "환원 반응",
+    "산소 포텐셜",
+    "f_S",
+    "전로 부하 경감",
+    "제재(skimming)"
+  ],
+  "theories": [
+    {
+      "name": "탈황 반응 열역학",
+      "summary": "CaO 탈황은 환원 반응 — 저 a_O·고 f_S 조건이 유리.",
+      "links": [
+        {
+          "title": "Wikipedia — Desulfurization",
+          "url": "https://en.wikipedia.org/wiki/Desulfurization",
+          "source": "Wikipedia (영문)",
+          "verified": "2026-10-03"
+        }
+      ]
+    },
+    {
+      "name": "활동도계수",
+      "summary": "a = f·[%] — C·Si가 S의 활동도계수를 키우는 원리.",
+      "links": [
+        {
+          "title": "Wikipedia — Activity coefficient",
+          "url": "https://en.wikipedia.org/wiki/Activity_coefficient",
+          "source": "Wikipedia (영문)",
+          "verified": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "name": "BOF 공정과 외부 탈황",
+      "summary": "BOF 장입 전 외부 탈황(분말 Mg 등)이 표준 공정으로 자리잡은 배경.",
+      "links": [
+        {
+          "title": "Wikipedia — Basic oxygen steelmaking",
+          "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
+          "source": "Wikipedia (영문)",
+          "verified": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "pitfalls": "→ 동일 주제 127회 1-5 답안 참고. 열역학(저 a_O·고 f_S)과 공정·경제(전로 부하·원가) 두 축을 모두 써야 만점.",
+  "books": "제강기능장 / 제철제강공학(양훈영)"
 }

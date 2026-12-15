@@ -1,132 +1,132 @@
 {
- "id": "136-2-1",
- "type": "compare",
- "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
- "frame": [
-  {
-   "h": "1. 개요",
-   "guide": "노외탈황 = 고로·전로 밖(용선 레이들·토페도카)에서 하는 탈황. 왜 노외인가 2줄"
-  },
-  {
-   "h": "2. 관련 이론",
-   "guide": "탈황 반응식(CaO·CaC2·Mg·Na2CO3), Ls ∝ f_S/a_O, 1차 속도식 -d[S]/dt = k(A/V)([S]-[S]e)"
-  },
-  {
-   "h": "3. 본론: 분류와 특징",
-   "guide": "① 첨가(투입)법 ② 기계교반법(KR) ③ 가스교반법 ④ 분체 인젝션법 ⑤ 요동(쉐이킹 레이들)법 ⑥ Mg 침지법 — 분류도 + 특징 비교표"
-  },
-  {
-   "h": "4. 문제점 및 대책",
-   "guide": "온도 강하·복황·철손·내화물·환경(형석·소다)·Mg 안전 — 원인→대책 표"
-  },
-  {
-   "h": "5. 최신 기술·동향",
-   "guide": "F-free 탈황제, KR 주류화, 종점 [S] 예측 AI"
-  },
-  {
-   "h": "6. 결론(기술사 의견)",
-   "guide": "거시: 용선 단계 탈황 = 원가 최적 / 미시: 교반 강도·제재율 관리"
-  }
- ],
- "answer": [
-  {
-   "h": "1. 개요",
-   "body": "노외탈황(外部 탈황, external desulfurization)은 고로·전로 **노(爐) 밖**, 즉 출선 후 토페도카·용선 레이들에서 용선을 탈황하는 방법이다.\n- 고로 내 탈황은 슬래그 염기도·온도 조건으로 한계가 있고, 전로는 산화성이라 탈황에 불리하므로, 환원성·고 f_S인 **용선 단계 노외 처리**가 가장 경제적이다.\n- 극저황강(통상 [S] 0.005% 이하, 고급강은 더 낮게) 수요 증가로 필수 공정이 되었다."
-  },
-  {
-   "h": "2. 관련 이론",
-   "body": "**(1) 탈황제별 반응**\n- CaO: CaO(s) + [S] = CaS(s) + [O]  (Si·C가 [O] 소비: 2CaO + [S] + ½[Si] = CaS + ½(2CaO·SiO2))\n- CaC2: CaC2(s) + [S] = CaS(s) + 2[C]\n- Mg: Mg(g) + [S] = MgS(s)  (Mg 비등점 약 1090℃ → 용선 중 기화·용해 후 반응)\n- 소다회: Na2CO3 + [S] + 2[C] = Na2S + 3CO(g)\n\n**(2) 열역학 — 황 분배비**\n- (%S)/[%S] ∝ a_CaO·f_S / a_O → 저 a_O·고 f_S인 용선이 유리\n\n**(3) 속도론 — 물질이동 율속**\n- -d[S]/dt = k·(A/V)·([S] − [S]e)\n- ln([S]0/[S]t) ≈ k·(A/V)·t  ([S]e 무시)\n- → 탈황 속도는 **교반 강도(k)와 계면적(A)** 에 지배 → 노외탈황법 분류의 기준이 곧 '교반 방식'이다."
-  },
-  {
-   "h": "3. 본론 — 노외탈황법의 분류와 특징",
-   "body": "**(1) 분류도**\n```\n 노외탈황법\n ├─ 첨가(투입)법 ········ 출선통·레이들에 탈황제 투입(소다회 등) — 교반 약함\n ├─ 기계교반법 ·········· KR법(임펠러 교반)\n ├─ 가스교반법 ·········· 레이들 바닥 포러스 플러그/랜스 버블링\n ├─ 분체 인젝션법 ········ 토페도카·레이들에 랜스로 CaO·CaC2·Mg 취입\n ├─ 요동법 ············· 쉐이킹 레이들(레이들 편심 회전)\n └─ Mg 침지법 ··········· Mg 함침 코크스 등 침지(plunging)\n```\n\n**(2) 특징 비교**\n\n| 방법 | 원리 | 장점 | 단점 |\n|---|---|---|---|\n| 첨가(투입)법 | 출선 낙하류 에너지로 혼합 | 설비 거의 불필요 | 탈황률 낮고 불안정, 소다 사용 시 내화물 침식·환경 문제 |\n| KR(기계교반) | 임펠러 와류로 탈황제 말아넣음 | 탈황률 높고 안정, 저가 CaO 사용 | 온도 강하 큼, 임펠러 수명·교체 |\n| 가스교반 | Ar·N2 버블링 | 설비 단순 | 교반력 약해 효율 낮음 |\n| 분체 인젝션 | 캐리어 가스로 분체를 용선 깊이 취입 | 토페도카에서 처리 가능, 온도 강하 작음, 반응 계면 큼 | 약제 단가(CaC2·Mg) 높음, 랜스 손모, 효율 변동 |\n| 쉐이킹 레이들 | 레이들 편심 회전으로 교반 | 교반 양호 | 설비 대형·하중, 현재 거의 미사용 |\n| Mg 침지 | Mg 기화로 강교반·고탈황능 | 소량으로 높은 탈황능 | 반응 격렬(분출), 안전·Mg 단가 |\n\n**(3) 대표 방법 KR vs 인젝션**\n- KR: 탈황률 높고 약제 저렴 → 고급강 위주 공장에서 주류화\n- 인젝션: 토페도카 처리로 설비 투자 적고 온도 강하 작음 → Mg + CaO 병용(co-injection)으로 효율 보완\n- 공통: 처리 후 **제재(skimming)** 를 하지 않으면 전로에서 복황"
-  },
-  {
-   "h": "4. 문제점 및 대책",
-   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 온도 강하 | 처리 시간·탈황제 흡열·레이들 방산 | 처리 시간 단축, 레이들 예열·보온, 전로 열보상 |\n| 복황 | 탈황 슬래그 잔류·전로 이송 | 제재율 향상(제재기 자동화), 슬래그 개질 후 제재 |\n| 철손 | 제재 시 지금 동반, 슬래그 중 철 입자 | 슬래그 유동성 조정, 숙련·자동 제재 |\n| 탈황제 이용효율 저하 | CaO 표면 2CaO·SiO2·CaS 피막 | 미분화, Al·조재제 첨가, 교반 강화 |\n| 내화물·임펠러 손모 | 고속 교반·슬래그 침식 | 임펠러 보수(분사 보수), 고내식 캐스터블 |\n| 환경·안전 | CaF2(불소)·Na2CO3, CaC2(아세틸렌), Mg 분출 | F-free 플럭스, 저장·투입 설비 방습·방폭, 취입 속도 제어 |"
-  },
-  {
-   "h": "5. 최신 기술·동향",
-   "body": "- 형석(CaF2) 없는 CaO계 탈황제(Al 드로스·Al2O3 조재) 적용\n- KR 공정의 주류화와 임펠러 수명 연장 기술, 탈황 슬래그 재활용(제선 재투입 등)\n- 조업 데이터 기반 종점 [S] 예측·약제량 자동 결정(머신러닝)"
-  },
-  {
-   "h": "6. 결론(기술사 의견)",
-   "body": "- 거시: 탈황은 환원 반응이므로 용선 단계 노외탈황이 원가·품질을 동시에 잡는 최적 배치다.\n- 미시: 분류의 본질은 '교반 방식'이므로, 강종 요구 [S]와 설비 여건에 맞춰 교반 강도·약제·제재율을 관리하는 것이 현장 핵심이다."
-  }
- ],
- "keywords": [
-  "노외탈황",
-  "KR법",
-  "분체 인젝션",
-  "Mg 탈황",
-  "물질이동 율속",
-  "제재·복황",
-  "쉐이킹 레이들"
- ],
- "theories": [
-  {
-   "name": "탈황 반응",
-   "summary": "CaO·CaC2·Mg·Na2CO3 탈황 반응과 열역학 — 저 a_O 조건이 유리.",
-   "links": [
+  "id": "136-2-1",
+  "type": "compare",
+  "status": "draft",
+  "author": "Claude 작성 초안 — 교재 대조 전",
+  "updated": "2026-12-14",
+  "frame": [
     {
-     "title": "Wikipedia — Desulfurization",
-     "url": "https://en.wikipedia.org/wiki/Desulfurization",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+      "h": "1. 개요",
+      "guide": "노외탈황 = 고로·전로 밖(용선 레이들·토페도카)에서 하는 탈황. 왜 노외인가 2줄"
     },
     {
-     "title": "Wikipedia — Calcium carbide",
-     "url": "https://en.wikipedia.org/wiki/Calcium_carbide",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "KR 탈황 조업",
-   "summary": "KR 종점 [S]를 조업 변수로 예측 — 탈황제량·교반·온도 영향.",
-   "links": [
-    {
-     "title": "Prediction of Endpoint Sulfur Content in KR Desulfurization (IEEE Access, 무료 PDF)",
-     "url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/08982000.pdf",
-     "source": "IEEE Access (오픈액세스)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "물질이동 율속 속도론",
-   "summary": "-d[S]/dt = k(A/V)([S]−[S]e) — 교반 강도와 계면적이 속도를 지배.",
-   "links": [
-    {
-     "title": "Wikipedia — Mass transfer coefficient",
-     "url": "https://en.wikipedia.org/wiki/Mass_transfer_coefficient",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+      "h": "2. 관련 이론",
+      "guide": "탈황 반응식(CaO·CaC2·Mg·Na2CO3), Ls ∝ f_S/a_O, 1차 속도식 -d[S]/dt = k(A/V)([S]-[S]e)"
     },
     {
-     "title": "Influence of Solid CaO and Liquid Slag on Hot Metal Desulfurization (ISIJ International, 2012, 무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/1/52_1_10/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "BOF 장입 전 외부 탈황",
-   "summary": "BOF 공정에서 분말 Mg 등 외부 탈황의 위치.",
-   "links": [
+      "h": "3. 본론: 분류와 특징",
+      "guide": "① 첨가(투입)법 ② 기계교반법(KR) ③ 가스교반법 ④ 분체 인젝션법 ⑤ 요동(쉐이킹 레이들)법 ⑥ Mg 침지법 — 분류도 + 특징 비교표"
+    },
     {
-     "title": "Wikipedia — Basic oxygen steelmaking",
-     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+      "h": "4. 문제점 및 대책",
+      "guide": "온도 강하·복황·철손·내화물·환경(형석·소다)·Mg 안전 — 원인→대책 표"
+    },
+    {
+      "h": "5. 최신 기술·동향",
+      "guide": "F-free 탈황제, KR 주류화, 종점 [S] 예측 AI"
+    },
+    {
+      "h": "6. 결론(기술사 의견)",
+      "guide": "거시: 용선 단계 탈황 = 원가 최적 / 미시: 교반 강도·제재율 관리"
     }
-   ]
-  }
- ],
- "pitfalls": "분류 기준(교반 방식)을 먼저 밝히고 분류도 + 비교표로 써야 한다. 방법 이름만 나열하고 특징(장단점)을 빠뜨리면 감점. 처리 후 제재(복황 방지)는 반드시 언급.",
- "books": "제강기능장 / 제철제강공학(양훈영)"
+  ],
+  "answer": [
+    {
+      "h": "1. 개요",
+      "body": "노외탈황(外部 탈황, external desulfurization)은 고로·전로 **노(爐) 밖**, 즉 출선 후 토페도카·용선 레이들에서 용선을 탈황하는 방법이다.\n- 고로 내 탈황은 슬래그 염기도·온도 조건으로 한계가 있고, 전로는 산화성이라 탈황에 불리하므로, 환원성·고 f_S인 **용선 단계 노외 처리**가 가장 경제적이다.\n- 극저황강(통상 [S] 0.005% 이하, 고급강은 더 낮게) 수요 증가로 필수 공정이 되었다."
+    },
+    {
+      "h": "2. 관련 이론",
+      "body": "**(1) 탈황제별 반응**\n- CaO: CaO(s) + [S] = CaS(s) + [O]  (Si·C가 [O] 소비: 2CaO + [S] + ½[Si] = CaS + ½(2CaO·SiO2))\n- CaC2: CaC2(s) + [S] = CaS(s) + 2[C]\n- Mg: Mg(g) + [S] = MgS(s)  (Mg 비등점 약 1090℃ → 용선 중 기화·용해 후 반응)\n- 소다회: Na2CO3 + [S] + 2[C] = Na2S + 3CO(g)\n\n**(2) 열역학 — 황 분배비**\n- 황 분배비(이온론): [S] + (O²⁻) = (S²⁻) + [O] → L_S = (%S)/[%S] = K'·C_S·f_S / a_O  (C_S: 슬래그의 sulfide capacity, 염기도·CaO가 높을수록 큼) → 저 a_O·고 f_S인 용선이 유리\n\n**(3) 속도론 — 물질이동 율속**\n- -d[S]/dt = k·(A/V)·([S] − [S]e)\n- ln([S]0/[S]t) ≈ k·(A/V)·t  ([S]e 무시)\n- → 탈황 속도는 **교반 강도(k)와 계면적(A)** 에 지배 → 노외탈황법 분류의 기준이 곧 '교반 방식'이다."
+    },
+    {
+      "h": "3. 본론 — 노외탈황법의 분류와 특징",
+      "body": "**(1) 분류도**\n```\n 노외탈황법\n ├─ 첨가(투입)법 ········ 출선통·레이들에 탈황제 투입(소다회 등) — 교반 약함\n ├─ 기계교반법 ·········· KR법(임펠러 교반)\n ├─ 가스교반법 ·········· 레이들 바닥 포러스 플러그/랜스 버블링\n ├─ 분체 인젝션법 ········ 토페도카·레이들에 랜스로 CaO·CaC2·Mg 취입\n ├─ 요동법 ············· 쉐이킹 레이들(레이들 편심 회전)\n └─ Mg 침지법 ··········· Mg 함침 코크스 등 침지(plunging)\n```\n\n**(2) 특징 비교**\n\n| 방법 | 원리 | 장점 | 단점 |\n|---|---|---|---|\n| 첨가(투입)법 | 출선 낙하류 에너지로 혼합 | 설비 거의 불필요 | 탈황률 낮고 불안정, 소다 사용 시 내화물 침식·환경 문제 |\n| KR(기계교반) | 임펠러 와류로 탈황제 말아넣음 | 탈황률 높고 안정, 저가 CaO 사용 | 온도 강하 큼, 임펠러 수명·교체 |\n| 가스교반 | Ar·N2 버블링 | 설비 단순 | 교반력 약해 효율 낮음 |\n| 분체 인젝션 | 캐리어 가스로 분체를 용선 깊이 취입 | 토페도카에서 처리 가능, 온도 강하 작음, 반응 계면 큼 | 약제 단가(CaC2·Mg) 높음, 랜스 손모, 효율 변동 |\n| 쉐이킹 레이들 | 레이들 편심 회전으로 교반 | 교반 양호 | 설비 대형·하중, 현재 거의 미사용 |\n| Mg 침지 | Mg 기화로 강교반·고탈황능 | 소량으로 높은 탈황능 | 반응 격렬(분출), 안전·Mg 단가 |\n\n**(3) 대표 방법 KR vs 인젝션**\n- KR: 탈황률 높고 약제 저렴 → 고급강 위주 공장에서 주류화\n- 인젝션: 토페도카 처리로 설비 투자 적고 온도 강하 작음 → Mg + CaO 병용(co-injection)으로 효율 보완\n- 공통: 처리 후 **제재(skimming)** 를 하지 않으면 전로에서 복황"
+    },
+    {
+      "h": "4. 문제점 및 대책",
+      "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 온도 강하 | 처리 시간·탈황제 흡열·레이들 방산 | 처리 시간 단축, 레이들 예열·보온, 전로 열보상 |\n| 복황 | 탈황 슬래그 잔류·전로 이송 | 제재율 향상(제재기 자동화), 슬래그 개질 후 제재 |\n| 철손 | 제재 시 지금 동반, 슬래그 중 철 입자 | 슬래그 유동성 조정, 숙련·자동 제재 |\n| 탈황제 이용효율 저하 | CaO 표면 2CaO·SiO2·CaS 피막 | 미분화, Al·조재제 첨가, 교반 강화 |\n| 내화물·임펠러 손모 | 고속 교반·슬래그 침식 | 임펠러 보수(분사 보수), 고내식 캐스터블 |\n| 환경·안전 | CaF2(불소)·Na2CO3, CaC2(아세틸렌), Mg 분출 | F-free 플럭스, 저장·투입 설비 방습·방폭, 취입 속도 제어 |"
+    },
+    {
+      "h": "5. 최신 기술·동향",
+      "body": "- 형석(CaF2) 없는 CaO계 탈황제(Al 드로스·Al2O3 조재) 적용\n- KR 공정의 주류화와 임펠러 수명 연장 기술, 탈황 슬래그 재활용(제선 재투입 등)\n- 조업 데이터 기반 종점 [S] 예측·약제량 자동 결정(머신러닝)"
+    },
+    {
+      "h": "6. 결론(기술사 의견)",
+      "body": "- 거시: 탈황은 환원 반응이므로 용선 단계 노외탈황이 원가·품질을 동시에 잡는 최적 배치다.\n- 미시: 분류의 본질은 '교반 방식'이므로, 강종 요구 [S]와 설비 여건에 맞춰 교반 강도·약제·제재율을 관리하는 것이 현장 핵심이다."
+    }
+  ],
+  "keywords": [
+    "노외탈황",
+    "KR법",
+    "분체 인젝션",
+    "Mg 탈황",
+    "물질이동 율속",
+    "제재·복황",
+    "쉐이킹 레이들"
+  ],
+  "theories": [
+    {
+      "name": "탈황 반응",
+      "summary": "CaO·CaC2·Mg·Na2CO3 탈황 반응과 열역학 — 저 a_O 조건이 유리.",
+      "links": [
+        {
+          "title": "Wikipedia — Desulfurization",
+          "url": "https://en.wikipedia.org/wiki/Desulfurization",
+          "source": "Wikipedia (영문)",
+          "verified": "2026-10-03"
+        },
+        {
+          "title": "Wikipedia — Calcium carbide",
+          "url": "https://en.wikipedia.org/wiki/Calcium_carbide",
+          "source": "Wikipedia (영문)",
+          "verified": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "name": "KR 탈황 조업",
+      "summary": "KR 종점 [S]를 조업 변수로 예측 — 탈황제량·교반·온도 영향.",
+      "links": [
+        {
+          "title": "Prediction of Endpoint Sulfur Content in KR Desulfurization (IEEE Access, 무료 PDF)",
+          "url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/08982000.pdf",
+          "source": "IEEE Access (오픈액세스)",
+          "verified": "2026-10-03"
+        }
+      ]
+    },
+    {
+      "name": "물질이동 율속 속도론",
+      "summary": "-d[S]/dt = k(A/V)([S]−[S]e) — 교반 강도와 계면적이 속도를 지배.",
+      "links": [
+        {
+          "title": "Wikipedia — Mass transfer coefficient",
+          "url": "https://en.wikipedia.org/wiki/Mass_transfer_coefficient",
+          "source": "Wikipedia (영문)",
+          "verified": "2026-12-14"
+        },
+        {
+          "title": "Influence of Solid CaO and Liquid Slag on Hot Metal Desulfurization (ISIJ International, 2012, 무료 PDF)",
+          "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/1/52_1_10/_pdf",
+          "source": "ISIJ International (J-STAGE)",
+          "verified": "2026-10-03"
+        }
+      ]
+    },
+    {
+      "name": "BOF 장입 전 외부 탈황",
+      "summary": "BOF 공정에서 분말 Mg 등 외부 탈황의 위치.",
+      "links": [
+        {
+          "title": "Wikipedia — Basic oxygen steelmaking",
+          "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
+          "source": "Wikipedia (영문)",
+          "verified": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "pitfalls": "분류 기준(교반 방식)을 먼저 밝히고 분류도 + 비교표로 써야 한다. 방법 이름만 나열하고 특징(장단점)을 빠뜨리면 감점. 처리 후 제재(복황 방지)는 반드시 언급.",
+  "books": "제강기능장 / 제철제강공학(양훈영)"
 }
