@@ -1,0 +1,39 @@
+{
+ "id": "109-3-1",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요", "guide": "직접제동법 = 매트 단계를 생략(또는 로 안에서 통과)하고 정광 → 조동을 한 로에서 연속 생산(direct-to-blister)"},
+  {"h": "2. 관련 이론", "guide": "Cu2S + O2 → 2Cu + SO2, 높은 산소 포텐셜 → Cu2O 슬래그 손실·Fe3O4. Cu/Fe비 높은 정광이 유리"},
+  {"h": "3. 조업 특징", "guide": "플래시로(직접조동) 개략도 + 원료·산소부화·슬래그 청정로·조업 인자 표"},
+  {"h": "4. 장점(종래 매트–전로법 대비)", "guide": "전로 생략, SO2 고농도 단일 포집, 에너지·설비 절감 — 비교표"},
+  {"h": "5. 문제점 및 대책", "guide": "슬래그 Cu 손실, 불순물(Pb·Bi·As) 잔류, Fe3O4, 내화물 → 표"},
+  {"h": "6. 결론(기술사 의견)", "guide": "고Cu/Fe 정광에 적합, 슬래그 처리 능력이 성패 결정"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "직접제동법(direct copper smelting, direct-to-blister smelting)은 황화동 정광을 **한 개의 용련로에서 산화 용련하여 매트를 따로 뽑지 않고 곧바로 조동(blister Cu)**을 생산하는 방법이다.\n- 종래: 정광 → 매트 용련 → 전로(조재기·조동기) → 조동 (2~3단 배치 공정)\n- 직접제동: 정광 → **(한 로에서) 조동 + 슬래그** → 슬래그 청정로\n- 대표 예: 플래시로형 직접조동(폴란드 Głogów 등 저Fe 정광 제련소), 욕용련형 시도(Noranda 초기 조업 등)"},
+  {"h": "2. 관련 이론", "body": "**(1) 반응**\n- FeS 산화·조재: 2FeS + 3O2 → 2FeO + 2SO2, 2FeO + SiO2 → 2FeO·SiO2\n- Cu2S 직접 산화: Cu2S + O2 → 2Cu + SO2\n- (부반응) 2Cu2S + 3O2 → 2Cu2O + 2SO2, Cu2O는 슬래그로 용해 → **Cu 손실**\n\n**(2) 산소 포텐셜의 딜레마**\n- 조동을 얻으려면 S를 거의 다 제거할 만큼 산소 포텐셜이 높아야 함 → 슬래그 중 Cu2O 용해도 증가, Fe3O4 생성 증가\n- 슬래그 중 Cu 함량이 통상 매우 높아짐(종래 매트 용련 슬래그 대비 수 배) → 별도 슬래그 환원 처리 필수\n\n**(3) 원료 조건**\n- **Cu/Fe 비가 높고 Fe가 적은 정광**(휘동석·반동석 위주)이 유리 → 생성 슬래그량이 적어 Cu 손실 총량이 작음\n- 고Fe 정광(황동석)은 슬래그량이 많아 경제성이 떨어짐"},
+  {"h": "3. 조업 특징", "body": "**(1) 플래시로형 직접조동 개략**\n```\n   건조 정광 + 용제 + 산소부화 공기 → 정광 버너\n              ↓ (반응탑: 부유 산화)\n   ┌────┐                        ┌──→ 배가스(고농도 SO2) → 보일러 → 황산공장\n   │    │────────────────────────┘\n   │ ~~~~ 슬래그(Cu 고함량) ~~~~ │──→ 전기 슬래그 청정로(코크스 환원) → 저Cu 슬래그 + Cu 합금\n   │ ==== 조동(blister) ======== │──→ 양극로(정제) → 전해정련\n   └─────────────────────────────┘\n```\n**(2) 조업 특징 요약**\n| 항목 | 특징(통상) |\n|---|---|\n| 원료 | 저Fe·고Cu 정광, 건조(수분 약 0.3% 이하) 후 버너 장입 |\n| 산화 | 높은 산소부화로 자용(autogenous) 조업, 산소/정광 비로 S 잔량 제어 |\n| 생성물 | 조동(S 약 0.1% 이하 목표), Cu 함량 높은 슬래그 |\n| 슬래그 처리 | 전기로 청정(코크스로 Cu2O 환원 → Cu–Fe–Pb 합금 회수) |\n| 온도 | 약 1,250~1,300℃(조동·고산화 슬래그 유동성 확보) |\n| 제어 | 슬래그 Cu·조동 S를 보고 산소 계수 조정(이 둘은 상충) |"},
+  {"h": "4. 장점(종래 매트–전로법 대비)", "body": "| 항목 | 종래(매트 용련 + PS 전로) | 직접제동법 |\n|---|---|---|\n| 공정 단계 | 2~3단(용련·전로) | 1단(+슬래그 청정) |\n| 조업 방식 | 전로는 배치식 | 연속식 |\n| SO2 포집 | 전로 후드 누기, 농도 변동 | 단일 고농도·연속 → 황산 공장 효율↑, 비산 배출↓ |\n| 용탕 이송 | 레이들 이송(매트)·비산 | 매트 이송 없음 |\n| 에너지 | 전로 냉재·재가열 손실 | 반응열 최대 활용 |\n| 설비·인력 | 전로·크레인 다수 | 설비 단순화, 인력 절감 |\n\n- 장점 정리: ① 공정 단축·연속화, ② SO2 완전 포집에 유리(환경), ③ 에너지·운전비 절감, ④ 작업환경 개선(용탕 이송 감소)"},
+  {"h": "5. 문제점 및 대책", "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 슬래그 Cu 손실 큼 | 높은 산소 포텐셜로 Cu2O 용해 | 전기 슬래그 청정로 환원, 고Cu/Fe 정광 선택 |\n| Fe3O4 생성 | 과산화 | 슬래그 조성(CaO 첨가 등) 조절, 온도 관리 |\n| 불순물(Pb·Bi·As) 조동 잔류 | 전로 단계의 추가 제거 기회 없음 | 원료 블렌딩, 정제로·전해에서 제거, 분진 블리드 |\n| 내화물 침식 | 고온·고산화 슬래그 | 수냉 재킷·냉각 강화 |\n| 조동 S·슬래그 Cu 상충 | 산소량 하나로 두 목표 제어 | 실시간 분석 기반 산소 계수 제어 |"},
+  {"h": "6. 결론(기술사 의견)", "body": "- 거시: 직접제동법은 전로 배치 조업을 없애 SO2 포집·에너지 측면에서 이상적인 방향이지만, 저Fe 정광이라는 원료 조건과 슬래그 청정 능력이 전제되어야 한다.\n- 현장: 조동 S와 슬래그 Cu의 상충을 산소 계수로 관리하고, 슬래그 청정로 회수율을 포함한 전체 Cu 회수율로 경제성을 평가해야 한다. 관련 연속화 기술로 Mitsubishi법(→ 106-2-5)이 있다."}
+ ],
+ "keywords": ["직접제동법(direct-to-blister)", "Cu2S + O2 → 2Cu + SO2", "고Cu/Fe 정광", "슬래그 청정로", "산소 포텐셜", "연속 조업"],
+ "theories": [
+  {"name": "직접조동 용련의 슬래그계", "summary": "고Cu 정광 직접조동 시 SiO2–FeO–CaO 슬래그 설계와 Cu 손실.", "links": [
+   {"title": "Direct-to-Blister Smelting of Copper-Rich Concentrates Using SiO2-FeO-CaO Slag System (2024, MATERIALS TRANSACTIONS)", "url": "https://www.jstage.jst.go.jp/article/matertrans/65/10/65_MT-D2023014/_pdf", "source": "MATERIALS TRANSACTIONS (J-STAGE)", "verified": "2026-10-03"}
+  ]},
+  {"name": "욕용련형 직접조동", "summary": "이중 구역 Vanyukov로에서의 직접조동 조업 인자·환원 구역 최적화.", "links": [
+   {"title": "Direct-to-blister smelting of copper sulfide concentrates in a dual-zone Vanyukov furnace (2026, Acta Metallurgica Slovaca)", "url": "https://office.journal-ams.org/index.php/AMS/article/download/2289/1059", "source": "Acta Metallurgica Slovaca", "verified": "2026-10-03"}
+  ]},
+  {"name": "동제련 흐름과 플래시 용련", "summary": "직접 용련 기술(플래시·Noranda·Mitsubishi)의 위치.", "links": [
+   {"title": "Wikipedia — Copper extraction", "url": "https://en.wikipedia.org/wiki/Copper_extraction", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "Wikipedia — Flash smelting", "url": "https://en.wikipedia.org/wiki/Flash_smelting", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "review_notes": "교재의 '직접제동법' 정의(플래시 직접조동인지 다른 공정인지)와 슬래그 Cu 함량·조업 온도 수치를 확인할 것.",
+ "pitfalls": "'매트 생략 → 슬래그 Cu 손실 증가'라는 트레이드오프를 반드시 쓰고, 장점은 종래법과의 비교표로. 관련 → 118-2-5(Noranda), 106-2-5(MI법), 127-4-5(플래시) 답안 참고.",
+ "books": "비철금속 고온제련 원리"
+}
