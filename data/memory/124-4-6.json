@@ -1,0 +1,20 @@
+{
+ "id": "124-4-6",
+ "hook": "TiRO = 유동층 연속 Mg 환원 + 연속 진공증류 → Ti 분말 직접 (Mg 융점 ~ MgCl2 융점 사이 온도창)",
+ "core": [
+  "TiCl4 + Mg를 유동층에서 연속 환원해 Ti 분말을 직접 제조",
+  "온도창: Mg 융점(약 650℃) 이상, MgCl2 융점(약 714℃) 미만",
+  "고체 MgCl2가 Ti를 감싸 소결·bed lock 방지"
+ ],
+ "formula": "TiCl4(g) + 2Mg = Ti(s) + 2MgCl2(s)",
+ "numbers": [
+  "Mg 융점 약 650℃",
+  "MgCl2 융점 약 714℃",
+  "Kroll 약 800~900℃ vs TiRO 약 650~710℃"
+ ],
+ "confuse": "Kroll(배치, 스펀지)과 TiRO(연속, 분말). 원료는 TiCl4로 같고, FFC는 TiO2 원료",
+ "recall": [
+  "TiRO법의 유동층 온도창은 어떤 두 융점 사이인가?",
+  "TiRO법이 Kroll법의 어떤 한계를 해결하려는가?"
+ ]
+}

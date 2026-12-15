@@ -1,0 +1,20 @@
+{
+ "id": "121-3-6",
+ "hook": "Mg 제련 2계열 = 전해(MgCl2 용융염) vs 열환원(Pidgeon: 고온·진공·FeSi)",
+ "core": [
+  "전해법: 무수 MgCl2 용융염 전해 → Mg + Cl2",
+  "열환원법: 하소 돌로마이트 + FeSi, 고온·진공, Mg 증기 응축",
+  "MgO는 Ellingham에서 매우 안정 → 기체 Mg 제거·감압 이용"
+ ],
+ "formula": "2(MgO·CaO)(s) + Si(Fe)(s) = 2Mg(g) + 2CaO·SiO2(s) + Fe",
+ "numbers": [
+  "Mg 끓는점 약 1,090℃",
+  "Pidgeon 약 1,150~1,200℃ 고진공",
+  "전해조 약 700~750℃"
+ ],
+ "confuse": "문제의 '열분해법'은 단순 가열분해가 아니라 열환원(Pidgeon)으로 해석",
+ "recall": [
+  "Pidgeon법에서 CaO의 역할은?",
+  "전해법의 핵심 난점인 전처리 공정은?"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "106-2-3",
+ "hook": "코크스는 저CRI·고CSR (CRI 낮게, CSR 높게), solution loss가 열화 원인",
+ "core": [
+  "solution loss(C + CO2 → 2CO)로 코크스 소모·골격 약화",
+  "CRI↑ ⇔ CSR↓, 두 지표 동시 관리",
+  "PCI 확대 시 코크스 골격 역할 커져 CSR 중요"
+ ],
+ "formula": "C + CO2 → 2CO (solution loss, 흡열)",
+ "numbers": [
+  "CRI 약 30% 이하",
+  "CSR 약 60% 이상",
+  "열보존대 약 900~1000℃",
+  "NSC 시험 1100℃, 2 h"
+ ],
+ "confuse": "반응성이 높으면 좋다는 오답 주의(고로용은 저CRI·고CSR). CRI는 반응 감량 비율, CSR은 반응 후 +10 mm 잔류 비율",
+ "recall": [
+  "CRI와 CSR의 계산식은?",
+  "CRI가 크면 고로에서 어떤 문제가 생기나?"
+ ]
+}

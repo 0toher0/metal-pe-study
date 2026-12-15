@@ -1,0 +1,19 @@
+{
+ "id": "136-1-2",
+ "hook": "Mg 제련 2법 = 전해(MgCl2, 탈수 필수) vs 열환원(Pidgeon, 진공·Si)",
+ "core": [
+  "전해법: 무수 MgCl2 용융염 전해, 완전 탈수가 핵심",
+  "Pidgeon법: 하소 돌로마이트를 Si(Fe)로 진공 환원",
+  "진공으로 Mg 증기 분압을 낮추고 CaO가 SiO2를 고정해 진행"
+ ],
+ "formula": "2(MgO·CaO)(s) + Si(Fe)(s) → 2Mg(g) + Ca2SiO4(s) + Fe",
+ "numbers": [
+  "전해 약 700~750℃",
+  "Pidgeon 약 1,150~1,200℃"
+ ],
+ "confuse": "전해법은 전력 위주·연속 대형, Pidgeon은 석탄·FeSi 에너지로 CO2 많은 소형 배치식",
+ "recall": [
+  "전해법에서 완전 탈수가 필요한 이유는?",
+  "Pidgeon법에서 진공의 역할은?"
+ ]
+}

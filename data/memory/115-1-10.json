@@ -1,0 +1,18 @@
+{
+ "id": "115-1-10",
+ "hook": "Metallurgical Length = 탕면~액심 끝 거리, L_M = V_c·D²/(4k²) — 속도·두께² 비례",
+ "core": [
+  "L_M은 메니스커스에서 중심까지 완전 응고되는 지점까지의 거리",
+  "L_M = V_c·D²/(4k²), 최대 주조속도는 기계 길이로 결정",
+  "경압하·F-EMS를 액심 끝 직전(응고 말기)에 맞춤"
+ ],
+ "formula": "L_M = V_c · D² / (4k²)  (D: 주편 두께, k: 응고 계수, V_c: 주조속도)",
+ "numbers": [
+  "예시: L=35 m, D=250 mm, k=27 mm/min^0.5 → V_c,max ≈ 1.6 m/min"
+ ],
+ "confuse": "Metallurgical Length(액심 끝까지)와 기계 길이(machine length)는 다름 — L_M이 기계 길이 이내여야 함",
+ "recall": [
+  "L_M을 구하는 식은?",
+  "L_M은 조업에서 어디에 활용되는가?"
+ ]
+}

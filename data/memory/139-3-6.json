@@ -1,0 +1,20 @@
+{
+ "id": "139-3-6",
+ "hook": "청화법 = 시안·산소·알칼리 3변수 (NaCN·O2·pH 10~11) 동시 관리",
+ "core": [
+  "Elsner 식: 시안 알칼리 용액에 산소 공급으로 Au 착이온 용해",
+  "pH가 낮으면 맹독성 HCN 가스 발생 → 보호 알칼리",
+  "회수: Merrill-Crowe(Zn 치환) 또는 CIP·CIL(활성탄)"
+ ],
+ "formula": "4Au + 8NaCN + O2 + 2H2O → 4Na[Au(CN)2] + 4NaOH",
+ "numbers": [
+  "NaCN 통상 0.02~0.05%",
+  "pH 10~11",
+  "침출 24~48 h"
+ ],
+ "confuse": "Merrill-Crowe(Zn 치환)와 CIP·CIL(활성탄 흡착), preg-robbing은 CIL로 대응",
+ "recall": [
+  "Elsner 식에서 금 용해에 필요한 반응물은?",
+  "pH를 낮게 두면 왜 위험한가?"
+ ]
+}

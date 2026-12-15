@@ -1,0 +1,19 @@
+{
+ "id": "109-2-2",
+ "hook": "Ti 환원 = 염화 → 증류 → 환원: Kroll(Mg, 주류) vs Hunter(Na, 2단계)",
+ "core": [
+  "Kroll: TiCl4 + 2Mg → Ti + 2MgCl2, Ar 분위기",
+  "Hunter: TiCl4→TiCl2→Ti 2단계, 염산 침출로 NaCl 제거",
+  "발열이 커서 TiCl4 공급 속도로 온도 제어"
+ ],
+ "formula": "TiCl4(g) + 2Mg(l) → Ti(s) + 2MgCl2(l)",
+ "numbers": [
+  "Kroll 레토르트 약 800~900℃",
+  "진공증류 약 1000℃"
+ ],
+ "confuse": "Kroll은 진공증류로 정제, Hunter는 묽은 염산 침출(O 혼입 우려, 상업 생산 대부분 중단)",
+ "recall": [
+  "Hunter법의 1단계·2단계 반응식은?",
+  "Kroll법에서 MgCl2는 어떻게 처리하나?"
+ ]
+}

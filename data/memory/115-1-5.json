@@ -1,0 +1,18 @@
+{
+ "id": "115-1-5",
+ "hook": "Kroll-Betterton 탈Bi = 칼·마(Ca·Mg) 투입 → CaMg2Bi2 드로스 부상·스키밍",
+ "core": [
+  "첨가 원소 2가지: Ca와 Mg",
+  "Bi와 금속간화합물을 만들어 드로스로 스키밍",
+  "탈동→연화→탈은→탈아연 다음 단계"
+ ],
+ "formula": "2Bi + Ca + 2Mg → CaMg2Bi2 (고체)",
+ "numbers": [
+  "도달 Bi 통상 약 0.01% 이하"
+ ],
+ "confuse": "건식(Ca·Mg, Kroll-Betterton)과 전해정련(Betts법, Bi가 양극 슬라임) 구분",
+ "recall": [
+  "건식 탈Bi에 첨가하는 원소 2가지는?",
+  "잔류 Ca·Mg는 어떻게 제거하는가?"
+ ]
+}

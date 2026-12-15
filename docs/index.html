@@ -109,6 +109,26 @@ table.list tr.click{cursor:pointer} table.list tr.click:hover{background:var(--c
 .modal .win{background:var(--card);border-radius:14px;max-width:560px;width:100%;padding:18px;box-shadow:0 10px 40px rgba(0,0,0,.3)}
 .toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:9px;font-size:13px;z-index:30}
 .sync{font-size:11.5px;color:var(--sub)}
+.mem{border-left:4px solid var(--accent)}
+.mem .hook{font-size:16px;font-weight:800;margin:6px 0 8px;letter-spacing:-.01em}
+.mem li{margin:3px 0}
+.rel a{display:flex;gap:8px;align-items:baseline;padding:7px 0;border-bottom:1px dashed var(--line);text-decoration:none;color:var(--ink)}
+.rel a:last-child{border-bottom:0}
+.rel .why{font-size:12px;color:var(--sub)}
+.rate{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px}
+.rate button{border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);padding:9px 4px;font:inherit;font-size:13px;cursor:pointer;line-height:1.25}
+.rate button small{display:block;color:var(--sub);font-size:11px}
+.rate button.r1{border-color:var(--miss)} .rate button.r4{border-color:var(--ok)}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:22px}
+.timer.over{color:var(--miss)}
+.kw{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12.5px;margin:0 4px 4px 0;border:1px solid var(--line)}
+.kw.hit{background:color-mix(in srgb,var(--ok) 22%,var(--card));border-color:var(--ok)}
+.kw.miss{background:color-mix(in srgb,var(--miss) 14%,var(--card));border-color:var(--miss)}
+.lvl{display:inline-block;min-width:18px;text-align:center;border-radius:5px;font-size:11px;padding:0 4px;background:var(--chip);color:var(--sub)}
+.stepper{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.stepper span{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--chip);color:var(--sub)}
+.stepper span.on{background:var(--accent);color:#fff;font-weight:700}
+.stepper span.ok{background:color-mix(in srgb,var(--ok) 30%,var(--card));color:var(--ink)}
 @media (max-width:720px){
   nav{display:none}
   .tabbar{display:flex;position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);z-index:6;justify-content:space-around;padding:4px 0 calc(4px + env(safe-area-inset-bottom))}
@@ -138,12 +158,13 @@ const DAYS = D.curriculum.days;
 const DAYMAP = Object.fromEntries(DAYS.map(d => [d.date, d]));
 const CAT_COLOR = {"1. 금속재료 일반":"var(--c1)","2. 일반 야금":"var(--c2)","3. 제선":"var(--c3)","4. 제강":"var(--c4)","5. 연속주조·조괴":"var(--c5)","6. 비철제련":"var(--c6)"};
 const KIND = {study:"학습일",review:"복습·모의",final:"총정리",exam:"시험"};
-const TABS = [["today","오늘","◎"],["cal","달력","▦"],["plan","커리큘럼","☰"],["bank","기출분석","▤"],["guide","답안뼈대","✎"],["sched","시험일정","⏱"]];
+const TABS = [["today","오늘","◎"],["cal","달력","▦"],["plan","커리큘럼","☰"],["bank","기출분석","▤"],["review","복습·테스트","↻"],["guide","답안뼈대","✎"],["sched","시험일정","⏱"]];
 
 /* ---------- storage ---------- */
 const KEY = "mpe.v1";
+const BLANK = () => ({done:{}, frameRead:{}, notes:{}, dayDone:{}, srs:{}, tests:{}});
 let S = load();
-function load(){ try { return Object.assign({done:{}, frameRead:{}, notes:{}, dayDone:{}}, JSON.parse(localStorage.getItem(KEY)||"{}")); } catch(e){ return {done:{},frameRead:{},notes:{},dayDone:{}}; } }
+function load(){ try { return Object.assign(BLANK(), JSON.parse(localStorage.getItem(KEY)||"{}")); } catch(e){ return BLANK(); } }
 let DB = null, saveTimer = null, SYNC = "이 기기에 저장";
 function save(){
   S.updated = Date.now();
@@ -156,7 +177,7 @@ const SYNC_URL = "https://metal-study-sync.st4gi720.workers.dev";
 const PASS_KEY = "mpe.pass";
 function adopt(remote){
   if (remote && (remote.updated||0) > (S.updated||0)) {
-    S = Object.assign({done:{},frameRead:{},notes:{},dayDone:{}}, remote);
+    S = Object.assign(BLANK(), remote);
     try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){}
     render(); return true;
   }
@@ -233,6 +254,65 @@ function stats(){
   return { sched: sched.length, learned: sched.filter(i => S.done[i]).length, totalDone: Object.keys(S.done).filter(k=>S.done[k]).length, pastDays: past.length, doneDays: done, streak };
 }
 
+/* ---------- 간격 반복(복습 주기) ---------- */
+// 레벨별 다음 복습까지 일수 — 1·3·7·14·30·60일 (Leitner 방식 단순화)
+const INTV = [1,3,7,14,30,60];
+const RATES = [[1,"다시","내일 다시"],[2,"애매","조금 뒤"],[3,"기억남","간격 늘림"],[4,"완벽","크게 늘림"]];
+const addDays = (s,n) => { const d = parse(s); d.setDate(d.getDate()+n); return iso(d); };
+function rate(id, r){
+  const c = S.srs[id] || {lvl:0, hist:[]};
+  let lvl = c.lvl, days;
+  if (r === 1) { lvl = 0; days = 1; }
+  else if (r === 2) { days = Math.max(1, Math.round(INTV[lvl]/2)); }
+  else if (r === 3) { lvl = Math.min(lvl+1, INTV.length-1); days = INTV[lvl]; }
+  else { lvl = Math.min(lvl+2, INTV.length-1); days = INTV[lvl]; }
+  S.srs[id] = {lvl, due: addDays(TODAY, days), last: TODAY, r, hist: [...(c.hist||[]), [TODAY, r]].slice(-20)};
+  S.done[id] = true; save();
+  return days;
+}
+const dueList = () => Object.keys(S.srs).filter(i => S.srs[i].due <= TODAY && Q[i]).sort((a,b) => S.srs[a].due.localeCompare(S.srs[b].due) || S.srs[a].lvl - S.srs[b].lvl);
+const weakList = () => Object.keys(S.srs).filter(i => Q[i] && S.srs[i].r <= 2).sort((a,b) => S.srs[a].r - S.srs[b].r || S.srs[a].lvl - S.srs[b].lvl);
+function lvlChip(id){ const c = S.srs[id]; return c ? `<span class="lvl" title="복습 레벨·다음 복습일">L${c.lvl} · ${c.due<=TODAY?"오늘":fmt(c.due)}</span>` : ""; }
+const nrm = t => String(t||"").toLowerCase().replace(/[\s()（）·,.\-~/]/g,"");
+function kwHits(id, text){
+  const a = D.answers[id]; if (!a) return [];
+  const T = nrm(text);
+  return a.keywords.map(k => { const main = nrm(k.split("(")[0]); const full = nrm(k);
+    const toks = k.split("(")[0].split(/[\s·,/]+/).map(nrm).filter(x => x.length >= 2), part = toks.length > 1 && toks.filter(x => T.includes(x)).length >= Math.ceil(toks.length/2);
+    return [k, !!T && ((full && T.includes(full)) || (main.length >= 2 && T.includes(main)) || part)]; });
+}
+
+/* ---------- 타이머 ---------- */
+let TIMER = null;
+function startTimer(min){
+  stopTimer(); const end = Date.now() + min*60000;
+  TIMER = setInterval(() => { const el = document.getElementById("tm"); if (!el) return; const left = Math.round((end - Date.now())/1000), a = Math.abs(left);
+    el.textContent = (left < 0 ? "+" : "") + Math.floor(a/60) + ":" + pad(a%60); el.classList.toggle("over", left < 0);
+    if (left === 0) toast("시간 종료 — 마무리하고 채점해 보세요"); }, 250);
+}
+function stopTimer(){ if (TIMER) clearInterval(TIMER); TIMER = null; }
+function timerBar(q){ return `<div class="row"><span class="timer" id="tm">--:--</span><button class="btn" data-timer="1">1분 목차</button><button class="btn" data-timer="${q.points==25?25:10}">${q.points==25?25:10}분 실전</button><button class="btn" data-timer="0">정지</button></div>`; }
+
+/* ---------- 암기 포인트·연관 문제 ---------- */
+function memCard(id){
+  const m = D.memory && D.memory[id]; if (!m) return "";
+  return `<div class="card mem" style="margin-top:14px"><b>④ 암기 포인트</b><div class="hook">${esc(m.hook)}</div>
+    <ul>${(m.core||[]).map(c=>`<li>${esc(c)}</li>`).join("")}</ul>
+    ${m.formula?`<div class="md"><pre>${esc(m.formula)}</pre></div>`:""}
+    ${(m.numbers||[]).length?`<p><b>숫자</b> ${m.numbers.map(n=>`<span class="chip">${esc(n)}</span>`).join("")}</p>`:""}
+    ${m.confuse?`<div class="banner"><b>헷갈림 주의</b> — ${esc(m.confuse)}</div>`:""}</div>`;
+}
+function relCard(id){
+  const r = (D.related && D.related[id]) || []; if (!r.length) return "";
+  return `<div class="card rel" style="margin-top:14px"><b>⑤ 연관 문제로 이어 학습</b><p class="muted">같은 주제·같은 이론을 다른 각도로 묻는 문제입니다. 눌러서 바로 이동합니다.</p>
+    ${r.map(([b,why]) => { const q = Q[b]; return `<a href="#" data-open="${b}"><span class="chip ${q.points==25?"p25":""}">${q.points}</span><span style="flex:1"><b>${esc(q.text)}</b><br><span class="why">${q.round}회 ${q.period}-${q.no} · ${esc(why)}</span></span>${S.done[b]?"✓":""}${lvlChip(b)}</a>`; }).join("")}</div>`;
+}
+function rateBox(id, label){
+  return `<div class="card" style="margin-top:14px"><b>${label||"이 문항, 지금 얼마나 기억나나요?"}</b> ${lvlChip(id)}
+    <div class="rate">${RATES.map(([r,t,sub])=>`<button class="r${r}" data-rate="${id}" data-r="${r}">${t}<small>${sub}</small></button>`).join("")}</div>
+    <p class="muted" style="margin:8px 0 0">고른 결과로 다음 복습일이 정해집니다(1·3·7·14·30·60일 간격). 학습 완료로도 체크됩니다.</p></div>`;
+}
+
 /* ---------- markdown-lite ---------- */
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function inline(s){ return esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>"); }
@@ -281,6 +361,11 @@ function vToday(){
   h += `<div class="card" style="margin-top:12px"><div class="row" style="justify-content:space-between"><b>전체 진도</b><span class="muted">${st.learned}/${st.sched} 문항 · 연속 ${st.streak}일 · 지난 학습일 ${st.doneDays}/${st.pastDays}일 완료</span></div>
     <div class="progress" style="margin-top:8px"><i style="width:${(st.learned/st.sched*100).toFixed(1)}%"></i></div></div>`;
   const label = TODAY < D.curriculum.start ? `학습 시작일 미리보기 — ${fmt(sd)}` : `${fmt(sd)} · ${KIND[day.kind]}`;
+  const due = dueList(), newIds = day.kind==="study" ? day.qids.filter(i => !S.done[i]) : [];
+  h += `<div class="card" style="margin-top:12px;border-left:4px solid var(--accent)"><b>오늘의 코치</b>
+    <div class="stepper"><span class="${due.length?"on":"ok"}">① 복습 ${due.length}문항</span><span class="${!due.length&&newIds.length?"on":newIds.length?"":"ok"}">② 새 문항 ${newIds.length}</span><span>③ 셀프테스트·평가</span></div>
+    <p class="muted" style="margin:4px 0 8px">${due.length ? `복습할 문항이 ${due.length}개 있습니다. 잊기 직전에 다시 꺼내야 오래 남습니다 — 먼저 복습부터.` : newIds.length ? "복습은 끝났습니다. 오늘 새 문항을 뼈대 → 모범답안 → 암기 포인트 순서로 보고, 마지막에 기억 정도를 평가하세요." : "오늘 할 일을 모두 마쳤습니다. 여유가 있으면 약점 문항을 한 번 더 테스트하세요."}</p>
+    <div class="row">${due.length?`<button class="btn pri" data-quiz="due">복습 테스트 시작 (${due.length})</button>`:""}${newIds.length?`<button class="btn ${due.length?"":"pri"}" data-open="${newIds[0]}">새 문항 학습 시작</button>`:""}${weakList().length?`<button class="btn" data-quiz="weak">약점 ${Math.min(weakList().length,10)}문항 테스트</button>`:""}<button class="btn" data-quiz="random">랜덤 실전 1문항</button></div></div>`;
   h += `<h2>오늘의 학습 <span class="muted">${label}${day.phase?" · "+esc(day.phase):""}</span></h2>`;
   h += dayBody(day);
   return h;
@@ -288,7 +373,7 @@ function vToday(){
 function dayBody(day){
   let h = "";
   if (day.kind === "study") {
-    h += `<p class="muted">순서: ① 문제를 보고 1분간 목차를 떠올린다 → ② 뼈대(안)를 읽는다 → ③ 모범답안을 읽는다 → ④ 키워드만 보고 백지에 다시 써 본다 → 체크.</p><div class="grid">` + day.qids.map(i => qCard(i)).join("") + `</div>`;
+    h += `<p class="muted">순서: ① 문제를 보고 1분 타이머로 목차를 떠올린다 → ② 뼈대(안) → ③ 모범답안 → ④ 암기 포인트 → ⑤ 기억 정도 평가(다음 복습일 자동 배정) → 연관 문제로 넓히기.</p><div class="grid">` + day.qids.map(i => qCard(i)).join("") + `</div>`;
   } else if (day.kind === "review") {
     h += `<div class="card"><b>복습·실전 쓰기의 날</b><p class="muted">이번 주 문항을 키워드만 보고 목차를 다시 써 보고, 아래 25점 1문항은 시계를 25분 맞춰 실제 답안지 분량(약 3쪽)으로 손으로 써 봅니다.</p>
       ${day.mock?`<h3>실전 쓰기(25분)</h3>${qCard(day.mock)}`:""}
@@ -309,7 +394,8 @@ function vStudy(){
   const typ = qType(q);
   let h = `<div class="row" style="margin-bottom:8px"><button class="btn" data-back>← 뒤로</button>${q.day?`<span class="muted">배정일 ${fmt(q.day)}</span>`:`<span class="muted">여유 학습 문항</span>`}</div>`;
   h += `<div class="card">${chips(q)}<div class="txt" style="font-size:17px">${esc(q.text)}</div>
-    <div class="muted">원문 파일: ${esc(q.source_file)} · 참고 교재(추정): ${esc(q.books)}</div></div>`;
+    <div class="muted">원문 파일: ${esc(q.source_file)} · 참고 교재(추정): ${esc(q.books)}</div>
+    <div style="margin-top:8px">${timerBar(q)}</div></div>`;
   h += `<div class="study two" style="margin-top:14px"><div>
     <div class="card frame"><div class="row" style="justify-content:space-between"><b>① 답안 뼈대(안)</b><button class="btn" data-pop="${q.id}">별도 창</button></div>
       <div class="muted">${esc(D.guide.layouts[String(q.points)].label)} · ${esc(typ.label)}</div>
@@ -330,13 +416,16 @@ function vStudy(){
     if (t) h += `<div class="theory"><b>빈출 주제: ${esc(t.name)} (×${t.count})</b><div class="md">${md(t.points)}</div></div>`;
   }
   h += `</div>`;
+  if (a && read) h += memCard(q.id);
   h += `<div class="card" style="margin-top:14px"><b>③ 이론별 학습 링크</b><p class="muted">링크는 무료로 전문을 볼 수 있는 자료만 담았습니다. 검증일은 링크가 실제로 열리는 것을 확인한 날짜입니다.</p>`;
   if (a && a.theories) h += a.theories.map(t => `<div class="theory"><b>${esc(t.name)}</b><div class="muted">${esc(t.summary)}</div>${t.links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">↗ ${esc(l.title)}</a><div class="src">출처: ${esc(l.source)} · 검증 ${esc(l.verified)}</div>`).join("")}</div>`).join("");
   const extra = q.links.filter(l => !(a && a.theories && a.theories.some(t => t.links.some(x => x.url === l.url))));
   if (extra.length) h += `<h3>이 문항 관련 자료 (기출 정리본에서 검증된 링크)</h3>` + extra.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener" style="display:block;font-size:13.5px;margin:4px 0">↗ ${l.kind==="wiki"?"[해설]":"[논문·무료PDF]"} ${esc(l.title)}</a>`).join("") + `<div class="src">검증 2026-10-03 (위키백과 문서 실재 확인 / OpenAlex 오픈액세스 PDF 실접속 확인)</div>`;
   if (!(a && a.theories) && !extra.length) h += `<p class="muted">검증을 통과한 무료 자료가 없는 문항입니다 — 참고 교재(${esc(q.books)})로 학습하세요.</p>`;
   h += `</div>`;
-  h += `<div class="row" style="margin-top:14px"><label class="row"><input type="checkbox" class="check" data-done="${q.id}" ${S.done[q.id]?"checked":""}> 이 문항 학습 완료</label></div></div></div>`;
+  if (read) h += rateBox(q.id);
+  h += relCard(q.id);
+  h += `<div class="row" style="margin-top:14px"><label class="row"><input type="checkbox" class="check" data-done="${q.id}" ${S.done[q.id]?"checked":""}> 이 문항 학습 완료</label><button class="btn" data-test="${q.id}">이 문항 셀프테스트</button></div></div></div>`;
   return h;
 }
 function autoFrame(q){
@@ -358,6 +447,67 @@ function popFrame(id){
   document.body.appendChild(m);
 }
 function closeModal(){ const m = document.getElementById("modal"); if (m) m.remove(); }
+
+/* ---------- 셀프테스트 ---------- */
+let QUIZ = null; // {ids:[], i, typed, graded}
+function startQuiz(kind, one){
+  let ids;
+  if (one) ids = [one];
+  else if (kind === "due") ids = dueList();
+  else if (kind === "weak") ids = weakList().slice(0,10);
+  else if (kind === "today") ids = (DAYMAP[studyDate()]||{qids:[]}).qids;
+  else { const pool = D.questions.filter(q => D.answers[q.id]); const notYet = pool.filter(q => !S.srs[q.id]); const src = notYet.length ? notYet : pool; ids = [src[Math.floor(Math.random()*src.length)].id]; }
+  ids = ids.filter(i => D.answers[i]);
+  if (!ids.length) { toast("테스트할 문항이 없습니다"); return; }
+  QUIZ = {ids, i:0, typed:"", graded:false, results:[]};
+  HIST.push([VIEW, ARG]); go("quiz");
+}
+function vQuiz(){
+  if (!QUIZ) return vReview();
+  if (QUIZ.i >= QUIZ.ids.length) {
+    stopTimer();
+    const r = QUIZ.results, avg = r.length ? (r.reduce((a,x)=>a+x.pct,0)/r.length).toFixed(0) : 0;
+    return `<button class="btn" data-back>← 뒤로</button><h1 style="margin-top:10px">테스트 끝 — ${r.length}문항</h1>
+      <div class="card"><p>키워드 평균 회상률 <b>${avg}%</b></p><table class="list">${r.map(x=>`<tr class="click" data-open="${x.id}"><td>${esc(Q[x.id].text)}</td><td>${x.pct}%</td><td>${RATES.find(t=>t[0]===x.r)?.[1]||""}</td><td>${lvlChip(x.id)}</td></tr>`).join("")}</table>
+      <div class="row" style="margin-top:10px"><button class="btn pri" data-go="review">복습 현황 보기</button><button class="btn" data-go="today">오늘 화면</button></div></div>`;
+  }
+  const id = QUIZ.ids[QUIZ.i], q = Q[id], a = D.answers[id], m = D.memory && D.memory[id];
+  let h = `<div class="row" style="justify-content:space-between"><button class="btn" data-back>← 그만하기</button><span class="muted">${QUIZ.i+1} / ${QUIZ.ids.length}</span></div>
+    <div class="card" style="margin-top:10px">${chips(q)}<div class="txt" style="font-size:17px">${esc(q.text)}</div>${timerBar(q)}</div>`;
+  if (!QUIZ.graded) {
+    h += `<div class="card" style="margin-top:12px"><b>답안을 보지 않고 떠올리기</b><p class="muted">목차(서론-본론-결론)와 핵심 키워드·반응식·수치를 생각나는 대로 적으세요. 손으로 쓴 경우엔 키워드만 옮겨 적어도 됩니다.</p>
+      ${m&&m.recall?`<div class="banner" style="margin-bottom:8px"><b>힌트 질문</b><br>${m.recall.map(x=>"· "+esc(x)).join("<br>")}</div>`:""}
+      <textarea id="qtyped" placeholder="예: 서론 정의 / 원리: CaO + [S] = CaS + [O] / 영향인자: 염기도, 온도, a_O ...">${esc(QUIZ.typed)}</textarea>
+      <div class="row" style="margin-top:8px"><button class="btn pri" data-grade>채점하기</button><button class="btn" data-pop="${id}">뼈대만 슬쩍 보기</button></div></div>`;
+  } else {
+    const hits = kwHits(id, QUIZ.typed), n = hits.filter(x=>x[1]).length, pct = hits.length ? Math.round(n/hits.length*100) : 0;
+    QUIZ.pct = pct;
+    h += `<div class="card" style="margin-top:12px"><b>키워드 회상 ${n}/${hits.length} (${pct}%)</b><p>${hits.map(([k,ok])=>`<span class="kw ${ok?"hit":"miss"}">${ok?"✓":"✗"} ${esc(k)}</span>`).join("")}</p>
+      <p class="muted">자동 채점은 키워드 글자 일치만 봅니다. 표현이 달라도 뜻이 같으면 맞은 것으로 치고 아래에서 스스로 평가하세요.</p>
+      <h3>모범 목차</h3><ol>${a.frame.map(f=>`<li><b>${esc(f.h)}</b> <span class="muted">${esc(f.guide)}</span></li>`).join("")}</ol></div>`;
+    h += memCard(id);
+    h += rateBox(id, "스스로 평가 — 실제 시험이라면 이만큼 쓸 수 있었나요?");
+    h += `<div class="row" style="margin-top:10px"><button class="btn" data-open="${id}">모범답안 전체 보기</button></div>`;
+  }
+  return h;
+}
+function vReview(){
+  const due = dueList(), weak = weakList(), tested = Object.keys(S.srs).filter(i=>Q[i]);
+  const cats = Object.keys(CAT_COLOR);
+  let h = `<h1>복습·셀프테스트</h1><p class="muted">기억 정도를 평가할 때마다 다음 복습일이 1·3·7·14·30·60일 간격으로 늘어납니다. "다시"를 고르면 내일 다시 나옵니다.</p>
+    <div class="grid g3"><div class="card dday"><span class="muted">오늘 복습할 문항</span><span class="n" style="color:var(--accent)">${due.length}</span><button class="btn pri" data-quiz="due" ${due.length?"":"disabled"}>복습 테스트 시작</button></div>
+    <div class="card dday"><span class="muted">평가한 문항</span><span class="n">${tested.length}</span><span class="muted">L3 이상(장기 기억) ${tested.filter(i=>S.srs[i].lvl>=3).length}문항</span></div>
+    <div class="card dday"><span class="muted">약점 문항(다시·애매)</span><span class="n" style="color:var(--miss)">${weak.length}</span><button class="btn" data-quiz="weak" ${weak.length?"":"disabled"}>약점 테스트</button></div></div>`;
+  h += `<h2>실전 연습</h2><div class="card"><div class="row"><button class="btn pri" data-quiz="random">랜덤 1문항 (아직 안 푼 것 우선)</button><button class="btn" data-quiz="today">오늘 배정 문항 테스트</button></div><p class="muted" style="margin:8px 0 0">테스트 화면의 타이머: 1분 목차 → 10점 10분 / 25점 25분 실전 쓰기.</p></div>`;
+  h += `<h2>단원별 기억 상태</h2><div class="card"><div class="bars">` + cats.map(c => {
+    const ids = D.questions.filter(q=>q.category===c).map(q=>q.id), t = ids.filter(i=>S.srs[i]), strong = t.filter(i=>S.srs[i].lvl>=3).length, wk = t.filter(i=>S.srs[i].r<=2).length;
+    return `<div class="bar"><span class="lab" style="width:110px">${esc(c.replace(/^\d\. /,""))}</span><div class="stack"><i style="width:${strong/ids.length*100}%;background:var(--ok)"></i><i style="width:${(t.length-strong-wk)/ids.length*100}%;background:var(--accent-2)"></i><i style="width:${wk/ids.length*100}%;background:var(--miss)"></i></div><span class="lab" style="width:70px;text-align:right">${t.length}/${ids.length}</span></div>`; }).join("") +
+    `</div><div class="legend" style="margin-top:6px"><span><i style="background:var(--ok)"></i>장기 기억(L3+)</span><span><i style="background:var(--accent-2)"></i>학습 중</span><span><i style="background:var(--miss)"></i>약점</span></div></div>`;
+  if (weak.length) h += `<h2>약점 문항</h2><div class="card"><table class="list">${weak.slice(0,30).map(i=>`<tr class="click" data-open="${i}"><td>${esc(Q[i].text)}</td><td>${RATES.find(t=>t[0]===S.srs[i].r)[1]}</td><td>${lvlChip(i)}</td></tr>`).join("")}</table></div>`;
+  const upcoming = tested.filter(i=>S.srs[i].due > TODAY).sort((a,b)=>S.srs[a].due.localeCompare(S.srs[b].due)).slice(0,20);
+  if (upcoming.length) h += `<h2>다가오는 복습</h2><div class="card"><table class="list">${upcoming.map(i=>`<tr class="click" data-open="${i}"><td>${fmt(S.srs[i].due)}</td><td>${esc(Q[i].text)}</td><td>${lvlChip(i)}</td></tr>`).join("")}</table></div>`;
+  return h;
+}
 
 function vCal(){
   const base = calMonth || (() => { const d = parse(studyDate()); return new Date(d.getFullYear(), d.getMonth(), 1); })();
@@ -455,23 +605,32 @@ function vSched(){
 
 /* ---------- render ---------- */
 function render(){
-  const nav = TABS.map(([k,l]) => `<button class="${VIEW===k||(k==="bank"&&VIEW==="topic")?"on":""}" data-go="${k}">${l}</button>`).join("");
+  const nav = TABS.map(([k,l]) => `<button class="${VIEW===k||(k==="bank"&&VIEW==="topic")||(k==="review"&&VIEW==="quiz")?"on":""}" data-go="${k}">${l}</button>`).join("");
   document.getElementById("nav").innerHTML = nav;
   document.getElementById("tabbar").innerHTML = TABS.map(([k,l,ic]) => `<button class="${VIEW===k?"on":""}" data-go="${k}"><b>${ic}</b>${l}</button>`).join("");
-  const V = {today:vToday, cal:vCal, plan:vPlan, bank:vBank, guide:vGuide, sched:vSched, study:vStudy, topic:vTopic}[VIEW];
+  if (VIEW !== "study" && VIEW !== "quiz") stopTimer();
+  const V = {today:vToday, cal:vCal, plan:vPlan, bank:vBank, review:vReview, quiz:vQuiz, guide:vGuide, sched:vSched, study:vStudy, topic:vTopic}[VIEW];
   document.getElementById("main").innerHTML = V();
   if (VIEW === "bank") { fillList(); ["qs","qc","qp"].forEach(id => document.getElementById(id).addEventListener("input", fillList)); }
 }
 let HIST = [];
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-go],[data-open],[data-pop],[data-back],[data-readframe],[data-mon],[data-day],[data-topic],[data-calday],[data-close],[data-gostudy],#exp");
+  const t = e.target.closest("[data-go],[data-open],[data-pop],[data-back],[data-readframe],[data-mon],[data-day],[data-topic],[data-calday],[data-close],[data-gostudy],[data-rate],[data-quiz],[data-test],[data-grade],[data-timer],#exp");
   if (!t) return;
   if (t.hasAttribute("data-close")) { closeModal(); return; }
+  if (t.dataset.timer !== undefined) { const n = +t.dataset.timer; if (n) startTimer(n); else { stopTimer(); const el = document.getElementById("tm"); if (el) { el.textContent = "--:--"; el.classList.remove("over"); } } return; }
+  if (t.dataset.rate) { const id = t.dataset.rate, r = +t.dataset.r, days = rate(id, r);
+    toast(`다음 복습: ${days}일 뒤 (${fmt(addDays(TODAY, days))})`);
+    if (VIEW === "quiz" && QUIZ) { QUIZ.results.push({id, r, pct: QUIZ.pct ?? 0}); QUIZ.i++; QUIZ.typed = ""; QUIZ.graded = false; QUIZ.pct = null; render(); window.scrollTo(0,0); } else render();
+    return; }
+  if (t.dataset.quiz) { startQuiz(t.dataset.quiz); return; }
+  if (t.dataset.test) { startQuiz("one", t.dataset.test); return; }
+  if (t.hasAttribute("data-grade")) { QUIZ.typed = document.getElementById("qtyped").value; QUIZ.graded = true; stopTimer(); render(); return; }
   if (t.dataset.gostudy) { closeModal(); S.frameRead[t.dataset.gostudy] = true; save(); if (!(VIEW==="study" && ARG===t.dataset.gostudy)) HIST.push([VIEW, ARG]); go("study", t.dataset.gostudy); return; }
   if (t.dataset.go) { HIST = []; calMonth = t.dataset.go==="cal" ? null : calMonth; go(t.dataset.go); }
   else if (t.dataset.open) { e.preventDefault(); HIST.push([VIEW, ARG]); go("study", t.dataset.open); }
   else if (t.dataset.pop) popFrame(t.dataset.pop);
-  else if (t.hasAttribute("data-back")) { const [v,a] = HIST.pop() || ["today", null]; go(v, a); }
+  else if (t.hasAttribute("data-back")) { const [v,a] = HIST.pop() || ["today", null]; if (VIEW === "quiz") QUIZ = null; go(v, a); }
   else if (t.dataset.readframe) { S.frameRead[t.dataset.readframe] = true; save(); render(); }
   else if (t.dataset.mon) { const n = +t.dataset.mon; calMonth = n===0 ? null : new Date(calMonth.getFullYear(), calMonth.getMonth()+n, 1); ARG = null; render(); }
   else if (t.dataset.day) { ARG = t.dataset.day; render(); }
@@ -487,7 +646,7 @@ document.addEventListener("change", e => {
 });
 document.addEventListener("submit", e => { if (e.target.id === "syncform") { e.preventDefault(); const v = document.getElementById("syncpass").value.trim(); if (v) connectWorker(v, false); } });
 document.addEventListener("click", e => { if (e.target.id === "syncoff") { try { localStorage.removeItem(PASS_KEY); } catch(err){} DB = null; setSync("이 기기에 저장"); render(); } });
-document.addEventListener("input", e => { const t = e.target; if (t.dataset && t.dataset.note) { S.notes[t.dataset.note] = t.value; save(); } });
+document.addEventListener("input", e => { const t = e.target; if (t.dataset && t.dataset.note) { S.notes[t.dataset.note] = t.value; save(); } if (t.id === "qtyped" && QUIZ) QUIZ.typed = t.value; });
 render();
 setSync(SYNC);
 initDb();

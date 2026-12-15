@@ -1,0 +1,18 @@
+{
+ "id": "127-1-9",
+ "hook": "중화 청정화 = Fe2+ 산화 → ZnO로 pH 약 5 중화 → Fe(OH)3 공침(As·Sb·Ge), Cu·Cd·Co·Ni는 다음 단계 치환",
+ "core": [
+  "소성광(ZnO)을 중화제로 써 pH를 약 5 전후로 올림",
+  "Fe2+는 먼저 Fe3+로 산화한 뒤 중화",
+  "Fe(OH)3 콜로이드가 As·Sb·Ge를 흡착·공침"
+ ],
+ "formula": "Fe2(SO4)3 + 3ZnO + 3H2O → 2Fe(OH)3↓ + 3ZnSO4",
+ "numbers": [
+  "종점 pH 약 5 전후"
+ ],
+ "confuse": "중화로 제거되는 것(Fe·Al·As·Sb·Ge)과 안 되는 것(Cu·Cd·Co·Ni, 아연말 치환). pH 낮으면 Fe·As·Ge 잔류, 높으면 Zn 손실",
+ "recall": [
+  "중화 청정화의 중화제와 종점 pH는?",
+  "중화 청정화로 제거되지 않는 원소와 그 후속 단계는?"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "97-4-3",
+ "hook": "Fe 먼저 산화, Cu는 황화물로 남는다 — 용련(FeS+Cu2O→Cu2S+FeO) → 조재기 → 조동기",
+ "core": [
+  "Fe가 Cu보다 산소 친화력이 커 먼저 산화, Cu는 Cu2S로 잔존",
+  "매트 용련: FeS + Cu2O = Cu2S + FeO",
+  "컨버팅: 조재기로 FeS 제거 후 조동기 Cu2S + O2 = 2Cu + SO2"
+ ],
+ "formula": "FeS + Cu2O = Cu2S + FeO",
+ "numbers": [
+  "조동 Cu 약 98~99%"
+ ],
+ "confuse": "식만 나열하면 절반 점수 — FeS가 있는 한 Cu 비산화, 매트품위↑ 시 Cu 손실↑ 의미를 붙일 것",
+ "recall": [
+  "FeS가 남아 있는 동안 Cu가 손실되지 않는 이유는?",
+  "컨버팅에서 SiO2가 부족하면 어떤 문제가 생기는가?"
+ ]
+}

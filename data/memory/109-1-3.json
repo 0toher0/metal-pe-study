@@ -1,0 +1,19 @@
+{
+ "id": "109-1-3",
+ "hook": "Ti 염화 경유 = 산소 제거(C+Cl2) → TiCl4 증류 → Mg 환원",
+ "core": [
+  "직접 환원은 TiC 생성·O 고용으로 취약한 Ti",
+  "TiO2 + 2Cl2 + C → TiCl4 + CO2 만 자발(ΔG°<0)",
+  "TiCl4 저비점 액체 → 분별증류로 정제 후 Mg 환원"
+ ],
+ "formula": "TiO2 + 2Cl2 + C = TiCl4 + CO2",
+ "numbers": [
+  "TiCl4 끓는점 약 136℃",
+  "염화 온도 약 1000℃"
+ ],
+ "confuse": "Kroll법은 Mg 환원, Hunter법은 Na 환원. Cl2 단독 염화는 ΔG°>0로 불가",
+ "recall": [
+  "Ti를 탄소로 직접 환원하면 무엇이 생기나?",
+  "TiCl4에서 분리되는 불순물 염화물은?"
+ ]
+}

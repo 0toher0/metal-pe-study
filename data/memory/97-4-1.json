@@ -1,0 +1,20 @@
+{
+ "id": "97-4-1",
+ "hook": "Breakout = 셸 파단 유출(최종), Bleeding = 국부 스며나옴·재응고(전조) — 셸 d=K√t, 정압 ρgh",
+ "core": [
+  "Breakout: 몰드 하단 셸이 철정압을 못 견뎌 용강 유출",
+  "Bleeding: 셸 국부 파열 후 재응고, 표면 결함이며 Breakout의 전조",
+  "고속주조일수록 몰드 출구 셸이 얇아져 위험 증가"
+ ],
+ "formula": "d = K·√t,  t = Lm / Vc",
+ "numbers": [
+  "응고계수 K 통상 약 20~30 mm/min^0.5",
+  "Lm 0.8 m, Vc 1.6 m/min일 때 d ≈ 17.7 mm",
+  "과열도 통상 약 20~30℃ 관리"
+ ],
+ "confuse": "Bleeding을 잉곳 블리딩·단순 표면 결함으로만 쓰면 오답 — Breakout과의 관계(전조·경미형)를 대비",
+ "recall": [
+  "구속성 Breakout의 진행 순서는?",
+  "BOPS는 무엇을 이용해 Breakout을 예지하는가?"
+ ]
+}

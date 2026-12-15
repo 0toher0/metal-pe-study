@@ -1,0 +1,19 @@
+{
+ "id": "121-4-6",
+ "hook": "TiCl4 환원 3법 = 크·헌·전 (Kroll-Mg, Hunter-Na, 용융염 전해)",
+ "core": [
+  "TiO2는 탄소환원 시 TiC·고용 산소 문제 → TiCl4 경유",
+  "Kroll: Mg 환원 + MgCl2 배출 + 진공증류, 현재 주류",
+  "Hunter는 산 침출, 전해법은 전류효율 저하로 실증 수준"
+ ],
+ "formula": "TiCl4(g) + 2Mg(l) → Ti(s) + 2MgCl2(l)",
+ "numbers": [
+  "Kroll 약 800~900℃",
+  "진공증류 약 1000℃"
+ ],
+ "confuse": "Kroll(Mg, 배출+진공증류)과 Hunter(Na, 염산 침출)의 분리 방법이 다르다",
+ "recall": [
+  "Hunter법에서 NaCl은 어떻게 분리하는가?",
+  "용융염 전해법의 전류효율이 낮은 이유는?"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "121-4-3",
+ "hook": "AOD·VOD = 같은 원리 P_CO↓ — AOD는 Ar 희석, VOD는 진공",
+ "core": [
+  "Cr 산화 없이 C만 제거 위해 P_CO를 낮춘다",
+  "AOD: 대기압 Ar 희석, 생산성·탈황 우수",
+  "VOD: 진공 감압, 극저 C·N 유리, 생산성 낮음"
+ ],
+ "formula": "log([%Cr]·P_CO/[%C]) ≈ −13,800/T + 8.76 (Cr3O4 평형, T[K], P_CO[atm])",
+ "numbers": [
+  "AOD 장입 [C] 통상 약 1.5~2.5%",
+  "VOD 장입 [C] 통상 1% 미만"
+ ],
+ "confuse": "AOD(x_CO↓)와 VOD(P_total↓)는 P_CO 저하 수단이 다르다",
+ "recall": [
+  "P_CO = P_total × x_CO에서 AOD는 무엇을 낮추는가?",
+  "극저 C·N에 유리한 공정은?"
+ ]
+}
