@@ -1,0 +1,33 @@
+{
+ "id": "109-1-10",
+ "type": "concept",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(정답 나열)", "guide": "노구 → 노흉(샤프트) → 노복(벨리) → 조안(보시) → 풍구부 → 노상 → 노저를 한 줄로 먼저"},
+  {"h": "2. 구조(단면 그림)", "guide": "고로 단면에 부위명 표시, 샤프트 하향 확대·보시 하향 축소"},
+  {"h": "3. 부위별 기능(표)", "guide": "부위·한자/영문명·형상·주 기능·반응 5~7행"},
+  {"h": "4. 현장 적용·결론", "guide": "부위별 내화물·냉각 차이 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요(정답)", "body": "고로 본체는 위에서 아래로 다음 순서로 구성된다.\n\n**노구(throat) → [노흉(shaft, 샤프트)] → [노복(belly)] → [조안(bosh, 보시)] → [풍구부(tuyere zone)] → [노상(hearth)] → 노저(bottom)**\n\n- 상부는 장입물의 예열·간접환원, 하부는 연소·용융·직접환원과 용선·슬래그 저장이 일어나므로 부위마다 형상과 기능이 다르다."},
+  {"h": "2. 구조", "body": "```\n             장입 ▼\n          ┌────────┐      노구(throat)\n         /          \\     노흉(shaft): 아래로 넓어짐\n        /            \\\n       │              │   노복(belly): 최대 직경, 원통\n        \\            /    조안(bosh): 아래로 좁아짐\n   ══▶ ○              ○ ◀══  풍구부(tuyere): 열풍 취입\n       │~~~~~~~~~~~~~~│   노상(hearth): 슬래그·용선 저장\n       │██████████████│    ← 출선구\n       └──────────────┘   노저(bottom)\n```\n- 형상 원리: 노흉은 장입물이 가열·팽창하며 내려가므로 **하향 확대**, 조안은 장입물이 용융·수축하므로 **하향 축소**한다."},
+  {"h": "3. 부위별 기능", "body": "| 부위 | 영문 | 형상 | 주 기능·현상 |\n|---|---|---|---|\n| 노구 | Throat | 원통(최상부) | 장입물 수용, 스톡라인 형성, 노정 가스 배출 |\n| 노흉 | Shaft | 하향 확대(역원추대) | 예열·간접환원(Fe2O3→Fe3O4→FeO→Fe, CO 환원) |\n| 노복 | Belly | 원통(최대 직경) | 연화·융착 시작, 샤프트와 보시 연결 |\n| 조안 | Bosh | 하향 축소(원추대) | 용융·적하, 직접환원(FeO + C = Fe + CO) |\n| 풍구부 | Tuyere zone | 원주 방향 풍구 | 열풍 취입, 레이스웨이 연소(C + O2 = CO2, CO2 + C = 2CO) |\n| 노상 | Hearth | 원통 | 용선·슬래그 저장, 출선구·출재구 |\n| 노저 | Bottom | 바닥 | 카본 블록 등 내화물, 노저 냉각 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 부위마다 열부하·마모 조건이 달라 노흉 상부는 내마모, 조안·노복은 고열부하(SiC·흑연계 + 스테이브/냉각반), 노상·노저는 카본 블록·세라믹 컵을 쓴다.\n- 기술사 의견: 부위 명칭은 국문(한자)과 영문을 함께 써야 채점자가 바로 확인할 수 있다."}
+ ],
+ "keywords": ["고로 본체", "노구", "노흉(샤프트)", "노복(벨리)", "조안(보시)", "풍구부", "노상"],
+ "theories": [
+  {"name": "고로 구조와 반응대", "summary": "고로 부위별 구조와 노내 반응 영역(괴상대·융착대·적하대·레이스웨이·노상).", "links": [
+   {"title": "위키백과: Blast furnace", "url": "https://en.wikipedia.org/wiki/Blast_furnace", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "Wikipedia — Tuyere", "url": "https://en.wikipedia.org/wiki/Tuyere", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]},
+  {"name": "노체 프로파일", "summary": "고로 내형(샤프트각·보시각·노복 높이)이 노내 상태와 장입물 강하에 미치는 영향.", "links": [
+   {"title": "Effect of Blast Furnace Profile on Inner Furnace States (2003, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/43/7/43_7_1003/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Influence of inner wall profile on descending and melting behavior of burden in blast furnace (1991, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/31/5/31_5_515/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "review_notes": "빈칸이 5개이므로 '풍구부(우구부)'를 별도 부위로 넣는지, 아니면 다른 구분(예: 노흉 상·하부)을 쓰는지 교재의 고로 부위 명칭 순서를 확인할 것.",
+ "pitfalls": "노복(belly)과 조안(bosh)의 순서를 바꿔 쓰는 실수가 잦다 — 노복이 최대 직경부로 위, 조안이 아래. 부위별 상세는 → 127-3-1, 샤프트각·보시각은 → 106-4-1·124-1-4 답안 참고.",
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)"
+}

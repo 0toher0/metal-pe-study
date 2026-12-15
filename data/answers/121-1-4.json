@@ -1,0 +1,32 @@
+{
+ "id": "121-1-4",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "열풍본관에 달린 대기 방산(blow-off) 밸브. 휴풍·감압 시 본관 압력 방산 한 줄"},
+  {"h": "2. 원리(계통 그림)", "guide": "열풍로–열풍본관–환상관–풍구 계통도에 Bleeder 위치 표시, 압력 관계"},
+  {"h": "3. 설치 목적(표)", "guide": "잔압 방산, 노내 가스 역류·폭발 방지, 휴풍 작업 안전, 과압·절환 변동 완화"},
+  {"h": "4. 현장 적용·결론", "guide": "휴풍·재송풍 절차에서의 개폐 순서·점검 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "Air Bleeder Valve는 열풍로에서 고로로 열풍을 보내는 **열풍본관(hot blast main)에 설치되어, 본관 내 송풍(열풍)을 대기로 방산하는 밸브**이다.\n- 휴풍·감풍이나 비상 시 본관 압력을 빼고, 노내 가스가 송풍 계통으로 역류하지 않게 하여 **설비와 작업자의 안전**을 확보하는 것이 주목적이다."},
+  {"h": "2. 원리 — 송풍 계통과 설치 위치", "body": "```\n 송풍기 → 냉풍본관 ─┬→ 열풍로 1(송풍 중) ─┐\n   (방풍밸브)       ├→ 열풍로 2(연소 중)  ├→ 열풍본관 ─→ 환상관 → 풍구 → 고로\n                   └→ 열풍로 3(대기)   ─┘      │\n                                              ▲ Air Bleeder Valve\n                                              │ (대기 방산)\n```\n- 정상 송풍: P(송풍기) > P(열풍본관) > P(노내) → 열풍이 노내로 흐름\n- 휴풍 시 송풍 차단: 본관 압력이 노내압과 같아지거나 낮아지면 **노내 가스(CO 약 20% 이상 함유)가 풍구→본관으로 역류**할 수 있음\n- Bleeder를 열어 본관을 대기와 통하게 하면 잔압이 빠지고 역류 가스가 혼합 폭발 조건을 만들기 전에 배출·희석됨"},
+  {"h": "3. 설치 목적", "body": "| 목적 | 내용 |\n|---|---|\n| ① 잔압 방산 | 휴풍·감압 시 열풍본관·환상관에 남은 고압 열풍을 대기로 빼서 풍구·블로우파이프 개방 작업이 가능하게 함 |\n| ② 가스 역류·폭발 방지 | 송풍 정지 시 노내 CO 가스가 열풍본관·열풍로로 역류해 공기와 혼합·폭발하는 것을 방지 |\n| ③ 휴풍 작업 안전 | 풍구 교체·점검 시 본관 압력을 0 근처로 유지, 가스 중독·화상 위험 감소 |\n| ④ 압력 변동 완화·설비 보호 | 열풍로 절환·비상 감풍 시 본관 과압·급격한 압력 변동을 완화해 밸브·내화물 보호 |\n| ⑤ 재송풍 준비 | 재송풍 전 본관 내 잔류 가스를 공기로 치환(퍼지)하는 경로 확보 |\n\n- 관련 설비 구분: 냉풍본관의 **방풍밸브(snort valve)**는 송풍기 측 바람을 대기로 빼 풍량을 조절하는 장치이고, 열풍본관의 Bleeder는 **열풍 측 잔압·역류 가스를 처리**한다는 점이 다르다."},
+  {"h": "4. 현장 적용·결론", "body": "- 휴풍 절차에서 '열풍밸브 폐 → Bleeder 개 → 풍구 측 작업', 재송풍 시 '퍼지 확인 → Bleeder 폐 → 열풍밸브 개' 순서를 표준화하고, 밸브 고온 변형·누설을 정기 점검해야 한다.\n- 기술사 의견: Bleeder는 생산 설비가 아니라 **CO 역류·폭발을 막는 안전 설비**이므로 인터록과 개폐 상태 감시가 필수다."}
+ ],
+ "keywords": ["Air Bleeder Valve", "열풍본관", "잔압 방산", "가스 역류 방지", "휴풍", "방풍밸브(snort valve)"],
+ "theories": [
+  {"name": "열풍 송풍 계통", "summary": "열풍로에서 가열한 송풍을 본관·환상관·풍구로 보내는 계통 개요.", "links": [
+   {"title": "Wikipedia — Hot blast", "url": "https://en.wikipedia.org/wiki/Hot_blast", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
+   {"title": "위키백과: Cowper stove", "url": "https://en.wikipedia.org/wiki/Cowper_stove", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "열풍밸브와 열풍로 절환", "summary": "열풍밸브 설계와 열풍로 절환 중 송풍 온도·압력 변동 — 본관 밸브류 역할 이해용.", "links": [
+   {"title": "The design characteristic of the hot blast valve and its effect on blast furnace temperature during the switching period of the air heaters (2020)", "url": "http://journals.uran.ua/vestnikpgtu_tech/article/download/216222/216760", "source": "Reporter of the Priazovskyi State Technical University", "verified": "2026-10-03"}
+  ]}
+ ],
+ "review_notes": "교재가 Air Bleeder Valve의 설치 목적을 '휴풍 시 잔압 방산·가스 역류 방지' 외에 어떤 항목으로 정리하는지, 방풍밸브(snort valve)와의 구분을 제선 교재 고로 부대설비 장에서 확인할 것.",
+ "pitfalls": "방풍밸브(냉풍 측 풍량 조절)와 혼동하지 말 것. 열풍로 구조·절환은 → 121-3-2·109-2-5 답안 참고.",
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "106-1-11",
+ "type": "compare",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "DRI = 철광석 고상 직접환원철, HBI = DRI 고온 압축 성형체. 고철 대체 철원"},
+  {"h": "2. 원리(환원 반응식·특성)", "guide": "Fe2O3 + 3CO/H2 반응, 금속화율·맥석·C 함량, HBI 고밀도화"},
+  {"h": "3. 장단점(표)", "guide": "장점: 잔류원소 희석·성분 안정·연속장입·저N / 단점: 맥석→슬래그·전력↑, FeO 잔존, 재산화·가격"},
+  {"h": "4. 현장 적용·결론", "guide": "수소환원 DRI + 전기로 = 탄소중립 경로, 슬래그 조업 관리"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "- **DRI(Direct Reduced Iron, 직접환원철)**: 철광석(펠릿·괴광)을 용융시키지 않고 고체 상태에서 천연가스 개질가스(CO·H2) 등으로 환원한 다공질 철(해면철).\n- **HBI(Hot Briquetted Iron)**: DRI를 고온 상태에서 압축 성형해 밀도를 높이고 비표면적을 줄인 괴(브리켓).\n- 전기로에서 고철 대체·보완 철원으로 써서 **잔류원소(Cu·Sn·Ni·Cr 등) 희석**과 성분 안정을 꾀한다."},
+  {"h": "2. 원리·특성", "body": "**(1) 환원 반응(고상)**\n- Fe2O3 + 3CO = 2Fe + 3CO2\n- Fe2O3 + 3H2 = 2Fe + 3H2O\n- 금속화율(금속 Fe / 전 Fe) 통상 약 90~95% → 나머지는 FeO로 잔존\n\n**(2) 품질 특성**\n- 맥석(SiO2·Al2O3) 수 %: 광석의 맥석이 그대로 남음(용융 분리 없음)\n- C: 공정에 따라 약 1~4% 함유 가능 → 잔존 FeO 환원과 CO 발생에 이용\n- DRI는 다공질·고비표면적 → 재산화·발열·발화 위험, HBI는 고밀도(약 5 g/cm³ 이상)로 이를 완화\n```\n 철광석 펠릿 → [샤프트로 고상환원] → DRI ──(고온 압축)──▶ HBI\n                 CO·H2               다공질          고밀도·운송 용이\n                                      │\n                                      ▼  연속 장입\n                                   [전기로]\n```"},
+  {"h": "3. 장단점", "body": "| 구분 | 내용 |\n|---|---|\n| 장점 ① | 잔류원소(Cu·Sn·Ni·Cr·Mo)가 거의 없어 고철 잔류원소 희석 → 심가공용 박판·고급 선재 생산 가능 |\n| 장점 ② | 성분·형상 균일 → 장입량·성분 예측 쉬움, 연속 장입(노 천정 장입)으로 정전 시간 단축 |\n| 장점 ③ | 잔존 FeO + C 반응으로 CO 보일링 → 질소·수소 제거, 폼슬래그 형성에 유리, 저N강 |\n| 장점 ④(HBI) | 재산화·발화 위험 낮고 미분 적어 해상 운송·옥외 저장 가능 |\n| 단점 ① | 맥석 → 슬래그량 증가 → 염기도 확보용 CaO·전력 원단위 증가, 철 수율 저하 |\n| 단점 ② | 잔존 FeO 환원이 흡열 → 전력 소비 증가, 금속화율 낮으면 철 손실 |\n| 단점 ③ | DRI는 재산화·자연발화·흡습 우려(저장·취급 관리), 미분 발생 |\n| 단점 ④ | 고철 대비 가격·공급(천연가스 산지 편중) 불안정, HBI는 성형비 추가 |\n\n| 항목 | DRI | HBI |\n|---|---|---|\n| 밀도 | 낮음(다공질) | 높음(약 5 g/cm³ 이상) |\n| 재산화·발화 | 위험 큼 | 작음 |\n| 운송·저장 | 인접 사용(또는 HDRI 고온 직장입) | 장거리 해상 운송 가능 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 다량 사용 시 슬래그 염기도·FeO 관리(폼슬래그 유지, 탈P 조건)와 연속 장입 속도-전력 균형이 핵심 조업 변수다.\n- 수소환원 DRI + 전기로 조합은 고로-전로 대비 CO2를 크게 줄이는 탄소중립 제철 경로로 주목받고 있다.\n- 기술사 의견: 고철 품질 저하(잔류원소 축적) 추세 속에서 DRI/HBI는 '희석용 청정 철원'이자 탈탄소 수단이므로, 맥석이 적은 고품위 펠릿 확보가 경쟁력이 된다."}
+ ],
+ "keywords": ["DRI", "HBI", "금속화율", "맥석", "잔류원소 희석", "연속 장입", "수소환원"],
+ "theories": [
+  {"name": "직접환원철", "summary": "가스에 의한 철광석 고상 환원 공정(샤프트로 등)과 DRI·HBI 제품 특성.", "links": [
+   {"title": "위키백과: Direct reduced iron", "url": "https://en.wikipedia.org/wiki/Direct_reduced_iron", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "DRI 다량 사용 전기로 조업", "summary": "DRI 용해 시 슬래그 조업 개선 방안과 탈린에 미치는 영향.", "links": [
+   {"title": "Process Improvements for Direct Reduced Iron Melting in the Electric Arc Furnace with Emphasis on Slag Operation (2021, Processes)", "url": "https://epub.uni-bayreuth.de/5309/1/2021-processes-09-00402.pdf", "source": "Processes (오픈액세스 PDF)", "verified": "2026-10-03"},
+   {"title": "Effect of Direct Reduced Iron (DRI) on Dephosphorization of Molten Steel by Electric Arc Furnace Slag (2018, Metallurgical and Materials Transactions B)", "url": "https://link.springer.com/content/pdf/10.1007/s11663-018-1406-5.pdf", "source": "Springer (PDF)", "verified": "2026-10-03"}
+  ]},
+  {"name": "수소 DRI와 전기로", "summary": "수소 환원 DRI 용해 시 공정 모니터링과 탄소중립 제철 적용.", "links": [
+   {"title": "Hydrogen Direct Reduced Iron Melting in an Electric Arc Furnace: Benefits of In Situ Monitoring (2025, Journal of Sustainable Metallurgy)", "url": "https://link.springer.com/content/pdf/10.1007/s40831-025-01261-6.pdf", "source": "Springer (PDF)", "verified": "2026-10-03"}
+  ]}
+ ],
+ "review_notes": "DRI 금속화율·C 함량 범위와 HBI 밀도 기준(약 5 g/cm³ 이상)을 제강·제선 교재에서 확인할 것.",
+ "pitfalls": "DRI와 HBI를 따로 장단점만 쓰면 중복이 많다 — 공통 장단점 표 + DRI/HBI 차이 표로 나눠 쓴다. '잔류원소 희석'과 '맥석에 의한 슬래그·전력 증가'가 핵심 대비 축이다.",
+ "books": "제강기능장 / 제철제강공학(양훈영)"
+}

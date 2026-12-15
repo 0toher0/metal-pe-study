@@ -1,0 +1,35 @@
+{
+ "id": "112-1-4",
+ "type": "process",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요(정의)", "guide": "미분 정광 + 결합제 → 구상 조립 → 소성한 괴성광. 소결과 대비 한 줄"},
+  {"h": "2. 제조공정(흐름도·반응식)", "guide": "분쇄·배합 → 조립(드럼/디스크) → 건조·예열·소성·냉각, 4Fe3O4+O2=6Fe2O3"},
+  {"h": "3. 요구 품질특성(표)", "guide": "물리(입도·압축강도·TI) / 화학(Fe·SiO2·염기도) / 야금(RI·RDI·팽창·연화융착)"},
+  {"h": "4. 현장 적용·결론", "guide": "자용성 펠릿·DR용 펠릿 동향 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "펠리트(pellet)는 선광한 **미분 철정광에 결합제(벤토나이트 등)와 수분을 넣어 약 9~16 mm 구형으로 조립한 뒤 고온 소성**하여 강도를 준 괴성광이다.\n- 소결에 쓰기 어려운 극미분 정광을 활용하며, 입도가 균일하고 기공이 고르게 분포해 고로·직접환원로의 **통기성·피환원성**을 높인다."},
+  {"h": "2. 제조공정", "body": "```\n 정광 → 분쇄(미분화) → 배합(결합제·수분·석회석) → 조립(드럼/디스크) → 체질 → 생펠릿\n                                        ↑ 규격외 반송            │\n                                                                 ↓\n             제품 펠릿 ← 냉각 ← 소성(약 1250~1350℃) ← 예열·산화 ← 건조\n```\n| 공정 | 내용 |\n|---|---|\n| 분쇄·배합 | 비표면적을 키워 조립성·소성성 확보, 결합제 약 0.5~1% 전후, 수분 약 8~10% |\n| 조립 | 수분 모세관력으로 핵 생성 → 회전하며 눈덩이처럼 성장 |\n| 건조 | 급가열 시 수증기압으로 파열(spalling) → 단계 승온 |\n| 예열·소성 | 자철광 산화(발열) 4Fe3O4 + O2 = 6Fe2O3, 헤마타이트 재결정·결합으로 강도 발현 |\n| 냉각 | 현열 회수, 열충격 균열 방지 |\n| 소성 설비 | 그레이트-킬른, 직선 그레이트(스트랜드), 샤프트로 |"},
+  {"h": "3. 요구 품질특성", "body": "| 구분 | 특성 | 요구 내용(통상) | 이유 |\n|---|---|---|---|\n| 물리 | 입도 | 약 9~16 mm, 분포 좁게 | 통기성·환원 균일 |\n| 물리 | 압축강도 | 개당 약 2,000~2,500 N 이상 | 운송·장입·노내 하중에 파괴 방지 |\n| 물리 | 내마모·텀블러 강도 | 분 발생 적을 것 | 세립 생성 → 통기 악화 |\n| 화학 | Fe 품위·맥석 | Fe 높고 SiO2·Al2O3 적을 것, 염기도 목적 맞게(산성/자용성) | 슬래그량·연료비↓ |\n| 화학 | 유해성분 | P·S·알칼리·Zn 적을 것 | 용선 품질·노내 순환 |\n| 야금 | 피환원성(RI) | 높을 것 | 간접환원↑ → 연료비↓ |\n| 야금 | 저온환원분화(RDI) | 낮을 것 | 샤프트 상부 분화 방지 |\n| 야금 | 환원팽창(swelling) | 팽창률 작을 것(통상 약 20% 이하 관리) | 이상팽창 시 강도↓·통기↓ |\n| 야금 | 연화·융착 | 연화 개시 온도 높고 구간 좁을 것 | 융착대 얇게 → 통기 양호 |"},
+  {"h": "4. 현장 적용·결론", "body": "- 산성 펠릿은 강도는 좋으나 환원팽창·연화 특성이 불리해 석회석·백운석을 넣은 **자용성 펠릿**이 늘고 있으며, 수소 직접환원(DR)용 고품위 펠릿 수요도 증가 추세다.\n- 기술사 의견: 펠릿은 '강도'와 '피환원성'이 소성 온도를 사이에 두고 상충하므로, 소성 조건을 품질 목표에 맞춰 최적화해야 한다."}
+ ],
+ "keywords": ["펠리트(pellet)", "조립", "벤토나이트", "소성", "압축강도", "피환원성(RI)", "환원팽창"],
+ "theories": [
+  {"name": "펠릿화 공정", "summary": "미분 정광의 조립·소성 공정과 설비 형식.", "links": [
+   {"title": "위키백과: Pelletizing", "url": "https://en.wikipedia.org/wiki/Pelletizing", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "펠릿 품질 인자", "summary": "펠릿 크기·염기도가 강도·피환원성·미세조직에 미치는 영향.", "links": [
+   {"title": "Influence of Pellet Size on Quality and Microstructure of Iron Ore Pellets (2008, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/6/48_6_768/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"},
+   {"title": "Influence of Pellet Basicity (CaO/SiO2) on Iron Ore Pellet Properties and Microstructure (2011, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/1/51_1_14/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"}
+  ]},
+  {"name": "펠릿 결합제", "summary": "벤토나이트 대체 결합제가 펠릿 물성·야금 특성에 미치는 영향.", "links": [
+   {"title": "ALTERNATIVE BINDERS TO BENTONITE FOR IRON ORE PELLETIZING: PART I (2014, HOLOS)", "url": "https://www2.ifrn.edu.br/ojs/index.php/HOLOS/article/download/1758/pdf_35", "source": "HOLOS", "verified": "2026-10-03"}
+  ]}
+ ],
+ "review_notes": "압축강도 기준값(N/개 또는 kg/개)과 환원팽창률 관리 기준을 제선 교재 괴성광 장에서 확인할 것.",
+ "pitfalls": "제조공정과 품질특성 두 가지를 모두 써야 한다 — 품질은 물리·화학·야금으로 나눠 표로. 피환원성 상세는 → 100-2-1 답안 참고.",
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)"
+}

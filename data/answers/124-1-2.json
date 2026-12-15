@@ -1,0 +1,37 @@
+{
+ "id": "124-1-2",
+ "type": "factor",
+ "status": "draft",
+ "author": "Claude 작성 초안 — 교재 대조 전",
+ "updated": "2026-12-15",
+ "frame": [
+  {"h": "1. 개요", "guide": "고로 내화물의 사용 환경(고온·하중·CO·알칼리·용선/슬래그) 한 줄 + '3가지'를 첫머리에 선언"},
+  {"h": "2. 손상 기구(반응식·부위 그림)", "guide": "탄소 침적·알칼리 반응식 + 고로 단면에 부위별 손상 표시"},
+  {"h": "3. 요구 품질조건 3가지(표)", "guide": "① 고온 기계적 강도·내마모 ② 내화학성(CO·알칼리·용선/슬래그) ③ 내열충격성·열전도 — 각각 이유·평가 지표·대표 재질"},
+  {"h": "4. 현장 적용·결론", "guide": "부위별 재질 배치와 냉각 병행 1~2줄"}
+ ],
+ "answer": [
+  {"h": "1. 개요", "body": "고로 내화물은 노정 저온부(약 200℃)부터 노상 용선부(약 1,500℃ 이상)까지 **고온·장입물 하중·가스 흐름에 의한 마모, CO·알칼리·아연 증기, 용선·슬래그 침식**을 장기간(통상 15년 이상의 노 수명) 견뎌야 한다.\n- 요구 품질조건 3가지: **① 고온 강도·내마모성 ② 내화학적 침식성(CO·알칼리·용선/슬래그) ③ 내열충격성과 적절한 열전도도**"},
+  {"h": "2. 손상 기구", "body": "**(1) 대표 반응**\n- 탄소 침적(약 400~700℃, 내화물 중 Fe 산화물이 촉매): 2CO = C + CO2  → 기공 내 탄소 석출로 팽창·균열\n- 알칼리 침식: K2O + Al2O3 + 2SiO2 → K2O·Al2O3·2SiO2  (부피 팽창 → 박리)\n- 아연: ZnO가 줄눈·기공에 침투·축적 → 팽창\n- 노상 탄소 벽돌: 불포화 용선에 의한 탄소 용해 C(벽돌) → [C]\n\n**(2) 부위별 손상(그림)**\n```\n  노구 ┌──────┐      ← 장입물 낙하 충격·마모\n 샤프트 /        \\     ← CO 탄소침적, 알칼리·Zn 침식\n 보시  \\        /     ← 고열부하, 슬래그 침식·열충격\n 노상  │ 용선  │      ← 용선 유동 침식, 탄소 용해\n      └──────┘\n```"},
+  {"h": "3. 요구 품질조건 3가지", "body": "| 조건 | 왜 필요한가 | 평가 지표 | 대표 재질·부위 |\n|---|---|---|---|\n| ① 고온 강도·내마모성 | 장입물 하중·낙하 충격, 고속 가스·분진 마모 | 하중연화점, 열간 압축·굴곡강도, 마모량 | 고알루미나·샤모트(노구·샤프트 상부) |\n| ② 내화학적 침식성 | CO 탄소침적, K·Na·Zn 침투, 용선·슬래그 용해 | 탄소침적 시험, 내알칼리성, 저 Fe2O3 함량, 저기공률 | SiC계(보시·샤프트 하부), 탄소·마이크로포어 카본(노상) |\n| ③ 내열충격성·적정 열전도 | 노황 변동에 따른 급열·급랭, 냉각반과 연계한 냉각 | 스폴링 저항, 열전도도, 열팽창 | SiC·흑연질(고열전도로 냉각 효과), 탄소 벽돌 |\n\n- 공통: **기공률·통기율이 낮고 Fe 산화물 등 불순물이 적을 것**(가스·알칼리 침투 경로 차단)\n- 부피 안정성(재가열 시 영구 선변화 작음)도 함께 요구된다."},
+  {"h": "4. 현장 적용·결론", "body": "- 부위별 손상 기구가 달라 **한 재질로 전 부위를 해결할 수 없다** → 부위별 재질 배치 + 냉각(스테이브·냉각반)으로 잔존 두께 유지\n- 노상은 열전도 높은 탄소 벽돌을 냉각해 응고층(skull)을 형성시키는 '냉각형 설계'가 수명의 핵심\n- 기술사 의견: 노 수명 = 내화물 품질 × 냉각 × 조업(알칼리 부하·노열 안정) — 세 가지를 함께 관리해야 한다."}
+ ],
+ "keywords": ["고로 내화물", "하중연화점", "탄소 침적(2CO=C+CO2)", "알칼리·Zn 침식", "내열충격성", "SiC·탄소 벽돌"],
+ "review_notes": "부위별 대표 재질 배치와 탄소 침적 온도 범위를 내화물 교재로 확인할 것.",
+ "theories": [
+  {"name": "고로 부위별 내화물", "summary": "노구~노상 부위별로 손상 기구와 사용 재질이 다르며, 재질이 샤모트→고알루미나→SiC·탄소로 변천해 왔다.", "links": [
+   {"title": "Historical overview of refractory lining in the blast furnace (2022, Metallurgical and Materials Engineering)", "url": "https://metall-mater-eng.com/index.php/home/article/download/811/449", "source": "Metallurgical and Materials Engineering (오픈액세스)", "verified": "2026-10-03"},
+   {"title": "위키백과: Blast furnace", "url": "https://en.wikipedia.org/wiki/Blast_furnace", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
+  ]},
+  {"name": "알칼리·아연에 의한 손상", "summary": "K·Na·Zn이 내화물에 침투·반응해 팽창·박리를 일으키는 기구.", "links": [
+   {"title": "Effects of Alkalis and Zinc on the Wear of Blast Furnace Refractories and the Tuyere Displacement (1981, Trans. ISIJ)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/21/12/21_12_839/_pdf", "source": "J-STAGE", "verified": "2026-10-03"},
+   {"title": "Reactivity of Coke Ash on Aluminosilicate Blast Furnace Hearth Refractories (2014, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/54/4/54_810/_pdf", "source": "J-STAGE", "verified": "2026-10-03"}
+  ]},
+  {"name": "내화물 일반 성질", "summary": "내화도·하중연화점·내열충격성(스폴링) 등 내화물 평가 지표.", "links": [
+   {"title": "위키백과: Refractory", "url": "https://en.wikipedia.org/wiki/Refractory", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
+   {"title": "Wikipedia — Thermal shock", "url": "https://en.wikipedia.org/wiki/Thermal_shock", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
+  ]}
+ ],
+ "pitfalls": "'3가지'를 첫 줄에 번호로 선언하고 각 조건을 손상 기구와 짝지어 쓴다. 같은 주제 → 97-2-1(요구조건), 136-3-1(요구조건+특징), SiC는 136-3-5 답안 참고.",
+ "books": "제선기능장·제강기능장(내화물) / 제철제강공학(양훈영)"
+}
