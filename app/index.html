@@ -670,7 +670,7 @@ const standalone = () => (window.matchMedia && matchMedia("(display-mode: standa
 function instShowBar(){
   if (window.claude) return;
   let hid = 0; try { hid = +(localStorage.getItem(INST_LS) || 0); } catch(e){}
-  const on = !standalone() && (isIOS || isAndroid || instEvt) && Date.now() - hid > 14*864e5;
+  const on = !standalone() && Date.now() - hid > 14*864e5;
   document.getElementById("instBar").classList.toggle("show", !!on);
 }
 async function instOpen(){
