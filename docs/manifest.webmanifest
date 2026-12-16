@@ -2,7 +2,7 @@
   "name": "금속제련기술사 학습",
   "short_name": "제련 공부",
   "description": "금속제련기술사 기출 465문항·모범답안·암기 포인트·복습 코치·공부 달력",
-  "id": "./",
+  "id": "/metal-pe-study/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
