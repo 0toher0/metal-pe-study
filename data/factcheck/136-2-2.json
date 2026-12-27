@@ -1,0 +1,69 @@
+{
+ "id": "136-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "설비 흐름은 터릿·턴디시·주형·진동·2차 냉각·인발·교정·절단",
+   "v": "ok",
+   "why": "해설의 설비 구성과 일치",
+   "url": "https://www.ispatguru.com/continuous-casting-machine-and-its-equipment/",
+   "src": "Continuous Casting Machine and its Equipment — IspatGuru"
+  },
+  {
+   "claim": "더미바는 개시 때 주형 하부를 막고 초기 주편을 끌어낸다",
+   "v": "ok",
+   "why": "역할 설명이 같음",
+   "url": "https://www.ispatguru.com/continuous-casting-machine-and-its-equipment/",
+   "src": "Continuous Casting Machine and its Equipment — IspatGuru"
+  },
+  {
+   "claim": "주형 출구 쉘 두께는 통상 10~20 mm",
+   "v": "ok",
+   "why": "같은 범위가 나옴",
+   "url": "https://www.ispatguru.com/basics-of-continuous-casting-of-steel/",
+   "src": "Basics of Continuous Casting of Steel — IspatGuru"
+  },
+  {
+   "claim": "L_M = Vc·(D/2K)², 통상 10~40 m",
+   "v": "ok",
+   "why": "범위는 해설, 식은 √t 법칙에서 유도",
+   "url": "https://www.ispatguru.com/basics-of-continuous-casting-of-steel/",
+   "src": "Basics of Continuous Casting of Steel — IspatGuru",
+   "calc": "(250/54)²=21.4 min, ×1.5 m/min=32.2 m"
+  },
+  {
+   "claim": "주속 상한은 기계 길이(롤 지지 구간)가 결정한다",
+   "v": "fix",
+   "why": "살수를 강화해도 금속학적 길이는 크게 줄지 않는다고 설명됨",
+   "was": "기계 길이·2차 냉각 능력이 주속 상한을 결정",
+   "url": "https://www.ispatguru.com/productivity-and-product-quality-in-continuous-casting-machine/",
+   "src": "Productivity and Product Quality in Continuous Casting Machine — IspatGuru"
+  },
+  {
+   "claim": "주형은 구리판에 도금을 하고 테이퍼로 수축을 보상한다",
+   "v": "ok",
+   "why": "도금과 테이퍼의 목적이 설명됨",
+   "url": "https://www.ispatguru.com/role-of-mould-in-continuous-casting-of-steel/",
+   "src": "Role of Mould in Continuous Casting of Steel — IspatGuru"
+  },
+  {
+   "claim": "턴디시는 레이들 교환 중에도 주조를 잇는 완충 용기다",
+   "v": "ok",
+   "why": "교환 중 용강을 계속 공급하는 역할로 소개",
+   "url": "https://en.wikipedia.org/wiki/Tundish",
+   "src": "Wikipedia — Tundish — Wikipedia (영문)"
+  },
+  {
+   "claim": "롤 지지가 부족하면 벌징·내부크랙·편석이 생긴다",
+   "v": "ok",
+   "why": "롤 지지와 내부 품질의 관계가 설명됨",
+   "url": "https://www.ispatguru.com/basics-of-continuous-casting-of-steel/",
+   "src": "Basics of Continuous Casting of Steel — IspatGuru"
+  },
+  {
+   "claim": "응고계수 K의 통상 범위 약 20~30",
+   "v": "open",
+   "why": "빌릿 16~22 사례만 확인, 단면별 표준 범위는 교재 대조 필요"
+  }
+ ]
+}

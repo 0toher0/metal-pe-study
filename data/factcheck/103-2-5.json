@@ -1,0 +1,85 @@
+{
+ "id": "103-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "순 빙정석의 융점은 약 1,010℃, Al2O3와의 공정은 약 960℃·약 11%",
+   "v": "ok",
+   "why": "CR 3에서 1,010℃, 11% 알루미나와 960℃ 공정이라고 나온다.",
+   "url": "https://en.wikipedia.org/wiki/Aluminium_smelting",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "욕은 용융 Al(약 2.3)보다 가벼워 Al이 바닥에 모인다",
+   "v": "ok",
+   "why": "Al 2.3 g/ml, 욕은 2.1 g/ml 미만이어야 분리된다고 설명한다.",
+   "url": "https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "조업욕의 Al2O3 용해도는 약 6~9%",
+   "v": "fix",
+   "was": "약 8~10%",
+   "why": "조업욕 포화를 약 7%로, 첨가제가 있으면 약 6%까지 낮아진다고 본다. 순 빙정석 값과 구분했다.",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "LiF의 밀도 효과: 순 빙정석엔 ↓, 과잉 AlF3 산성욕엔 ↑",
+   "v": "fix",
+   "was": "LiF는 밀도를 낮춘다(↓)",
+   "why": "논문이 LiF가 밀도를 낮춘다는 것은 순 빙정석에서만 맞는 흔한 오해라고 밝힌다.",
+   "url": "https://icsoba.org/assets/files/publications/2016/AL26.pdf",
+   "src": "ICSOBA"
+  },
+  {
+   "claim": "LiF는 전도도를 높이고 Al2O3 용해도를 낮춘다",
+   "v": "ok",
+   "why": "LiF 개질욕은 전도도가 높고 용해도·증기압이 낮다고 요약한다.",
+   "url": "https://icsoba.org/assets/files/publications/2016/AL26.pdf",
+   "src": "ICSOBA"
+  },
+  {
+   "claim": "MgF2는 액상선·용해도·전도도를 낮추고 밀도를 높인다",
+   "v": "ok",
+   "why": "같은 욕비에서 MgF2의 네 가지 효과를 그대로 적는다.",
+   "url": "https://www.osti.gov/biblio/371955",
+   "src": "OSTI"
+  },
+  {
+   "claim": "과잉 AlF3는 액상선을 낮추지만 Al2O3 용해도를 크게 낮춘다",
+   "v": "ok",
+   "why": "AlF3 1%당 액상선 약 5℃ 저하, 용해도가 상당히 줄어든다고 적는다.",
+   "url": "https://patents.google.com/patent/US7192511B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "양극효과는 Al2O3 약 1~2% 이하에서 발생",
+   "v": "fix",
+   "was": "약 1.5~2% 이하",
+   "why": "자료마다 1% 미만(DOE)과 2% 미만(SciELO)으로 달라 범위를 넓혔다.",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "탄소 양극에서 Al2O3 분해전압은 약 1.2V",
+   "v": "ok",
+   "why": "960℃에서 셀 반응 전압이 1.2V로 고정된다고 적는다.",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "CR 2.2는 질량비 1.1에 해당",
+   "v": "ok",
+   "why": "조업 하한 질량비 1.11과 맞는다.",
+   "calc": "몰비 = 질량비 × (84/42) = 1.11 × 2 = 2.22",
+   "url": "https://scielo.br/j/jbchs/a/CRbKX9HB3jRNnHC8G8gkCyH/?lang=en",
+   "src": "SciELO"
+  },
+  {
+   "claim": "CaF2가 밀도↑·전도도↓, AlF3가 밀도↓·전도도↓",
+   "v": "open",
+   "why": "방향을 함께 정리한 본문을 열지 못함 — 교재 표 대조 필요"
+  }
+ ]
+}

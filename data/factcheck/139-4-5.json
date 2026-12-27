@@ -1,0 +1,79 @@
+{
+ "id": "139-4-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "전체 반응 2Al2O3 + 3C → 4Al + 3CO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치.",
+   "calc": "좌 Al4 O6 C3 = 우 Al4 + C3 O6",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "탄소 양극 약 1.2V, 불활성 양극 약 2.2V",
+   "v": "ok",
+   "why": "탄소가 산화되며 에너지를 보태 1V 낮아진다고 설명한다.",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "이론 탄소 소모는 0.33 kg/kg-Al",
+   "v": "ok",
+   "why": "자료값과 검산이 같다.",
+   "calc": "(3×12.01)÷(4×26.98) = 0.334",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "실제 소모는 약 0.45로 이론보다 35% 많다",
+   "v": "ok",
+   "why": "철 연결부 보호, 공기 연소, 탈락(dusting)이 원인이라고 적는다.",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "쇠더베르그는 전해열로 자기 소성하고 PAH 배출이 많다",
+   "v": "ok",
+   "why": "프리베이크로 바뀐 이유로 PAH 배출을 든다.",
+   "url": "https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "음극은 Al4C3 생성·마모로 서서히 깎인다",
+   "v": "fix",
+   "was": "소모되지 않지만 수명이 유한",
+   "why": "탄소 음극이 Al과 반응해 탄화물을 만들며 깎인다고 적는다.",
+   "url": "https://patents.google.com/patent/US5961811A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "음극 수명은 약 5~10년",
+   "v": "fix",
+   "was": "통상 수년",
+   "why": "최적 조건 7~10년(DOE), 4~6년마다 재축로(특허)를 묶었다.",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "Al은 탄소와 4Al + 3C → Al4C3로 반응한다",
+   "v": "ok",
+   "why": "양변 원자 수 일치, 반응 자체도 확인된다.",
+   "calc": "좌 Al4 C3 = 우 Al4C3",
+   "url": "https://patents.google.com/patent/US5961811A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "TiB2 습윤성 음극은 극간 거리를 줄여 전력을 낮춘다",
+   "v": "ok",
+   "why": "젖는 음극이면 극간을 줄여 욕 전압을 낮출 수 있다고 계산해 보인다.",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "흑연화 블록일수록 Na 팽윤이 작다",
+   "v": "open",
+   "why": "재질별 팽윤 비교 본문을 열지 못함 — 교재 대조 필요"
+  }
+ ]
+}

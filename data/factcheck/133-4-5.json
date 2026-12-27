@@ -1,0 +1,78 @@
+{
+ "id": "133-4-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "융착은 메니스커스 부근에서 쉘이 동판에 붙어 구속성 Breakout이 된다",
+   "v": "ok",
+   "why": "발생 위치와 진행 순서가 해설과 일치",
+   "url": "https://www.ispatguru.com/breakouts-during-continuous-casting-of-liquid-steel/",
+   "src": "Breakouts during Continuous Casting of Liquid Steel — IspatGuru"
+  },
+  {
+   "claim": "t_N = (1/πf)·arccos(Vc/πsf), s는 전진폭",
+   "v": "ok",
+   "why": "논문 식(3)과 같고 v_m 식에서 유도됨",
+   "url": "http://journals.pan.pl/Content/86318/PDF/10172%20Volume%2057%20Issue%201-49%20paper.pdf.pdf",
+   "src": "The Influence of the Near-Meniscus Zone in Continuous Casting Mold on the Surfac — Archives of Metallurgy and Materials",
+   "calc": "πsf·cos(2πft)=Vc → t=arccos(Vc/πsf)/(2πf), 하강 구간 양쪽이므로 2배"
+  },
+  {
+   "claim": "빌릿 네거티브 스트립 시간 0.12~0.15 s, 0.1 s 미만이면 융착",
+   "v": "ok",
+   "why": "해설에 같은 수치가 나와 답안에 추가",
+   "url": "https://www.ispatguru.com/basics-of-continuous-casting-of-steel/",
+   "src": "Basics of Continuous Casting of Steel — IspatGuru"
+  },
+  {
+   "claim": "용융층은 진동 스트로크보다 두꺼워야 한다(통상 10 mm 안팎)",
+   "v": "fix",
+   "why": "기준은 고정값이 아니라 스트로크와의 비교임",
+   "was": "용융층 약 10 mm 수준 확보",
+   "url": "https://www.ispatguru.com/continuous-casting-mould-powders/",
+   "src": "Continuous Casting Mould Powders — IspatGuru"
+  },
+  {
+   "claim": "플럭스 소모량은 점도와 주속이 커지면 줄어든다",
+   "v": "ok",
+   "why": "Qs=0.55/(η^0.5·Vc) 형태의 경험식이 나옴",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/56/1/56_ISIJINT-2015-355/_pdf",
+   "src": "Structure and Properties of Slags Used in the Continuous Casting of Steel: Part  — ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "과열도가 부족해도 플럭스가 덜 녹아 융착이 늘어난다",
+   "v": "fix",
+   "why": "저과열에서 플럭스 용융 불량과 sticker 증가가 설명됨",
+   "was": "용강 요인으로 과열도 과다만 서술",
+   "url": "https://www.ispatguru.com/tundish-metallurgy-2/",
+   "src": "Tundish Metallurgy — IspatGuru"
+  },
+  {
+   "claim": "융착에 민감한 강은 액상선이 낮은 고탄소강이다",
+   "v": "fix",
+   "why": "고탄소강의 저온 주조로 플럭스 성능이 떨어진다고 나옴. 포정강은 크랙 쪽",
+   "was": "포정 영역 C 강을 융착 원인으로 표기",
+   "url": "https://www.ispatguru.com/breakouts-during-continuous-casting-of-liquid-steel/",
+   "src": "Breakouts during Continuous Casting of Liquid Steel — IspatGuru"
+  },
+  {
+   "claim": "비정현 진동은 마크를 얕게 하면서 플럭스 소모량을 늘린다",
+   "v": "ok",
+   "why": "고속 주조용 비정현 진동의 효과로 보고됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/31/3/31_3_254/_pdf",
+   "src": "Development of a new mold oscillation mode for high-speed continuous casting of  — ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "예지 신호 후 감속해 찢어진 곳을 다시 굳힌다",
+   "v": "ok",
+   "why": "주속을 낮춰 치유하는 대책이 나옴",
+   "url": "https://www.ispatguru.com/breakouts-during-continuous-casting-of-liquid-steel/",
+   "src": "Breakouts during Continuous Casting of Liquid Steel — IspatGuru"
+  },
+  {
+   "claim": "η·Vc를 일정 범위로 설계한다",
+   "v": "open",
+   "why": "경험 범위의 수치를 공개 근거로 확인하지 못함 — 교재 대조"
+  }
+ ]
+}

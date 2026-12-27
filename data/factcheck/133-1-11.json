@@ -1,0 +1,61 @@
+{
+ "id": "133-1-11",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "폴링 종점의 O는 약 0.1~0.2%",
+   "v": "fix",
+   "was": "알맞은 수준이라고만 표현",
+   "why": "생목 폴링을 마치는 산소 농도로 나온 값을 보탬",
+   "url": "https://patents.google.com/patent/US2989397A/en",
+   "src": "US2989397A Gaseous reduction of oxygen-containing copper (1961, 특허 전문)"
+  },
+  {
+   "claim": "터프피치동의 O는 약 0.01~0.05%",
+   "v": "fix",
+   "was": "수치 없음",
+   "why": "평탄하게 굳는 터프피치동의 산소 범위를 보탬",
+   "url": "https://patentimages.storage.googleapis.com/7a/57/f8/82b5b943e8dd17/US2256481.pdf",
+   "src": "US2256481 터프피치동 제조 (특허 전문)"
+  },
+  {
+   "claim": "과폴링은 불순물 산화물까지 환원해 도전율을 낮춘다",
+   "v": "fix",
+   "was": "수증기 기공만 설명",
+   "why": "환원된 불순물이 구리에 다시 녹는다고 나옴",
+   "url": "https://en.wikipedia.org/wiki/Poling_(metallurgy)",
+   "src": "Wikipedia — Poling (metallurgy)"
+  },
+  {
+   "claim": "응고 표면은 부족 폴링에서 오목, 적정에서 평탄, 과폴링에서 볼록",
+   "v": "ok",
+   "why": "low-set, flat-set, 과폴링의 crown-set으로 설명",
+   "url": "https://patentimages.storage.googleapis.com/7a/57/f8/82b5b943e8dd17/US2256481.pdf",
+   "src": "US2256481 터프피치동 제조 (특허 전문)"
+  },
+  {
+   "claim": "현재는 천연가스·LPG·암모니아 등으로 생목을 대신한다",
+   "v": "ok",
+   "why": "대체 환원제로 열거",
+   "url": "https://en.wikipedia.org/wiki/Poling_(metallurgy)",
+   "src": "Wikipedia — Poling (metallurgy)"
+  },
+  {
+   "claim": "Cu2O + H2 → 2Cu + H2O, Cu2O + CO → 2Cu + CO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Cu2 O1 H2 = Cu2 + H2 O1 / Cu2 C1 O2 = Cu2 + C1 O2"
+  },
+  {
+   "claim": "CH4 + 4Cu2O → 8Cu + CO2 + 2H2O",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 C1 H4 Cu8 O4 = 우 Cu8 + C1 O2 + H4 O2"
+  },
+  {
+   "claim": "O가 낮아지면 용동의 H 용해도가 커진다",
+   "v": "open",
+   "why": "O–H 평형의 원리로는 맞으나 열어 본 자료에 수치가 없음"
+  }
+ ]
+}

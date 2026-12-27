@@ -1,0 +1,70 @@
+{
+ "id": "106-4-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "순서는 탈동 → 연화 → 탈은 → 탈아연 → 탈Bi",
+   "v": "ok",
+   "why": "다섯 단계가 이 순서로 서술됨",
+   "url": "https://arxiv.org/pdf/2403.02025",
+   "src": "A First-Principles Tool to Discover New Pyrometallurgical Refining Options (2021, JOM)"
+  },
+  {
+   "claim": "반사로 연화 약 700~750℃",
+   "v": "fix",
+   "was": "700~800℃",
+   "why": "출처의 반사로 연화 조업 온도는 700~750℃",
+   "url": "https://arxiv.org/pdf/2403.02025",
+   "src": "A First-Principles Tool to Discover New Pyrometallurgical Refining Options (2021, JOM)"
+  },
+  {
+   "claim": "진공 탈아연 약 500~600℃",
+   "v": "fix",
+   "was": "550~600℃",
+   "why": "출처는 약 500℃ 재가열을 제시해 하한을 넓힘",
+   "url": "https://arxiv.org/pdf/2403.02025",
+   "src": "A First-Principles Tool to Discover New Pyrometallurgical Refining Options (2021, JOM)"
+  },
+  {
+   "claim": "탈Bi는 380~500℃에서 투입, 320~380℃로 냉각",
+   "v": "fix",
+   "was": "380~420℃ → 냉각",
+   "why": "약 500℃까지 가열해 넣고 액상선까지 식힌다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Betterton%E2%80%93Kroll_process",
+   "src": "Wikipedia — Betterton–Kroll process"
+  },
+  {
+   "claim": "탈은 Zn 투입 약 450~480℃",
+   "v": "ok",
+   "why": "특허 실시 온도 875~900°F를 환산하면 468~482℃",
+   "url": "https://patentimages.storage.googleapis.com/cb/67/fe/3b8acb2bda2745/US1853535.pdf",
+   "src": "US 1,853,535 — Betterton의 탈은·탈Bi·염소 처리 특허 (1932)"
+  },
+  {
+   "claim": "Cu·As가 남으면 Zn을 소모",
+   "v": "fix",
+   "was": "Sb가 남은 채 Zn 투입",
+   "why": "과잉 Cu와 거의 모든 As가 은과 함께 빠지며 Sb는 탈은 후에도 남음",
+   "url": "https://onemine.org/documents/chlorine-dezincing-in-lead-refining",
+   "src": "Chlorine Dezincing in Lead Refining (1933, AIME) — 초록"
+  },
+  {
+   "claim": "탈은 후 잔류 Zn 약 0.5~0.6%",
+   "v": "ok",
+   "why": "진공 탈아연 논문 초록의 수치",
+   "url": "https://onemine.org/documents/vacuum-dezincing-in-lead-refining",
+   "src": "Vacuum Dezincing in Lead Refining (1947, AIME) — 초록"
+  },
+  {
+   "claim": "2As + 5PbO → As2O5 + 5Pb",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "As 2=2, Pb 5=5, O 5=5"
+  },
+  {
+   "claim": "'5단계'에 최종 정제가 포함되는지, 정연 약 99.99%",
+   "v": "open",
+   "why": "교재마다 구분이 달라 공개 자료로 확정하지 못함"
+  }
+ ]
+}

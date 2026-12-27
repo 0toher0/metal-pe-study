@@ -1,0 +1,76 @@
+{
+ "id": "118-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "매트 밀도 약 4.0~5.3 g/cm3 (FeS 3.97, Cu2S 5.27)",
+   "v": "fix",
+   "was": "매트 밀도 약 4.5~5.5 g/cm3",
+   "why": "본문 식: 밀도 = 3.9732 + 1.3012·X(Cu2S), 오차 약 10%",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+   "src": "Gold Recovery from Smelting Copper Sulfide Concentrate (2024, Processes)"
+  },
+  {
+   "claim": "규산철 슬래그 밀도 약 3.3~3.7 g/cm3",
+   "v": "ok",
+   "why": "본문 수치와 같음",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+   "src": "Gold Recovery from Smelting Copper Sulfide Concentrate (2024, Processes)"
+  },
+  {
+   "claim": "Cu2S-FeS 공정 조성은 FeS 약 58 mass%",
+   "v": "fix",
+   "was": "공정 조성이 존재한다고만 씀",
+   "why": "리뷰 논문에 같은 값으로 나옴",
+   "url": "https://www.saimm.co.za/Journal/v108n08p431.pdf",
+   "src": "A review of the physical properties of base metal mattes (2008, J. SAIMM)"
+  },
+  {
+   "claim": "Cu2S는 반도체적, FeS는 금속적 전도이고 약 10배 크다",
+   "v": "fix",
+   "was": "반도체~금속적 전도(슬래그보다 큼)",
+   "why": "성분별로 구분해 설명됨. 슬래그와의 비교는 본문에서 확인하지 못해 뺌",
+   "url": "https://www.saimm.co.za/Journal/v108n08p431.pdf",
+   "src": "A review of the physical properties of base metal mattes (2008, J. SAIMM)"
+  },
+  {
+   "claim": "FeS + Cu2O → Cu2S + FeO는 크게 오른쪽",
+   "v": "ok",
+   "why": "표준생성자유에너지로 검산하면 음수",
+   "calc": "298 K 약값: (−86.2−251)−(−100.4−146) ≈ −91 kJ"
+  },
+  {
+   "claim": "매트품위는 매트 중 Cu의 질량%, 통상 약 40~70%",
+   "v": "ok",
+   "why": "EPA 35~65%, 2024년 논문 45~74%로 자료마다 다르며 범위가 겹침",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+   "src": "Gold Recovery from Smelting Copper Sulfide Concentrate (2024, Processes)"
+  },
+  {
+   "claim": "니켈 매트는 Ni3S2-Cu2S-FeS 계",
+   "v": "ok",
+   "why": "리뷰 논문이 이 3원계로 다룸",
+   "url": "https://www.saimm.co.za/Journal/v108n08p431.pdf",
+   "src": "A review of the physical properties of base metal mattes (2008, J. SAIMM)"
+  },
+  {
+   "claim": "납·구리 매트는 PbS-Cu2S가 주성분",
+   "v": "ok",
+   "why": "조연 드로스에서 나온 매트를 PbS-Cu2S 혼합물로 설명",
+   "url": "https://patentimages.storage.googleapis.com/bd/ed/18/6072eb5accff53/US4404026.pdf",
+   "src": "US 4,404,026 Process for separation of dross elements … molten bullion (1983, 특허)"
+  },
+  {
+   "claim": "Au 대부분은 매트로 간다",
+   "v": "ok",
+   "why": "매트/슬래그 분배계수 100~2000 이상",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+   "src": "Gold Recovery from Smelting Copper Sulfide Concentrate (2024, Processes)"
+  },
+  {
+   "claim": "매트의 용융 온도 약 1000℃ 전후",
+   "v": "open",
+   "why": "공정 조성은 확인했으나 공정 온도 수치는 공개 자료 본문에서 찾지 못함"
+  }
+ ]
+}

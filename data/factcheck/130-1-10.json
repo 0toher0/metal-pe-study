@@ -1,0 +1,61 @@
+{
+ "id": "130-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "원광은 Cu 1% 미만, 선광으로 정광을 만든다",
+   "v": "ok",
+   "why": "원광 1% 미만, 부유선광으로 농축한다고 설명",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/c12s03.pdf",
+   "src": "EPA AP-42 12.3"
+  },
+  {
+   "claim": "정광 Cu 약 15~35%(통상 20~30%)",
+   "v": "fix",
+   "was": "약 20~30%",
+   "why": "정광 품위 범위가 15~35%로 제시됨",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/c12s03.pdf",
+   "src": "EPA AP-42 12.3"
+  },
+  {
+   "claim": "플래시 제련용 정광 수분 약 0.5% 미만",
+   "v": "fix",
+   "was": "통상 약 0.3% 이하",
+   "why": "플래시·미쓰비시법은 0.5% 미만, 예시 0.3%로 제시",
+   "url": "https://www.pyrometallurgy.co.za/Pyro2006/Papers/265_Kumera.pdf",
+   "src": "Pyro 2006 (SAIMM)"
+  },
+  {
+   "claim": "욕 용련은 약 10% 이하의 습분도 허용",
+   "v": "ok",
+   "why": "ISA·Noranda 10% 이하, 반사로 7% 이하로 정리",
+   "url": "https://www.pyrometallurgy.co.za/Pyro2006/Papers/265_Kumera.pdf",
+   "src": "Pyro 2006 (SAIMM)"
+  },
+  {
+   "claim": "부분배소는 S 일부와 Sb·As·Pb 등을 제거",
+   "v": "ok",
+   "why": "배소의 목적으로 S 저감과 불순물 제거를 명시",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/c12s03.pdf",
+   "src": "EPA AP-42 12.3"
+  },
+  {
+   "claim": "고As 정광은 유동층 부분배소로 처리",
+   "v": "ok",
+   "why": "As 제거용 부분배소를 용도로 제시",
+   "url": "https://metso.com/globalassets/pdfs-and-other-downloads/fluid-bed-roasting-process-solutions_4805_en.pdf",
+   "src": "Metso"
+  },
+  {
+   "claim": "2CuFeS2 + 4O2 → Cu2S + 2FeO + 3SO2",
+   "v": "ok",
+   "why": "원자 수 검산",
+   "calc": "Cu 2=2, Fe 2=2, S 4=1+3, O 8=2+6"
+  },
+  {
+   "claim": "괄호의 정답 4가지와 배소 온도 약 500~700℃",
+   "v": "open",
+   "why": "출제 교재의 계통도를 확인하지 못함"
+  }
+ ]
+}

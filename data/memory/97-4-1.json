@@ -3,7 +3,7 @@
  "hook": "Breakout = 셸 파단 유출(최종), Bleeding = 국부 스며나옴·재응고(전조) — 셸 d=K√t, 정압 ρgh",
  "core": [
   "Breakout: 몰드 하단 셸이 철정압을 못 견뎌 용강 유출",
-  "Bleeding: 셸 국부 파열 후 재응고, 표면 결함이며 Breakout의 전조",
+  "Bleeding: 셸 국부 파열 후 재응고, 표면 결함이며 심해지면 Breakout으로 발전",
   "고속주조일수록 몰드 출구 셸이 얇아져 위험 증가"
  ],
  "formula": "d = K·√t,  t = Lm / Vc",

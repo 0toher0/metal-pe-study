@@ -1,0 +1,55 @@
+{
+ "id": "103-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "ZnO + CO → Zn(g) + CO2",
+   "v": "ok",
+   "why": "레토르트법의 기본 반응으로 같은 식을 제시",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "Zn 비점 약 907℃",
+   "v": "ok",
+   "why": "융점 419.53℃, 비점 907℃로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Zinc",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "ZnO + C 반응은 약 950~1,000℃ 이상에서 자발",
+   "v": "fix",
+   "was": "약 950℃ 이상",
+   "why": "엘링감 도표 예시가 약 1,000℃. 표준 데이터 어림 계산은 약 920℃",
+   "calc": "ΔH°≈130.4−110.5+350.5=370.4 kJ, ΔS°≈0.309 kJ/K → T≈1,197 K(열용량 무시)",
+   "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "블루 파우더는 미세 Zn과 ZnO의 혼합 분말이다",
+   "v": "fix",
+   "was": "ZnO 분말(블루 파우더)",
+   "why": "산화아연과 금속 아연의 혼합물이라고 정의",
+   "url": "https://archive.epa.gov/epawaste/nonhaz/industrial/special/web/pdf/id4-zin.pdf",
+   "src": "US EPA"
+  },
+  {
+   "claim": "응축기에서 용융 납 물방울로 급랭해 재산화를 억제한다",
+   "v": "ok",
+   "why": "급격한 온도 강하로 재산화를 막고 납이 아연을 흡수한다고 설명",
+   "url": "https://downloads.unido.org/ot/46/82/4682355/00001-10000_00070D.pdf",
+   "src": "UNIDO"
+  },
+  {
+   "claim": "(2) + (3) = ZnO + C → Zn(g) + CO",
+   "v": "ok",
+   "why": "두 식을 더하면 CO2와 CO가 소거됨",
+   "calc": "ZnO+CO+CO2+C → Zn+CO2+2CO ⇒ ZnO+C → Zn+CO"
+  },
+  {
+   "claim": "레토르트 약 1,100~1,300℃, 응축기 약 420~500℃",
+   "v": "open",
+   "why": "이번에 연 자료에서 두 범위를 함께 확인하지 못함. 교재 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "124-4-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Co·Ni는 전위로는 Cd보다 치환에 유리하지만 속도가 느려 어렵다",
+   "v": "fix",
+   "was": "전위 차가 클수록 쉬워 Cu > Cd > Co·Ni 순",
+   "why": "표준전위는 Ni −0.25, Co −0.28, Cd −0.40 V로 순서가 반대이고 원인은 속도",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "비소 활성화 코발트 치환 정액 연구 (학위논문)"
+  },
+  {
+   "claim": "Co·Ni 고온 치환은 약 70~100℃",
+   "v": "fix",
+   "was": "약 70~90℃",
+   "why": "통상 순서에서 70~100℃로 나옴",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "비소 활성화 코발트 치환 정액 연구 (학위논문)"
+  },
+  {
+   "claim": "Co 활성화제로 As2O3·Sb2O3를 쓴다",
+   "v": "ok",
+   "why": "비소·안티몬 산화물을 첨가한다고 나옴",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "비소 활성화 코발트 치환 정액 연구 (학위논문)"
+  },
+  {
+   "claim": "Cu·Cd 치환은 저온에서 빠르다",
+   "v": "ok",
+   "why": "50~55℃에서 활성화제 없이 진행된다고 나옴",
+   "url": "https://patents.google.com/patent/US4637832A/en",
+   "src": "US4637832A Process for purifying solutions of zinc sulphate (특허 전문)"
+  },
+  {
+   "claim": "As·Sb·Ge는 Fe(OH)3와 공침·흡착으로 제거",
+   "v": "ok",
+   "why": "Al·In·Ga까지 함께 제거된다고 나옴",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "비소 활성화 코발트 치환 정액 연구 (학위논문)"
+  },
+  {
+   "claim": "침전 시작 pH는 Fe3+ 약 2, Al3+ 3~4, Cu2+ 약 5, Zn2+ 6~7",
+   "v": "ok",
+   "why": "용해도적 표로 금속 이온 0.01 M 기준 계산",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/?p=1222",
+   "src": "Aqueous Pathways C-11: Sparingly Soluble Salts (용해도적 표)",
+   "calc": "pH=14+log(Ksp/c)^(1/n): Fe 1.7, Al 3.5, Cu 5.3, Zn 6.8"
+  },
+  {
+   "claim": "비소 처리 중 아르신(AsH3)이 생길 수 있다",
+   "v": "ok",
+   "why": "As2O3와 아연분말의 반응식과 안전 문제가 나옴",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "비소 활성화 코발트 치환 정액 연구 (학위논문)"
+  },
+  {
+   "claim": "Co는 α-니트로소-β-나프톨로도 침전 제거한다",
+   "v": "ok",
+   "why": "활성화제 없이 제거하는 화학 침전법으로 나옴",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "비소 활성화 코발트 치환 정액 연구 (학위논문)"
+  },
+  {
+   "claim": "2Fe2+ + MnO2 + 4H+ → 2Fe3+ + Mn2+ + 2H2O",
+   "v": "ok",
+   "why": "원자 수와 전하 일치",
+   "calc": "전하 좌 4+4=8, 우 6+2=8 · Fe2 Mn1 O2 H4 일치"
+  },
+  {
+   "claim": "Fe2+의 침전 시작 pH 약 7",
+   "v": "open",
+   "why": "열어 본 용해도적 표에 Fe(OH)2 값이 없어 교재 대조 필요"
+  }
+ ]
+}

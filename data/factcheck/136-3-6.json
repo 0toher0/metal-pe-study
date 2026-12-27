@@ -1,0 +1,83 @@
+{
+ "id": "136-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "밀도: 합금 2.8~3.1 > 욕 2.5~2.7 > 순 Al 2.3 g/cm³",
+   "v": "fix",
+   "was": "3.0~3.5 > 2.7~2.8 > 2.3",
+   "why": "800℃ 기준 세 층의 값이 특허에 나온다",
+   "url": "https://patents.google.com/patent/US4222830A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "하층 합금의 Cu는 약 20~30%",
+   "v": "fix",
+   "was": "약 25~35%",
+   "why": "양극 합금의 Cu를 20~30%로 적는다",
+   "url": "https://patents.google.com/patent/US4222830A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "불화물계도 약 750~850℃이고 약 950℃는 초기 Hoopes법이다",
+   "v": "fix",
+   "was": "염화물계 750~800℃, 불화물계 950℃",
+   "why": "BaF2-CaF2 불화물 공정이 750℃, Hoopes법이 950℃로 나온다",
+   "url": "https://arxiv.org/pdf/1710.03150",
+   "src": "arXiv"
+  },
+  {
+   "claim": "셀 전압은 약 5.5 V",
+   "v": "fix",
+   "was": "약 5~7 V",
+   "why": "대표값 5.5 V, 전류효율 95~97%로 나온다",
+   "url": "https://patents.google.com/patent/US4552637A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "전력원단위는 과거 약 17~18, 최근 약 11~13 kWh/kg",
+   "v": "fix",
+   "was": "약 15~18 kWh/kg",
+   "why": "최근 대형 셀의 값이 2025년 논문에 나온다",
+   "url": "https://icsoba.org/assets/files/publications/2025/Papers/AL24 - Study and Judgement on the Technological Dilemma and Trend of Three-Layer Liquid Electrolysis of Refined Aluminium.pdf",
+   "src": "ICSOBA"
+  },
+  {
+   "claim": "5.5 V, 전류효율 96%이면 약 17 kWh/kg",
+   "v": "ok",
+   "why": "검산이 특허값과 맞는다",
+   "calc": "2.98 × 5.5 ÷ 0.96 = 17.1 kWh/kg",
+   "url": "https://patents.google.com/patent/US4552637A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "욕 두께는 약 8~12 cm",
+   "v": "fix",
+   "was": "약 8~10 cm 이상",
+   "why": "층 혼합 방지와 열 균형을 위해 8~12 cm를 둔다",
+   "url": "https://icsoba.org/assets/files/publications/2025/Papers/AL24 - Study and Judgement on the Technological Dilemma and Trend of Three-Layer Liquid Electrolysis of Refined Aluminium.pdf",
+   "src": "ICSOBA"
+  },
+  {
+   "claim": "편석법이 주류이고 3층 전해는 Ti·V·Cr·Zr 제거에 유리하다",
+   "v": "fix",
+   "was": "3층 전해가 유일한 대량 고순도 공정",
+   "why": "두 공정 비교에서 이렇게 정리한다",
+   "url": "https://icsoba.org/assets/files/publications/2025/Papers/AL24 - Study and Judgement on the Technological Dilemma and Trend of Three-Layer Liquid Electrolysis of Refined Aluminium.pdf",
+   "src": "ICSOBA"
+  },
+  {
+   "claim": "3층 전해 후에도 Fe·Si·Cu는 미량 남을 수 있다",
+   "v": "fix",
+   "was": "귀·비 원소 모두 제거",
+   "why": "Fe·Si·Cu 저감은 Ti·V 등보다 덜하다고 적는다",
+   "url": "https://patents.google.com/patent/US4222830A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "대역정제 99.999% 이상, Na·Mg·Ca는 욕에 축적",
+   "v": "open",
+   "why": "원리상 타당하나 본문에서 직접 확인하지 못했다"
+  }
+ ]
+}

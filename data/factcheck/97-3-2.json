@@ -1,0 +1,91 @@
+{
+ "id": "97-3-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "반사로 연화 약 700~750℃",
+   "v": "fix",
+   "was": "약 700~800℃",
+   "why": "출처의 반사로 연화 조업 온도는 700~750℃",
+   "url": "https://arxiv.org/pdf/2403.02025",
+   "src": "A First-Principles Tool to Discover New Pyrometallurgical Refining Options (2021, JOM)"
+  },
+  {
+   "claim": "Harris법은 NaOH+NaNO3로 450~500℃에서 As·Sn·Sb를 나트륨염으로 제거",
+   "v": "ok",
+   "why": "주석산·비산·안티몬산나트륨으로 제거한다고 설명",
+   "url": "https://arxiv.org/pdf/2403.02025",
+   "src": "A First-Principles Tool to Discover New Pyrometallurgical Refining Options (2021, JOM)"
+  },
+  {
+   "claim": "Te는 Na와 결합해 Na2Te로 제거하며 산소 친화력으로 설명하지 않음",
+   "v": "fix",
+   "was": "Te도 Pb보다 산소 친화력이 커서 선택 산화로 제거",
+   "why": "탈텔루륨은 Na 첨가로 Na2Te를 띄워 NaOH층에 모으는 방식으로 설명됨",
+   "url": "https://arxiv.org/pdf/2403.02025",
+   "src": "A First-Principles Tool to Discover New Pyrometallurgical Refining Options (2021, JOM)"
+  },
+  {
+   "claim": "Harris 융체에서 Te가 아텔루륨산나트륨으로 흡수됨",
+   "v": "open",
+   "why": "본문을 열어 확인한 자료가 없음 — 교재 대조 필요(답안에서는 뺌)"
+  },
+  {
+   "claim": "2As + 2NaNO3 + 4NaOH → 2Na3AsO4 + N2 + 2H2O",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Na 6=6, As 2=2, N 2=2, O 10=8+2, H 4=4"
+  },
+  {
+   "claim": "5Sn + 4NaNO3 + 6NaOH → 5Na2SnO3 + 2N2 + 3H2O",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Na 10=10, Sn 5=5, N 4=4, O 18=15+3, H 6=6"
+  },
+  {
+   "claim": "유황 처리 후 잔류 Cu 약 0.001~0.005%",
+   "v": "fix",
+   "was": "약 0.005% 수준 이하",
+   "why": "조업 통상 범위로 구체화",
+   "url": "https://repository.mines.edu/server/api/core/bitstreams/81e01770-af5f-440c-adf8-e62adfb6375e/content",
+   "src": "The Influence of Additive Elements on the Decopperizing of Lead (석사논문 T-1069)"
+  },
+  {
+   "claim": "Ag는 Pb보다 Zn에 약 3,000배 잘 녹고 Zn과 Pb는 거의 섞이지 않음",
+   "v": "ok",
+   "why": "Parkes법의 두 가지 근거로 제시",
+   "url": "https://en.wikipedia.org/wiki/Parkes_process",
+   "src": "Wikipedia — Parkes process"
+  },
+  {
+   "claim": "크러스트 분리 냉각 약 330~370℃",
+   "v": "fix",
+   "was": "약 330~340℃",
+   "why": "370℃ 아래, Pb 융점 위에서 크러스트가 생긴다고 설명",
+   "url": "https://arxiv.org/pdf/2403.02025",
+   "src": "A First-Principles Tool to Discover New Pyrometallurgical Refining Options (2021, JOM)"
+  },
+  {
+   "claim": "Au는 Ag보다 먼저 소량의 Zn으로 분리 가능",
+   "v": "ok",
+   "why": "아연이 은보다 금·구리를 우선 선택하므로 소량씩 넣어 금을 먼저 뺌",
+   "url": "https://openjournals.library.sydney.edu.au/SUES/article/view/2133/2430",
+   "src": "The Softening, Desilvering, and Refining of Base Bullion, Part III (Port Pirie 제련소 조업 기록)"
+  },
+  {
+   "claim": "Cu·As가 Zn과 함께 빠져 Zn을 소모하므로 탈동·연화가 먼저",
+   "v": "fix",
+   "was": "Sb·As가 Zn을 소모",
+   "why": "과잉 Cu와 거의 모든 As가 은과 함께 빠진다고 명시. Sb는 탈은 후에도 남음",
+   "url": "https://onemine.org/documents/chlorine-dezincing-in-lead-refining",
+   "src": "Chlorine Dezincing in Lead Refining (1933, AIME) — 초록"
+  },
+  {
+   "claim": "탈은 후 잔류 Zn 약 0.5~0.6%",
+   "v": "ok",
+   "why": "탈은이 끝난 연의 Zn 농도로 제시",
+   "url": "https://onemine.org/documents/vacuum-dezincing-in-lead-refining",
+   "src": "Vacuum Dezincing in Lead Refining (1947, AIME) — 초록"
+  }
+ ]
+}

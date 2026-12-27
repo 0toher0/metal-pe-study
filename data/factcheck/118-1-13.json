@@ -1,0 +1,59 @@
+{
+ "id": "118-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "환원: TiCl4 + 2Mg = Ti + 2MgCl2",
+   "v": "ok",
+   "why": "식이 본문과 같고 원자 수 일치",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/58/3/58_MK201634/_pdf",
+   "src": "Titanium Sponge Production Method by Kroll Process at OTC (2017, MATERIALS TRANSACTIONS)",
+   "calc": "Ti1 Cl4 Mg2 양변 동일"
+  },
+  {
+   "claim": "염화는 유동층에서 약 1000℃ 전후",
+   "v": "fix",
+   "why": "각국 유동층 염화 온도가 950~1050℃, 800~1000℃로 정리됨",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "약 900~1000℃"
+  },
+  {
+   "claim": "10 t 배치는 10일 이상 걸린다",
+   "v": "fix",
+   "why": "환원·증류·냉각 각 4일 정도, 합계 10일 이상으로 명시됨",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "1 사이클 수일"
+  },
+  {
+   "claim": "환원은 Ar 분위기 약 800~900℃",
+   "v": "ok",
+   "why": "리뷰 본문의 레토르트 온도와 일치",
+   "url": "https://par.nsf.gov/servlets/purl/10248468",
+   "src": "티타늄 추출·저가 제조 공정 리뷰 (2021, Journal of The Electrochemical Society 168 042502)"
+  },
+  {
+   "claim": "MgCl2 융점 약 714℃",
+   "v": "ok",
+   "why": "염화물 상변태 온도 표와 일치",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)"
+  },
+  {
+   "claim": "MgCl2 전해가 전체 전력의 70% 이상",
+   "v": "fix",
+   "why": "Mg 전해공정이 전체 전력소비의 70% 이상이라고 나옴",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "전력 비중 수치가 없었음"
+  },
+  {
+   "claim": "Hunter법은 1990년대 초 상업 생산이 끝났다",
+   "v": "ok",
+   "why": "1993년까지 쓰이다 Kroll법으로 대체됐다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Hunter_process",
+   "src": "위키백과: Hunter process"
+  }
+ ]
+}

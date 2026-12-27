@@ -1,0 +1,83 @@
+{
+ "id": "136-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Bayer 증해: gibbsite 약 135~150℃, boehmite 약 205~250℃",
+   "v": "fix",
+   "was": "gibbsite 약 140~150℃, boehmite 약 240~250℃",
+   "why": "135~150, 205~245℃로 제시. diaspore는 250℃ 초과",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/methods_for_alk_id_5625.pdf",
+   "src": "RWTH Aachen, J. Sustain. Metall."
+  },
+  {
+   "claim": "소다석회 소결 온도 약 1,000~1,200℃",
+   "v": "fix",
+   "was": "약 1,200~1,300℃",
+   "why": "소다 소결 800~1,200℃, 보통 1,000~1,200℃로 제시",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/methods_for_alk_id_5625.pdf",
+   "src": "RWTH Aachen, J. Sustain. Metall."
+  },
+  {
+   "claim": "Deville–Pechiney법은 석회 없이 소다만으로 약 1,200℃에서 가열",
+   "v": "fix",
+   "was": "소다석회 소결법을 Deville–Pechiney 계열로 표기",
+   "why": "소결 후 물로 녹이고 CO2로 석출하는 초기 방법",
+   "url": "https://en.wikipedia.org/wiki/Bayer_process",
+   "src": "Wikipedia — Bayer process"
+  },
+  {
+   "claim": "소결 시 SiO2는 Ca2SiO4로 고정",
+   "v": "ok",
+   "why": "2CaO + SiO2 → Ca2SiO4, C/S비 약 2로 제시",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/methods_for_alk_id_5625.pdf",
+   "src": "RWTH Aachen, J. Sustain. Metall."
+  },
+  {
+   "claim": "A/S비는 Al2O3/SiO2 질량비",
+   "v": "ok",
+   "why": "정의가 본문과 일치",
+   "url": "https://icsoba.org/assets/files/publications/2017/AA17%20-%20Progress%20in%20Research%20and%20Development%20of%20Alumina%20Production%20Technology%20for%20Low%20Grade%20Bauxite%20in%20China.pdf",
+   "src": "ICSOBA 2017 AA17"
+  },
+  {
+   "claim": "직렬법은 Bayer 적니를 소결해 Al2O3·Na2O를 회수",
+   "v": "ok",
+   "why": "직렬법 설명과 일치",
+   "url": "https://icsoba.org/assets/files/publications/2017/AA17%20-%20Progress%20in%20Research%20and%20Development%20of%20Alumina%20Production%20Technology%20for%20Low%20Grade%20Bauxite%20in%20China.pdf",
+   "src": "ICSOBA 2017 AA17"
+  },
+  {
+   "claim": "중국은 소결·병합법에서 출발했고 지금은 Bayer법이 주류",
+   "v": "fix",
+   "was": "중국 등에서 활용",
+   "why": "지금은 Bayer 비중이 약 95%로 제시",
+   "url": "https://icsoba.org/assets/files/publications/2017/AA04%20-%20The%20Evolution%20of%20Alumina%20Production%20Technology%20in%20China%20-%20New%20Challenges%20and%20Trends.pdf",
+   "src": "ICSOBA 2017 AA04"
+  },
+  {
+   "claim": "산법: SiO2는 잔재, AlCl3·6H2O는 HCl 가스로 결정화",
+   "v": "ok",
+   "why": "카올린 염산법 공정과 일치하고 Fe도 함께 녹음",
+   "url": "https://www.mdpi.com/1996-1944/12/23/3938",
+   "src": "MDPI Materials 2019"
+  },
+  {
+   "claim": "2AlCl3·6H2O → Al2O3 + 6HCl + 9H2O",
+   "v": "ok",
+   "why": "원자 수지가 맞음",
+   "calc": "양변 Al 2, Cl 6, H 24, O 12"
+  },
+  {
+   "claim": "2NaAlO2 + CO2 + 3H2O → 2Al(OH)3 + Na2CO3",
+   "v": "ok",
+   "why": "원자 수지가 맞음",
+   "calc": "양변 Na 2, Al 2, C 1, O 9, H 6"
+  },
+  {
+   "claim": "A/S비 경계는 소결 약 3~5, Bayer 약 7~10 이상",
+   "v": "open",
+   "why": "본문에서 같은 경계값을 확인하지 못함"
+  }
+ ]
+}

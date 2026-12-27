@@ -2,8 +2,8 @@
  "id": "97-4-1",
  "type": "cause",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-15",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론 — 응고셀 성장과 철정압",
-   "body": "**(1) 셸 두께 성장(√t 법칙)**\n- d = K·√t,  t = Lm / Vc\n  - d: 셸 두께(mm), K: 응고계수(슬래브 몰드 통상 약 20~30 mm/min^0.5), Lm: 유효 몰드 길이(m), Vc: 주조속도(m/min)\n- 예) Lm = 0.8 m, Vc = 1.6 m/min → t = 0.5 min → d ≈ 25 × √0.5 ≈ 17.7 mm\n- Vc를 2배로 올리면 t가 1/2 → d는 1/√2(약 71%)로 감소 → **고속주조일수록 몰드 출구 셸이 얇아져 Breakout 위험 증가**\n\n**(2) 철정압**\n- p = ρ·g·h  (ρ ≈ 7,000 kg/m³ 전후, h: 메니스커스로부터의 깊이)\n- 몰드 하단을 벗어나면 몰드의 지지가 사라지므로, 셸은 자체 강도로 정압을 버텨야 함 → 셸이 얇거나 결함이 있으면 파단\n\n**(3) 몰드 내 응고 개략**\n```\n      침지노즐 ↓            ← 몰드 플럭스(윤활·보온)\n   ┌──┐  ║  ┌──┐\n   │동│ ~~~~~ │동│        ← 메니스커스(탕면)\n   │판│\\ 용 /│판│        ← 응고셀: 아래로 갈수록 두꺼워짐\n   │  │ \\강/ │  │          d = K√t\n   └──┘  \\ /  └──┘        ← 몰드 하단: 셸이 정압 ρgh를 단독 지지\n         ║\n   지지롤 ○      ○        ← 2차 냉각대\n```"
+   "body": "**(1) 셸 두께 성장(√t 법칙)**\n- d = K·√t,  t = Lm / Vc\n  - d: 셸 두께(mm), K: 응고계수(통상 약 20~30 mm/min^0.5, 단면·냉각에 따라 다름. 빌릿은 16~22로 소개된 예도 있음), Lm: 유효 몰드 길이(m), Vc: 주조속도(m/min)\n- 예) Lm = 0.8 m, Vc = 1.6 m/min → t = 0.5 min → d ≈ 25 × √0.5 ≈ 17.7 mm\n- Vc를 2배로 올리면 t가 1/2 → d는 1/√2(약 71%)로 감소 → **고속주조일수록 몰드 출구 셸이 얇아져 Breakout 위험 증가**\n\n**(2) 철정압**\n- p = ρ·g·h  (ρ ≈ 7,000 kg/m³ 전후, h: 메니스커스로부터의 깊이)  예) h = 0.8 m → 7,000 × 9.8 × 0.8 ≈ 55 kPa\n- 몰드 하단을 벗어나면 몰드의 지지가 사라지므로, 셸은 자체 강도로 정압을 버텨야 함 → 셸이 얇거나 결함이 있으면 파단\n\n**(3) 몰드 내 응고 개략**\n```\n      침지노즐 ↓            ← 몰드 플럭스(윤활·보온)\n   ┌──┐  ║  ┌──┐\n   │동│ ~~~~~ │동│        ← 메니스커스(탕면)\n   │판│\\ 용 /│판│        ← 응고셀: 아래로 갈수록 두꺼워짐\n   │  │ \\강/ │  │          d = K√t\n   └──┘  \\ /  └──┘        ← 몰드 하단: 셸이 정압 ρgh를 단독 지지\n         ║\n   지지롤 ○      ○        ← 2차 냉각대\n```"
   },
   {
    "h": "3. 본론 — Breakout 종류·기구와 Bleeding 현상",
-   "body": "**[A] Breakout의 종류와 발생기구**\n\n**(1) 종류**\n| 종류 | 발생기구 | 주요 원인 |\n|---|---|---|\n| 구속성(sticking) | 메니스커스 부근 셸이 몰드 동판에 고착 → 오실레이션 시 찢김 → 파단부가 하강하며 확대 | 플럭스 윤활 부족, 탕면 변동, 동판 이상 |\n| 크랙성 | 셸의 종크랙·코너크랙이 몰드 하단에서 개구 | 불균일 냉각, 포정강(약 0.1%C 전후) 수축, 몰드 테이퍼 부적정 |\n| 셸두께 부족형 | 몰드 출구 셸이 얇아 정압에 파단 | 과대 주속, 과열도 과다, 냉각 부족 |\n| 노즐 편류형 | 토출류가 한쪽 단변·장변을 재용해 | 노즐 막힘·편마모, 침지 깊이 부적정 |\n| 비정상 주조기 | 주조 개시(start)·연연주 교체·주조 종료 시 | 개시 승속 부적정, 교체부 접합 불량 |\n\n**(2) 구속성 Breakout 진행(가장 빈도 높음)**\n```\n  메니스커스  ───────────────\n              \\  고착부  /      ① 셸이 동판에 고착\n               \\ (찢김)/        ② 오실레이션·인발로 셸 파열\n                \\    /         ③ 파열부에 얇은 셸 재형성, 다시 찢김\n                 \\  /          ④ 파단선이 V자로 하강·확대\n  몰드 하단  ──────\\/──────     ⑤ 하단 도달 → 정압으로 용강 유출\n```\n- 고착부를 지나는 열전대는 **상단→하단 순서로 온도가 비정상 상승**하는 패턴을 보이므로 이를 이용해 예지(BOPS)한다.\n\n**[B] Bleeding 현상**\n\n**(1) 발생기구**\n- 메니스커스 부근에서 초기 셸이 탕면 변동·플럭스 침입 불균일·오실레이션 등으로 **국부 파열** → 용강이 셸 위(또는 바깥)로 넘쳐 흐름(overflow) → 몰드에 닿아 곧 재응고\n- 결과적으로 주편 표면에 **블리딩 자국(겹침·돌기)**, 그 아래 개재물·플럭스 포획, 오실레이션 마크 이상이 남음\n\n**(2) Breakout과 비교**\n| 항목 | Bleeding | Breakout |\n|---|---|---|\n| 규모 | 국부·경미, 재응고로 자체 봉합 | 셸 파단, 용강 대량 유출 |\n| 위치 | 주로 메니스커스 부근(몰드 내) | 주로 몰드 하단 직하 |\n| 결과 | 표면 결함(겹침·표피하 개재물) → 손질·스카핑 | 주조 중단, 설비 손상, 안전사고 |\n| 관계 | 셸 약화의 전조 | Bleeding·크랙이 확대된 최종 형태 |\n| 대응 | 표면 검사·손질, 원인 조업변수 보정 | 즉시 감속·정지, 설비 복구 |"
+   "body": "**[A] Breakout의 종류와 발생기구**\n\n**(1) 종류**\n| 종류 | 발생기구 | 주요 원인 |\n|---|---|---|\n| 구속성(sticking) | 메니스커스 부근 셸이 몰드 동판에 고착 → 오실레이션 시 찢김 → 파단부가 하강하며 확대 | 플럭스 윤활 부족, 탕면 변동, 동판 이상 |\n| 크랙성 | 셸의 종크랙·코너크랙이 몰드 하단에서 개구 | 불균일 냉각, 포정강(약 0.1%C 전후) 수축, 몰드 테이퍼 부적정 |\n| 셸두께 부족형 | 몰드 출구 셸이 얇아 정압에 파단 | 과대 주속, 과열도 과다, 냉각 부족 |\n| 노즐 편류형 | 토출류가 한쪽 단변·장변을 재용해 | 노즐 막힘·편마모, 침지 깊이 부적정 |\n| 비정상 주조기 | 주조 개시(start)·연연주 교체·주조 종료 시 | 개시 승속 부적정, 교체부 접합 불량 |\n\n**(2) 구속성 Breakout 진행(가장 빈도 높음 — 전체의 약 75~80%로 소개됨)**\n```\n  메니스커스  ───────────────\n              \\  고착부  /      ① 셸이 동판에 고착\n               \\ (찢김)/        ② 오실레이션·인발로 셸 파열\n                \\    /         ③ 파열부에 얇은 셸 재형성, 다시 찢김\n                 \\  /          ④ 파단선이 V자로 하강·확대\n  몰드 하단  ──────\\/──────     ⑤ 하단 도달 → 정압으로 용강 유출\n```\n- 파단부가 지나가면 **상단 열전대 온도가 먼저 오르고, 이어 하단이 오르면서 상단은 떨어져 상·하단 온도가 역전**된다. 이 패턴으로 예지(BOPS)해 감속한다.\n\n**[B] Bleeding 현상**\n\n**(1) 발생기구**\n- 메니스커스 부근에서 초기 셸이 탕면 변동·플럭스 침입 불균일·오실레이션 등으로 **국부 파열** → 용강이 셸 위(또는 바깥)로 넘쳐 흐름(overflow) → 몰드에 닿아 곧 재응고\n- 결과적으로 주편 표면에 **블리딩 자국(겹침·돌기)**, 그 아래 개재물·플럭스 포획, 오실레이션 마크 이상이 남음\n- 오실레이션 마크 골의 균열에서도 용강이 새며, 블리딩이 심해지면 Breakout으로 이어짐\n- (참고) 주조 종료 시 덜 굳은 주편 상단에서 용강·슬래그가 새어 나오는 것도 블리딩이라 부름\n\n**(2) Breakout과 비교**\n| 항목 | Bleeding | Breakout |\n|---|---|---|\n| 규모 | 국부·경미, 재응고로 자체 봉합 | 셸 파단, 용강 대량 유출 |\n| 위치 | 주로 메니스커스 부근(몰드 내) | 주로 몰드 하단 직하 |\n| 결과 | 표면 결함(겹침·표피하 개재물) → 손질·스카핑 | 주조 중단, 설비 손상, 안전사고 |\n| 관계 | 셸 약화의 전조 | Bleeding·크랙이 확대된 최종 형태 |\n| 대응 | 표면 검사·손질, 원인 조업변수 보정 | 즉시 감속·정지, 설비 복구 |"
   },
   {
    "h": "4. 원인 및 방지대책",
@@ -67,49 +67,81 @@
  ],
  "theories": [
   {
-   "name": "연속주조 몰드 응고와 셸 성장",
-   "summary": "몰드 내 응고셀 성장(√t 법칙)과 몰드 출구 셸 두께가 주속·과열도에 따라 달라지는 원리. Breakout 위험 판단의 기초.",
+   "name": "응고셀 성장과 철정압",
+   "summary": "셸 두께는 응고 시간의 제곱근에 비례해 자란다. 주속이 빠르면 몰드 안에 머무는 시간이 짧아 출구 셸이 얇아지고 철정압을 견디기 어려워진다.",
    "links": [
+    {
+     "title": "Research on Solid Shell Growth during Continuous Steel Casting (2023, Materials)",
+     "url": "https://www.mdpi.com/1996-1944/16/15/5302",
+     "source": "Materials (MDPI, 오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "Breakout 셸 실측과 √t 법칙, 응고계수의 과열도 의존성"
+    },
+    {
+     "title": "Thickness Distributions of Mold Flux Film and Air Gap in Billet Ultra-High Speed Continuous Casting Mold Through Multiphysics Modeling (2022, Frontiers in Materials)",
+     "url": "https://www.frontiersin.org/articles/10.3389/fmats.2022.841961/pdf",
+     "source": "Frontiers in Materials (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "빌릿 응고계수 16~22 mm/min^0.5와 몰드 출구 셸"
+    },
     {
      "title": "위키백과: Continuous casting",
      "url": "https://en.wikipedia.org/wiki/Continuous_casting",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    },
-    {
-     "title": "The Influence of the Near-Meniscus Zone in Continuous Casting Mold on the Surface Quality of the Continuous Casting Ingots (2012, Archives of Metallurgy and Materials)",
-     "url": "http://journals.pan.pl/Content/86318/PDF/10172%20Volume%2057%20Issue%201-49%20paper.pdf.pdf",
-     "source": "Archives of Metallurgy and Materials",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "Breakout의 정의와 원인"
     }
    ]
   },
   {
-   "name": "몰드 오실레이션과 고착 방지",
-   "summary": "오실레이션(네거티브 스트립)으로 셸의 몰드 고착을 끊어 주는 원리와 고속주조용 진동 모드. 구속성 Breakout 대책과 직결.",
+   "name": "Breakout의 종류와 예지",
+   "summary": "셸이 메니스커스에서 몰드에 붙어 찢어지는 구속성이 가장 많다. 위아래 열전대의 온도 역전 패턴으로 찾아내고 감속해 찢어진 곳을 다시 굳힌다.",
    "links": [
+    {
+     "title": "Breakouts during Continuous Casting of Liquid Steel (IspatGuru 기술 해설)",
+     "url": "https://www.ispatguru.com/breakouts-during-continuous-casting-of-liquid-steel/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "구속성·크랙성·스컴 혼입형의 기구와 비율"
+    },
+    {
+     "title": "An Intelligent Logic-Based Mold Breakout Prediction System Algorithm for the Continuous Casting Process of Steel (2022, Micromachines)",
+     "url": "https://www.mdpi.com/2072-666X/13/12/2148",
+     "source": "Micromachines (MDPI, 오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "열전대 쌍의 온도 변화 단계별 설명"
+    }
+   ]
+  },
+  {
+   "name": "블리딩과 메니스커스 불안정",
+   "summary": "탕면이 크게 흔들리면 초기 셸이 겹치거나 새어 블리딩이 생긴다. 블리딩이 심해지면 Breakout이 된다.",
+   "links": [
+    {
+     "title": "Role of Mould in Continuous Casting of Steel (IspatGuru 기술 해설)",
+     "url": "https://www.ispatguru.com/role-of-mould-in-continuous-casting-of-steel/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "탕면 변동이 겹침·블리딩을 만드는 과정"
+    },
+    {
+     "title": "Hot ductility of TWIP steels (2014, 박사학위 논문, City University London)",
+     "url": "https://openaccess.city.ac.uk/id/eprint/13703/1/Eon%20Kang%20,Shin.pdf",
+     "source": "City Research Online",
+     "verified": "2026-12-27",
+     "why": "블리딩이 지나치면 Breakout이 된다는 설명"
+    },
     {
      "title": "Development of a new mold oscillation mode for high-speed continuous casting of steel slabs (1991, ISIJ International)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/31/3/31_3_254/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "몰드 플럭스 물성",
-   "summary": "몰드 플럭스의 점도·응고온도·열전달 특성이 윤활과 셸 균일 냉각을 좌우 — 고착·크랙성 Breakout 원인 이해.",
-   "links": [
-    {
-     "title": "Review on the High-Temperature Thermophysical Properties of Continuous Casting Mold Fluxes for Highly Alloyed Steels (2019, ISIJ International)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/12/60_ISIJINT-2019-522/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "오실레이션과 고착성 Breakout 방지"
     }
    ]
   }
  ],
- "review_notes": "응고계수 K의 통상 범위와 교재가 Bleeding을 '메니스커스 셸 파열·재응고'로 정의하는지(조괴의 블리딩과 구분) 제강기능장 연속주조 장에서 확인할 것.",
  "pitfalls": "Bleeding을 조괴(잉곳)의 블리딩이나 단순 표면 결함으로만 쓰면 방향이 어긋난다 — Breakout과의 관계(전조·경미형)를 반드시 대비할 것. 주속 관련 내용은 → 100-1-6·130-1-6 답안, 표면크랙은 → 121-3-5 답안 참고.",
- "books": "제강기능장(연속주조·조괴) / 제철제강공학(양훈영)"
+ "books": "제강기능장(연속주조·조괴) / 제철제강공학(양훈영)",
+ "review_notes": "슬래브 응고계수 K의 통상 범위와, 교재가 Bleeding을 '메니스커스 셸 파열·재응고'로 정의하는지(주조 종료 시 상단 유출과 구분) 확인할 것."
 }

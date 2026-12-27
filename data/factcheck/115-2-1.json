@@ -1,0 +1,72 @@
+{
+ "id": "115-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "S가 과잉인 정광과 부족한 정광이 있고 장입을 조정한다",
+   "v": "ok",
+   "why": "매트 형성 원소의 과잉·부족에 따라 조정한다고 설명",
+   "url": "https://stacks.cdc.gov/view/cdc/237637/cdc_237637_DS1.pdf",
+   "src": "Oxidation Roasting of Chalcocite Concentrate, RI 7339 (1970, US Bureau of Mines)"
+  },
+  {
+   "claim": "부분배소의 목적은 매트 용련에 맞게 S를 조절하는 것",
+   "v": "ok",
+   "why": "부분배소를 S 조절 수단으로 설명",
+   "url": "https://stacks.cdc.gov/view/cdc/237637/cdc_237637_DS1.pdf",
+   "src": "Oxidation Roasting of Chalcocite Concentrate, RI 7339 (1970, US Bureau of Mines)"
+  },
+  {
+   "claim": "S가 부족한 정광은 황화물 배합으로 보충",
+   "v": "ok",
+   "why": "일부 구리 광석·정광은 S 보충이 필요하다고 설명",
+   "url": "https://stacks.cdc.gov/view/cdc/237637/cdc_237637_DS1.pdf",
+   "src": "Oxidation Roasting of Chalcocite Concentrate, RI 7339 (1970, US Bureau of Mines)"
+  },
+  {
+   "claim": "부분배소는 약 650℃에서 S의 20~50%를 제거",
+   "v": "ok",
+   "why": "본문 수치이며 답안의 500~700℃ 범위 안",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/c12s03.pdf",
+   "src": "AP-42 12.3 Primary Copper Smelting (1986·1995 개정판, US EPA)"
+  },
+  {
+   "claim": "황동석만 녹이면 열분해로 S 1/4이 떨어져 매트 품위 약 38%",
+   "v": "fix",
+   "was": "그대로 녹이면 약 30% 수준",
+   "why": "S 전량 잔류 가정은 황동석에 맞지 않음. 반응식으로 재계산",
+   "calc": "Cu 127.1/(Cu2S 159.2 + 2FeS 175.8) = 37.9%"
+  },
+  {
+   "claim": "매트 Cu:S 표(30%→1.0, 40%→1.4, 60%→2.5)",
+   "v": "ok",
+   "why": "물질수지 재계산과 일치",
+   "calc": "S = 36.5−0.205x: 30.4, 28.3, 24.2 → 0.99, 1.41, 2.48"
+  },
+  {
+   "claim": "황동석의 Cu:S는 약 1, Cu2S는 약 4",
+   "v": "ok",
+   "why": "원자량으로 계산",
+   "calc": "34.6/34.9=0.99; 127.1/32.1=3.96"
+  },
+  {
+   "claim": "Cu2O + FeS = Cu2S + FeO로 Cu가 매트에 남는다",
+   "v": "ok",
+   "why": "산화구리가 황화구리로 바뀐다는 설명과 일치",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/c12s03.pdf",
+   "src": "AP-42 12.3 Primary Copper Smelting (1986·1995 개정판, US EPA)"
+  },
+  {
+   "claim": "현대 동제련은 별도 배소를 거의 하지 않는다",
+   "v": "ok",
+   "why": "2005년 기준 더는 일반적이지 않다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Copper_extraction",
+   "src": "Wikipedia — Copper extraction"
+  },
+  {
+   "claim": "교재가 Cu:S=1을 경계로 두 경우를 나누는 근거",
+   "v": "open",
+   "why": "공개 자료에서 이 비를 기준으로 한 구분을 찾지 못함 — 교재 정의 확인 필요"
+  }
+ ]
+}

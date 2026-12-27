@@ -1,0 +1,72 @@
+{
+ "id": "103-1-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Mg 화재에는 D급 소화약제를 쓰고, 물은 금지, 실리카 모래도 주의",
+   "v": "fix",
+   "was": "건조 모래·Mg 화재용 소화기 비치",
+   "why": "큰 불을 모래로 끄면 Mg가 SiO2의 산소를 빼앗아 위험한 반응이 난다고 나옴",
+   "url": "https://publikationen.dguv.de/widgets/pdf/download/article/3784",
+   "src": "DGUV Information 209-090 — Activities relating to Magnesium"
+  },
+  {
+   "claim": "MgO의 PBR은 약 0.8로 1보다 작아 막이 비보호성",
+   "v": "ok",
+   "why": "표에 0.81로 나옴",
+   "calc": "(40.30/3.58)÷(24.31/1.738)=0.805",
+   "url": "https://en.wikipedia.org/wiki/Pilling%E2%80%93Bedworth_ratio",
+   "src": "Wikipedia — Pilling–Bedworth ratio"
+  },
+  {
+   "claim": "용융 Mg에 물이 닿으면 격렬히 폭발하므로 수분을 완전 차단",
+   "v": "ok",
+   "why": "소량의 물로도 용탕 비산·산수소 폭발이 난다고 설명",
+   "url": "https://publikationen.dguv.de/widgets/pdf/download/article/3784",
+   "src": "DGUV Information 209-090 — Activities relating to Magnesium"
+  },
+  {
+   "claim": "Fe·Ni·Cu는 내식성을 급격히 떨어뜨리는 불순물(Ni > Fe > Cu)",
+   "v": "ok",
+   "why": "허용한계를 넘으면 부식속도가 급증한다고 나옴",
+   "url": "https://doi.org/10.5772/58929",
+   "src": "Corrosion and Surface Treatment of Magnesium Alloys (IntechOpen)"
+  },
+  {
+   "claim": "도가니는 저탄소강, Ni 함유 강재는 피하고 실리카계 단열재 금지",
+   "v": "ok",
+   "why": "C 0.12% 이하 저탄소강, SUS430 사용, 실리카는 격렬히 반응한다고 나옴",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  },
+  {
+   "claim": "플럭스는 MgCl2 주성분에 KCl·NaCl 등을 섞은 염",
+   "v": "ok",
+   "why": "조성표가 나오고 혼입 문제로 현재 거의 쓰지 않는다고 서술",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  },
+  {
+   "claim": "SF6의 온난화지수는 CO2의 약 23,900배로 대체 추세",
+   "v": "ok",
+   "why": "환경보호청 자료에 100년 GWP 23,900으로 나옴",
+   "url": "https://www.epa.gov/sites/default/files/2016-02/documents/magbrochure_english.pdf",
+   "src": "Alternatives to SF6 for Magnesium Melt Protection (미국 환경보호청)"
+  },
+  {
+   "claim": "2Mg + SiO2 → 2MgO + Si",
+   "v": "ok",
+   "why": "양변 원자 수 일치. 실리카와의 격렬한 반응도 확인",
+   "calc": "좌 Mg2 Si1 O2 = 우 Mg2 O2 + Si1",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  },
+  {
+   "claim": "장입재는 약 150℃ 이상으로 예열",
+   "v": "ok",
+   "why": "차가운 장입재는 용탕 비산을 일으켜 150℃ 이상 예열로 서술",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  }
+ ]
+}

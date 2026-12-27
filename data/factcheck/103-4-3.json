@@ -1,0 +1,74 @@
+{
+ "id": "103-4-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "과열도 = 턴디시 용강온도 − 액상선 온도",
+   "v": "ok",
+   "why": "논문의 정의와 같고 산업 범위 10~50℃도 나옴",
+   "url": "http://journals.pan.pl/Content/113580/PDF/AMM-2019-4-11-Drozdz.pdf",
+   "src": "The Influence of the Superheat Temperature on the Slab Structure in the Continuo — Archives of Metallurgy and Materials (오픈액세스)"
+  },
+  {
+   "claim": "T_L ≈ 1537 − (88C + 8Si + 5Mn + 30P + 25S + …) ℃",
+   "v": "fix",
+   "why": "출처를 확인한 식으로 교체, 예제 결과는 같음",
+   "was": "1536 − (78C + 7.6Si + 4.9Mn + 34P + 38S + …)",
+   "url": "https://mdpi.com/1996-1944/15/7/2609/htm",
+   "src": "Bending and Straightening of a Medium Carbon Steel Continuous Casting Slab with  — Materials (MDPI, 오픈액세스)",
+   "calc": "0.1C·0.3Si·1.2Mn: 8.8+2.4+6.0=17.2 → 1519.8℃"
+  },
+  {
+   "claim": "저온에서는 구속성 Breakout 위험이 오히려 커진다",
+   "v": "fix",
+   "why": "저과열 시 플럭스 용융 불량과 sticker 증가가 설명됨",
+   "was": "주입온도 낮음 → 브레이크아웃 위험 감소",
+   "url": "https://www.ispatguru.com/tundish-metallurgy-2/",
+   "src": "Tundish Metallurgy — IspatGuru"
+  },
+  {
+   "claim": "고온은 중심편석과 Breakout을 키운다",
+   "v": "ok",
+   "why": "고과열의 문제로 같은 항목이 나옴",
+   "url": "https://www.ispatguru.com/tundish-metallurgy-2/",
+   "src": "Tundish Metallurgy — IspatGuru"
+  },
+  {
+   "claim": "저온은 노즐 막힘과 큰 개재물 문제를 만든다",
+   "v": "ok",
+   "why": "저과열의 문제로 같은 항목이 나옴",
+   "url": "https://www.ispatguru.com/tundish-metallurgy-2/",
+   "src": "Tundish Metallurgy — IspatGuru"
+  },
+  {
+   "claim": "과열도가 23에서 38 K로 오르면 등축정률이 43.2에서 29.6%로 준다",
+   "v": "ok",
+   "why": "420 mm 슬래브 해석 결과, 예시로 추가",
+   "url": "https://www.mdpi.com/2075-4701/13/1/47",
+   "src": "Study of Process Parameters on Solidification Structure and Centre Grain Size of — Metals (MDPI, 오픈액세스)"
+  },
+  {
+   "claim": "턴디시 유도가열로 과열도를 15~20℃로 유지할 수 있다",
+   "v": "ok",
+   "why": "리뷰에 제어 사례가 나옴",
+   "url": "https://www.mdpi.com/1996-1944/16/2/493",
+   "src": "Channel-Type Induction Heating Tundish Technology for Continuous Casting: A Revi — Materials (MDPI, 오픈액세스)"
+  },
+  {
+   "claim": "2[Al] + 3/2 O2 = Al2O3 화학적 승온",
+   "v": "ok",
+   "why": "원자 수 검산",
+   "calc": "좌 Al2 O3 = 우 Al2 O3"
+  },
+  {
+   "claim": "강종별 적정 과열도(고탄소 10~20, 빌렛·블룸 20~40℃)",
+   "v": "open",
+   "why": "강종별 수치는 공개 근거를 찾지 못함 — 교재 대조"
+  },
+  {
+   "claim": "고온 시 몰드 파우더 과용융·소비 과다",
+   "v": "open",
+   "why": "정량 근거를 찾지 못함 — 교재 대조"
+  }
+ ]
+}

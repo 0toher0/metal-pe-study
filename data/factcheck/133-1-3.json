@@ -1,0 +1,69 @@
+{
+ "id": "133-1-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "선단은 고온 용선·슬래그의 부착과 박리로 용손되고 누수로 이어진다",
+   "v": "ok",
+   "why": "풍구 소구의 주된 손상 과정으로 설명",
+   "url": "https://mdpi.com/2075-4701/13/6/1109",
+   "src": "Metals (2023)"
+  },
+  {
+   "claim": "냉각수 유속을 높이면 막비등이 줄어 풍구 수명이 늘어난다",
+   "v": "ok",
+   "why": "선단 유속을 강화해 막비등을 줄이고 수명을 3개월 늘린 연구를 인용",
+   "url": "https://mdpi.com/2075-4701/13/6/1109",
+   "src": "Metals (2023)"
+  },
+  {
+   "claim": "노즈와 몸체를 따로 냉각하는 2실 풍구가 있다",
+   "v": "ok",
+   "why": "노즈실을 우선 냉각하는 독립 회로 구조를 청구",
+   "url": "https://patents.google.com/patent/US4166433A/en",
+   "src": "US4166433A"
+  },
+  {
+   "claim": "노정가스의 수소 상승은 누수의 신호다",
+   "v": "ok",
+   "why": "수소 수치가 오르자 누수 냉각반 탐색을 시작했다고 기록",
+   "url": "https://www.icheme.org/media/10689/the-explosion-of-no-5-blast-furnace-corus-uk-ltd-port-talbot.pdf",
+   "src": "영국 HSE 사고 조사서"
+  },
+  {
+   "claim": "노상 액면이 급히 변하면 풍구가 타거나 막힌다",
+   "v": "ok",
+   "why": "노상 액면의 급변이 풍구 막힘·소손을 일으킨다고 기술",
+   "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "고PCI에서 심한 풍구 손상이 보고되었다",
+   "v": "ok",
+   "why": "미국 고로의 사례를 문헌 인용으로 소개",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/7/51_7_1033/_pdf",
+   "src": "ISIJ International (2011)"
+  },
+  {
+   "claim": "H2O + C = CO + H2는 흡열",
+   "v": "ok",
+   "why": "약 +131.4kJ/mol, 양변 원자 수 일치",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "IspatGuru",
+   "calc": "H2 O1 C1 = C1 O1 H2"
+  },
+  {
+   "claim": "풍구는 손상이 잦은 소모성 부품",
+   "v": "fix",
+   "was": "고로에서 가장 손상이 잦은 부품",
+   "why": "가장이라는 순위를 뒷받침할 통계를 찾지 못함. 정기 교체로 관리하는 부품임은 확인",
+   "url": "https://www.ispatguru.com/operation-practices-and-campaign-life-of-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "냉각수 유속·압력의 통상 범위",
+   "v": "open",
+   "why": "설비마다 달라 공개 자료에서 대표값을 확인하지 못함"
+  }
+ ]
+}

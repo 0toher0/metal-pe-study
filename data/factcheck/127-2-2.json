@@ -1,0 +1,90 @@
+{
+ "id": "127-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "자로사이트 침전은 약 95℃, pH 약 1.5, 1가 양이온 필요",
+   "v": "ok",
+   "why": "세 조건이 그대로 나옴",
+   "url": "https://repository.tudelft.nl/file/File_9a4af371-5665-40cf-9a74-565625864a98?preview=1",
+   "src": "Feasibility of Using Jarosite Waste for HIsarna Ironmaking (2020, 학위논문)"
+  },
+  {
+   "claim": "열산침출은 약 85~95℃, 최종 산 농도 약 80~120 g/L",
+   "v": "fix",
+   "was": "약 90~95℃, 높은 황산 농도",
+   "why": "학위논문 85~95℃, 특허 80~120 g/L로 나옴",
+   "url": "https://patents.google.com/patent/US3684490A/en",
+   "src": "US3684490A Process for recovering zinc from jarosite residue (1972, 특허 전문)"
+  },
+  {
+   "claim": "Zn 회수율은 약 90% 이하에서 약 95~98%로 오른다",
+   "v": "fix",
+   "was": "약 85~90%에서 약 95% 이상",
+   "why": "Zn 약 10%가 페라이트로 묶이고, 자로사이트법 전체 회수율 97.9%로 나옴",
+   "url": "https://repository.tudelft.nl/file/File_9a4af371-5665-40cf-9a74-565625864a98?preview=1",
+   "src": "Feasibility of Using Jarosite Waste for HIsarna Ironmaking (2020, 학위논문)"
+  },
+  {
+   "claim": "잔재의 Fe 품위는 약 25~30%(이론 약 35%)",
+   "v": "fix",
+   "was": "약 30% 전후, 약 1/3",
+   "why": "실제 25~30%로 나옴",
+   "url": "https://zenodo.org/records/4270054/files/Georgiev,%20P.,%20M.-F.%20Ivanova,%20M.%20Nicolova,%20I.%20Spasova,%20S.%20Groudev.%20Review%20of%20the%20iron%20recovery%20processes%20from%20laden%20leach%20liquors%20in%20hydrometallurgy.pdf",
+   "src": "Review of the Iron Recovery Processes from Laden Leach Liquors (2020)",
+   "calc": "NH4Fe3(SO4)2(OH)6: 167.5 / 479.7 = 34.9%"
+  },
+  {
+   "claim": "침철석법은 80~90℃, pH 2~3, Fe3+ 1 g/L 이하",
+   "v": "fix",
+   "was": "약 90℃, Fe3+ 저농도",
+   "why": "조건을 숫자로 보탬",
+   "url": "https://zenodo.org/records/4270054/files/Georgiev,%20P.,%20M.-F.%20Ivanova,%20M.%20Nicolova,%20I.%20Spasova,%20S.%20Groudev.%20Review%20of%20the%20iron%20recovery%20processes%20from%20laden%20leach%20liquors%20in%20hydrometallurgy.pdf",
+   "src": "Review of the Iron Recovery Processes from Laden Leach Liquors (2020)"
+  },
+  {
+   "claim": "적철광법은 약 185℃ 이상, 산소 가압",
+   "v": "fix",
+   "was": "약 200℃",
+   "why": "185℃ 초과, 산소 분압 5 bar 초과로 나옴",
+   "url": "https://zenodo.org/records/4270054/files/Georgiev,%20P.,%20M.-F.%20Ivanova,%20M.%20Nicolova,%20I.%20Spasova,%20S.%20Groudev.%20Review%20of%20the%20iron%20recovery%20processes%20from%20laden%20leach%20liquors%20in%20hydrometallurgy.pdf",
+   "src": "Review of the Iron Recovery Processes from Laden Leach Liquors (2020)"
+  },
+  {
+   "claim": "잔재량은 정광 100 t당 자로사이트 약 22, 침철석 16, 적철광 11 t",
+   "v": "fix",
+   "was": "많음·적음으로만 표현",
+   "why": "비교표의 수치를 보탬",
+   "url": "https://repository.tudelft.nl/file/File_9a4af371-5665-40cf-9a74-565625864a98?preview=1",
+   "src": "Feasibility of Using Jarosite Waste for HIsarna Ironmaking (2020, 학위논문)"
+  },
+  {
+   "claim": "적철광법은 비용이 커 아키타 등 일부만 쓴다",
+   "v": "fix",
+   "was": "적철광법으로 전환하는 추세",
+   "why": "채택한 제련소가 한 곳뿐이라고 나옴",
+   "url": "https://repository.tudelft.nl/file/File_9a4af371-5665-40cf-9a74-565625864a98?preview=1",
+   "src": "Feasibility of Using Jarosite Waste for HIsarna Ironmaking (2020, 학위논문)"
+  },
+  {
+   "claim": "종자 반송은 유도기를 없애고 잔류 Fe3+를 줄인다",
+   "v": "ok",
+   "why": "특허에서 종자의 장점으로 설명",
+   "url": "https://patents.google.com/patent/US4305914",
+   "src": "US4305914A Process for precipitating iron as jarosite (특허 전문)"
+  },
+  {
+   "claim": "Jarofix는 시멘트로 잔재를 굳혀 안정화한다",
+   "v": "ok",
+   "why": "투수성이 낮고 수용성 Zn이 고정된다고 나옴",
+   "url": "https://onemine.org/documents/mineralogical-study-of-jarofix-products-for-the-stabilization-of-zinc-industry-jarosite-residues",
+   "src": "Mineralogical Study of Jarofix Products (1996, 초록)"
+  },
+  {
+   "claim": "암모늄 자로사이트 생성 반응식 계수",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Fe6 S10 N2 H32 O52 = 우 Fe6 S4 N2 H20 O28 + H12 S6 O24"
+  }
+ ]
+}

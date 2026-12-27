@@ -1,0 +1,53 @@
+{
+ "id": "103-1-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "연속주조는 탈형·균열로·분괴압연 단계를 생략한다",
+   "v": "ok",
+   "why": "생략되는 단계가 같은 내용으로 나옴",
+   "url": "https://www.ispatguru.com/basics-of-continuous-casting-of-steel/",
+   "src": "Basics of Continuous Casting of Steel — IspatGuru"
+  },
+  {
+   "claim": "킬드강 강괴 수율 약 80%에 비해 연주는 약 96%",
+   "v": "ok",
+   "why": "두 수치가 본문에 있어 '10%p 이상'의 근거가 됨",
+   "url": "https://en.wikipedia.org/wiki/Killed_steel",
+   "src": "Wikipedia — Killed steel — Wikipedia (영문)",
+   "calc": "96−80=16%p"
+  },
+  {
+   "claim": "연주의 장점은 수율·공정 단축·균질성·자동화·인력 절감",
+   "v": "ok",
+   "why": "비교 자료의 장점 목록과 일치",
+   "url": "https://downloads.unido.org/ot/46/91/4691765/00001-10000_04879.pdf",
+   "src": "연속주조와 조괴–분괴 공정 비교 자료 — UNIDO"
+  },
+  {
+   "claim": "완전 응고 길이 L = Vc·(D/(2k))²",
+   "v": "ok",
+   "why": "d=k√t에 d=D/2를 넣어 유도",
+   "calc": "t=(D/2k)², L=Vc·t"
+  },
+  {
+   "claim": "열편 직송·직접압연으로 에너지를 더 줄일 수 있다",
+   "v": "ok",
+   "why": "직결 기술과 에너지 절감 효과를 설명한 논문",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/27/2/27_2_81/_pdf",
+   "src": "Technologies that have made direct concatenation of continuous casting and hot r — Transactions of the ISIJ (J-STAGE)"
+  },
+  {
+   "claim": "연주의 약점은 중심편석이며 EMS로 완화한다",
+   "v": "ok",
+   "why": "중심편석과 전자교반이 설명됨",
+   "url": "https://www.ispatguru.com/basics-of-continuous-casting-of-steel/",
+   "src": "Basics of Continuous Casting of Steel — IspatGuru"
+  },
+  {
+   "claim": "연주재의 매크로 편석이 강괴보다 얼마나 작은가",
+   "v": "open",
+   "why": "정성적 서술만 확인, 정량 비교값은 찾지 못함"
+  }
+ ]
+}

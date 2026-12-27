@@ -1,0 +1,62 @@
+{
+ "id": "100-1-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "HDR은 가열로 없이 연주 주편을 바로 열간압연하는 방식",
+   "v": "ok",
+   "why": "용어 구분이 논문 정의와 일치",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/27/2/27_2_81/_pdf",
+   "src": "Technologies that have made direct concatenation of continuous casting and hot r — Transactions of the ISIJ (J-STAGE)"
+  },
+  {
+   "claim": "DHCR은 주조 순서대로 고온 주편을 바로 가열로에 넣는다",
+   "v": "fix",
+   "why": "먼저 나온 주편을 먼저 넣는 방식으로 정의됨",
+   "was": "고온 상태로 바로 가열로 장입이라고만 표기",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/27/2/27_2_81/_pdf",
+   "src": "Technologies that have made direct concatenation of continuous casting and hot r — Transactions of the ISIJ (J-STAGE)"
+  },
+  {
+   "claim": "요소기술은 무결함·고온 확보·폭 변경·일정 관리의 4가지",
+   "v": "ok",
+   "why": "논문이 네 분야로 정리",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/27/2/27_2_81/_pdf",
+   "src": "Technologies that have made direct concatenation of continuous casting and hot r — Transactions of the ISIJ (J-STAGE)"
+  },
+  {
+   "claim": "모서리는 유도가열로 온도를 보충한다",
+   "v": "ok",
+   "why": "에지 유도가열 적용이 나옴",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/27/2/27_2_81/_pdf",
+   "src": "Technologies that have made direct concatenation of continuous casting and hot r — Transactions of the ISIJ (J-STAGE)"
+  },
+  {
+   "claim": "재가열이 없어 조대 오스테나이트가 남기 쉽다",
+   "v": "fix",
+   "why": "직접압연에서 결정립 조대화가 과제로 설명됨",
+   "was": "AlN 등 석출물·조직 이력이 달라진다고만 서술",
+   "url": "https://www.mdpi.com/2075-4701/9/2/158",
+   "src": "Control of Upstream Austenite Grain Coarsening during the Thin-Slab Cast Direct- — Metals (MDPI, 오픈액세스)"
+  },
+  {
+   "claim": "Nb강은 장입 조건에 따라 압연재 성질이 달라진다",
+   "v": "ok",
+   "why": "열편 장입 조건이 Nb강 성질에 주는 영향을 실험",
+   "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/76976/ISIJ%20Int.%2030(3)%20241-247.pdf",
+   "src": "Effect of Hot Charge Rolling Condition on Mechanical Properties of Nb Bearing St — ISIJ International (홋카이도대 HUSCAP)"
+  },
+  {
+   "claim": "엔드리스 압연은 기존 방식보다 CO2를 크게 줄인다",
+   "v": "ok",
+   "why": "기존 연주·열연 대비 약 50% 감소로 소개",
+   "url": "https://mdpi.com/2073-4352/11/8/893",
+   "src": "Simulation of the Refining Process of Ultra-Low Carbon — Crystals (MDPI, 오픈액세스)"
+  },
+  {
+   "claim": "HCR·DHCR의 장입 온도 경계값",
+   "v": "open",
+   "why": "자료마다 달라 답안에 수치를 넣지 않음 — 교재 대조 필요"
+  }
+ ]
+}

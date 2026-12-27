@@ -2,31 +2,121 @@
  "id": "127-1-9",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
- "review_notes": "중성 침출 종점 pH(약 5.0~5.4)와 산화제(MnO2·공기) 사용 방식은 일반 지식 기준이므로 아연 습식제련 원서·핸드북에서 확인할 것.",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
-  {"h": "1. 개요(정의)", "guide": "중성 침출에서 pH를 올려 Fe·As·Sb·Ge 등을 가수분해 침전시키는 1차 정액"},
-  {"h": "2. 원리(반응식·pH 그림)", "guide": "Fe²⁺ 산화, ZnO 중화, Fe(OH)3 공침 반응식 + pH 침전 순서 그림"},
-  {"h": "3. 특징(제거 대상 표)", "guide": "중화로 제거되는 것 vs 아연말 치환으로 넘기는 것"},
-  {"h": "4. 현장 적용·결론", "guide": "pH 관리·여과성·Zn 손실 1~2줄"}
+  {
+   "h": "1. 개요(정의)",
+   "guide": "중성 침출에서 pH를 올려 Fe·As·Sb·Ge 등을 가수분해 침전시키는 1차 정액"
+  },
+  {
+   "h": "2. 원리(반응식·pH 그림)",
+   "guide": "Fe²⁺ 산화, ZnO 중화, Fe(OH)3 공침 반응식 + pH 침전 순서 그림"
+  },
+  {
+   "h": "3. 특징(제거 대상 표)",
+   "guide": "중화로 제거되는 것 vs 아연말 치환으로 넘기는 것"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "pH 관리·여과성·Zn 손실 1~2줄"
+  }
  ],
  "answer": [
-  {"h": "1. 개요", "body": "황산아연 전해액의 중화 청정화는 배소광(ZnO)을 황산으로 침출할 때, **소성광(ZnO) 자체를 중화제로 써서 용액 pH를 약 5 전후까지 올리고**, 산화된 철을 수산화철로 가수분해 침전시키면서 As·Sb·Ge·Si 등을 함께 **공침·흡착 제거**하는 1차 정액 공정(중성 침출)이다.\n- 목적: 전해채취 전에 수소과전압을 낮추는 유해 불순물을 값싸게 대량 제거"},
-  {"h": "2. 원리", "body": "**(1) 반응식**\n- Fe²⁺ 산화: 2FeSO4 + MnO2 + 2H2SO4 → Fe2(SO4)3 + MnSO4 + 2H2O (또는 공기 산화)\n- 중화·가수분해: Fe2(SO4)3 + 3ZnO + 3H2O → 2Fe(OH)3↓ + 3ZnSO4\n- 산 중화: ZnO + H2SO4 → ZnSO4 + H2O\n- Fe(OH)3 콜로이드가 비산염·안티몬산염·Ge를 흡착·공침\n\n**(2) pH와 침전 순서(개념)**\n```\n pH  2      3      4      5      6\n     ├──────┼──────┼──────┼──────┤\n Fe³⁺  ████████ 침전\n Al³⁺          ███████ 침전\n As·Sb·Ge      ←─ Fe(OH)3와 공침 ─→\n Zn²⁺                         │ 약 6 이상에서 침전 시작\n                       ↑ 종점 약 pH 5.0~5.4 (Zn은 용액에 남김)\n```\n- Fe²⁺는 높은 pH에서야 침전하므로 반드시 Fe³⁺로 산화한 뒤 중화한다."},
-  {"h": "3. 특징 — 제거 대상 구분", "body": "| 구분 | 원소 | 제거 방법 |\n|---|---|---|\n| 중화 청정화로 제거 | Fe, Al, As, Sb, Ge, SiO2(일부), In·Ga | 가수분해 + Fe(OH)3 공침 |\n| 중화로 안 됨 | Cu, Cd, Co, Ni, Tl | 다음 단계 아연말 치환(cementation) |\n| 별도 관리 | Cl, F, Mn, Mg | 세척·블리드·별도 처리 |\n\n- 장점: 중화제가 원료(ZnO)라 추가 비용·이물 유입이 적다.\n- 단점: Fe(OH)3 침전이 미세·젤상이라 **여과성이 나쁘고**, 침전에 Zn이 흡착되어 손실된다."},
-  {"h": "4. 현장 적용·결론", "body": "- 종점 pH가 낮으면 Fe·As·Ge 잔류로 전해 시 전류효율이 급락하고, 너무 높으면 염기성 황산아연 침전으로 Zn 손실·여과 악화가 생긴다 → pH·산화환원전위·응집제 관리가 핵심이다.\n- 기술사 의견: 중화 청정화는 '값싼 대량 제거', 아연말 치환은 '정밀 제거'로 역할을 나눠 2단 정액을 구성하는 것이 경제적이다."}
+  {
+   "h": "1. 개요",
+   "body": "황산아연 전해액의 중화 청정화는 배소광(ZnO)을 황산으로 침출할 때, **소성광(ZnO) 자체를 중화제로 써서 용액 pH를 약 5 전후까지 올리고**, 산화된 철을 수산화철로 가수분해 침전시키면서 As·Sb·Ge·Si 등을 함께 **공침·흡착 제거**하는 1차 정액 공정(중성 침출)이다.\n- 목적: 전해채취 전에 수소과전압을 낮추는 유해 불순물을 값싸게 대량 제거"
+  },
+  {
+   "h": "2. 원리",
+   "body": "**(1) 반응식**\n- Fe²⁺ 산화: 2FeSO4 + MnO2 + 2H2SO4 → Fe2(SO4)3 + MnSO4 + 2H2O (또는 공기 산화)\n- 중화·가수분해: Fe2(SO4)3 + 3ZnO + 3H2O → 2Fe(OH)3↓ + 3ZnSO4\n- 산 중화: ZnO + H2SO4 → ZnSO4 + H2O\n- Fe(OH)3 콜로이드가 비산염·안티몬산염·Ge를 흡착·공침\n\n**(2) pH와 침전 순서(개념)**\n```\n pH  2      3      4      5      6\n     ├──────┼──────┼──────┼──────┤\n Fe³⁺  ████████ 침전\n Al³⁺          ███████ 침전\n As·Sb·Ge      ←─ Fe(OH)3와 공침 ─→\n Zn²⁺                         │ 약 6 이상에서 침전 시작\n                       ↑ 종점 약 pH 5.0~5.4 (공장 예 5.1~5.3, Zn은 용액에 남김)\n```\n- Fe²⁺는 높은 pH에서야 침전하므로 반드시 Fe³⁺로 산화한 뒤 중화한다."
+  },
+  {
+   "h": "3. 특징 — 제거 대상 구분",
+   "body": "| 구분 | 원소 | 제거 방법 |\n|---|---|---|\n| 중화 청정화로 제거 | Fe, Al, As, Sb, Ge, SiO2(일부), In·Ga | 가수분해 + Fe(OH)3 공침 |\n| 중화로 안 됨 | Cu, Cd, Co, Ni, Tl | 다음 단계 아연말 치환(cementation) |\n| 별도 관리 | Cl, F, Mn, Mg | 세척·블리드·별도 처리 |\n\n- 장점: 중화제가 원료(ZnO)라 추가 비용·이물 유입이 적다.\n- 단점: Fe(OH)3 침전이 미세·젤상이라 **여과성이 나쁘고**, 침전에 Zn이 흡착되어 손실된다."
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 종점 pH가 낮으면 Fe·As·Ge 잔류로 전해 시 전류효율이 급락하고, 너무 높으면 염기성 황산아연 침전으로 Zn 손실·여과 악화가 생긴다 → pH·산화환원전위·응집제 관리가 핵심이다.\n- 기술사 의견: 중화 청정화는 '값싼 대량 제거', 아연말 치환은 '정밀 제거'로 역할을 나눠 2단 정액을 구성하는 것이 경제적이다."
+  }
  ],
- "keywords": ["중성 침출", "중화 청정화", "Fe(OH)3 공침", "pH 5 전후", "MnO2 산화", "As·Sb·Ge 제거"],
+ "keywords": [
+  "중성 침출",
+  "중화 청정화",
+  "Fe(OH)3 공침",
+  "pH 5 전후",
+  "MnO2 산화",
+  "As·Sb·Ge 제거"
+ ],
  "theories": [
-  {"name": "아연 습식제련(RLE) 흐름", "summary": "배소 → 침출 → 정액 → 전해채취. 정액 단계에서 아연말로 Cu·Cd·Co·Ni를 제거하는 것까지 포함.", "links": [
-   {"title": "Wikipedia — Zinc smelting", "url": "https://en.wikipedia.org/wiki/Zinc_smelting", "source": "Wikipedia (영문)", "verified": "2026-12-14"},
-   {"title": "위키백과: Hydrometallurgy", "url": "https://en.wikipedia.org/wiki/Hydrometallurgy", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
-  ]},
-  {"name": "철 침전 제거(자로사이트법 등)", "summary": "열산 침출에서 철을 결정성 침전으로 제거하는 방법 — 중화 Fe(OH)3 침전의 여과성 문제를 보완.", "links": [
-   {"title": "Wikipedia — Jarosite", "url": "https://en.wikipedia.org/wiki/Jarosite", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
-  ]}
+  {
+   "name": "중성 침출과 철 침전",
+   "summary": "Fe²⁺를 산소나 MnO2로 Fe³⁺로 바꾸면 pH 5 부근에서 수산화철로 가라앉는다. 이때 As·Sb·Ge·In·Ga가 함께 붙어 내려간다.",
+   "links": [
+    {
+     "title": "아연 황산 용액의 코발트 치환 정액 연구 (학위논문, University of Pretoria)",
+     "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+     "source": "University of Pretoria 학위논문",
+     "verified": "2026-12-27",
+     "why": "불순물별 유해도, 중성 침출 피에이치, 단계별 치환 온도와 활성제를 볼 것"
+    },
+    {
+     "title": "Zinc — 공정·폐기물 설명 (1990년대, 미국 EPA)",
+     "url": "https://archive.epa.gov/epawaste/nonhaz/industrial/special/web/pdf/id4-zin.pdf",
+     "source": "미국 EPA 아연 공정 자료",
+     "verified": "2026-12-27",
+     "why": "실제 공장의 중성 침출(Zn 약 90% 용해)–열산 침출–괴타이트–2단 아연말 정액 순서"
+    }
+   ]
+  },
+  {
+   "name": "아연 습식제련 흐름 속 위치",
+   "summary": "중화 청정화는 중성 침출 안에서 일어나는 첫 정액이다. 남은 Cu·Cd·Co·Ni는 다음 단계의 아연말 치환이 맡는다.",
+   "links": [
+    {
+     "title": "Hydrometallurgical Zinc Plants and Processes (기술자료, Metso Outotec)",
+     "url": "https://metso.com/globalassets/industry-pages/metals-refining/hydrometallurgy/outotec_hydrometallurgical_zinc_plants_and_processes_lowres.pdf",
+     "source": "Metso Outotec",
+     "verified": "2026-12-27",
+     "why": "침출–정액–전해채취 전체 배치와 Cu·Cl·Co·Ni·Cd 제거 순서를 볼 것"
+    },
+    {
+     "title": "Zinc smelting (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+     "source": "Wikipedia — Zinc smelting",
+     "verified": "2026-12-27",
+     "why": "배소–침출–정액–전해채취 흐름과 페라이트·철 잔재 처리 개관"
+    }
+   ]
+  },
+  {
+   "name": "Zn이 침전하는 pH",
+   "summary": "종점을 너무 높이면 Zn까지 가라앉는다. 황산아연 용액의 Zn 안정 영역으로 한계를 이해한다.",
+   "links": [
+    {
+     "title": "Electrowinning of Other Metals (UBC 오픈교재, BCcampus)",
+     "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrowinning-other-metals/",
+     "source": "UBC 오픈교재 Aqueous Pathways",
+     "verified": "2026-12-27",
+     "why": "Zn 전해채취가 가능한 이유와 Co·Ni가 전류효율을 떨어뜨리는 원리"
+    }
+   ]
+  },
+  {
+   "name": "철의 결정성 침전",
+   "summary": "Fe(OH)3는 젤이라 거르기 어렵다. 철이 많으면 자로사이트·괴타이트처럼 결정으로 떨어뜨린다.",
+   "links": [
+    {
+     "title": "Jarosite (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Jarosite",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "아연 정제 부산물로 나오는 자로사이트의 조성과 성질"
+    }
+   ]
+  }
  ],
  "pitfalls": "아연말 치환(Cu·Cd 제거)을 중화 청정화로 쓰면 오답 — 중화로는 가수분해 침전형 불순물만 제거된다. 불순물 전체 제거는 100-3-5, 공정 3단계는 115-1-11 답안 참고.",
- "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고"
+ "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고",
+ "review_notes": "염기성 황산아연이 침전하기 시작하는 정확한 pH와 응집제 조건은 교재에서 확인할 것."
 }

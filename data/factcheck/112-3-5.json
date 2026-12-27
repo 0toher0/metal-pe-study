@@ -1,0 +1,60 @@
+{
+ "id": "112-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "관통류는 가스가 저항이 가장 작은 통로로 몰리는 현상이다",
+   "v": "ok",
+   "why": "반경·원주 방향으로 고르게 퍼지지 못해 생긴다고 정의",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "원인: 세립 과다, 장입물 분포 불량, 노상 액면 상승",
+   "v": "ok",
+   "why": "세 원인이 그대로 제시됨",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "풍량에 비해 압력차가 오르지 않는 것이 징후다",
+   "v": "fix",
+   "was": "풍압이 국부 저하 후 불규칙 변동",
+   "why": "압력손실 증가 없이 바람을 받아들인다고 나옴",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "노정온도 상승, CO/CO2 상승, 더스트 증가, 코크스비 상승",
+   "v": "ok",
+   "why": "네 징후가 모두 제시됨",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "노벽 열부하 상승과 생산량 감소로 이어진다",
+   "v": "ok",
+   "why": "세립 장입 시 노벽 열부하가 늘고 생산이 준다고 설명",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "아래 빈 공간이 무너지며 장입물이 급강하하는 것이 슬립이다",
+   "v": "ok",
+   "why": "걸린 부분 아래가 비어 공간이 생긴다고 설명",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "Ergun 식: 공극률·입경이 큰 곳일수록 저항이 작다",
+   "v": "ok",
+   "why": "ε·d가 분모에 있어 커질수록 ΔP/L이 작아짐",
+   "calc": "ε 0.40→0.45: (1−ε)²/ε³ = 5.63→3.32, 저항 약 41% 감소"
+  },
+  {
+   "claim": "'취발'과 국부 관통류의 용어 대응, 응급 조치의 순서",
+   "v": "open",
+   "why": "국내 교재 용어로 공개 자료에서 확인하지 못함"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "139-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "TRT 발전량은 약 15~60 kWh/t, 고로 소요 전력의 약 30%(보강)",
+   "v": "ok",
+   "why": "두 수치가 본문에 그대로 제시됨",
+   "url": "https://www.ispatguru.com/blast-furnace-gas-top-pressure-recovery-turbine/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "건식 TRT는 습식보다 출력이 크며 통상 약 30% 많다",
+   "v": "ok",
+   "why": "건식이 통상 30%, 최대 60% 더 발전한다고 나옴",
+   "url": "https://www.ispatguru.com/blast-furnace-gas-top-pressure-recovery-turbine/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "TRT 입구 분진은 약 5 mg/Nm³ 이하로 청정한다(보강)",
+   "v": "ok",
+   "why": "TRT 운전을 위해 5 mg/Nm³ 아래로 낮춘다고 설명",
+   "url": "https://www.ispatguru.com/blast-furnace-gas-top-pressure-recovery-turbine/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "BFG 발열량은 통상 약 2,900~3,600 kJ/Nm³",
+   "v": "fix",
+   "was": "약 3,000~3,800 kJ/Nm³",
+   "why": "용어집의 700~850 kcal/m³에 맞춰 조정",
+   "url": "https://www.ispatguru.com/glossary-of-terms-used-for-a-blast-furnace/",
+   "src": "IspatGuru",
+   "calc": "700×4.186=2,930, 850×4.186=3,558 kJ/m³"
+  },
+  {
+   "claim": "BFG는 CO 약 20~25%, CO2 약 20~25%, H2 수 %, 나머지 N2",
+   "v": "ok",
+   "why": "CO 22%, CO2 22%, H2 5%, N2 51% 예시가 범위 안에 있음",
+   "url": "https://en.wikipedia.org/wiki/Blast_furnace_gas",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "슬래그 온도는 약 1,400~1,600℃",
+   "v": "fix",
+   "was": "약 1,400~1,500℃",
+   "why": "건식 입상화 리뷰의 온도 범위에 맞춤",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12195297/",
+   "src": "PMC 리뷰"
+  },
+  {
+   "claim": "슬래그 현열은 1t당 약 1.5~1.7 GJ(보강)",
+   "v": "ok",
+   "why": "약 400 Mcal/t으로 제시됨. 리뷰 논문 값은 약 1,468 MJ/t",
+   "url": "https://www.ispatguru.com/dry-granulation-of-blast-furnace-slag-for-energy-recovery/",
+   "src": "IspatGuru",
+   "calc": "400 Mcal × 4.186 = 1,674 MJ ≈ 1.7 GJ"
+  },
+  {
+   "claim": "열풍로 배가스 온도는 최고 약 400℃로 제한",
+   "v": "fix",
+   "was": "약 200~350℃",
+   "why": "200~350℃는 근거를 찾지 못해, 격자 보호용 상한으로 바꿈",
+   "url": "https://www.ispatguru.com/hot-blast-stoves/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "TRT 출력식 P = ṁ·cp·T1·[1−(P2/P1)^((κ−1)/κ)]·η",
+   "v": "ok",
+   "why": "이상기체 단열 팽창 일에서 유도됨",
+   "calc": "T2/T1=(P2/P1)^((κ−1)/κ), P=ṁcp(T1−T2)η → 같은 식"
+  },
+  {
+   "claim": "균압 가스 회수·냉각수 저온열 이용의 보급 정도",
+   "v": "open",
+   "why": "설비별 성숙도를 직접 비교한 공개 자료를 확인하지 못함"
+  }
+ ]
+}

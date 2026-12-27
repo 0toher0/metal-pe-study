@@ -1,0 +1,53 @@
+{
+ "id": "109-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "이중피: 상주 비산이 주형벽에 먼저 응고",
+   "v": "ok",
+   "why": "튄 용강이 주형 내벽에 붙어 굳은 조각이 되어 표면결함을 만든다고 설명",
+   "url": "https://patents.google.com/patent/US4069859A/en",
+   "src": "US4069859A Direct pouring method using self-fluxing sheets (특허 전문)"
+  },
+  {
+   "claim": "하주법은 표면결함을 줄인다",
+   "v": "ok",
+   "why": "하주는 탕면이 조용히 상승해 표면 품질이 우수하다고 설명",
+   "url": "https://patents.google.com/patent/US4069859A/en",
+   "src": "US4069859A Direct pouring method using self-fluxing sheets (특허 전문)"
+  },
+  {
+   "claim": "겹침·주름: 저온·저속 주입이 원인",
+   "v": "ok",
+   "why": "너무 낮은 온도 또는 너무 느린 주입의 특징이며, 탕주름은 가벼운 겹침이라고 설명",
+   "url": "https://www.steeldata.info/macro/demo/data/300.html",
+   "src": "Rippled surface — Ingot defects (Steel Data)"
+  },
+  {
+   "claim": "표면하 기포: 탈산 부족에 의한 CO",
+   "v": "ok",
+   "why": "탄소와 산소가 만나 생긴 CO가 빠져나가지 못해 블로우홀이 된다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_5.htm",
+   "src": "Steelmaking Lecture 32: Ingot defects (NPTEL)"
+  },
+  {
+   "claim": "그물 모양 흠은 crazing 또는 fire crack mark라 부른다",
+   "v": "fix",
+   "was": "주형 내면 균열이 전사되는 그물 모양 흠(crazing)만 기재",
+   "why": "도감에 표면의 그물 모양 자국이 fire crack mark로 실려 있어 이름을 보탬",
+   "url": "https://www.lehmanns.ch/media/985645/1",
+   "src": "강괴 결함 도감 목차·정의 (독·영 대역, 출판사 공개본)"
+  },
+  {
+   "claim": "H2O → 2[H] + [O]",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 H 2, O 1 = 우 H 2, O 1"
+  },
+  {
+   "claim": "교재가 정한 '표면결함 5가지' 목록",
+   "v": "open",
+   "why": "공개 도감에는 5종보다 많이 실려 있어 출제 의도의 5종은 교재로 확인해야 함"
+  }
+ ]
+}

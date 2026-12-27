@@ -1,0 +1,52 @@
+{
+ "id": "106-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Au·Ag·Se·Te·Pb는 약 98% 이상 슬라임으로 간다",
+   "v": "fix",
+   "was": "불용 → 침전",
+   "why": "분배표: Au 100, Ag 99 초과, Se·Te·Pb 98%",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town 학위논문"
+  },
+  {
+   "claim": "As 약 25%, Sb·Bi 약 60%가 슬라임",
+   "v": "fix",
+   "was": "일부 용해, 일부 슬라임",
+   "why": "분배표 수치를 추가. 오픈교재의 As·Sb 값과도 일치",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town 학위논문"
+  },
+  {
+   "claim": "Ni·Co·Fe·Zn은 거의 용액으로 간다",
+   "v": "ok",
+   "why": "슬라임 분배가 Ni·Co 1%, Fe·Zn 0%",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town 학위논문"
+  },
+  {
+   "claim": "Ag는 일부 녹았다가 AgCl·Ag2Se로 다시 침전",
+   "v": "fix",
+   "was": "AgCl 침전만 표기",
+   "why": "Cl⁻에 의한 AgCl 침전 설명 확인. 셀렌화물 재침전도 추가",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrorefining-23/",
+   "src": "UBC 오픈교재 Aqueous Pathways"
+  },
+  {
+   "claim": "발생량 약 5~10 kg/t-Cu",
+   "v": "fix",
+   "was": "조동 불순물 함량에 비례한다고만 표기",
+   "why": "리뷰에 제시된 범위를 추가",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2686",
+   "src": "MDPI Processes 2024 리뷰"
+  },
+  {
+   "claim": "고전류밀도와 슬라임 피막이 양극 부동태화를 일으킨다",
+   "v": "ok",
+   "why": "고전류밀도에서 황산동이 석출해 양극을 덮음",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrorefining-23/",
+   "src": "UBC 오픈교재 Aqueous Pathways"
+  }
+ ]
+}

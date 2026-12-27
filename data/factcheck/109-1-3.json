@@ -1,0 +1,67 @@
+{
+ "id": "109-1-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "α-Ti는 산소를 최대 약 33 at%(약 14 wt%)까지 고용",
+   "v": "fix",
+   "was": "α-Ti는 수십 at%까지",
+   "why": "상태도 값으로 구체화",
+   "url": "https://www.intechopen.com/chapters/1258257",
+   "src": "Interstitial Oxygen Engineering in Titanium Alloys (IntechOpen)"
+  },
+  {
+   "claim": "VOCl3는 TiCl4와 끓는점이 비슷해 환원제로 처리한 뒤 증류",
+   "v": "fix",
+   "was": "분별증류로 FeCl3·SiCl4·VOCl3 분리",
+   "why": "바나듐 염화물은 함께 증류되어 화학적 환원으로 제거한다고 나옴",
+   "url": "https://en.wikipedia.org/wiki/Chloride_process",
+   "src": "Wikipedia — Chloride process"
+  },
+  {
+   "claim": "탄소로 직접 환원하면 TiC가 생김",
+   "v": "ok",
+   "why": "탄소와 결합해 탄화티타늄이 되므로 불가능하다고 서술",
+   "calc": "TiO2 + 3C = TiC + 2CO, 좌우 Ti1 O2 C3",
+   "url": "https://en.wikipedia.org/wiki/Titanium",
+   "src": "Wikipedia — Titanium"
+  },
+  {
+   "claim": "TiO2 + 2Cl2 + C = TiCl4 + CO2",
+   "v": "ok",
+   "why": "염화 반응으로 확인. 실제 배가스에는 CO도 섞임",
+   "calc": "좌 Ti1 O2 Cl4 C1 = 우 Ti1 Cl4 + C1 O2",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/58/3/58_MK201634/_pdf",
+   "src": "Titanium Sponge Production Method by Kroll Process at OTC (2017, Materials Transactions)"
+  },
+  {
+   "claim": "Cl2만으로는 실용 온도에서 염화되지 않음",
+   "v": "ok",
+   "why": "약 2,973℃ 이상에서야 자발적이라고 나옴",
+   "url": "https://j-kirr.or.kr/articles/pdf/jP9v/kirr-2020-029-04-0.pdf",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링)"
+  },
+  {
+   "claim": "염화 약 1,000℃, TiCl4 끓는점 약 136℃",
+   "v": "ok",
+   "why": "두 수치 모두 나옴",
+   "url": "https://j-kirr.or.kr/articles/pdf/jP9v/kirr-2020-029-04-0.pdf",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링)"
+  },
+  {
+   "claim": "TiCl4 + 2Mg = Ti + 2MgCl2, MgCl2는 전해해 Mg·Cl2로 재순환",
+   "v": "ok",
+   "why": "Kroll법 네 공정으로 설명",
+   "calc": "좌 Ti1 Cl4 Mg2 = 우 Ti1 + Mg2 Cl4",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/58/3/58_MK201634/_pdf",
+   "src": "Titanium Sponge Production Method by Kroll Process at OTC (2017, Materials Transactions)"
+  },
+  {
+   "claim": "산화물을 직접 환원하면 잔류 산소가 높음",
+   "v": "ok",
+   "why": "산소를 1,000 ppm 미만으로 낮추는 환원제는 Ca·희토류뿐이라고 나옴",
+   "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/50035/JOM59-1_68-71.pdf",
+   "src": "Direct reduction processes for titanium oxide in molten salt (2007, JOM·홋카이도대 저장소)"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "121-1-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Bleeder는 노내 가스를 정해진 통로로 끌어내 열풍로·송풍기 쪽 역류를 막는다",
+   "v": "fix",
+   "was": "노내 가스가 송풍 계통으로 역류하지 않게 하는 밸브",
+   "why": "휴풍 때는 전용 굴뚝으로 노내 가스를 일부러 빼내 태운다고 나옴",
+   "url": "https://www.ispatguru.com/methods-of-shutting-down-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "풍구 작업 중 환상관은 약한 부압으로 유지한다",
+   "v": "fix",
+   "was": "본관 압력을 0 근처로 유지",
+   "why": "열풍을 멈추자마자 환상관을 부압으로 둔다고 설명",
+   "url": "https://www.ispatguru.com/methods-of-shutting-down-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "방산 통로는 열풍본관 또는 환상관에 연결된다",
+   "v": "ok",
+   "why": "굴뚝이 환상관이나 열풍본관에 연결된다고 명시",
+   "url": "https://www.ispatguru.com/methods-of-shutting-down-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "송풍 계통에 노내 가스가 들어오면 위험해 양압 유지가 필요하다(감풍 시)",
+   "v": "ok",
+   "why": "감풍 때 송풍기 쪽 가스 역류를 막기 위해 양압을 유지한다고 나옴",
+   "url": "https://www.ispatguru.com/methods-of-shutting-down-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "방풍밸브(snort valve)는 냉풍본관에서 바람을 줄이거나 끊는다",
+   "v": "ok",
+   "why": "냉풍본관의 버터플라이 밸브로 정의됨",
+   "url": "https://www.ispatguru.com/glossary-of-terms-used-for-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "풍구·냉각기 교체 같은 단기 휴풍 때 쓴다",
+   "v": "ok",
+   "why": "풍구와 냉각기 교체 등 짧은 휴풍에서 back drafting을 한다고 나옴",
+   "url": "https://www.ispatguru.com/methods-of-shutting-down-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "'Air Bleeder Valve'가 back draft 밸브와 같은 설비인지",
+   "v": "open",
+   "why": "한국 교재의 명칭 대응을 공개 자료에서 확인하지 못함"
+  },
+  {
+   "claim": "압력 완화·재송풍 전 퍼지 등 부수 목적",
+   "v": "open",
+   "why": "설치 목적으로 직접 적은 공개 본문을 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

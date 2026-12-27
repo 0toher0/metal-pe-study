@@ -2,8 +2,8 @@
  "id": "103-4-6",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -45,18 +45,18 @@
   },
   {
    "h": "4. 첨가 조업과 평가",
-   "body": "| 항목 | 통상 관리(약) |\n|---|---|\n| 첨가 형태 | 연속주조: Al-5Ti-1B 로드를 탕도에 인라인 공급 / 배치 주조: 와플·모합금을 노·레이들에 |\n| 첨가량 | 0.5~2 kg/t(Ti 약 0.005~0.01% 증가 수준) |\n| 첨가 시점 | 주조 직전(탈가스 후, 필터 전·후는 공장 기준) — 접촉시간 수 분 이내가 효과 최대 |\n| fading | 장시간 유지 시 TiB2 침강·응집, Al3Ti 용해로 효과 저하 → 재교반 |\n| 평가 | Aluminum Association TP-1 시험, KBI 링 시험 등 표준 시편의 결정립 크기 측정 |\n\n- 미세화 후 결정립: 수 mm(주상정) → 통상 수백 μm 이하 등축정"
+   "body": "| 항목 | 통상 관리(약) |\n|---|---|\n| 첨가 형태 | 연속주조: Al-5Ti-1B 로드를 탕도에 인라인 공급 / 배치 주조: 와플·모합금을 노·레이들에 |\n| 첨가량 | 0.5~2 kg/t(Al-5Ti-1B 기준 Ti 약 0.0025~0.01%, B 약 5~20 ppm 증가) |\n| 첨가 시점 | 주조 직전(탈가스 후, 필터 전·후는 공장 기준) — 접촉시간 수 분 이내가 효과 최대 |\n| fading | 장시간 유지 시 TiB2 침강·응집, Al3Ti 용해로 효과 저하 → 재교반 |\n| 평가 | Aluminum Association TP-1 시험, KBI 링 시험 등 표준 시편의 결정립 크기 측정 |\n\n- 미세화 후 결정립: 수 mm(주상정) → 통상 수백 μm 이하 등축정"
   },
   {
    "h": "5. 문제점 및 대책",
-   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| TiB2 응집 개재물 | 과다 첨가, 장시간 유지·침강 | 첨가량 최소화, 인라인 첨가, 필터 |\n| 피독(poisoning) | Zr·Cr이 TiB2 표면을 피복, 고Si(약 4% 이상) 합금에서 Ti 실리사이드 | Al-Ti-C 또는 Al-B계 미세화제 사용 |\n| 도전율 저하 | 용해 Ti·V (전선용 1xxx) | 붕소 처리로 Ti·V 침전, 저Ti 미세화제 |\n| 개량제 상호작용 | B가 Sr과 반응(SrB6) → 개량 효과 감소 | B/Sr 비 관리, Al-Ti-C 사용 |\n| 효과 편차 | 모합금 품질(입자 크기·분포) | 수입검사(TP-1), 공급사 관리 |"
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| TiB2 응집 개재물 | 과다 첨가, 장시간 유지·침강 | 첨가량 최소화, 인라인 첨가, 필터 |\n| 피독(poisoning) | Zr이 TiB2 표면의 Al3Ti 층을 Ti-Zr 층으로 바꿈, 고Si(약 3% 이상)에서 Si가 계면에 편석해 Al3Ti 층을 녹임 | Zr 혼입 관리, Al-Ti-C(효과는 보고가 엇갈림)·Al-Nb-B 등 대체 미세화제 |\n| 도전율 저하 | 용해 Ti·V (전선용 1xxx) | 붕소 처리로 Ti·V 침전, 저Ti 미세화제 |\n| 개량제 상호작용 | B가 Sr과 반응(SrB6) → 개량 효과 감소 | B/Sr 비 관리, Al-Ti-C 사용 |\n| 효과 편차 | 모합금 품질(입자 크기·분포) | 수입검사(TP-1), 공급사 관리 |"
   },
   {
    "h": "6. 결론(기술사 의견)",
-   "body": "- 동향: 응집 없는 Al-Ti-C, Si 피독에 강한 Al-Nb-B 등 신규 미세화제와 초음파·강전단 같은 물리적 미세화가 연구된다.\n- 거시 관점: 미세화는 균열 저감·수율 향상으로 재활용 합금의 품질 편차를 줄이는 저비용 수단이다.\n- 현장 관점: 효과는 '첨가량'보다 '첨가 시점과 접촉시간'이 좌우하므로 최소 첨가·인라인 투입을 원칙으로 한다."
+   "body": "- 동향: 응집이 적은 Al-Ti-C, Si 피독에 강한 Al-Nb-B 등 신규 미세화제와 초음파·강전단 같은 물리적 미세화가 연구된다.\n- 거시 관점: 미세화는 균열 저감·수율 향상으로 재활용 합금의 품질 편차를 줄이는 저비용 수단이다.\n- 현장 관점: 효과는 '첨가량'보다 '첨가 시점과 접촉시간'이 좌우하므로 최소 첨가·인라인 투입을 원칙으로 한다."
   }
  ],
- "review_notes": "Al-Ti 포정 온도·조성(약 665℃, 0.15% Ti)과 첨가량 범위, 미세화 기구(복합 핵생성 설) 표현은 주조 교재로 확인 필요.",
+ "review_notes": "Al-Ti 포정 온도(약 665℃), B와 Sr의 반응(SrB6), TP-1·KBI 링 시험 조건, Cr의 피독, Al-Nb-B의 Si 피독 저항은 교재로 확인 필요.",
  "keywords": [
   "결정립 미세화",
   "Al-5Ti-1B",
@@ -67,14 +67,29 @@
  ],
  "theories": [
   {
-   "name": "Al 합금 결정립 미세화제",
-   "summary": "Al-Ti-B가 Al 합금의 가장 일반적인 미세화제다.",
+   "name": "결정립 미세화제와 핵생성 기구",
+   "summary": "Al-Ti-B 모합금은 녹지 않는 TiB2와 빨리 녹는 Al3Ti를 준다. TiB2 표면에 생긴 Al3Ti 원자층이 격자 불일치를 크게 줄여 α-Al의 핵이 된다. Zr이나 Si가 이 층을 망가뜨리는 것이 피독이다.",
    "links": [
     {
-     "title": "Wikipedia — Grain refinement",
-     "url": "https://en.wikipedia.org/wiki/Grain_refinement",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Manipulating Nucleation Potency of Substrates by Interfacial Segregation (2022, Metals)",
+     "url": "https://bura.brunel.ac.uk/bitstream/2438/25273/1/FullText.pdf",
+     "source": "Brunel University 저장소",
+     "verified": "2026-12-27",
+     "why": "Al3Ti 층의 격자 불일치, Zr·Si 피독 기구"
+    },
+    {
+     "title": "Al-Ti-B 미세화제의 Si 피독 기구 연구 (Brunel University)",
+     "url": "https://bura.brunel.ac.uk/bitstream/2438/23223/1/FullText.pdf",
+     "source": "Brunel University 저장소",
+     "verified": "2026-12-27",
+     "why": "Si 약 3% 초과에서 Al-5Ti-1B가 듣지 않는 이유"
+    },
+    {
+     "title": "Ti·B 모합금 첨가 후 Al 결정립 미세화 기구 (OSTI 초록)",
+     "url": "https://www.osti.gov/biblio/6311552",
+     "source": "OSTI",
+     "verified": "2026-12-27",
+     "why": "포정 농도 0.15% Ti보다 묽어도 핵이 생기는 이유"
     },
     {
      "title": "Enhancement of TiB Grain Refining Effect on A356 Gravity Die Casting with the Addition of Yttrium (2012, Materials Sciences and Applications)",
@@ -85,32 +100,49 @@
    ]
   },
   {
-   "name": "불균일 핵생성",
-   "summary": "기존 입자 표면에서 핵생성 장벽이 낮아지는 원리 — 접종의 이론 근거.",
+   "name": "불균일 핵생성과 성장제한인자",
+   "summary": "접촉각이 작은 입자일수록 핵생성 장벽이 낮다. 핵이 살아나려면 용질이 만드는 조성적 과냉도 필요하며, 그 크기를 Q로 나타낸다. Ti는 같은 농도에서 Q가 가장 크다.",
    "links": [
     {
      "title": "Wikipedia — Nucleation",
      "url": "https://en.wikipedia.org/wiki/Nucleation",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "불균일 핵생성 장벽과 접촉각 함수"
+    },
+    {
+     "title": "재활용 Al 합금의 Sc 미세화와 Q 값 비교 (Brunel University)",
+     "url": "https://bura.brunel.ac.uk/bitstream/2438/33297/5/FullText.pdf",
+     "source": "Brunel University 저장소",
+     "verified": "2026-12-27",
+     "why": "Q 식과 Ti 함량별 Q 값 비교"
     }
    ]
   },
   {
-   "name": "대체 미세화제·물리적 미세화",
-   "summary": "Al3V 함유 Al-V 미세화제, 강전단 용탕처리로 결정립·기공을 함께 줄인 연구.",
+   "name": "첨가 조업과 대체 미세화",
+   "summary": "첨가 후 시간이 지나면 입자가 가라앉거나 뭉쳐 효과가 떨어진다(fading). 짧은 유지와 연속 첨가가 유리하며, 강전단·Al-V 같은 대안도 연구된다.",
    "links": [
     {
-     "title": "Grain Refining of Aluminium and 6063 Alloys Using Al-V Alloy Containing Al3V Intermetallic Compound (2022, Materials Science)",
+     "title": "Influence of Zr on Al-Ti-B-Based Grain Refiners in AlSiMgCuZr Alloy (2025, Materials)",
+     "url": "https://mdpi.com/1996-1944/18/13/3000",
+     "source": "MDPI",
+     "verified": "2026-12-27",
+     "why": "첨가량·유지시간별 결정립 크기, 연속 첨가 효과"
+    },
+    {
+     "title": "Grain Refining of Aluminium and 6063 Alloys Using Al-V Alloy (2022, Materials Science)",
      "url": "https://matsc.ktu.lt/index.php/MatSc/article/download/28297/15236",
      "source": "Materials Science (Medžiagotyra, 오픈액세스)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "fading과 유지시간, Al-V 대체 미세화제"
     },
     {
      "title": "Refining grain structure and porosity of an aluminium alloy with intensive melt shearing (2011, Scripta Materialia)",
      "url": "http://bura.brunel.ac.uk/bitstream/2438/4714/1/Fulltext.pdf",
      "source": "Brunel University 저장소",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "강전단만으로 결정립과 기공을 줄인 실험"
     }
    ]
   }

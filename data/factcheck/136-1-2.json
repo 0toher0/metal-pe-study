@@ -1,0 +1,78 @@
+{
+ "id": "136-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "전해 온도는 약 650~750℃",
+   "v": "fix",
+   "was": "약 700~750℃",
+   "why": "상업 전해조 표에 652~700℃, 다른 자료에 680~750℃로 나옴",
+   "url": "https://j-kirr.or.kr/articles/pdf/jP9v/kirr-2020-029-04-0.pdf",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링)"
+  },
+  {
+   "claim": "MgCl2 이론 분해전압 약 2.5 V",
+   "v": "ok",
+   "why": "750℃에서 2.51 V로 나옴. 실제 전해조는 5~7 V 이상",
+   "url": "https://j-kirr.or.kr/articles/pdf/jP9v/kirr-2020-029-04-0.pdf",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링)"
+  },
+  {
+   "claim": "Pidgeon법 진공도는 약 1~13 Pa",
+   "v": "fix",
+   "was": "수 Pa~수십 Pa",
+   "why": "학회지에 10⁻¹~10⁻² mmHg로 나옴",
+   "calc": "10⁻²~10⁻¹ mmHg × 133.3 = 1.3~13.3 Pa",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  },
+  {
+   "claim": "2(MgO·CaO) + Si → 2Mg + Ca2SiO4",
+   "v": "ok",
+   "why": "같은 반응식이 본문에 있음",
+   "calc": "좌 Mg2 Ca2 Si1 O4 = 우 Mg2 + Ca2 Si1 O4",
+   "url": "https://en.wikipedia.org/wiki/Pidgeon_process",
+   "src": "Wikipedia — Pidgeon process"
+  },
+  {
+   "claim": "세계 1차 Mg의 대부분을 중국이 생산(2025년 추정 약 86%)",
+   "v": "ok",
+   "why": "중국 950, 세계 1,100천 톤(추정). 중국은 대부분 Pidgeon법",
+   "calc": "950 / 1,100 = 86%",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-magnesium-metal.pdf",
+   "src": "Mineral Commodity Summaries 2026 — Magnesium Metal"
+  },
+  {
+   "claim": "전해법은 1980년경 서방 생산의 약 70%였다가 축소",
+   "v": "fix",
+   "was": "노르웨이·북미 등 과거 주류",
+   "why": "열환원 비중이 약 28%로 나옴. 특정 국가명은 근거를 못 찾아 뺌",
+   "calc": "100 − 28 = 72%",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "An Assessment of Magnesium Primary Production Technology (1981, MIT·미국 에너지부)"
+  },
+  {
+   "claim": "Pidgeon법은 증류 효과로 고순도를 얻기 쉬움",
+   "v": "fix",
+   "was": "고순도 Mg(약 99.9% 이상)",
+   "why": "고순도라는 서술은 있으나 99.9%라는 숫자는 확인되지 않아 뺌",
+   "url": "https://en.wikipedia.org/wiki/Magnesium",
+   "src": "Wikipedia — Magnesium (Production)"
+  },
+  {
+   "claim": "수화 MgCl2를 단순 가열하면 옥시염화물이 생겨 탈수가 까다로움",
+   "v": "ok",
+   "why": "화학 결합수라 단순 가열 시 옥시염화물 생성, 원료 준비가 원가의 절반으로 서술",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "An Assessment of Magnesium Primary Production Technology (1981, MIT·미국 에너지부)"
+  },
+  {
+   "claim": "Magnetherm은 반연속식 열환원",
+   "v": "fix",
+   "was": "연속식 열환원(Magnetherm 등)",
+   "why": "용융 슬래그에서 반연속으로 조업한다고 나옴",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "An Assessment of Magnesium Primary Production Technology (1981, MIT·미국 에너지부)"
+  }
+ ]
+}

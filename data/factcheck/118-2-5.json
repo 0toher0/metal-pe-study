@@ -1,0 +1,77 @@
+{
+ "id": "118-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Noranda 반응로는 1973년 가동했다",
+   "v": "fix",
+   "was": "1970년대 상업화",
+   "why": "Horne 제련소의 연속 용련 반응로가 1973년 가동으로 나온다",
+   "url": "https://www.canadianminingjournal.com/featured-article/copper-division-horne-smelter/",
+   "src": "Canadian Mining Journal"
+  },
+  {
+   "claim": "매트 품위는 약 70~75% Cu",
+   "v": "ok",
+   "why": "Horne 반응로가 72~75% Cu 매트를 만든다고 적는다",
+   "url": "https://www.canadianminingjournal.com/featured-article/copper-division-horne-smelter/",
+   "src": "Canadian Mining Journal"
+  },
+  {
+   "claim": "욕 온도는 약 1,200~1,250℃",
+   "v": "ok",
+   "why": "장입물을 1,250℃로 가열한다고 적는다",
+   "url": "https://www.canadianminingjournal.com/featured-article/copper-division-horne-smelter/",
+   "src": "Canadian Mining Journal"
+  },
+  {
+   "claim": "슬래그 출탕 온도는 약 1,220~1,230℃",
+   "v": "fix",
+   "was": "욕 온도만 제시",
+   "why": "출탕 온도 비교 자료의 값을 보탰다",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+   "src": "MDPI"
+  },
+  {
+   "claim": "슬래그 Fe/SiO2는 약 1.4~1.9",
+   "v": "fix",
+   "was": "약 1.6~1.8",
+   "why": "특허는 1.6~1.9, 조업 비교 자료는 1.43이라 범위를 넓혔다",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+   "src": "MDPI"
+  },
+  {
+   "claim": "조동 직접 생산 때 슬래그 Cu는 약 10~12%였다",
+   "v": "fix",
+   "was": "슬래그 Cu 손실 문제라고만 서술",
+   "why": "시험 반응로 슬래그의 구리 함량을 보탰다",
+   "url": "https://patents.google.com/patent/US4005856A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "슬래그는 서랭 후 분쇄·부유선광해 반송한다",
+   "v": "ok",
+   "why": "천천히 식힌 뒤 분쇄·부선한 정광을 반응로로 되돌린다",
+   "url": "https://patents.google.com/patent/US4005856A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "전로처럼 축을 따라 돌릴 수 있는 원통로이다",
+   "v": "ok",
+   "why": "Peirce–Smith 전로와 비슷하고 회전할 수 있다고 적는다",
+   "url": "https://patents.google.com/patent/US4005856A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "2FeS + 3O2 → 2FeO + 2SO2",
+   "v": "ok",
+   "why": "양변 원자 수가 맞는다",
+   "calc": "Fe2 S2 O6 = Fe2 O2 + S2 O4"
+  },
+  {
+   "claim": "산소부화 약 30~40%, 현행 슬래그 Cu 약 4~6%",
+   "v": "open",
+   "why": "공개 본문에서 수치를 찾지 못했다. 교재 대조 필요"
+  }
+ ]
+}

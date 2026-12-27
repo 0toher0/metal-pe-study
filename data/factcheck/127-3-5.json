@@ -1,0 +1,68 @@
+{
+ "id": "127-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "용제는 MgCl2·KCl·NaCl·CaCl2·BaCl2 계로 산화물 등 오염물을 분리한다",
+   "v": "ok",
+   "why": "용제의 구성과 역할이 논문 서론에 나옴",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/57/7/57_M2015426/_pdf",
+   "src": "Materials Transactions (2016)"
+  },
+  {
+   "claim": "BaCl2는 용제 밀도를 높이는 가중제이며 독성 때문에 CaCl2로 대체하기도 한다",
+   "v": "ok",
+   "why": "CaCl2의 절반 양으로 같은 밀도 효과, 독성으로 대부분 CaCl2 사용",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/57/7/57_M2015426/_pdf",
+   "src": "Materials Transactions (2016)"
+  },
+  {
+   "claim": "용해·정제 온도 약 680~730℃, 정치 약 30분~1시간",
+   "v": "fix",
+   "was": "약 680~720℃, 수십 분 이상",
+   "why": "실험 조건 953~1003 K, 정치 60분. 정치 하한 30분은 이 자료에서 확인하지 못함",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/57/7/57_M2015426/_pdf",
+   "src": "Materials Transactions (2016)"
+  },
+  {
+   "claim": "Mn을 포화시키면 Fe가 석출해 약 0.002% 이하로 떨어진다",
+   "v": "ok",
+   "why": "특허의 발명 원리와 수치에 일치. MnCl2 투입도 언급",
+   "url": "https://patents.google.com/patent/US2267862A/en",
+   "src": "US2267862A (1941)"
+  },
+  {
+   "claim": "허용 한도: 순 Mg에서 Fe 170 ppm·Ni 5 ppm, AZ91은 Fe/Mn 0.032 이하",
+   "v": "fix",
+   "was": "Fe 수십 ppm 수준",
+   "why": "허용 한도 표의 값으로 바꿈. 합금·주조법에 따라 다름",
+   "url": "https://doi.org/10.5772/58929",
+   "src": "IntechOpen (2014)"
+  },
+  {
+   "claim": "액상 Mg 밀도 약 1.58 g/cm³",
+   "v": "ok",
+   "why": "융점에서 1.584 g/cm³로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Magnesium",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "SF6 대체 보호가스로 HFC-134a·희석 SO2를 쓴다",
+   "v": "ok",
+   "why": "상용 대체 기술로 두 가스를 제시",
+   "url": "https://www.mdpi.com/2075-4701/6/6/131",
+   "src": "Metals (2016)"
+  },
+  {
+   "claim": "2Na + MgCl2 → 2NaCl + Mg, Ca + MgCl2 → CaCl2 + Mg",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Na2 Mg1 Cl2 = Na2 Cl2 + Mg1 / Ca1 Mg1 Cl2 = Ca1 Cl2 + Mg1"
+  },
+  {
+   "claim": "상품 Mg 99.8~99.9%, 진공 증류 99.99% 이상",
+   "v": "open",
+   "why": "이번에 연 자료에서 확인하지 못함. 교재 대조 필요"
+  }
+ ]
+}

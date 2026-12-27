@@ -1,0 +1,81 @@
+{
+ "id": "130-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "순 Al은 Q가 거의 0이라 무처리 시 조대 주상정이 된다",
+   "v": "ok",
+   "why": "상용 순 Al의 Q를 거의 0으로 보고 조대 주상 수지상을 보인다.",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/15118/1/Fulltext.pdf",
+   "src": "Brunel University 저장소"
+  },
+  {
+   "claim": "DC 주괴에는 깃털상(쌍정) 결정이 생긴다",
+   "v": "ok",
+   "why": "(111) 쌍정면으로 갈라진 <110> 수지상으로 설명한다.",
+   "url": "https://www.osti.gov/biblio/290250",
+   "src": "OSTI"
+  },
+  {
+   "claim": "처리 순서는 보온로 → 탈가스 → 미세화제 → 필터 → DC 주조",
+   "v": "ok",
+   "why": "같은 순서의 공정도를 보인다.",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/07/2333.pdf",
+   "src": "RWTH Aachen"
+  },
+  {
+   "claim": "0.5~2 kg/t은 Ti로 약 25~100 ppm이다",
+   "v": "fix",
+   "was": "ppm 환산 없음",
+   "why": "검산해 넣었다.",
+   "calc": "1 kg/t × 5% Ti = 50 g/t = 50 ppm, × 1% B = 10 ppm → 0.5~2 kg/t면 Ti 25~100, B 5~20 ppm"
+  },
+  {
+   "claim": "인라인 첨가는 fading이 거의 없다",
+   "v": "fix",
+   "was": "fading 없음",
+   "why": "fading은 입자 침강이라 시간에 비례해 줄 뿐 0은 아니다.",
+   "url": "https://patents.google.com/patent/US5424031A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "Al-Ti-C의 Zr 피독 저항은 보고가 엇갈린다",
+   "v": "fix",
+   "was": "Zr 피독에 강함",
+   "why": "저항성이 있다는 결과와 피독된다는 결과가 모두 있다.",
+   "url": "https://mdpi.com/1996-1944/18/13/3000",
+   "src": "MDPI"
+  },
+  {
+   "claim": "Al-Ti-C는 TiB2보다 응집이 적다",
+   "v": "ok",
+   "why": "TiC는 TiB2보다 덜 뭉친다고 적는다.",
+   "url": "https://www.mdpi.com/1996-1944/14/19/5783",
+   "src": "MDPI"
+  },
+  {
+   "claim": "Ti·V·Cr·Zr은 도전율을 낮추고 붕소로 제거한다",
+   "v": "ok",
+   "why": "붕화물로 만들어 제거하며 첫 1시간에 V·Ti 약 70%가 빠진다고 적는다.",
+   "url": "https://experts.mcmaster.ca/scholarly-works/1439615",
+   "src": "McMaster University"
+  },
+  {
+   "claim": "TiB2 응집체는 박 구멍의 원인이다",
+   "v": "ok",
+   "why": "응집된 TiB2가 박에 구멍을 만든다고 설명한다.",
+   "url": "https://patents.google.com/patent/US5424031A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "Al-Ti 포정 온도는 약 665℃",
+   "v": "open",
+   "why": "포정 조성 0.15% Ti는 확인했으나 온도를 적은 본문은 찾지 못함"
+  },
+  {
+   "claim": "무처리재는 아노다이징 때 줄무늬·얼룩이 생긴다",
+   "v": "open",
+   "why": "근거 본문을 확인하지 못함"
+  }
+ ]
+}

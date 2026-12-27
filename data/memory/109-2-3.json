@@ -9,9 +9,10 @@
  "formula": "Au–Hg(아말감) → Au(s, 해면금) + Hg(g)↑",
  "numbers": [
   "Hg 비점 약 357℃",
+  "광액 고체 농도 약 20% 이하",
   "Au 비중 약 19.3, 맥석 약 2.6~2.7"
  ],
- "confuse": "sickening(판 오염) vs flouring(수은 미립화 손실). 미나마타 협약으로 무수은 전환",
+ "confuse": "sickening(수은 표면 피막화, 판 오염 동반) vs flouring(수은 미립화 손실). 미나마타 협약으로 무수은 전환",
  "recall": [
   "판아말감법의 조업 순서는?",
   "sickening의 원인과 대책은?"

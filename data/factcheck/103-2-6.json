@@ -1,0 +1,78 @@
+{
+ "id": "103-2-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "산화·슬래그 제거 후 용동 O는 약 0.5~1%",
+   "v": "fix",
+   "was": "약 0.6~1%, Cu2O 과포화에 가까움",
+   "why": "산화 뒤 5,000~10,000 ppm으로 나온다",
+   "url": "https://patents.google.com/patent/US8801830B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "폴링 목표 O: 양극 약 0.1~0.2%",
+   "v": "fix",
+   "was": "양극·터프피치 모두 약 0.05~0.2%",
+   "why": "환원 종점이 보통 0.1~0.2% 미만으로 나온다. 양극과 터프피치동의 목표를 나눴다",
+   "url": "https://patents.google.com/patent/US2989397A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "터프피치동의 O는 약 0.01~0.05%",
+   "v": "fix",
+   "was": "양극과 구분 없이 0.05~0.2%",
+   "why": "평탄 세트(tough-pitch)동의 산소 범위로 명시된다",
+   "url": "https://patents.google.com/patent/US2256481A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "조동 Cu는 약 98~99.5%",
+   "v": "fix",
+   "was": "약 98.5~99.5%",
+   "why": "Horne 제련소 조동이 98%로 나와 하한을 넓혔다",
+   "url": "https://www.canadianminingjournal.com/featured-article/copper-division-horne-smelter/",
+   "src": "Canadian Mining Journal"
+  },
+  {
+   "claim": "CH4 + 4Cu2O → 8Cu + CO2 + 2H2O",
+   "v": "ok",
+   "why": "논문 식과 같고 양변 원자 수가 맞는다",
+   "calc": "C1 H4 Cu8 O4 = Cu8 + C1 O2 + H4 O2",
+   "url": "http://journals.pan.pl/Content/91823/PDF/10172%20Volume%2061%20Issue%202-10%20paper.%20pdf.pdf",
+   "src": "Archives of Metallurgy and Materials"
+  },
+  {
+   "claim": "[H]²[O]가 일정하므로 O를 내리면 H가 늘어 기공이 생긴다",
+   "v": "ok",
+   "why": "산소와 수소 농도가 반비례하며 응고 때 수증기 기포가 생긴다고 설명한다",
+   "url": "https://patents.google.com/patent/US6944930B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "과폴링동은 표면이 솟고 다공질이다",
+   "v": "ok",
+   "why": "표면이 솟는 것은 가스 방출 때문이라고 설명한다",
+   "url": "https://www.911metallurgist.com/overpoling-electrolytic-copper/",
+   "src": "911Metallurgist"
+  },
+  {
+   "claim": "O가 낮아지면 SO2를 다시 흡수한다",
+   "v": "fix",
+   "was": "H 기공만 서술",
+   "why": "빠져 있던 기공 원인이라 보탰다. 6Cu + SO2 ⇌ Cu2S + 2Cu2O",
+   "url": "https://www.911metallurgist.com/blog/melting-copper-cathodes/",
+   "src": "911Metallurgist"
+  },
+  {
+   "claim": "Poling down = O를 내리는 환원, Poling up = 과폴링 뒤 O를 올리는 보정",
+   "v": "open",
+   "why": "두 용어를 정의한 공개 자료를 찾지 못했다. 교재 대조가 꼭 필요하다"
+  },
+  {
+   "claim": "부족폴링이면 표면이 오목해진다",
+   "v": "open",
+   "why": "과폴링의 솟음은 확인했지만 부족폴링의 오목은 직접 확인하지 못했다"
+  }
+ ]
+}

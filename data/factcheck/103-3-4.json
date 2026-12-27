@@ -1,0 +1,80 @@
+{
+ "id": "103-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "정련 전해액: Cu 40~50, H2SO4 170~200 g/L, 60~65℃",
+   "v": "fix",
+   "was": "H2SO4 약 150~200 g/L",
+   "why": "오픈교재 Cu 43~50, H2SO4 180~200, 60~65℃와 문헌 조건표",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town 학위논문"
+  },
+  {
+   "claim": "채취 전해액: Cu 30~50, H2SO4 140~180 g/L, 45~50℃",
+   "v": "fix",
+   "was": "Cu 약 35~50, H2SO4 약 150~180 g/L",
+   "why": "Cu 30~38(최대 50), H2SO4 140~150 g/L, 45~50℃로 제시",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/copper-electrowinning-practice/",
+   "src": "UBC 오픈교재 — Copper EW Practice"
+  },
+  {
+   "claim": "정련 전류효율 약 90~98%",
+   "v": "fix",
+   "was": "약 95% 이상",
+   "why": "90~96%로 제시되고 손실은 누설·단락·재산화",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrorefining-23/",
+   "src": "UBC 오픈교재 — Electrorefining"
+  },
+  {
+   "claim": "채취 전류효율 약 85~95%, 주 손실은 Fe³⁺/Fe²⁺ 순환",
+   "v": "ok",
+   "why": "범위와 원인이 본문과 일치",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/copper-electrowinning-practice/",
+   "src": "UBC 오픈교재 — Copper EW Practice"
+  },
+  {
+   "claim": "채취 이론분해전압 약 0.89 V",
+   "v": "ok",
+   "why": "전체 반응 전위 0.89 V로 제시",
+   "url": "https://mdpi.com/2075-163X/15/9/957",
+   "src": "MDPI Minerals 2025",
+   "calc": "1.23−0.34=0.89"
+  },
+  {
+   "claim": "E°: Cu 0.34, O2 1.23, Fe³⁺/Fe²⁺ 0.77 V",
+   "v": "ok",
+   "why": "표준전위 표의 값과 일치",
+   "url": "https://en.wikipedia.org/wiki/Standard_electrode_potential_(data_page)",
+   "src": "Wikipedia — 표준전극전위 표"
+  },
+  {
+   "claim": "채취 첨가제: 구아검과 Co²⁺",
+   "v": "ok",
+   "why": "구아검, Co 150 mg/L 이하로 제시",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/copper-electrowinning-practice/",
+   "src": "UBC 오픈교재 — Copper EW Practice"
+  },
+  {
+   "claim": "Mn²⁺는 MnO4⁻·MnO2로 산화되어 양극에 해롭다",
+   "v": "ok",
+   "why": "산화 경로와 영향이 설명됨",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/copper-electrowinning-practice/",
+   "src": "UBC 오픈교재 — Copper EW Practice"
+  },
+  {
+   "claim": "Cu2O + H2SO4 → CuSO4 + Cu + H2O",
+   "v": "ok",
+   "why": "원자 수지가 맞음",
+   "calc": "양변 Cu 2, S 1, O 5, H 2"
+  },
+  {
+   "claim": "Ag는 일부 녹은 뒤 다시 침전해 슬라임으로 간다",
+   "v": "fix",
+   "was": "Ag가 녹지 않는 것으로 표기",
+   "why": "Cl⁻에 의한 AgCl 침전으로 설명",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrorefining-23/",
+   "src": "UBC 오픈교재 — Electrorefining"
+  }
+ ]
+}

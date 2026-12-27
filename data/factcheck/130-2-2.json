@@ -1,0 +1,80 @@
+{
+ "id": "130-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "내생은 미세, 외래는 크고 불규칙",
+   "v": "ok",
+   "why": "내생은 보통 10 µm보다 작고 고르게 분포, 외래는 슬래그·내화물에서 온다고 설명",
+   "url": "https://www.ispatguru.com/inclusions-inclusion-engineering-and-clean-steels/",
+   "src": "Inclusions, Inclusion Engineering and Clean Steels (IspatGuru)"
+  },
+  {
+   "claim": "현행 표준도 분류: A 황화물, B 알루미나, C 규산염, D 입상 산화물, DS 단독 입상",
+   "v": "fix",
+   "was": "A·B·C 3분류만 쓰고 C계를 입상 산화물로 정의",
+   "why": "JIS G 0555 표준도 이름이 A 황화물계·B 알루미나계·C 실리케이트계·D 입상 산화물계",
+   "url": "https://webdesk.jsa.or.jp/pdf/errata/jis_g_00555_000_000_2003_cor_1_201203_j_ch.pdf",
+   "src": "JIS G 0555:2003 정오표 — A·B·C·D·DS계 표준도 (일본규격협회)"
+  },
+  {
+   "claim": "MnS는 Ⅰ형 구상, Ⅱ형 가지 모양, Ⅲ형 각상",
+   "v": "ok",
+   "why": "Ⅱ형은 가지 모양, Ⅲ형·Ⅰ형은 각진 모양·공 모양이라고 설명",
+   "url": "https://www.mdpi.com/1996-1944/12/2/197",
+   "src": "Morphology Study on Inclusion Modifications Using Mg–Ca Treatment in Resulfurized Special Steel (2019, Materials)"
+  },
+  {
+   "claim": "MnS는 열간가공에서 길게 늘어난다",
+   "v": "ok",
+   "why": "산화물 핵이 없는 MnS가 단조 후 긴 띠 모양이 됐다고 보고",
+   "url": "https://www.mdpi.com/1996-1944/12/2/197",
+   "src": "Morphology Study on Inclusion Modifications Using Mg–Ca Treatment in Resulfurized Special Steel (2019, Materials)"
+  },
+  {
+   "claim": "상부 개재물은 압탕 목 부분에 응고 수축류로 끌려 모인다",
+   "v": "fix",
+   "was": "부상 개재물이 최종 응고부에 모인다고만 서술",
+   "why": "압탕 목 근처에 모이고 응고 수축이 끌어당긴다고 설명",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmats.2020.577290/pdf",
+   "src": "Multiphase Model for Shrinkage Cavity, Inclusion and Macrosegregation in a 36-Ton Steel Ingot (2020, Frontiers in Materials)"
+  },
+  {
+   "claim": "편석 통로와 표층 근처에도 개재물이 많다",
+   "v": "ok",
+   "why": "주형벽 가까이 얇은 층이 생기고 마지막에 굳는 편석 통로에 많이 남는다고 설명",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmats.2020.577290/pdf",
+   "src": "Multiphase Model for Shrinkage Cavity, Inclusion and Macrosegregation in a 36-Ton Steel Ingot (2020, Frontiers in Materials)"
+  },
+  {
+   "claim": "림드강의 림층은 깨끗하다",
+   "v": "ok",
+   "why": "CO 발생으로 용질이 적고 깨끗한 바깥층이 생긴다고 설명",
+   "url": "https://www.ispatguru.com/deoxidation-of-steel/",
+   "src": "Deoxidation of Steel (IspatGuru)"
+  },
+  {
+   "claim": "주요 원인은 주입 중 재산화",
+   "v": "ok",
+   "why": "강괴 개재물 중 재산화 기원이 60~83%라고 소개",
+   "url": "https://steeldata.info/macro/demo/help/ingot_defects.html",
+   "src": "Ingot Defects 해설 (Steel Data)"
+  },
+  {
+   "claim": "탈산·질화 반응식 2[Al]+3[O]=Al2O3, [Ti]+[N]=TiN 등",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Al 2·O 3 = Al 2·O 3, Ti 1·N 1 = Ti 1·N 1"
+  },
+  {
+   "claim": "하부 원뿔에 대형 산화물이 모인다",
+   "v": "open",
+   "why": "학술지 초록 검색에서는 하부 집적이 보고되나 원문에 접속하지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "종래 점산법의 A·B·C계 정의",
+   "v": "open",
+   "why": "현행 표준도 이름만 확인, 종래 정의의 원문은 열어 보지 못함"
+  }
+ ]
+}

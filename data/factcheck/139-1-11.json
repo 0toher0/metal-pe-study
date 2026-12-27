@@ -1,0 +1,56 @@
+{
+ "id": "139-1-11",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "정류 아연 순도 99.995% 이상(SHG)",
+   "v": "fix",
+   "was": "약 99.99%급",
+   "why": "정류로 얻는 특수고순도 아연을 99.995%로 적는다.",
+   "url": "https://en.wikipedia.org/wiki/Zinc_refining",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "탑 순서: 1탑에서 Pb(·Fe), 2탑에서 Cd 제거",
+   "v": "ok",
+   "why": "두 탑의 역할이 답안 그림과 같다.",
+   "url": "https://en.wikipedia.org/wiki/Zinc_refining",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "Zn–Pb 비점 차가 Zn–Cd보다 훨씬 커서 Cd 분리에 탑이 더 필요하다",
+   "v": "ok",
+   "why": "1937년 논문 값은 715℃와 127℃로 지금 값과 다르지만 크기 순서는 같다.",
+   "calc": "1749−907=842℃, 907−767=140℃",
+   "url": "https://onemine.org/documents/papers-zinc-new-jersey-zinc-company-process-for-the-refining-of-zinc-by-redistillation",
+   "src": "OneMine(AIME)"
+  },
+  {
+   "claim": "Hg 비점 약 357℃",
+   "v": "ok",
+   "why": "356.73℃로 나온다.",
+   "url": "https://en.wikipedia.org/wiki/Mercury_(element)",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "Mg 비점 약 1,090℃",
+   "v": "ok",
+   "why": "답안의 어림값과 맞는다.",
+   "url": "https://en.wikipedia.org/wiki/Magnesium",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "탈은 후 Zn 약 0.5~0.6%를 진공 증류로 제거해 다시 쓴다",
+   "v": "ok",
+   "why": "진공 탈아연 논문의 설명과 같다.",
+   "url": "https://onemine.org/documents/vacuum-dezincing-in-lead-refining",
+   "src": "OneMine(AIME)"
+  },
+  {
+   "claim": "p_i = γ_i·x_i·p_i° 에서 β = γA·pA°/(γB·pB°)",
+   "v": "ok",
+   "why": "증기 조성비를 액상 조성비로 나눈 값",
+   "calc": "(pA/pB)/(xA/xB) = γA·pA°/(γB·pB°)"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "124-4-4",
  "type": "factor",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -33,11 +33,11 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "턴디시 내 용강온도는 몰드로 들어가는 용강의 **과열도(superheat)**를 결정하여 주편의 **응고조직(주상정/등축정 비율)·중심편석·내부크랙·개재물 부상·표면품질**과 조업 안정성(브레이크아웃, 노즐 막힘)에 직접 영향을 준다.\n- 관리 지표는 절대온도가 아니라 **과열도 ΔT = 턴디시 온도 − 액상선 온도**이며, 통상 약 15~30℃ 범위에서 '낮고 일정하게' 유지하는 것이 목표다."
+   "body": "턴디시 내 용강온도는 몰드로 들어가는 용강의 **과열도(superheat)**를 결정하여 주편의 **응고조직(주상정/등축정 비율)·중심편석·내부크랙·개재물 부상·표면품질**과 조업 안정성(브레이크아웃, 노즐 막힘)에 직접 영향을 준다.\n- 관리 지표는 절대온도가 아니라 **과열도 ΔT = 턴디시 온도 − 액상선 온도**이며, 통상 약 15~30℃(강종·단면에 따라 다름, 턴디시 가열 시 20℃ 이하도 가능) 범위에서 '낮고 일정하게' 유지하는 것이 목표다."
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 과열도와 액상선 온도**\n- ΔT(℃) = T_TD − T_L\n- 액상선 경험식(예, 계수는 출처별 상이): T_L ≈ 1536 − (78[%C] + 7.6[%Si] + 4.9[%Mn] + 34[%P] + 38[%S] + 1.5[%Cr] + …)\n- 예: 0.15%C, 0.2%Si, 1.0%Mn 강 → T_L ≈ 1536 − (11.7 + 1.5 + 4.9) ≈ 1518℃ → 목표 T_TD ≈ 1533~1548℃\n\n**(2) 과열도가 응고에 주는 영향**\n- 과열이 크면 응고 전면 앞 액상의 온도구배가 커져 **주상정이 길게 성장**, 과열이 작으면 핵생성이 쉬워 **등축정대가 넓어짐**\n```\n 등축정\n 비율(%)\n   │ ●\n   │   ●\n   │      ●\n   │          ●\n   │               ●  ●\n   └─────────────────────── 과열도 ΔT(℃)\n      10    20    30    40\n  (과열도↑ → 주상정↑·등축정↓ → 중심편석↑)\n```\n- 과열 열량은 몰드·2차냉각에서 제거해야 하므로 과열↑ → 몰드 출구 응고각 두께↓"
+   "body": "**(1) 과열도와 액상선 온도**\n- ΔT(℃) = T_TD − T_L\n- 액상선 경험식(예, 계수는 출처별 상이): T_L ≈ 1536 − (78[%C] + 7.6[%Si] + 4.9[%Mn] + 34[%P] + 38[%S] + 1.5[%Cr] + …)\n- 다른 예(C 0.5% 미만): T_L ≈ 1537 − (73.1[%C] + 14[%Si] + 4[%Mn] + 45[%S] + 30[%P] + …) — 한 식을 골라 일관되게 쓴다\n- 예: 0.15%C, 0.2%Si, 1.0%Mn 강 → T_L ≈ 1536 − (11.7 + 1.5 + 4.9) ≈ 1518℃ → 목표 T_TD ≈ 1533~1548℃\n\n**(2) 과열도가 응고에 주는 영향**\n- 과열이 크면 응고 전면 앞 액상의 온도구배가 커져 **주상정이 길게 성장**, 과열이 작으면 핵생성이 쉬워 **등축정대가 넓어짐**\n```\n 등축정\n 비율(%)\n   │ ●\n   │   ●\n   │      ●\n   │          ●\n   │               ●  ●\n   └─────────────────────── 과열도 ΔT(℃)\n      10    20    30    40\n  (과열도↑ → 주상정↑·등축정↓ → 중심편석↑)\n```\n- 수치 예: 고탄소 레일강 블룸 해석에서 과열도 15→40℃일 때 중심 등축정률 약 45→20%\n- 과열 열량은 몰드·2차냉각에서 제거해야 하므로 과열↑ → 몰드 출구 응고각 두께↓"
   },
   {
    "h": "3. 본론 — 온도 高·低가 주편 품질에 미치는 영향",
@@ -68,48 +68,86 @@
  "theories": [
   {
    "name": "과열도와 응고조직",
-   "summary": "과열도가 슬래브 주상정·등축정 구조에 미치는 영향 실험 연구.",
+   "summary": "과열도가 높으면 주상정이 중심까지 자라고, 낮으면 등축정대가 넓어진다. 등축정이 많을수록 중심편석과 중심기공이 줄어든다.",
    "links": [
     {
-     "title": "The Influence of the Superheat Temperature on the Slab Structure in the Continuous Steel Casting Process (2019, Archives of Metallurgy and Materials, 무료 PDF)",
-     "url": "http://journals.pan.pl/Content/113580/PDF/AMM-2019-4-11-Drozdz.pdf",
-     "source": "Archives of Metallurgy and Materials (오픈액세스)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "턴디시 유동·온도장",
-   "summary": "턴디시 유동제어 장치가 유동과 온도 분포에 미치는 영향.",
-   "links": [
-    {
-     "title": "Effect Of Steel Flow Control Devices On Flow And Temperature Field In The Tundish Of Continuous Casting Machine (2015, Archives of Metallurgy and Materials, 무료 PDF)",
-     "url": "http://journals.pan.pl/Content/89993/PDF/10172%20Volume%2060%20Issue%202-45%20paper.%20pdf.pdf",
-     "source": "Archives of Metallurgy and Materials (오픈액세스)",
-     "verified": "2026-10-03"
+     "title": "Numerical Study on Solidification Behavior and Structure of Continuously Cast U71Mn Steel (2017, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/7/11/483",
+     "source": "MDPI Metals",
+     "verified": "2026-12-27",
+     "why": "과열도 15→40 K에서 등축정률 감소, 저과열의 노즐 막힘 위험"
     },
     {
-     "title": "Wikipedia — Tundish",
-     "url": "https://en.wikipedia.org/wiki/Tundish",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "The Influence of the Superheat Temperature on the Slab Structure in the Continuous Steel Casting Process (2019, Archives of Metallurgy and Materials)",
+     "url": "http://journals.pan.pl/Content/113580/PDF/AMM-2019-4-11-Drozdz.pdf",
+     "source": "폴란드 과학원 학술지",
+     "verified": "2026-12-27",
+     "why": "과열도가 매우 높으면 전부 주상정, 매우 낮으면 전부 등축정이 될 수 있음"
     }
    ]
   },
   {
-   "name": "연속주조 일반",
-   "summary": "연주 공정의 열 제거와 응고 진행.",
+   "name": "액상선 온도와 과열도",
+   "summary": "과열도는 턴디시 용강온도에서 액상선 온도를 뺀 값이다. 액상선 온도는 탄소와 합금 원소가 늘수록 내려가며 경험식으로 구한다.",
    "links": [
     {
-     "title": "위키백과: Continuous casting",
-     "url": "https://en.wikipedia.org/wiki/Continuous_casting",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "BOS User Guide — 액상선 온도 계산식 (steeluniversity)",
+     "url": "https://content.steeluniversity.org/simulators/sc13/bos/help/BOS_User_Guide_EN_ver02.pdf",
+     "source": "steeluniversity (worldsteel)",
+     "verified": "2026-12-27",
+     "why": "탄소 구간별 액상선 온도 경험식"
+    },
+    {
+     "title": "US4756749A Process for control of continuous casting conditions (특허 전문)",
+     "url": "https://patents.google.com/patent/US4756749A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "과열도는 조업이 가능할 만큼 높되 되도록 작아야 하는 이유"
+    }
+   ]
+  },
+  {
+   "name": "저온의 문제 — 노즐 막힘",
+   "summary": "과열도가 낮으면 노즐 안에서 강이 굳어 붙거나 개재물이 쌓여 막힌다. 노즐 예열과 단열로 줄인다.",
+   "links": [
+    {
+     "title": "Nozzle Clogging (IspatGuru)",
+     "url": "https://www.ispatguru.com/nozzle-clogging/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "저과열·예열 부족에 의한 응고 막힘과 개재물 막힘 구분"
+    }
+   ]
+  },
+  {
+   "name": "턴디시 기능과 가열",
+   "summary": "턴디시는 용강을 일정한 유량과 과열도로 몰드에 나누어 주고 개재물을 띄운다. 플라즈마 가열로 온도를 일정하게 유지할 수 있다.",
+   "links": [
+    {
+     "title": "Application of Graphite Electrode Plasma Heating Technology in Continuous Casting (2022, Materials)",
+     "url": "https://www.mdpi.com/1996-1944/15/7/2590",
+     "source": "MDPI Materials",
+     "verified": "2026-12-27",
+     "why": "턴디시 플라즈마 가열로 과열도를 좁은 범위로 제어"
+    },
+    {
+     "title": "Steelmaking Lecture 33: Tundish의 역할 (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture33/33_3.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "과열도 관리가 브레이크아웃 저감에 필요한 이유, 개재물 부상"
+    },
+    {
+     "title": "Effect of Steel Flow Control Devices on Flow and Temperature Field in the Tundish (2015, Archives of Metallurgy and Materials)",
+     "url": "http://journals.pan.pl/Content/89993/PDF/10172%20Volume%2060%20Issue%202-45%20paper.%20pdf.pdf",
+     "source": "폴란드 과학원 학술지",
+     "verified": "2026-12-27",
+     "why": "유동제어 장치가 턴디시 유동·온도 분포에 주는 영향"
     }
    ]
   }
  ],
  "pitfalls": "'온도가 높으면 나쁘다'로만 쓰지 말고 高·低 양쪽 영향을 품질 항목별 표로 대비해야 한다. 주입온도 영향·제어법·과열도 → 103-4-3, 주조속도·온도 → 112-2-2, 노즐 막힘 → 133-1-8 답안 참고.",
  "books": "제강기능장(연속주조·조괴) / 제철제강공학(양훈영)",
- "review_notes": "액상선 온도 경험식의 계수와 적정 과열도 범위(슬래브·빌렛별)를 교재로 대조할 것."
+ "review_notes": "액상선 경험식 계수(78·7.6·4.9 계열)와 저과열 시 오실레이션 마크·훅 서술은 공개 자료로 확인하지 못했으니 교재로 대조할 것."
 }

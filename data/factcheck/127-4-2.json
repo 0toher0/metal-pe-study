@@ -1,0 +1,78 @@
+{
+ "id": "127-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "박슬래브 두께 약 50~100 mm",
+   "v": "ok",
+   "why": "100 mm 미만, 보통 60~80 mm라고 설명. CSP는 50~90 mm",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture34/34_4.htm",
+   "src": "Steelmaking Lecture 34: Thin Slab Casting (NPTEL)"
+  },
+  {
+   "claim": "주조속도 약 4~6 m/min",
+   "v": "ok",
+   "why": "50~55 mm 두께에서 6.0 m/min이 흔하고 CONROLL은 2~4 m/min",
+   "url": "https://www.ispatguru.com/thin-slab-casting-and-rolling/",
+   "src": "Thin Slab Casting and Rolling (IspatGuru)"
+  },
+  {
+   "claim": "박슬래브 60 mm: t_f≈1.15분, L_M≈5.7 m / 220 mm: 15.4분, 18.5 m",
+   "v": "ok",
+   "why": "K=28로 계산. 50 mm·6 m/min이면 4.8 m로 문헌의 4.5~5 m와 맞음",
+   "calc": "(30/28)²×5=5.74 m, (110/28)²×1.2=18.5 m, (25/28)²×6=4.78 m",
+   "url": "https://www.ispatguru.com/thin-slab-casting-and-rolling/",
+   "src": "Thin Slab Casting and Rolling (IspatGuru)"
+  },
+  {
+   "claim": "CSP는 조압연 생략, ISP는 주조 직후 조압연 3기를 둔다",
+   "v": "fix",
+   "was": "박슬래브 연주 전체를 조압연이 없는 공정으로 정의",
+   "why": "ISP는 슬래브가 나오자마자 3기 조압연기로 들어가고 유도가열을 거친다고 설명",
+   "url": "https://www.ispatguru.com/thin-slab-casting-and-rolling/",
+   "src": "Thin Slab Casting and Rolling (IspatGuru)"
+  },
+  {
+   "claim": "강종은 HSLA·IF 등으로 확대, 포정강은 까다로움",
+   "v": "fix",
+   "was": "고청정강·포정강 등은 제약",
+   "why": "현재 저·중·고탄소강, HSLA, 라인파이프, IF강까지 주조한다고 설명",
+   "url": "https://www.ispatguru.com/thin-slab-casting-and-rolling/",
+   "src": "Thin Slab Casting and Rolling (IspatGuru)"
+  },
+  {
+   "claim": "무한 압연으로 약 0.8~1 mm까지 생산",
+   "v": "fix",
+   "was": "약 1 mm 전후",
+   "why": "Arvedi ESP에서 0.8 mm 강판을 생산한다고 설명",
+   "url": "https://www.ispatguru.com/thin-slab-casting-and-rolling/",
+   "src": "Thin Slab Casting and Rolling (IspatGuru)"
+  },
+  {
+   "claim": "깔때기형 몰드는 침지노즐이 들어갈 공간을 만든다",
+   "v": "ok",
+   "why": "몰드 상부를 깔때기 모양으로 벌려 침지노즐을 넣고 중간 이후 평행해진다고 설명",
+   "url": "https://www.ispatguru.com/thin-slab-casting-and-rolling/",
+   "src": "Thin Slab Casting and Rolling (IspatGuru)"
+  },
+  {
+   "claim": "터널로는 온도 균일화와 버퍼 역할",
+   "v": "ok",
+   "why": "온도 균질화와 압연기 정지 때의 완충 시간을 맡는다고 설명",
+   "url": "https://www.ispatguru.com/thin-slab-casting-and-rolling/",
+   "src": "Thin Slab Casting and Rolling (IspatGuru)"
+  },
+  {
+   "claim": "CSP 첫 상업 설비는 1989년 Nucor Crawfordsville",
+   "v": "ok",
+   "why": "1987년 말 발주, 1989년 7월 가동",
+   "url": "https://www.ispatguru.com/thin-slab-casting-and-rolling/",
+   "src": "Thin Slab Casting and Rolling (IspatGuru)"
+  },
+  {
+   "claim": "응고계수 K 통상 25~30 mm/min^½",
+   "v": "open",
+   "why": "문헌 지지 길이와 K=28 계산은 맞지만 범위 자체를 적은 자료는 열어 보지 못함"
+  }
+ ]
+}

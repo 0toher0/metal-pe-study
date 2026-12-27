@@ -1,0 +1,83 @@
+{
+ "id": "100-2-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "FeTiO3 + 2H2SO4 → TiOSO4 + FeSO4 + 2H2O",
+   "v": "ok",
+   "why": "논문에 같은 반응이 있고(산 계수 표기만 누락), 양변 원자 수로 계수 확인",
+   "calc": "좌 Fe1 Ti1 S2 O11 H4 = 우 TiSO5 + FeSO4 + 2H2O",
+   "url": "https://repository.up.ac.za/bitstreams/1ed73eb8-cc52-477b-846c-bf282a776ee1/download",
+   "src": "Titania Recovery from Low-grade Titaniferrous Minerals (2012, 프리토리아대 박사논문)"
+  },
+  {
+   "claim": "Fe2(SO4)3 + Fe → 3FeSO4",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Fe3 S3 O12 = 우 Fe3 S3 O12"
+  },
+  {
+   "claim": "TiOSO4 + (n+1)H2O → TiO2·nH2O + H2SO4",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "O: 5+n+1 = 2+n+4 = n+6, H: 2n+2 = 2n+2"
+  },
+  {
+   "claim": "Fe³⁺를 모두 환원하고 Ti도 일부 Ti³⁺까지 환원해 확인",
+   "v": "ok",
+   "why": "3가 철 환원을 보장하려 소량의 Ti를 3가로 만든다고 나옴",
+   "url": "https://repository.up.ac.za/bitstreams/1ed73eb8-cc52-477b-846c-bf282a776ee1/download",
+   "src": "Titania Recovery from Low-grade Titaniferrous Minerals (2012, 프리토리아대 박사논문)"
+  },
+  {
+   "claim": "소성은 로터리 킬른에서 약 800~1,100℃",
+   "v": "fix",
+   "was": "로터리 킬른 고온 소성(온도 없음)",
+   "why": "답안에 온도가 없어 보탬. 특허에 제품 온도로 나옴",
+   "url": "https://patents.google.com/patent/US4902485A/en",
+   "src": "US4902485A — Process for the production of titanium dioxide pigments"
+  },
+  {
+   "claim": "폐산은 약 20~28% H2SO4, TiO2 1톤당 약 6~9톤이며 70~80%로 재농축",
+   "v": "fix",
+   "was": "폐황산(묽은 산) 다량",
+   "why": "농도·발생량 수치가 없어 보탬",
+   "url": "https://repository.up.ac.za/bitstreams/1ed73eb8-cc52-477b-846c-bf282a776ee1/download",
+   "src": "Titania Recovery from Low-grade Titaniferrous Minerals (2012, 프리토리아대 박사논문)"
+  },
+  {
+   "claim": "녹반은 수처리제·산화철 안료 원료로 쓰거나 배소해 SO2를 회수",
+   "v": "fix",
+   "was": "수처리 응집제·비료·사료 원료로 활용",
+   "why": "자료에서 확인되는 용도로 바꿈. 비료·사료 용도는 녹반에 대해 확인되지 않음",
+   "url": "https://repository.up.ac.za/bitstreams/1ed73eb8-cc52-477b-846c-bf282a776ee1/download",
+   "src": "Titania Recovery from Low-grade Titaniferrous Minerals (2012, 프리토리아대 박사논문)"
+  },
+  {
+   "claim": "녹반은 약 10~20℃로 진공 냉각해 결정화",
+   "v": "ok",
+   "why": "정석 온도와 진공 냉각 방식이 나옴",
+   "url": "https://patents.google.com/patent/US4288418",
+   "src": "US4288418 — Process for manufacturing titanium dioxide"
+  },
+  {
+   "claim": "황산법은 배치식·아나타제 가능, 염소법은 연속식",
+   "v": "ok",
+   "why": "두 공법 비교 서술 확인",
+   "url": "https://en.wikipedia.org/wiki/Titanium_dioxide",
+   "src": "Wikipedia — Titanium dioxide"
+  },
+  {
+   "claim": "가수분해 때 TiO2 핵(시드)을 넣어 수율을 높임",
+   "v": "ok",
+   "why": "핵 첨가 이유가 나옴",
+   "url": "https://repository.up.ac.za/bitstreams/1ed73eb8-cc52-477b-846c-bf282a776ee1/download",
+   "src": "Titania Recovery from Low-grade Titaniferrous Minerals (2012, 프리토리아대 박사논문)"
+  },
+  {
+   "claim": "신규 설비는 염소법 비중이 커지는 추세, 폐산에서 Sc·V 회수 연구",
+   "v": "open",
+   "why": "이번에 연 자료에서 최신 동향 근거를 찾지 못함 — 추가 확인 필요"
+  }
+ ]
+}

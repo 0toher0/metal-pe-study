@@ -1,0 +1,69 @@
+{
+ "id": "112-2-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "FeO/Fe 경계는 온도가 오를수록 필요 %CO가 올라가고, Fe3O4/FeO 경계는 내려간다",
+   "v": "fix",
+   "was": "두 경계선의 기울기를 반대로 그림",
+   "why": "FeO 환원은 발열, Fe3O4 환원은 흡열이므로 르샤틀리에 원리로도 방향이 정해짐",
+   "calc": "FeO/Fe: 700℃ 59%, 1000℃ 70% / Fe3O4/FeO: 700℃ 28%, 1000℃ 14% (표준 ΔG식 계산)"
+  },
+  {
+   "claim": "Boudouard 곡선과의 교점은 약 650℃와 700℃",
+   "v": "ok",
+   "why": "원전 초록은 647℃와 685℃로 보고, 표준 ΔG식 계산도 약 700℃",
+   "url": "https://fischer-tropsch.org/Bureau_of_Mines/abs_of_lit/lit-abs/0100/lit0168.htm",
+   "src": "Baur & Glaessner (1903) 초록"
+  },
+  {
+   "claim": "FeO + CO → Fe + CO2는 약 -17kJ/mol 발열, FeO + C → Fe + CO는 약 +155kJ/mol 흡열",
+   "v": "ok",
+   "why": "두 값과 Boudouard +172.45kJ/mol을 나란히 제시",
+   "url": "https://en.wikipedia.org/wiki/Direct_reduction_(blast_furnace)",
+   "src": "Wikipedia",
+   "calc": "-17.45 + 172.45 = +155.0 kJ/mol (헤스 법칙으로 일치)"
+  },
+  {
+   "claim": "약 570℃ 아래에서는 FeO가 불안정해 Fe3O4가 바로 Fe로 환원된다",
+   "v": "ok",
+   "why": "570℃ 이하의 환원 경로로 설명",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "간접환원은 상부, 약 900~1000℃를 넘으면 직접환원이 우세해진다",
+   "v": "ok",
+   "why": "900~950℃에서 직접환원으로 전환된다고 기술",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "최소 코크스비는 직접·간접환원의 최적 비율에서 얻어진다",
+   "v": "ok",
+   "why": "기존 연구들이 최적 비율에서 최소 코크스 소비가 됨을 보였다고 정리",
+   "url": "https://www.mdpi.com/2227-9717/11/1/79",
+   "src": "Processes (2023)"
+  },
+  {
+   "claim": "직접환원율은 약 0.3~0.5",
+   "v": "fix",
+   "was": "약 0.3~0.45",
+   "why": "직접환원이 FeO→Fe의 약 절반을 맡는다는 자료가 있어 상한을 넓힘",
+   "url": "https://en.wikipedia.org/wiki/Direct_reduction_(blast_furnace)",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "고반응성 코크스로 열보존대 온도를 낮추면 반응 효율이 좋아진다",
+   "v": "ok",
+   "why": "촉매 첨가 코크스 시험 결과로 제시",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9418.pdf",
+   "src": "Nippon Steel Technical Report (2006)"
+  },
+  {
+   "claim": "국내 고로의 직접환원율 통상 범위",
+   "v": "open",
+   "why": "조업 자료를 공개 출처에서 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

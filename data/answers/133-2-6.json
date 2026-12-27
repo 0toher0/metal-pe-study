@@ -2,9 +2,8 @@
  "id": "133-2-6",
  "type": "cause",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
- "review_notes": "Fe3O4 융점(약 1,597℃), 슬래그 Fe/SiO2 적정 범위, 매트 품위와 Fe3O4 생성의 정량 관계, FeS–Fe3O4 반응의 조업 온도 조건은 기억에 의존했으므로 '비철금속 고온제련 원리' 매트 용련 장에서 확인할 것.",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -34,7 +33,7 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "구리 매트 용련(자용로·반사로)과 전로(컨버터) 조업에서 FeS가 산화되어 생긴 FeO가 SiO2와 충분히 결합하지 못하면 더 산화되어 **자철광(magnetite, Fe3O4)**이 된다.\n- Fe3O4는 **융점이 매우 높아(약 1,600℃ 부근)** 슬래그 중에서 고상으로 정출되어 슬래그 점도 상승, 노상·출탕구 축적(build-up), 매트 혼입에 의한 **Cu 손실 증가**를 일으킨다.\n- 따라서 '산소 포텐셜·SiO2·온도·환원'을 조절해 Fe3O4 생성을 억제(또는 적정 수준으로 관리)하는 것이 동 제련 조업의 핵심이다."
+   "body": "구리 매트 용련(자용로·반사로)과 전로(컨버터) 조업에서 FeS가 산화되어 생긴 FeO가 SiO2와 충분히 결합하지 못하면 더 산화되어 **자철광(magnetite, Fe3O4)**이 된다.\n- Fe3O4는 **융점이 매우 높아(약 1,583~1,597℃)** 슬래그 중에서 고상으로 정출되어 슬래그 점도 상승, 노상·출탕구 축적(build-up), 매트 혼입에 의한 **Cu 손실 증가**를 일으킨다.\n- 따라서 '산소 포텐셜·SiO2·온도·환원'을 조절해 Fe3O4 생성을 억제(또는 적정 수준으로 관리)하는 것이 동 제련 조업의 핵심이다."
   },
   {
    "h": "2. 관련 이론",
@@ -46,7 +45,7 @@
   },
   {
    "h": "4. 본론② 억제 조업 방법",
-   "body": "1. **SiO2 용제 적정 배합**: 슬래그 Fe/SiO2 비를 공정별 적정 범위로 관리(규산 부족 금지) → 파얄라이트화\n2. **매트 품위 관리**: 지나친 고품위 매트(과산화) 운전을 피하고 FeS를 적정 잔존 → FeS 환원 반응 활용\n3. **산소량(산소/정광 비) 제어**: 원료 성분 변동에 맞춘 피드포워드·온라인 분석으로 과산화 방지\n4. **조업 온도 확보**: 슬래그 온도를 충분히 높게(통상 약 1,250℃ 이상) 유지 → Fe3O4 용해한도↑\n5. **환원제 투입**: 코크스·석탄·괴탄을 슬래그 면에 투입 — Fe3O4 + C → 3FeO + CO\n6. **교반·가스 배출**: 랜스·풍구 교반으로 반응면 갱신, pSO2 저감\n7. **슬래그 청정로(전기로) 운전**: 전극 가열 + 코크스 환원으로 Fe3O4 환원·Cu 매트 침강 회수\n8. **전로 조업**: slag blow에서 SiO2를 적기 투입, 과취련 금지, 전로 슬래그는 청정로나 선별(부선)로 처리 후 반송\n9. **Fe3O4 정기 측정**: 자기식 분석기로 슬래그 Fe3O4 % 모니터링 → 용제·산소 피드백\n10. **CaO 첨가 / 페라이트 슬래그**: 미쓰비시법 연속 제동로처럼 Cu2O–CaO–Fe3O4계 칼슘 페라이트 슬래그를 쓰면 Fe3O4를 녹여 고상 정출을 피함\n\n| 수단 | 작용 | 대표 반응 |\n|---|---|---|\n| SiO2 배합 | a_FeO↓ | 2FeO + SiO2 → 2FeO·SiO2 |\n| FeS 확보·교반 | 환원 | 3Fe3O4 + FeS → 10FeO + SO2 |\n| 코크스 | 환원 | Fe3O4 + C → 3FeO + CO |\n| 고온 | 용해한도↑ | — |\n| CaO 페라이트 | 용해 | Fe3O4 흡수 |"
+   "body": "1. **SiO2 용제 적정 배합**: 슬래그 Fe/SiO2 비를 공정별 적정 범위로 관리(예: 전로 슬래그 SiO2 약 25%, 1,200℃에서 Fe/SiO2 약 2.0이 자철광·실리카 동시 포화점) → 파얄라이트화\n2. **매트 품위 관리**: 지나친 고품위 매트(과산화) 운전을 피하고 FeS를 적정 잔존 → FeS 환원 반응 활용\n3. **산소량(산소/정광 비) 제어**: 원료 성분 변동에 맞춘 피드포워드·온라인 분석으로 과산화 방지\n4. **조업 온도 확보**: 슬래그 온도를 충분히 높게(통상 약 1,250~1,300℃) 유지 → Fe3O4 용해한도↑\n5. **환원제 투입**: 코크스·석탄·괴탄을 슬래그 면에 투입 — Fe3O4 + C → 3FeO + CO\n6. **교반·가스 배출**: 랜스·풍구 교반으로 반응면 갱신, pSO2 저감\n7. **슬래그 청정로(전기로) 운전**: 전극 가열 + 코크스 환원으로 Fe3O4 환원·Cu 매트 침강 회수\n8. **전로 조업**: slag blow에서 SiO2를 적기 투입, 과취련 금지, 전로 슬래그는 청정로나 선별(부선)로 처리 후 반송\n9. **Fe3O4 정기 측정**: 자기식 분석기로 슬래그 Fe3O4 % 모니터링 → 용제·산소 피드백\n10. **CaO 첨가 / 페라이트 슬래그**: 미쓰비시법 연속 제동로처럼 Cu2O–CaO–Fe2O3계 칼슘 페라이트 슬래그를 쓰면 Fe3O4를 녹여 고상 정출을 피함\n\n| 수단 | 작용 | 대표 반응 |\n|---|---|---|\n| SiO2 배합 | a_FeO↓ | 2FeO + SiO2 → 2FeO·SiO2 |\n| FeS 확보·교반 | 환원 | 3Fe3O4 + FeS → 10FeO + SO2 |\n| 코크스 | 환원 | Fe3O4 + C → 3FeO + CO |\n| 고온 | 용해한도↑ | — |\n| CaO 페라이트 | 용해 | Fe3O4 흡수 |"
   },
   {
    "h": "5. 문제점 및 대책(부작용 관리)",
@@ -68,48 +67,87 @@
  ],
  "theories": [
   {
-   "name": "매트 용련과 슬래그",
-   "summary": "매트(Cu2S-FeS)와 규산철 슬래그의 분리 원리 — Fe3O4가 끼어드는 지점.",
+   "name": "자철광의 생성과 FeS 환원",
+   "summary": "산소가 많고 SiO2가 모자라면 FeO가 Fe3O4까지 산화된다. 매트의 FeS가 이를 다시 FeO로 환원하고, SiO2가 FeO를 붙잡아 반응을 끝까지 끌고 간다.",
    "links": [
     {
-     "title": "Wikipedia — Matte (metallurgy)",
-     "url": "https://en.wikipedia.org/wiki/Matte_(metallurgy)",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Gold Recovery from Smelting Copper Sulfide Concentrate (2024, Processes)",
+     "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+     "source": "MDPI",
+     "verified": "2026-12-27",
+     "why": "FeS + 3Fe3O4 → 10FeO + SO2 식과 자철광이 점도·Cu 손실을 키우는 설명"
     },
     {
-     "title": "Wikipedia — Copper extraction",
-     "url": "https://en.wikipedia.org/wiki/Copper_extraction",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Experimental approach to matte–slag reactions in the flash smelting process (2020, Aalto대)",
+     "url": "https://acris.aalto.fi/ws/portalfiles/portal/41844214/CHEM_Wan_et_al_2020_Experimental_approach_to_matte_slag.pdf",
+     "source": "Aalto University",
+     "verified": "2026-12-27",
+     "why": "자용로 침전조에서의 Fe3O4 환원과 파얄라이트화 반응"
+    }
+   ]
+  },
+  {
+   "name": "용제(SiO2)와 온도 관리",
+   "summary": "규산질 용제는 FeO를 파얄라이트로 묶어 과산화를 막는다. 현장 시험에서 SiO2와 슬래그 온도를 올리자 Fe3O4와 Cu 손실이 함께 줄었다.",
+   "links": [
+    {
+     "title": "Specific Features of Using High-Silica Flux Ore in Copper Smelting Units (2025, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/15/10/1070",
+     "source": "MDPI",
+     "verified": "2026-12-27",
+     "why": "전로 슬래그 SiO2 25%, Fe3O4 30→15%, 슬래그 Cu 10→4.5%"
+    },
+    {
+     "title": "Copper Flash Smelting Process Balance Modeling (2020, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/10/9/1229/htm",
+     "source": "MDPI",
+     "verified": "2026-12-27",
+     "why": "용제가 적으면 자철광이 늘어나는 이유, 자용로 온도 1,250~1,350℃"
+    },
+    {
+     "title": "Matte Converting in Copper Smelting (2018, Aalto대)",
+     "url": "https://acris.aalto.fi/ws/portalfiles/portal/32861341/CHEM_Taskinen_et_al_Copper_Matte_Converting_2018_Mineral_Processing.pdf",
+     "source": "Aalto University",
+     "verified": "2026-12-27",
+     "why": "Fe/SiO2 2.04 동시 포화점, 자철광의 내화물 보호(freeze lining)"
+    }
+   ]
+  },
+  {
+   "name": "칼슘 페라이트 슬래그",
+   "summary": "규산철 슬래그는 3가 철을 조금밖에 못 녹여 자철광이 노바닥에 쌓인다. 칼슘 페라이트 슬래그는 산화철을 많이 녹여 석출을 피한다.",
+   "links": [
+    {
+     "title": "US6843827B2 — Method of smelting copper sulfide concentrate (2005)",
+     "url": "https://patents.google.com/patent/US6843827B2/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "자철광 트러블의 정의, 1,300℃ 이상 승온의 부작용, 미쓰비시법"
+    },
+    {
+     "title": "USRE44850E1 — Process for copper converting",
+     "url": "https://patents.google.com/patent/USRE44850E1/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "칼슘 페라이트 슬래그와 석탄 투입에 의한 자철광 억제"
     }
    ]
   },
   {
    "name": "자철광의 성질",
-   "summary": "Fe3O4의 조성·고융점·자성 — 자기식 측정과 고상 정출의 근거.",
+   "summary": "자철광은 융점이 약 1,590℃로 조업 온도보다 훨씬 높아 고체로 석출된다. 자성이 있어 자기식 측정이 가능하다.",
    "links": [
     {
      "title": "Wikipedia — Magnetite",
      "url": "https://en.wikipedia.org/wiki/Magnetite",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "자용로(플래시) 용련",
-   "summary": "산소부화 고품위 매트 운전이 Fe3O4 관리를 어렵게 만드는 배경.",
-   "links": [
-    {
-     "title": "Wikipedia — Flash smelting",
-     "url": "https://en.wikipedia.org/wiki/Flash_smelting",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "융점 1,583~1,597℃와 자성"
     }
    ]
   }
  ],
  "pitfalls": "폐해만 길게 쓰면 안 된다 — 질문은 '억제 조업 방법'이므로 반응식(파얄라이트화·FeS 환원) 근거와 함께 수단을 나열한다. 폐해 3가지는 112-1-12 문항, 슬래그 조건은 112-3-4·115-3-3 문항과 연결.",
- "books": "비철금속 고온제련 원리"
+ "books": "비철금속 고온제련 원리",
+ "review_notes": "파얄라이트 융점(약 1,200℃ 부근)과 매트 품위–Fe3O4 생성의 정량 관계는 교재에서 확인할 것."
 }

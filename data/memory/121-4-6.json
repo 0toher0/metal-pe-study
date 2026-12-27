@@ -9,9 +9,10 @@
  "formula": "TiCl4(g) + 2Mg(l) → Ti(s) + 2MgCl2(l)",
  "numbers": [
   "Kroll 약 800~900℃",
-  "진공증류 약 1000℃"
+  "진공증류 약 1000℃",
+  "Hunter 1단계 약 200~235℃, 2단계 약 1000℃"
  ],
- "confuse": "Kroll(Mg, 배출+진공증류)과 Hunter(Na, 염산 침출)의 분리 방법이 다르다",
+ "confuse": "Kroll(Mg, 배출+진공증류)과 Hunter(Na, 물·묽은 염산 침출)의 분리 방법이 다르다. OS법·FFC법은 TiCl4가 아니라 TiO2가 원료",
  "recall": [
   "Hunter법에서 NaCl은 어떻게 분리하는가?",
   "용융염 전해법의 전류효율이 낮은 이유는?"

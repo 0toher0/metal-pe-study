@@ -1,0 +1,63 @@
+{
+ "id": "136-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "탕주름: 강괴 둘레를 따라 반복되는 물결 자국",
+   "v": "ok",
+   "why": "주형벽 근처에서 언 층이 연달아 생겨 덮이며 만들어진 둘레 방향 굴곡이라고 정의",
+   "url": "https://www.steeldata.info/macro/demo/data/300.html",
+   "src": "Rippled surface — Ingot defects (Steel Data)"
+  },
+  {
+   "claim": "원인: 저온 주입, 또는 정상 온도에서의 느린 주입",
+   "v": "ok",
+   "why": "두 조건을 대표 원인으로 명시",
+   "url": "https://www.steeldata.info/macro/demo/data/300.html",
+   "src": "Rippled surface — Ingot defects (Steel Data)"
+  },
+  {
+   "claim": "과열도와 주입속도를 높이면 탕주름이 준다",
+   "v": "ok",
+   "why": "상향 주입 실험에서 과열도·주입속도가 커질수록 주름 정도가 감소",
+   "url": "https://etheses.whiterose.ac.uk/id/eprint/14810/1/338202.pdf",
+   "src": "Surface ripple formation in stainless steels — up-hill teeming 실험 (학위논문)"
+  },
+  {
+   "claim": "주형 내면 상태가 상승 탕면에 크고 불균일한 저항을 주면 생긴다",
+   "v": "fix",
+   "was": "주형 온도 과저, 도포제 부적정·불균일만 기재",
+   "why": "주형 표면 상태로 상승하는 용강이 심하고 변동하는 저항을 받을 때도 생긴다고 설명",
+   "url": "https://www.steeldata.info/macro/demo/data/300.html",
+   "src": "Rippled surface — Ingot defects (Steel Data)"
+  },
+  {
+   "claim": "가벼운 탕주름은 결함으로 보지 않기도 하며 심하면 겹침이 된다",
+   "v": "fix",
+   "was": "모든 탕주름을 결함으로 서술",
+   "why": "가벼우면 압연재에 해가 없고, 약한 형태의 겹침으로 본다고 설명",
+   "url": "https://www.steeldata.info/macro/demo/data/300.html",
+   "src": "Rippled surface — Ingot defects (Steel Data)"
+  },
+  {
+   "claim": "오스테나이트계 스테인리스강에서 더 심하다",
+   "v": "fix",
+   "was": "강종 영향 언급 없음",
+   "why": "페라이트계보다 오스테나이트계에서, 고합금일수록 심하다고 보고",
+   "url": "https://etheses.whiterose.ac.uk/id/eprint/14810/1/338202.pdf",
+   "src": "Surface ripple formation in stainless steels — up-hill teeming 실험 (학위논문)"
+  },
+  {
+   "claim": "연주의 오실레이션 마크와 같은 계열의 현상",
+   "v": "ok",
+   "why": "두 현상 모두 메니스커스 응고와 넘침으로 설명",
+   "url": "https://etheses.whiterose.ac.uk/id/eprint/14810/1/338202.pdf",
+   "src": "Surface ripple formation in stainless steels — up-hill teeming 실험 (학위논문)"
+  },
+  {
+   "claim": "탕면 산화막(스컴)의 벽 부착이 원인이 된다",
+   "v": "open",
+   "why": "이번에 연 자료에서 직접 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "127-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "중성 침출 종점은 약 pH 5.0~5.4",
+   "v": "ok",
+   "why": "Zincor 제련소 중성 침출액 pH 5.1~5.3이 범위 안에 듦",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria 학위논문"
+  },
+  {
+   "claim": "Fe²⁺는 MnO2나 산소로 Fe³⁺로 산화한 뒤 침전시킨다",
+   "v": "ok",
+   "why": "두 산화제가 모두 제시됨",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria 학위논문"
+  },
+  {
+   "claim": "2FeSO4 + MnO2 + 2H2SO4 → Fe2(SO4)3 + MnSO4 + 2H2O",
+   "v": "ok",
+   "why": "원자·전자 수지가 맞음",
+   "calc": "양변 Fe 2, Mn 1, S 4, H 4, O 18; Fe 2전자 = Mn 2전자"
+  },
+  {
+   "claim": "Fe2(SO4)3 + 3ZnO + 3H2O → 2Fe(OH)3 + 3ZnSO4",
+   "v": "ok",
+   "why": "원자 수지가 맞음",
+   "calc": "양변 Fe 2, S 3, Zn 3, H 6, O 18"
+  },
+  {
+   "claim": "As·Sb·Ge·Al·In·Ga는 Fe(OH)3와 공침·흡착",
+   "v": "ok",
+   "why": "공침 원소 목록이 본문과 일치",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria 학위논문"
+  },
+  {
+   "claim": "Cu·Cd·Co·Ni는 중화로 안 빠져 아연말 치환으로 넘긴다",
+   "v": "ok",
+   "why": "중성 침출 후 용액에 남는 원소로 설명",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria 학위논문"
+  },
+  {
+   "claim": "Zn은 약 pH 6 이상에서 침전하기 시작",
+   "v": "ok",
+   "why": "약 pH 6.2 이상에서 Zn²⁺ 대신 ZnO 고체가 안정",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrowinning-other-metals/",
+   "src": "UBC 오픈교재 Aqueous Pathways"
+  },
+  {
+   "claim": "중화제로 쓰는 소성광이 원료라 이물이 적다",
+   "v": "ok",
+   "why": "공장에서 소성광을 남은 산의 중화에 사용",
+   "url": "https://archive.epa.gov/epawaste/nonhaz/industrial/special/web/pdf/id4-zin.pdf",
+   "src": "미국 EPA 아연 공정 자료"
+  }
+ ]
+}

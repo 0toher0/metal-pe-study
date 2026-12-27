@@ -1,0 +1,78 @@
+{
+ "id": "100-4-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "MgO가 Al2O3보다 안정해 도표에서 더 아래에 있다",
+   "v": "fix",
+   "was": "개략도에서 MgO를 Al2O3 위에 배치",
+   "why": "25℃ 값을 산소 1몰 기준으로 환산하면 MgO가 더 낮다",
+   "calc": "2×(−569.3) = −1,139 < ⅔×(−1,582.3) = −1,055 kJ/mol O2",
+   "url": "https://en.wikipedia.org/wiki/Standard_Gibbs_free_energy_of_formation",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "ZnO의 탄소 환원은 약 950℃ 이상에서 가능하다",
+   "v": "ok",
+   "why": "도표 해설은 약 1,000℃, 열역학 계산은 약 925℃이다",
+   "calc": "ΔH° 370.4 kJ ÷ ΔS° 0.309 kJ/K ≈ 1,198 K ≈ 925℃",
+   "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "2C + O2 = 2CO 선은 기울기가 음이다",
+   "v": "ok",
+   "why": "기체 몰수가 늘어 ΔS가 양이기 때문이라고 설명한다",
+   "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "약 700℃ 위에서 CO 생성선이 CO2 생성선보다 아래에 온다",
+   "v": "fix",
+   "was": "교차 온도 서술 없음",
+   "why": "탄소 환원력이 커지는 온도 기준을 보탰다",
+   "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "Ti·Cr은 탄소로 환원하면 탄화물이 생긴다",
+   "v": "ok",
+   "why": "두 금속을 예로 들어 다른 환원법을 쓴다고 적는다",
+   "url": "https://en.wikipedia.org/wiki/Carbothermic_reaction",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "WO3는 약 600~1,000℃에서 수소로 환원한다",
+   "v": "fix",
+   "was": "온도 서술 없음",
+   "why": "회전로 환원 온도를 보탰다",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9766879",
+   "src": "PMC"
+  },
+  {
+   "claim": "TiCl4 + 2Mg → Ti + 2MgCl2",
+   "v": "ok",
+   "why": "Kroll법 반응과 같다",
+   "url": "https://en.wikipedia.org/wiki/Kroll_process",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "Pidgeon법은 규소철로 MgO를 진공에서 환원한다",
+   "v": "ok",
+   "why": "규소철과 진공 조건이 같다",
+   "url": "https://en.wikipedia.org/wiki/Pidgeon_process",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "PbS + 2PbO → 3Pb + SO2, Cu2S + 2Cu2O → 6Cu + SO2",
+   "v": "ok",
+   "why": "양변 원자 수가 맞는다",
+   "calc": "Pb3 S1 O2 = Pb3 + S1 O2, Cu6 S1 O2 = Cu6 + S1 O2"
+  },
+  {
+   "claim": "환원방법을 탄소열·가스·금속열·자기·진공으로 나눈다",
+   "v": "open",
+   "why": "이 다섯 갈래로 나눈 공개 자료를 찾지 못했다. 교재 대조 필요"
+  }
+ ]
+}

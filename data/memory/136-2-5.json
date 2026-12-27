@@ -8,9 +8,9 @@
  ],
  "formula": "Al(OH)3 + NaOH → NaAl(OH)4",
  "numbers": [
-  "Bayer 증해: gibbsite 약 140~150℃, boehmite 약 240~250℃",
-  "소결 약 1,200~1,300℃",
-  "하소 통상 약 1,000℃ 이상"
+  "Bayer 증해: gibbsite 약 135~150℃, boehmite 약 205~250℃",
+  "소결 약 1,000~1,200℃",
+  "하소 통상 약 1,000~1,200℃"
  ],
  "confuse": "Bayer는 Si가 DSP로 손실, 소결법은 Ca2SiO4로 고정, 산법은 불용 잔재로 분리(Fe 혼입 주의)",
  "recall": [

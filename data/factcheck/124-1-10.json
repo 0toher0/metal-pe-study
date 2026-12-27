@@ -1,0 +1,63 @@
+{
+ "id": "124-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "E°: Li −3.04, Al −1.66, 물 환원 −0.83 V",
+   "v": "ok",
+   "why": "전극전위 표의 값과 일치",
+   "url": "https://en.wikipedia.org/wiki/Standard_electrode_potential_(data_page)",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "Al·Li은 사실상 유일한 상용법이지만 Mg은 Pidgeon 열환원과 병존하며 세계 생산은 Pidgeon법이 주력",
+   "v": "fix",
+   "was": "용융염 전해가 경금속의 거의 유일한 경로, Pidgeon법은 일부 가능",
+   "why": "Pidgeon법이 세계 Mg 생산을 주도하고 전해는 두 번째로 많이 쓰인다고 나옴",
+   "url": "https://en.wikipedia.org/wiki/Magnesium",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "Al 전해 실제 전력은 약 15 kWh/kg 수준",
+   "v": "ok",
+   "why": "미국 평균 15.0 kWh/kg(2003년). 답안의 하한 13은 이 자료에서 확인하지 못함",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부 (2007)"
+  },
+  {
+   "claim": "Mg 전해 약 12~18 kWh/kg",
+   "v": "ok",
+   "why": "공정별 표에 12~13(Norsk Hydro)에서 18.5(Dow)까지 나옴",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "OSTI 보고서"
+  },
+  {
+   "claim": "Li 전해: LiCl–KCl 공정염 약 400~460℃",
+   "v": "fix",
+   "was": "약 450℃ 한 값만 기재",
+   "why": "공업 조업 범위가 400~460℃, 전력 28~32 kWh/kg로 나옴",
+   "url": "https://patents.google.com/patent/US6770187B1/en",
+   "src": "US6770187B1"
+  },
+  {
+   "claim": "탄소 환원은 Al 약 1,900~2,000℃가 필요하고 Al4C3 슬래그를 거친다",
+   "v": "ok",
+   "why": "2단 반응 온도와 탄화물 생성 설명 확인",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부 (2007)"
+  },
+  {
+   "claim": "Mg 증기는 CO로 재산화되므로 약 1,850℃ 이상 반응 후 급랭이 필요",
+   "v": "ok",
+   "why": "탄소열환원의 재산화와 급랭 필요성을 설명",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "OSTI 보고서"
+  },
+  {
+   "claim": "2Al2O3 + 3C → 4Al + 3CO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Al4 O6 C3 = 우 Al4 + C3 O6"
+  }
+ ]
+}

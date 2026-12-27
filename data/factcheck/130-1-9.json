@@ -1,0 +1,65 @@
+{
+ "id": "130-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "1차 Al 순도 약 99.5~99.9%",
+   "v": "ok",
+   "why": "백과는 99.5~99.8%로 적어 답안의 어림 범위 안에 있다.",
+   "calc": "99.5~99.8 ⊂ 99.5~99.9"
+  },
+  {
+   "claim": "층별 밀도: 합금 2.8~3.1 > 욕 2.5~2.7 > 순 Al 2.3 g/cm³",
+   "v": "fix",
+   "was": "수치 없음",
+   "why": "112-2-4와 같은 특허·문헌 값을 썼다.",
+   "url": "https://patents.google.com/patent/US4222830A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "셀 약 5.5 V, 전력 과거 약 17~18 kWh/kg",
+   "v": "fix",
+   "was": "전력 소비 큼(수치 없음)",
+   "why": "대표값과 검산이 맞는다.",
+   "calc": "2.98×5.5/0.96 = 17.1 kWh/kg",
+   "url": "https://patents.google.com/patent/US4552637A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "편석법 순도 약 3N5~4N6, 전력은 3층법의 약 1/7~1/8",
+   "v": "fix",
+   "was": "99.9~99.99%급",
+   "why": "비교 논문의 수치로 고쳤다. 최근 3층법 전력은 11~13 kWh/kg이다.",
+   "url": "https://icsoba.org/assets/files/publications/2025/Papers/AL24 - Study and Judgement on the Technological Dilemma and Trend of Three-Layer Liquid Electrolysis of Refined Aluminium.pdf",
+   "src": "ICSOBA"
+  },
+  {
+   "claim": "Fe·Si는 k<1, Ti·V·Cr·Zr은 k>1",
+   "v": "ok",
+   "why": "분배계수 표에서 포정형 원소만 1보다 크다.",
+   "url": "https://mdpi.com/2075-4701/7/9/341",
+   "src": "MDPI Metals"
+  },
+  {
+   "claim": "붕소로 Ti·V·Cr·Zr을 침전시킨다",
+   "v": "ok",
+   "why": "B 첨가로 이 원소들을 붕화물로 뺀다.",
+   "url": "https://patents.google.com/patent/US4222830A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "대역정련을 3층 전해와 조합해 5N~6N을 얻는다",
+   "v": "ok",
+   "why": "여러 번 통과시키는 대역용융으로 초고순도를 얻는다고 설명한다.",
+   "url": "https://mdpi.com/2075-4701/7/9/341",
+   "src": "MDPI Metals"
+  },
+  {
+   "claim": "k = Cs/CL",
+   "v": "ok",
+   "why": "고상과 액상의 불순물 농도비로 정의한다.",
+   "url": "https://en.wikipedia.org/wiki/Zone_melting",
+   "src": "Wikipedia (영문)"
+  }
+ ]
+}

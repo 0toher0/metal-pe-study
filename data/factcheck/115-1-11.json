@@ -1,0 +1,64 @@
+{
+ "id": "115-1-11",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "습식 3단계는 침출 → 정액 → 전해채취, 배소는 앞의 전처리",
+   "v": "ok",
+   "why": "배소 후 leaching·purification·electrolysis 순서로 설명(주조를 넣어 4단계로도 셈)",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Wikipedia — Zinc smelting"
+  },
+  {
+   "claim": "2ZnS + 3O2 → 2ZnO + 2SO2",
+   "v": "ok",
+   "why": "본문 반응식과 일치",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Wikipedia — Zinc smelting",
+   "calc": "양변 Zn 2, S 2, O 6"
+  },
+  {
+   "claim": "중성 침출에서 Zn 약 90%가 녹고 나머지는 열산 침출로 회수",
+   "v": "fix",
+   "was": "용해율을 적지 않음",
+   "why": "미국 공장 자료에 중성 약 90%, 열산에서 추가 6~7%로 제시",
+   "url": "https://archive.epa.gov/epawaste/nonhaz/industrial/special/web/pdf/id4-zin.pdf",
+   "src": "미국 EPA 아연 공정 자료"
+  },
+  {
+   "claim": "중성 침출액의 pH는 약 5",
+   "v": "ok",
+   "why": "실제 공장 중성 침출액 pH 5.1~5.3으로 제시",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria 학위논문"
+  },
+  {
+   "claim": "Cu·Cd·Co·Ni는 아연말 치환, Co·Ni에는 활성제 첨가",
+   "v": "ok",
+   "why": "Cu·Cd를 먼저, 이어 안티몬을 넣고 Ni·Co를 제거",
+   "url": "https://archive.epa.gov/epawaste/nonhaz/industrial/special/web/pdf/id4-zin.pdf",
+   "src": "미국 EPA 아연 공정 자료"
+  },
+  {
+   "claim": "전해 온도 약 35~40℃",
+   "v": "ok",
+   "why": "모델링 연구가 35℃ 조건을 사용",
+   "url": "https://iopscience.iop.org/article/10.1149/2.0321815jes",
+   "src": "J. Electrochem. Soc."
+  },
+  {
+   "claim": "Zn SHG 등급은 99.995%",
+   "v": "fix",
+   "was": "음극 Zn 약 99.99%",
+   "why": "음극 순도 99.99%의 근거는 못 찾아 확인된 등급 값으로 바꿈",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Wikipedia — Zinc smelting"
+  },
+  {
+   "claim": "전력 약 3 kWh/kg-Zn",
+   "v": "ok",
+   "why": "패러데이 법칙 계산(3.3 V, 전류효율 90% 가정)",
+   "calc": "2×96485/65.38/3600=0.820 kAh/kg; 0.820×3.3/0.90=3.01"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "103-3-6",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -33,19 +33,19 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "아연 습식제련(배소 → 침출 → 정액 → 전해채취)에서 **정액(solution purification)**은 중성침출액(ZnSO4 용액) 중의 **Zn보다 전기화학적으로 귀한 불순물(Cu·Cd·Co·Ni·Sb·As·Ge 등)**을 전해 전에 ppm~ppb 수준까지 제거하는 공정이다.\n- 이유: 이들이 음극에 석출되면 수소 과전압이 낮아져 H2 발생·아연 재용해가 일어나 **전류효율이 급락**하고 음극 아연 품질이 떨어진다."
+   "body": "아연 습식제련(배소 → 침출 → 정액 → 전해채취)에서 **정액(solution purification)**은 중성침출액(ZnSO4 용액) 중의 **Zn보다 전기화학적으로 귀한 불순물(Cu·Cd·Co·Ni·Sb·As·Ge 등)**을 전해 전에 ppm~ppb 수준까지 제거하는 공정이다.\n- 이유: Cu·Co·Ni·Sb·Ge 등은 음극의 수소 과전압을 낮춰 H2 발생·아연 재용해를 일으켜 **전류효율을 떨어뜨리고**, Cd·Pb는 아연과 함께 석출해 **음극 아연 품질**을 떨어뜨린다."
   },
   {
    "h": "2. 관련 이론 — 시멘테이션(치환석출)",
-   "body": "**(1) 표준전극전위(25℃, 약값)**\n\n| 반쪽반응 | E°(V) |\n|---|---|\n| Zn2+ + 2e = Zn | −0.76 |\n| Cd2+ + 2e = Cd | −0.40 |\n| Co2+ + 2e = Co | −0.28 |\n| Ni2+ + 2e = Ni | −0.26 |\n| Cu2+ + 2e = Cu | +0.34 |\n\n**(2) 아연말 치환 반응**\n- Zn + Cu2+ = Zn2+ + Cu\n- Zn + Cd2+ = Zn2+ + Cd\n- Zn + Co2+ = Zn2+ + Co (열역학적으로 가능하나 Co 석출 과전압이 커서 매우 느림)\n- 구동력: ΔG = −nFΔE  → 전위차가 클수록 유리(Cu > Cd > Ni·Co)\n\n**(3) 활성제의 역할**\n- Co·Ni는 As2O3 또는 Sb2O3(주석산안티몬 등)와 소량 Cu2+를 넣어 Cu-As(Sb)-Co 화합물 형태로 석출시켜야 속도가 확보된다(고온 약 80~90℃)."
+   "body": "**(1) 표준전극전위(25℃, 약값)**\n\n| 반쪽반응 | E°(V) |\n|---|---|\n| Zn2+ + 2e = Zn | −0.76 |\n| Cd2+ + 2e = Cd | −0.40 |\n| Co2+ + 2e = Co | −0.28 |\n| Ni2+ + 2e = Ni | −0.26 |\n| Cu2+ + 2e = Cu | +0.34 |\n\n**(2) 아연말 치환 반응**\n- Zn + Cu2+ = Zn2+ + Cu\n- Zn + Cd2+ = Zn2+ + Cd\n- Zn + Co2+ = Zn2+ + Co (열역학적으로 가능하나 Co 석출 과전압이 커서 매우 느림)\n- 구동력: ΔG = −nFΔE  → 전위차가 클수록 유리(Cu 1.10 V > Ni 0.51 V > Co 0.48 V > Cd 0.36 V)\n- 그러나 **실제 난이도는 속도가 결정**: Cu·Cd는 물질전달 율속이라 빠르고, Co·Ni는 표면반응 율속이라 느리며 고농도 Zn2+가 더 방해한다. Cd는 빠르지만 전위차가 작아 **재용해하기 쉽다**.\n\n**(3) 활성제의 역할**\n- Co·Ni는 As2O3 또는 Sb2O3(주석산안티몬 등)와 소량 Cu2+를 넣어 Cu-As(Sb)-Co 화합물 형태로 석출시켜야 속도가 확보된다(고온 약 80~90℃)."
   },
   {
    "h": "3. 본론 — 중성침출 후 정액 공정",
-   "body": "**(1) 공정 흐름**\n```\n 중성침출액(pH 약 5, Fe(OH)3로 Fe·As·Sb·Ge 일부 공침 제거)\n     |\n     v  [1단] 아연말 첨가, 약 50~60℃\n  Cu·Cd 제거 ---> Cu-Cd 케이크 (Cd 회수공장)\n     |\n     v  [2단] 아연말 + As2O3(또는 Sb2O3) + Cu2+, 약 80~90℃\n  Co·Ni(·Ge·Sb) 제거 ---> Co 케이크\n     |\n     v  [3단] 소량 아연말(폴리싱), 저온\n  재용해된 Cd 등 최종 제거\n     |\n     v  여과(필터프레스) -> 냉각 -> 신액 -> 전해채취\n```\n\n**(2) 단계별 정리**\n\n| 단계 | 대상 | 조건(통상) | 요점 |\n|---|---|---|---|\n| 중성침출 말기 | Fe, As, Sb, Ge, Al | pH 약 5, 산화제(MnO2·공기) | Fe3+ 가수분해 공침 |\n| 1단 정액 | Cu, Cd | 아연말, 중온 | 전위차 큼 → 쉽게 제거 |\n| 2단 정액 | Co, Ni | 아연말 + As/Sb 활성제, 고온 | 가장 어려운 단계 |\n| 3단 정액 | 잔류 Cd | 소량 아연말, 저온 | 고온에서 Cd 재용해 방지 |\n| 기타 | Cl, F, Mn, Mg | Cu2Cl2 침전·블리드 등 | 음극 박리·양극 부식 관리 |\n\n- 2단·3단 순서를 바꾼 '역안티몬법'(저온 Cu·Cd → 고온 Co) 등 공장별 변형이 있다.\n- 정액 케이크는 Cu·Cd·Co를 함유하므로 별도 처리해 유가금속으로 회수한다.\n\n**(3) 관리 지표**\n- 정액 후 신액에서 Cu·Cd·Co는 통상 mg/L 이하, Sb·Ge는 그보다 훨씬 낮게 관리(수치는 공장 기준)\n- 아연말 원단위, 반응조 온도·pH·ORP, 여액 분석 결과로 종점 판단"
+   "body": "**(1) 공정 흐름**\n```\n 중성침출액(pH 약 5, Fe(OH)3로 Fe·As·Sb·Ge 일부 공침 제거)\n     |\n     v  [1단] 아연말 첨가, 약 50~65℃\n  Cu(+Cd) 제거 ---> Cu(-Cd) 케이크 (Cu·Cd 회수)\n     |\n     v  [2단] 아연말 + As2O3(또는 Sb2O3) + Cu2+, 약 70~95℃\n  Co·Ni(·Ge·Sb) 제거 ---> Co 케이크\n     |\n     v  [3단] 아연말, 약 60~65℃\n  남은 Cd·재용해된 Cd 최종 제거\n     |\n     v  여과(필터프레스) -> 냉각 -> 신액 -> 전해채취\n```\n\n**(2) 단계별 정리**\n\n| 단계 | 대상 | 조건(통상) | 요점 |\n|---|---|---|---|\n| 중성침출 말기 | Fe, As, Sb, Ge, Al | pH 약 5, 산화제(MnO2·공기) | Fe3+ 가수분해 공침 |\n| 1단 정액 | Cu(+Cd) | 아연말, 약 50~65℃ | 물질전달 율속 → 빠르게 제거 |\n| 2단 정액 | Co, Ni | 아연말 + As/Sb 활성제, 고온 | 가장 어려운 단계 |\n| 3단 정액 | Cd | 아연말, 약 60~65℃ | 고온에서 재용해하므로 온도를 낮춰 마지막에 제거 |\n| 기타 | Cl, F, Mn, Mg | Cu2Cl2 침전·블리드 등 | 음극 박리·양극 부식 관리 |\n\n- 공장별 변형: 저온에서 Cu·Cd(·Ni)를 먼저 함께 빼고 → 고온에서 Co를 활성제로 빼는 순서도 쓴다.\n- 정액 케이크는 Cu·Cd·Co를 함유하므로 별도 처리해 유가금속으로 회수한다.\n\n**(3) 관리 지표**\n- 정액 후 신액에서 Cu·Cd·Co는 통상 mg/L 이하, Sb·Ge는 그보다 훨씬 낮게 관리(수치는 공장 기준)\n- 아연말 원단위, 반응조 온도·pH·ORP, 여액 분석 결과로 종점 판단"
   },
   {
    "h": "4. 문제점 및 대책",
-   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| Co 제거 불량 | 석출 과전압, 활성제 부족 | As/Sb·Cu2+ 첨가량 최적화, 고온 유지, 체류시간 확보 |\n| Cd 재용해 | 고온·산성에서 석출 Cd 역용해 | 저온 최종 정액, 신속 여과 |\n| 아연말 과다 소비 | 표면 산화, 입도 조대, H2 발생 | 미분 아연말, pH 관리, 다단 향류 사용 |\n| AsH3(아르신) 발생 | As 활성제 + 산성 + Zn | 배기·가스 감시, Sb계 활성제 전환 |\n| Ge·Sb 잔류 | 중성침출 Fe 공침 부족 | 중성침출 Fe/불순물 비 관리 |\n| 전해 이상(박리·부식) | Cl·F 잔류 | 배소 단계 탈할로겐, Cl 제거 공정 |"
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| Co 제거 불량 | 석출 과전압, 활성제 부족 | As/Sb·Cu2+ 첨가량 최적화, 고온 유지, 체류시간 확보 |\n| Cd 재용해 | 고온·산성에서 석출 Cd 역용해 | 저온 최종 정액, 신속 여과 |\n| 아연말 과다 소비 | 표면 산화, 입도 조대, H2 발생 | 미분 아연말, pH 관리, 다단 향류 사용 |\n| AsH3(아르신) 발생 | As 활성제 + Zn 과잉(혼합전위 저하) | 배기·가스 감시, Sb계 활성제 전환 |\n| Ge·Sb 잔류 | 중성침출 Fe 공침 부족 | 중성침출 Fe/불순물 비 관리 |\n| 전해 이상(박리·부식) | Cl·F 잔류 | 배소 단계 탈할로겐, Cl 제거 공정 |"
   },
   {
    "h": "5. 최신 동향",
@@ -53,7 +53,7 @@
   },
   {
    "h": "6. 결론(기술사 의견)",
-   "body": "- 정액은 전해채취의 전류효율과 전력 원단위를 결정하는 공정으로, '쉬운 Cu·Cd → 어려운 Co·Ni → 재용해 Cd' 순으로 온도를 달리하는 다단 관리가 핵심이다.\n- 현장에서는 중성침출의 Fe 공침 조건부터 함께 관리해야 정액 부하와 아연말 소비가 줄어든다."
+   "body": "- 정액은 전해채취의 전류효율과 전력 원단위를 결정하는 공정으로, '빠른 Cu(·Cd) → 느린 Co·Ni(고온·활성제) → 재용해 쉬운 Cd(저온)' 순으로 온도를 달리하는 다단 관리가 핵심이다.\n- 현장에서는 중성침출의 Fe 공침 조건부터 함께 관리해야 정액 부하와 아연말 소비가 줄어든다."
   }
  ],
  "keywords": [
@@ -66,37 +66,53 @@
  ],
  "theories": [
   {
-   "name": "아연 습식제련 흐름",
-   "summary": "배소 → 중성/산성 침출 → 철 제거 → 아연말 정액 → 전해채취의 전체 흐름.",
+   "name": "아연말 시멘테이션과 전위",
+   "summary": "아연보다 귀한 금속 이온은 아연말에 전자를 받아 금속으로 석출한다. 전위차는 가능 여부를, 물질전달과 표면반응은 실제 속도를 정한다.",
+   "links": [
+    {
+     "title": "Optimisation of the purification process of a zinc sulfate leach solution for zinc electrowinning (2014, 석사논문)",
+     "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+     "source": "University of Pretoria",
+     "verified": "2026-12-27",
+     "why": "E°·전지전위 표, Cu·Cd는 물질전달, Co·Ni는 화학반응 지배라는 설명과 조업 온도"
+    },
+    {
+     "title": "Wikipedia — Standard electrode potential (data page)",
+     "url": "https://en.wikipedia.org/wiki/Standard_electrode_potential_(data_page)",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "Zn·Cd·Co·Ni·Cu 표준전극전위 값"
+    }
+   ]
+  },
+  {
+   "name": "정액의 위치와 목적",
+   "summary": "배소 → 침출 → 정액 → 전해채취 중 전해 직전 단계다. 남은 불순물은 수소 발생으로 전류효율을 낮추거나 음극 아연을 오염시킨다.",
    "links": [
     {
      "title": "Wikipedia — Zinc smelting",
      "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    },
-    {
-     "title": "위키백과: Hydrometallurgy",
-     "url": "https://en.wikipedia.org/wiki/Hydrometallurgy",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "아연말 정액의 온도 범위와 정액 후 불순물 0.05 mg/L 미만"
     }
    ]
   },
   {
-   "name": "중성침출의 Fe 제거(가수분해)",
-   "summary": "Fe3+ 침전과 공침 — 정액 앞단 처리. 침전물(자로사이트) 생성.",
+   "name": "중성침출의 철 공침",
+   "summary": "정액 앞에서 Fe3+를 가라앉히며 As·Sb·Ge를 함께 뺀다. 이 단계가 부실하면 정액 부하와 전해 불량이 커진다.",
    "links": [
     {
-     "title": "Wikipedia — Jarosite",
-     "url": "https://en.wikipedia.org/wiki/Jarosite",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Review of the iron recovery processes from laden leach liquors in hydrometallurgy (2020)",
+     "url": "https://zenodo.org/records/4270054/files/Georgiev,%20P.,%20M.-F.%20Ivanova,%20M.%20Nicolova,%20I.%20Spasova,%20S.%20Groudev.%20Review%20of%20the%20iron%20recovery%20processes%20from%20laden%20leach%20liquors%20in%20hydrometallurgy.pdf",
+     "source": "Zenodo (무료 PDF)",
+     "verified": "2026-12-27",
+     "why": "철 침전 공정별 조건과 공침 손실"
     }
    ]
   }
  ],
  "pitfalls": "정액을 '여과'로만 쓰면 감점 — 아연말 치환 반응식, 전위 표, 단계별 온도 차이(Co 고온·Cd 저온)가 핵심이다. Fe 산화 이유 → 97-2-4, 공침 → 133-1-12, 자로사이트법 → 127-2-2 답안 참고.",
  "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고",
- "review_notes": "정액 단계별 온도(1단·2단·3단), 활성제(As2O3 vs Sb2O3) 조합과 역안티몬법 명칭·순서를 아연 제련 교재로 대조할 것."
+ "review_notes": "'역안티몬법' 명칭과 순서(근거 자료를 못 찾아 답안에서 뺌), 신액의 Sb·Ge 관리 수치를 교재에서 확인."
 }

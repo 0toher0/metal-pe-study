@@ -1,0 +1,64 @@
+{
+ "id": "106-1-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "기능은 단열·산화 방지·개재물 흡수·윤활·전열 제어의 5가지",
+   "v": "ok",
+   "why": "논문 서론의 기능 목록과 일치",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/56/1/56_ISIJINT-2015-355/_pdf",
+   "src": "Structure and Properties of Slags Used in the Continuous Casting of Steel: Part  — ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "층 구조는 분말층·소결층·(반용융층)·용융층",
+   "v": "ok",
+   "why": "해설의 층 구분과 일치, 반용융층을 추가",
+   "url": "https://www.ispatguru.com/continuous-casting-mould-powders/",
+   "src": "Continuous Casting Mould Powders — IspatGuru"
+  },
+  {
+   "claim": "배합한 탄소가 용융 속도를 조절한다",
+   "v": "ok",
+   "why": "탄소 입자의 역할로 설명됨",
+   "url": "https://www.ispatguru.com/continuous-casting-mould-powders/",
+   "src": "Continuous Casting Mould Powders — IspatGuru"
+  },
+  {
+   "claim": "염기도는 강종에 따라 약 0.6~1.35",
+   "v": "fix",
+   "why": "고탄소 빌릿은 낮고 중탄소·포정 슬래브는 높음",
+   "was": "통상 약 0.8~1.2",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/56/1/56_ISIJINT-2015-355/_pdf",
+   "src": "Structure and Properties of Slags Used in the Continuous Casting of Steel: Part  — ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "슬래그 혼입은 점도가 낮거나 탕면 유속이 클 때 생긴다",
+   "v": "fix",
+   "why": "소비량이 아니라 점도·유속이 원인이고 점도와 소비량은 상충",
+   "was": "소비량이 과다하면 슬래그 혼입 결함",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/56/1/56_ISIJINT-2015-355/_pdf",
+   "src": "Structure and Properties of Slags Used in the Continuous Casting of Steel: Part  — ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "결정질 필름은 전열을 줄이고 유리질은 윤활에 유리하다",
+   "v": "ok",
+   "why": "결정화와 전열·윤활의 관계가 설명됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/56/1/56_ISIJINT-2015-355/_pdf",
+   "src": "Structure and Properties of Slags Used in the Continuous Casting of Steel: Part  — ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "Al2O3를 흡수하면 파우더 점도가 올라간다",
+   "v": "ok",
+   "why": "조성별 영향 표에 Al2O3 증가 시 점도 상승으로 나옴",
+   "url": "https://www.ispatguru.com/continuous-casting-mould-powders/",
+   "src": "Continuous Casting Mould Powders — IspatGuru"
+  },
+  {
+   "claim": "C 약 0.1% 부근 포정강은 균열에 민감하다",
+   "v": "ok",
+   "why": "0.09~0.17% 범위의 균열 민감성이 설명됨",
+   "url": "https://www.mdpi.com/2079-6412/12/1/15",
+   "src": "Study of Crack Sensitivity of Peritectic Steels — Coatings (MDPI, 오픈액세스)"
+  }
+ ]
+}

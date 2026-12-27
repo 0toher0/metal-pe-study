@@ -1,0 +1,78 @@
+{
+ "id": "121-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "OS법은 TiO2를 Ca로 환원하고 CaO를 전해해 Ca를 재생한다",
+   "v": "fix",
+   "why": "리뷰의 OS법 식은 TiO2 + 2Ca와 CaO 전해임",
+   "url": "https://par.nsf.gov/servlets/purl/10248468",
+   "src": "티타늄 추출·저가 제조 공정 리뷰 (2021, Journal of The Electrochemical Society 168 042502)",
+   "was": "TiCl4를 Ca로 환원하고 CaCl2를 전해 재생하는 OS법"
+  },
+  {
+   "claim": "CaCl2 전해로 만든 Ca로 TiCl4를 같은 조에서 환원하는 방식이 연구됐다",
+   "v": "ok",
+   "why": "논문 제목·초록과 일치",
+   "url": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/50033/1/ECST16-49_265-270.pdf",
+   "src": "Calciothermic Reduction of TiCl4 Gas during the Electrolysis of CaCl2 Melt (2009, ECS Transactions)"
+  },
+  {
+   "claim": "Hunter 1단계 약 200~235℃",
+   "v": "fix",
+   "why": "235℃에서 연속 반응으로 나옴",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "저온"
+  },
+  {
+   "claim": "Hunter 2단계 약 1000℃",
+   "v": "fix",
+   "why": "1000℃ 반응용기에서 Na로 완결",
+   "url": "https://www.mdpi.com/1996-1944/18/3/525",
+   "src": "Electrolytic Routes to Titanium (2025, Materials 18(3) 525)",
+   "was": "고온"
+  },
+  {
+   "claim": "전해 음극 환원은 다가 Ti 이온을 거쳐 단계적으로 진행",
+   "v": "ok",
+   "why": "염화물 욕에서 2~3단 환원 연구들이 정리돼 있음",
+   "url": "https://par.nsf.gov/servlets/purl/10248468",
+   "src": "티타늄 추출·저가 제조 공정 리뷰 (2021, Journal of The Electrochemical Society 168 042502)"
+  },
+  {
+   "claim": "전해법은 수지상 석출과 낮은 전류효율이 문제",
+   "v": "ok",
+   "why": "전류효율 23.74~64.40%, 수지상 구조로 보고됨",
+   "url": "https://par.nsf.gov/servlets/purl/10248468",
+   "src": "티타늄 추출·저가 제조 공정 리뷰 (2021, Journal of The Electrochemical Society 168 042502)"
+  },
+  {
+   "claim": "FFC법은 CaCl2 용융염에서 산화물을 직접 전해 환원",
+   "v": "ok",
+   "why": "공정 설명과 일치(약 900~1100℃)",
+   "url": "https://en.wikipedia.org/wiki/FFC_Cambridge_process",
+   "src": "위키백과: FFC Cambridge process"
+  },
+  {
+   "claim": "TiCl4 + 4Na → Ti + 4NaCl, TiCl4 + 2Mg → Ti + 2MgCl2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "calc": "Ti1 Cl4 Na4 / Ti1 Cl4 Mg2"
+  },
+  {
+   "claim": "Hunter Ti는 Fe 농도가 낮다",
+   "v": "ok",
+   "why": "낮은 온도 반응이라 용기 오염이 적다고 설명",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)"
+  },
+  {
+   "claim": "염화물 안정도 NaCl ≈ CaCl2 > MgCl2 > TiCl2 > TiCl4의 세부 순서",
+   "v": "open",
+   "why": "이번에 연 자료에 비교 그래프가 없음 — 교재 엘링감도로 확인"
+  }
+ ]
+}

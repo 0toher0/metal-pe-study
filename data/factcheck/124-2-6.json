@@ -1,0 +1,73 @@
+{
+ "id": "124-2-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "V_cell = E_rev + η_a + η_c + IR",
+   "v": "ok",
+   "why": "공개 교재의 식과 같은 구성이다.",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrowinning-fundamentals/",
+   "src": "BCcampus"
+  },
+  {
+   "claim": "Cu 전해채취 이론 분해전압 약 0.89 V",
+   "v": "ok",
+   "why": "리뷰 논문 값과 같다.",
+   "calc": "1.23 − 0.34 = 0.89 V",
+   "url": "https://mdpi.com/2075-163X/15/9/957",
+   "src": "MDPI Minerals"
+  },
+  {
+   "claim": "전해채취 셀 전압 약 1.8~2.2 V",
+   "v": "fix",
+   "was": "약 1.8~2.5 V",
+   "why": "항목별 합이 약 2 V이고 공업 범위를 1.8~2.2 V로 적는다.",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrowinning-fundamentals/",
+   "src": "BCcampus"
+  },
+  {
+   "claim": "채취의 IR은 기포·극간·접점 저항에서 온다",
+   "v": "fix",
+   "was": "산 농도 증가로 IR 추가",
+   "why": "산 농도가 오르면 전도도가 좋아져 IR은 오히려 줄어든다. 저항 항은 0.5~0.6 V다.",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrowinning-fundamentals/",
+   "src": "BCcampus"
+  },
+  {
+   "claim": "전해정련 셀 전압 약 0.25~0.3 V가 전형값",
+   "v": "ok",
+   "why": "욕 0.11~0.13, 음극 0.04~0.08, 접점 0.03~0.06, 양극 0.01 V 이하로 나눈다.",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrorefining-23/",
+   "src": "BCcampus"
+  },
+  {
+   "claim": "Fe²⁺ 산화로 바꾸면 이론 전압이 약 0.43 V로 준다",
+   "v": "fix",
+   "was": "수치 없음",
+   "why": "Fe³⁺/Fe²⁺ 0.77 V를 양극 반응으로 쓴다.",
+   "calc": "0.77 − 0.34 = 0.43 V",
+   "url": "https://patents.google.com/patent/US7704354B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "Cu 1 kg에 약 843 Ah",
+   "v": "ok",
+   "why": "패러데이 법칙 검산",
+   "calc": "2×96485×1000/63.55/3600 = 843 Ah"
+  },
+  {
+   "claim": "전해정련 약 0.27 kWh/kg",
+   "v": "ok",
+   "why": "공개 교재의 220~270 kWh/t와 맞는다.",
+   "calc": "0.3×843/0.95 = 266 Wh/kg",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrorefining-23/",
+   "src": "BCcampus"
+  },
+  {
+   "claim": "전해채취 약 1.9 kWh/kg, 정련의 약 7배",
+   "v": "ok",
+   "why": "검산이 맞다",
+   "calc": "2.0×843/0.90 = 1873 Wh/kg, 1873/266 = 7.0"
+  }
+ ]
+}

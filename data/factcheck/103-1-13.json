@@ -1,0 +1,68 @@
+{
+ "id": "103-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Fe는 묽은 질산에 녹고 진한 질산에서는 부동태",
+   "v": "ok",
+   "why": "같은 예로 부동태를 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113108051/module3/lecture20.pdf",
+   "src": "NPTEL Lecture 20"
+  },
+  {
+   "claim": "icrit에 도달하는 전위는 부동태화 전위 Epp",
+   "v": "fix",
+   "was": "icrit 지점을 Flade 전위로 표시",
+   "why": "Flade 전위와 부동태화 전위를 구분해 곡선을 다시 그림",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113108051/module3/lecture20.pdf",
+   "src": "NPTEL Lecture 20"
+  },
+  {
+   "claim": "Flade 전위는 전류를 끊은 뒤 부동태가 풀리기 직전의 전위",
+   "v": "ok",
+   "why": "같은 정의와 산도에 따른 이동을 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113108051/module3/lecture20.pdf",
+   "src": "NPTEL Lecture 20"
+  },
+  {
+   "claim": "원인은 산화피막설과 흡착설로 설명",
+   "v": "ok",
+   "why": "두 이론을 소개",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113108051/module3/lecture22.pdf",
+   "src": "NPTEL Lecture 22"
+  },
+  {
+   "claim": "Cl⁻와 온도 상승은 부동태에 해롭고 Cr·Ni·Mo는 유리",
+   "v": "ok",
+   "why": "합금원소가 icrit를 낮춘다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113108051/module3/lecture22.pdf",
+   "src": "NPTEL Lecture 22"
+  },
+  {
+   "claim": "스테인리스강은 Cr 약 10.5% 이상",
+   "v": "fix",
+   "was": "약 11% 이상",
+   "why": "정의상 최소 Cr 함량 10.5%",
+   "url": "https://en.wikipedia.org/wiki/Stainless_steel",
+   "src": "Wikipedia — Stainless steel"
+  },
+  {
+   "claim": "Cu 양극 부동태는 슬라임 구조와 산화구리 피막에 관련",
+   "v": "ok",
+   "why": "초록에서 같은 원인을 다룸",
+   "url": "https://www.osti.gov/biblio/404369",
+   "src": "OSTI.GOV"
+  },
+  {
+   "claim": "2Fe + 3H2O → Fe2O3 + 6H⁺ + 6e⁻",
+   "v": "ok",
+   "why": "원자·전하 검산",
+   "calc": "Fe 2, O 3, H 6 동일; 전하 0 = +6−6"
+  },
+  {
+   "claim": "Au 양극의 AgCl 피막, Ni 양극의 Cl⁻ 첨가 효과",
+   "v": "open",
+   "why": "공개 본문에서 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "hook": "스파이스 = As·Sb가 Fe·Ni·Co·Cu와 결합한 별도 용융상 (고As·저S·환원성에서 생성)",
  "core": [
   "스파이스는 Fe·Co·Ni·Cu + As·Sb 금속간 화합물 용융상",
-  "S가 부족하고 As·Sb가 남을수록 생성",
+  "S가 부족하고 As·Sb가 남을수록 생성(As는 대부분 스파이스, Sb는 스파이스·조연에 나뉨)",
   "As는 산화 배소로 휘발, 최종은 스코로다이트로 고정"
  ],
  "formula": "x Fe(Cu·Ni·Co) + y As(Sb) → Me_xAs_y (Me_xSb_y)",

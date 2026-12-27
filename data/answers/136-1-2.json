@@ -2,8 +2,8 @@
  "id": "136-1-2",
  "type": "compare",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,18 +29,18 @@
   },
   {
    "h": "2. 원리",
-   "body": "**① 전해법**\n- 음극: Mg²⁺ + 2e⁻ → Mg(l),  양극(흑연): 2Cl⁻ → Cl2(g) + 2e⁻\n- 전체: MgCl2(l) → Mg(l) + Cl2(g)  — 욕은 NaCl·KCl·CaCl2 등 혼합 염화물, Mg가 욕보다 가벼워 표면에 부상\n- 핵심: MgCl2의 **완전 탈수**(수분이 있으면 MgO·MgOHCl 생성 → 전류효율·양극 손상)\n\n**② 열환원법(Pidgeon법)**\n- 2(MgO·CaO)(s) + Si(Fe)(s) → 2Mg(g) + Ca2SiO4(s) + Fe\n- 표준상태에서는 불리한 반응이지만 **진공으로 Mg 증기 분압을 낮추고**, CaO가 SiO2를 Ca2SiO4로 고정해 반응을 진행시킴\n\n```\n [전해법]  마그네사이트·해수·간수 → MgCl2 제조·탈수 → 용융염 전해(약 700~750℃) → Mg(욕 위로 부상) + Cl2(재순환)\n [열환원법] 돌로마이트 → 하소(MgO·CaO) → FeSi와 성형 → 진공 레토르트(약 1,200℃) → Mg 증기 → 응축기(크라운)\n```"
+   "body": "**① 전해법**\n- 음극: Mg²⁺ + 2e⁻ → Mg(l),  양극(흑연): 2Cl⁻ → Cl2(g) + 2e⁻\n- 전체: MgCl2(l) → Mg(l) + Cl2(g)  — 욕은 NaCl·KCl·CaCl2 등 혼합 염화물, Mg가 욕보다 가벼워 표면에 부상\n- 핵심: MgCl2의 **완전 탈수**(수분이 있으면 MgO·MgOHCl 생성 → 전류효율·양극 손상)\n\n**② 열환원법(Pidgeon법)**\n- 2(MgO·CaO)(s) + Si(Fe)(s) → 2Mg(g) + Ca2SiO4(s) + Fe\n- 표준상태에서는 불리한 반응이지만 **진공으로 Mg 증기 분압을 낮추고**, CaO가 SiO2를 Ca2SiO4로 고정해 반응을 진행시킴\n\n```\n [전해법]  마그네사이트·해수·간수 → MgCl2 제조·탈수 → 용융염 전해(약 650~750℃) → Mg(욕 위로 부상) + Cl2(재순환)\n [열환원법] 돌로마이트 → 하소(MgO·CaO) → FeSi와 성형 → 진공 레토르트(약 1,200℃) → Mg 증기 → 응축기(크라운)\n```"
   },
   {
    "h": "3. 비교",
-   "body": "| 항목 | 전해법(MgCl2 전해) | 열환원법(Pidgeon법) |\n|---|---|---|\n| 원료 | 무수 MgCl2 (해수·간수·마그네사이트 염소화) | 하소 돌로마이트(MgO·CaO) |\n| 반응 | MgCl2 → Mg + Cl2 | 2(MgO·CaO) + Si(Fe) → 2Mg(g) + Ca2SiO4 |\n| 온도·분위기 | 약 700~750℃, 용융 염화물 욕 | 약 1,150~1,200℃, 진공(수 Pa~수십 Pa) |\n| 에너지 | 전력 위주, 원단위 상대적으로 낮음 | 석탄·가스 가열 + FeSi 제조 에너지 → CO2 많음 |\n| 설비 규모 | 대형 연속식, 투자비 큼 | 소형 배치식 레토르트, 투자비 작음 |\n| 품질 | 연속 대량 생산 | 고순도 Mg(약 99.9% 이상) 얻기 쉬움 |\n| 현황 | 노르웨이·북미 등 과거 주류, 축소 | 중국 중심으로 세계 생산의 대부분 |"
+   "body": "| 항목 | 전해법(MgCl2 전해) | 열환원법(Pidgeon법) |\n|---|---|---|\n| 원료 | 무수 MgCl2 (해수·간수·마그네사이트 염소화) | 하소 돌로마이트(MgO·CaO) |\n| 반응 | MgCl2 → Mg + Cl2 | 2(MgO·CaO) + Si(Fe) → 2Mg(g) + Ca2SiO4 |\n| 온도·분위기 | 약 650~750℃, 용융 염화물 욕 | 약 1,150~1,200℃, 진공(약 1~13 Pa = 10⁻²~10⁻¹ mmHg) |\n| 에너지 | 전력 위주, 원단위 상대적으로 낮음 | 석탄·가스 가열 + FeSi 제조 에너지 → CO2 많음 |\n| 설비 규모 | 대형 연속식, 투자비 큼 | 소형 배치식 레토르트, 투자비 작음 |\n| 품질 | 연속 대량 생산 | 증류 효과로 고순도 Mg 얻기 쉬움 |\n| 현황 | 1980년경 서방 생산의 약 70%, 이후 축소 | 중국 중심(중국이 세계 생산의 약 86%, 2025년 추정) |"
   },
   {
    "h": "4. 현장 적용·결론",
-   "body": "- 현재 세계 1차 Mg의 대부분은 중국 Pidgeon법으로 생산되나, 석탄 가열·FeSi 제조로 CO2 원단위가 커서 친환경 전해법·연속식 열환원(Magnetherm 등)이 재조명되고 있다.\n- 기술사 의견: 수송기기 경량화로 Mg 수요가 늘어나는 만큼 공급망 다변화와 저탄소 제련법 확보가 과제다."
+   "body": "- 현재 세계 1차 Mg의 대부분은 중국 Pidgeon법으로 생산되나, 석탄 가열·FeSi 제조로 CO2 원단위가 커서 저탄소 전력 기반 전해법과 반연속식 열환원(Magnetherm 등)이 대안으로 거론된다.\n- 기술사 의견: 수송기기 경량화로 Mg 수요가 늘어나는 만큼 공급망 다변화와 저탄소 제련법 확보가 과제다."
   }
  ],
- "review_notes": "Pidgeon법 진공도·온도 범위와 국가별 생산 비중 표현은 최신 자료·교재로 확인 필요.",
+ "review_notes": "전해 온도(650~750℃)와 Pidgeon 진공도는 교재 값이 있으면 그 값을 우선한다.",
  "keywords": [
   "MgCl2 용융염 전해",
   "Pidgeon법",
@@ -51,44 +51,75 @@
  ],
  "theories": [
   {
-   "name": "Mg 생산법 개요",
-   "summary": "Pidgeon법(Si 열환원)이 주류이고, MgCl2 전해(Dow법 계열, 약 680~750℃)가 두 번째 방법이다.",
+   "name": "Mg 제련법 개관",
+   "summary": "1차 Mg 제련은 무수 MgCl2 용융염 전해와 MgO의 고온·진공 열환원 두 갈래다. 전해법은 염소 처리와 탈수 설비 때문에 투자비가 크고, 열환원법은 설비가 단순하지만 배치식이고 CO2가 많다.",
    "links": [
+    {
+     "title": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)",
+     "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+     "source": "한국주조공학회지 (KoreaScience)",
+     "verified": "2026-12-27",
+     "why": "3장: 전기분해법·열환원법의 분류, 공정도, 장단점을 한국어로 정리"
+    },
     {
      "title": "Wikipedia — Magnesium (Production)",
      "url": "https://en.wikipedia.org/wiki/Magnesium",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "Pidgeon·Dow 공정의 반응식과 온도"
     }
    ]
   },
   {
-   "name": "Pidgeon법",
-   "summary": "하소 돌로마이트를 75% FeSi로 약 1,200℃·진공에서 환원, Mg 증기를 응축.",
+   "name": "Pidgeon법(규소열환원)",
+   "summary": "하소 돌로마이트를 페로실리콘으로 약 1,200℃·진공에서 환원해 Mg 증기를 응축한다. CaO가 SiO2를 Ca2SiO4로 묶고 진공이 Mg 분압을 낮춰 반응이 진행된다.",
    "links": [
     {
-     "title": "위키백과: Pidgeon process",
+     "title": "Wikipedia — Pidgeon process",
      "url": "https://en.wikipedia.org/wiki/Pidgeon_process",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "반응식, 1,200℃·13.3 Pa 조건, 공정 단계"
     },
     {
-     "title": "Wikipedia — Ferrosilicon",
-     "url": "https://en.wikipedia.org/wiki/Ferrosilicon",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "An Assessment of Magnesium Primary Production Technology (1981, MIT·미국 에너지부)",
+     "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+     "source": "OSTI (미국 에너지부)",
+     "verified": "2026-12-27",
+     "why": "Pidgeon·Magnetherm·탄소환원·전해조를 비교한 MIT 보고서"
     }
    ]
   },
   {
-   "name": "산화마그네슘 원료",
-   "summary": "MgO의 성질과 원료(마그네사이트·돌로마이트 하소)로서의 역할.",
+   "name": "MgCl2 용융염 전해",
+   "summary": "MgCl2를 NaCl·CaCl2 등과 함께 녹여 전해하면 음극에 Mg, 양극에 Cl2가 생긴다. 이론 분해전압은 약 2.5 V이고 Cl2는 염소화 공정으로 돌려 쓴다.",
    "links": [
     {
-     "title": "Wikipedia — Magnesium oxide",
-     "url": "https://en.wikipedia.org/wiki/Magnesium_oxide",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링)",
+     "url": "https://j-kirr.or.kr/articles/pdf/jP9v/kirr-2020-029-04-0.pdf",
+     "source": "한국자원리싸이클링학회지",
+     "verified": "2026-12-27",
+     "why": "전극 반응식, 분해전압 2.51 V, 전해조별 온도·전압·전류효율 표"
+    }
+   ]
+  },
+  {
+   "name": "MgCl2 탈수와 생산 현황",
+   "summary": "수화 MgCl2는 단순히 가열하면 옥시염화물이 생겨 전해를 방해하므로 HCl 분위기 등에서 탈수한다. 현재 생산은 중국에 집중되어 있다.",
+   "links": [
+    {
+     "title": "BAT/BEP 지침 초안 — 마그네슘 생산 (2006, 스톡홀름협약)",
+     "url": "https://pops.int/Portals/0/docs/from_old_website/documents/guidance/batbep/batbepguide_en.pdf",
+     "source": "스톡홀름협약 사무국",
+     "verified": "2026-12-27",
+     "why": "염화수소를 포함한 고온 가스로 탈수하는 공정 설명"
+    },
+    {
+     "title": "Mineral Commodity Summaries 2026 — Magnesium Metal",
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-magnesium-metal.pdf",
+     "source": "USGS (미국 지질조사국)",
+     "verified": "2026-12-27",
+     "why": "국가별 1차 Mg 생산량 추정치"
     }
    ]
   }

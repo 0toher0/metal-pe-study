@@ -2,32 +2,128 @@
  "id": "130-1-9",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
-  {"h": "1. 개요(정의)", "guide": "Hall–Héroult 1차 Al(약 99.5~99.9%)의 Fe·Si 등 불순물 → 고순도(99.99% 이상) 정련 필요성"},
-  {"h": "2. 원리", "guide": "3층 전해(양극 Al–Cu 합금 → 음극 순Al) 반응 + 편석·대역정련의 분배계수 k 원리"},
-  {"h": "3. 방법별 특징(표)", "guide": "3층 전해정련 / 편석(분별결정)법 / 대역정련 / 붕소처리 — 원리·순도·용도"},
-  {"h": "4. 현장 적용·결론", "guide": "전해(4N) → 편석·대역(5N 이상) 조합, 반도체·전해콘덴서박 용도"}
+  {
+   "h": "1. 개요(정의)",
+   "guide": "Hall–Héroult 1차 Al(약 99.5~99.9%)의 Fe·Si 등 불순물 → 고순도(99.99% 이상) 정련 필요성"
+  },
+  {
+   "h": "2. 원리",
+   "guide": "3층 전해(양극 Al–Cu 합금 → 음극 순Al) 반응 + 편석·대역정련의 분배계수 k 원리"
+  },
+  {
+   "h": "3. 방법별 특징(표)",
+   "guide": "3층 전해정련 / 편석(분별결정)법 / 대역정련 / 붕소처리 — 원리·순도·용도"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "전해(4N) → 편석·대역(5N 이상) 조합, 반도체·전해콘덴서박 용도"
+  }
  ],
  "answer": [
-  {"h": "1. 개요", "body": "Hall–Héroult 용융염 전해로 얻는 1차 알루미늄은 양극·원료·셀 재료에서 들어온 **Fe·Si·Ga·Ti·V 등** 때문에 순도가 약 99.5~99.9%에 머문다.\n- 전해콘덴서박·반도체 배선·초전도 안정화재 등에는 **99.99%(4N) 이상**이 필요하므로, 전해정련(3층법)과 편석·대역정련 같은 물리적 정련을 적용한다."},
-  {"h": "2. 원리", "body": "**(1) 3층 전해정련(Hoopes법)**\n- 비중 차로 3층 형성: 하층 양극(Al–Cu 합금, 무거움) / 중층 전해질(BaF2·AlF3계 등 불화물·염화물) / 상층 음극(순 Al, 가벼움)\n- 양극: Al → Al³⁺ + 3e⁻ (Cu·Fe·Si는 귀해서 양극 합금에 잔류)\n- 음극: Al³⁺ + 3e⁻ → Al (순 Al 석출)\n```\n   ────────────────  상층 : 순 Al(음극)  ← 흑연 음극봉\n   ════════════════  중층 : 용융 전해질(밀도 중간)\n   ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  하층 : Al–Cu 양극 합금(무거움) ← 1차 Al 보충\n```\n**(2) 편석·대역정련 — 분배계수**\n- k = Cs/CL (고상/액상 불순물 농도비)\n- Fe·Si 등 공정형 불순물은 k < 1 → 먼저 응고하는 고상이 순수, 불순물은 액상에 농축\n- Ti·V 등 포정형 불순물은 k > 1 → 고상 쪽에 농축(붕소처리로 별도 제거)"},
-  {"h": "3. 방법별 특징", "body": "| 방법 | 원리 | 얻는 순도(약) | 특징·용도 |\n|---|---|---|---|\n| 3층 전해정련 | 용융염 전해로 Al만 음극으로 이동 | 99.99% 이상 | 대량 생산 가능, 전력 소비 큼 |\n| 편석(분별결정)법 | 용탕을 서서히 냉각해 k<1 불순물을 액상에 농축, 순한 초정 결정 회수 | 99.9~99.99%급 | 전력 적음, 1차 Al에서 직접 고순도화 |\n| 대역정련(zone refining) | 좁은 용융대를 반복 이동시켜 불순물을 한쪽 끝으로 모음 | 99.999% 이상 | 초고순도(5N~6N), 소량·고가 |\n| 붕소처리 | B 첨가로 Ti·V·Cr·Zr을 붕화물로 침전 제거 | 순도보다 도전율 개선 | 전선용 Al 도전율 향상 |\n\n- 조합 예: 3층 전해 또는 편석으로 4N → 대역정련으로 5N 이상"},
-  {"h": "4. 현장 적용·결론", "body": "- 전해콘덴서 박·스퍼터링 타깃 등 고순도 수요가 커서, 저전력 편석법과 3층 전해를 조합해 원가를 낮추는 것이 일반적이다.\n- 기술사 의견: 불순물의 성질(k<1 또는 k>1, 귀·비 전위)에 따라 전해·편석·붕소처리를 나눠 적용하는 것이 고순도 Al 정련의 핵심이다."}
+  {
+   "h": "1. 개요",
+   "body": "Hall–Héroult 용융염 전해로 얻는 1차 알루미늄은 양극·원료·셀 재료에서 들어온 **Fe·Si·Ga·Ti·V 등** 때문에 순도가 약 99.5~99.9%에 머문다.\n- 전해콘덴서박·반도체 배선·초전도 안정화재 등에는 **99.99%(4N) 이상**이 필요하므로, 전해정련(3층법)과 편석·대역정련 같은 물리적 정련을 적용한다."
+  },
+  {
+   "h": "2. 원리",
+   "body": "**(1) 3층 전해정련(Hoopes법)**\n- 비중 차로 3층 형성: 하층 양극(Al–Cu 20~30% 합금, 약 2.8~3.1) / 중층 전해질(BaF2·AlF3계 등, 약 2.5~2.7) / 상층 음극(순 Al, 약 2.3 g/cm³)\n- 조업: 약 750~850℃, 셀 약 5.5 V\n- 양극: Al → Al³⁺ + 3e⁻ (Cu·Fe·Si는 귀해서 양극 합금에 잔류, 미량은 이행 가능)\n- 음극: Al³⁺ + 3e⁻ → Al (순 Al 석출)\n```\n   ────────────────  상층 : 순 Al(음극)  ← 흑연 음극봉\n   ════════════════  중층 : 용융 전해질(밀도 중간)\n   ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  하층 : Al–Cu 양극 합금(무거움) ← 1차 Al 보충\n```\n**(2) 편석·대역정련 — 분배계수**\n- k = Cs/CL (고상/액상 불순물 농도비)\n- Fe·Si 등 공정형 불순물은 k < 1 → 먼저 응고하는 고상이 순수, 불순물은 액상에 농축\n- Ti·V 등 포정형 불순물은 k > 1 → 고상 쪽에 농축(붕소처리로 별도 제거)"
+  },
+  {
+   "h": "3. 방법별 특징",
+   "body": "| 방법 | 원리 | 얻는 순도(약) | 특징·용도 |\n|---|---|---|---|\n| 3층 전해정련 | 용융염 전해로 Al만 음극으로 이동 | 약 99.99~99.996% | 대량 생산 가능, 전력 큼(과거 17~18, 최근 11~13 kWh/kg) |\n| 편석(분별결정)법 | 용탕을 서서히 냉각해 k<1 불순물을 액상에 농축, 순한 초정 결정 회수 | 약 3N5~4N6 | 전력 3층법의 약 1/7~1/8, 1차 Al에서 직접 고순도화 |\n| 대역정련(zone refining) | 좁은 용융대를 반복 이동시켜 불순물을 한쪽 끝으로 모음 | 99.999% 이상 | 초고순도(5N~6N), 소량·고가 |\n| 붕소처리 | B 첨가로 Ti·V·Cr·Zr을 붕화물로 침전 제거 | 순도보다 도전율 개선 | 전선용 Al 도전율 향상 |\n\n- 조합 예: 3층 전해 또는 편석으로 4N → 대역정련으로 5N 이상"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 전해콘덴서 박·스퍼터링 타깃 등 고순도 수요가 커서, 저전력 편석법과 3층 전해를 조합해 원가를 낮추는 것이 일반적이다.\n- 기술사 의견: 불순물의 성질(k<1 또는 k>1, 귀·비 전위)에 따라 전해·편석·붕소처리를 나눠 적용하는 것이 고순도 Al 정련의 핵심이다."
+  }
  ],
- "keywords": ["3층 전해정련(Hoopes법)", "편석법(분별결정)", "대역정련(zone refining)", "분배계수 k", "붕소처리", "4N·5N Al"],
- "review_notes": "3층법 전해질 조성·양극 합금 Cu 함량, 방법별 도달 순도, 붕소처리 대상 원소는 기억에 의존했으므로 '비철금속 고온제련 원리' Al 정련 부분에서 확인할 것.",
+ "keywords": [
+  "3층 전해정련(Hoopes법)",
+  "편석법(분별결정)",
+  "대역정련(zone refining)",
+  "분배계수 k",
+  "붕소처리",
+  "4N·5N Al"
+ ],
+ "review_notes": "편석법과 3층법의 국내 교재상 순도 구분을 확인할 것.",
  "theories": [
-  {"name": "3층 전해정련", "summary": "비중이 다른 양극 합금·전해질·순 Al 3층으로 고순도 Al을 얻는 Hoopes법.", "links": [
-   {"title": "Wikipedia — Hoopes process", "url": "https://en.wikipedia.org/wiki/Hoopes_process", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
-  ]},
-  {"name": "대역정련 원리", "summary": "용융대를 이동시켜 분배계수 k<1 불순물을 끝으로 쓸어 모으는 초고순도화 원리.", "links": [
-   {"title": "Wikipedia — Zone melting", "url": "https://en.wikipedia.org/wiki/Zone_melting", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
-  ]},
-  {"name": "1차 Al 전해", "summary": "1차 Al 순도를 정하는 Hall–Héroult 전해의 불순물 유입 경로.", "links": [
-   {"title": "위키백과: Hall–Héroult process", "url": "https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
-  ]}
+  {
+   "name": "3층 전해정련(Hoopes법)",
+   "summary": "무거운 Al–Cu 양극 합금, 전해질, 가벼운 순 Al이 밀도 차로 세 층을 이룬다. Al만 위로 옮겨 가 약 99.99%가 된다.",
+   "links": [
+    {
+     "title": "US4222830A — Production of extreme purity aluminum (1980)",
+     "url": "https://patents.google.com/patent/US4222830A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "층별 밀도·온도와 불순물별 제거 효과, 붕소처리"
+    },
+    {
+     "title": "US4552637A — Cell for the refining of aluminium (1985)",
+     "url": "https://patents.google.com/patent/US4552637A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "셀 전압 5.5 V와 전력 17~18 kWh/kg"
+    },
+    {
+     "title": "Three-Layer Liquid Electrolysis of Refined Aluminium — 기술 과제와 전망 (2025, ICSOBA)",
+     "url": "https://icsoba.org/assets/files/publications/2025/Papers/AL24 - Study and Judgement on the Technological Dilemma and Trend of Three-Layer Liquid Electrolysis of Refined Aluminium.pdf",
+     "source": "ICSOBA",
+     "verified": "2026-12-27",
+     "why": "편석법과의 순도·전력 비교, 최근 전력값"
+    },
+    {
+     "title": "Wikipedia — Hoopes process",
+     "url": "https://en.wikipedia.org/wiki/Hoopes_process",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "공정의 역사와 원리"
+    }
+   ]
+  },
+  {
+   "name": "편석·대역정련",
+   "summary": "k<1인 불순물은 액상에 남으므로 먼저 언 고상이 깨끗하다. Ti·V·Cr·Zr은 k>1이라 반대로 고상에 모인다.",
+   "links": [
+    {
+     "title": "Purification of Aluminum via Cooled Finger Crystallization (2017, Metals)",
+     "url": "https://mdpi.com/2075-4701/7/9/341",
+     "source": "MDPI Metals",
+     "verified": "2026-12-27",
+     "why": "불순물별 분배계수와 초고순도 조합 공정"
+    },
+    {
+     "title": "Cooled-Finger and Vacuum Distillation — Removal of Fe, Si and Zn from Aluminium (2022, Metals)",
+     "url": "https://mdpi.com/2075-4701/12/12/2027",
+     "source": "MDPI Metals",
+     "verified": "2026-12-27",
+     "why": "분별결정으로 Fe·Si를 줄인 실험"
+    },
+    {
+     "title": "Wikipedia — Zone melting",
+     "url": "https://en.wikipedia.org/wiki/Zone_melting",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "용융대 이동에 의한 정련"
+    }
+   ]
+  },
+  {
+   "name": "1차 Al 전해",
+   "summary": "1차 Al의 순도 한계가 추가 정련이 필요한 출발점이다.",
+   "links": [
+    {
+     "title": "위키백과: Hall–Héroult process",
+     "url": "https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "1차 Al 순도 99.5~99.8%와 전해 조건"
+    }
+   ]
+  }
  ],
  "pitfalls": "3층 전해만 쓰면 부족할 수 있다 — 편석·대역정련까지 순도 단계별로 정리한다. 3층 전해의 목적·장점은 109-1-4, 136-3-6, 전해액은 118-1-11 문항과 연결된다.",
  "books": "비철금속 고온제련 원리"

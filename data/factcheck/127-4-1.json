@@ -1,0 +1,76 @@
+{
+ "id": "127-4-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "도시광산은 1980년대 일본 도호쿠대에서 나온 용어",
+   "v": "ok",
+   "why": "용어를 만든 사람과 소속·시기를 설명",
+   "url": "https://en.wikipedia.org/wiki/Urban_mining",
+   "src": "Wikipedia — Urban mining"
+  },
+  {
+   "claim": "폐PCB의 Au는 수십~수백 g/t(예 140~700)",
+   "v": "fix",
+   "was": "수백 g/t 수준",
+   "why": "140~700 g/t, 다른 자료는 약 29~1,120 g/t로 폭이 큼",
+   "url": "https://www.mdpi.com/2075-163X/11/10/1134",
+   "src": "Minerals (2021)"
+  },
+  {
+   "claim": "금광석 약 5 g/t, 동광석 Cu 0.5~3%, PCB Cu 12~20%",
+   "v": "ok",
+   "why": "광석과 PCB의 품위 비교표에 같은 값",
+   "url": "https://www.frontiersin.org/journals/chemical-engineering/articles/10.3389/fceng.2024.1388456/full",
+   "src": "Frontiers (2024)",
+   "calc": "Au 0.0005% = 5 g/t"
+  },
+  {
+   "claim": "플라스틱이 동 제련로에서 연료·환원제 역할",
+   "v": "ok",
+   "why": "플라스틱이 코크스를 일부 대체한다고 설명",
+   "url": "https://www.mdpi.com/2079-9276/3/1/152_2",
+   "src": "Resources (2014)"
+  },
+  {
+   "claim": "귀금속은 동에 포집되어 양극 슬라임으로 농축",
+   "v": "ok",
+   "why": "동 제련 경로에서 귀금속이 양극 슬라임으로 간다고 설명",
+   "url": "https://www.mdpi.com/2079-9276/3/1/152_2",
+   "src": "Resources (2014)"
+  },
+  {
+   "claim": "폐전지 건식에서 Co·Ni·Cu는 합금, Li·Al·Mn은 슬래그",
+   "v": "fix",
+   "was": "Li·Al은 슬래그로 손실",
+   "why": "슬래그로 가는 원소에 Mn을 추가",
+   "url": "https://www.mdpi.com/2075-4701/10/8/1107",
+   "src": "Metals (2020)"
+  },
+  {
+   "claim": "습식은 블랙매스를 H2SO4와 H2O2로 침출",
+   "v": "ok",
+   "why": "황산과 과산화수소 침출을 대표 조건으로 제시",
+   "url": "https://www.mdpi.com/2075-4701/10/8/1107",
+   "src": "Metals (2020)"
+  },
+  {
+   "claim": "LiCoO2 + 3H⁺ + ½H2O2 → Li⁺ + Co²⁺ + 2H2O + ½O2",
+   "v": "ok",
+   "why": "원자·전하 검산",
+   "calc": "H 3+1=4, O 2+1=3=2+1, 전하 +3=+1+2"
+  },
+  {
+   "claim": "제강 분진의 Zn은 웰츠킬른으로 회수",
+   "v": "ok",
+   "why": "제강 분진 등에서 Zn을 회수하는 공정으로 설명",
+   "url": "https://en.wikipedia.org/wiki/Waelz_process",
+   "src": "Wikipedia — Waelz process"
+  },
+  {
+   "claim": "국내 EPR 시행 시기, 해외 재생원료 의무화 내용",
+   "v": "open",
+   "why": "법령 원문을 확인하지 않아 연도·비율은 본문에 쓰지 않음"
+  }
+ ]
+}

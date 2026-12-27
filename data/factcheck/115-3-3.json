@@ -1,0 +1,76 @@
+{
+ "id": "115-3-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "용련은 매트와 슬래그 두 액상으로 분리하는 조작",
+   "v": "ok",
+   "why": "산화물 슬래그와 황화물 매트 두 액체를 만든다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Smelting",
+   "src": "위키백과: Smelting"
+  },
+  {
+   "claim": "실무 Fe/SiO2는 통상 약 1.5~2.0",
+   "v": "fix",
+   "why": "통상 1.5~2.0으로 나옴",
+   "url": "https://mdpi.com/2075-4701/12/5/857/html",
+   "src": "Effect of Sulfur Content on Copper Recovery in the Reduction Smelting Process (2022, Metals)",
+   "was": "약 1.0~1.5"
+  },
+  {
+   "claim": "슬래그 융점은 파이얄라이트 약 1200℃ 전후",
+   "v": "fix",
+   "why": "FeO 71%·SiO2 29%의 액상선 약 1200℃",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2026/06/2026-Fayalitic-Minerals-and-Slags-Part-II-Physical-Properties-and-Metal-Distribution-Simulation.pdf",
+   "src": "Fayalitic Minerals and Slags Part II (2026, Journal of Sustainable Metallurgy)",
+   "was": "약 1150~1250℃"
+  },
+  {
+   "claim": "K를 염기성/산성 산화물 질량비로 잡아 점도를 정리",
+   "v": "ok",
+   "why": "비철(납) 슬래그에서 같은 형태의 변수를 쓴 연구가 소개됨",
+   "url": "https://pyrometallurgy.co.za/MoltenSlags2000/pdfs/060.pdf",
+   "src": "납 슬래그 점도 모델 (2000, Molten Slags, Fluxes and Salts 학회)"
+  },
+  {
+   "claim": "η = A·exp(Eη/RT), Fe/SiO2↑이면 Eη↓",
+   "v": "ok",
+   "why": "0.8~1.2 범위 실험에서 활성화에너지가 감소",
+   "url": "https://www.mdpi.com/2075-4701/12/1/24",
+   "src": "Effect of Fe/SiO2 Ratio and Fe2O3 on the Viscosity and Slag Structure of Copper-Smelting Slags (2021, Metals)"
+  },
+  {
+   "claim": "파이얄라이트의 K(질량비) = 2.4",
+   "v": "ok",
+   "why": "직접 계산",
+   "calc": "2×72/60 = 144/60 = 2.4"
+  },
+  {
+   "claim": "K가 크고 산화가 강하면 Fe3O4가 석출한다",
+   "v": "ok",
+   "why": "Fe/SiO2 2.04 초과 시 자철광이 초정상",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/32861341/CHEM_Taskinen_et_al_Copper_Matte_Converting_2018_Mineral_Processing.pdf",
+   "src": "Copper Matte Converting (Taskinen 외, 2018)"
+  },
+  {
+   "claim": "FeS + Cu2O → Cu2S + FeO",
+   "v": "ok",
+   "why": "매트-슬래그 반응으로 제시됨",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/41844214/CHEM_Wan_et_al_2020_Experimental_approach_to_matte_slag.pdf",
+   "src": "Experimental approach to matte–slag reactions in flash smelting (Wan 외, 2020)"
+  },
+  {
+   "claim": "슬래그 약 3.2~4.0, 매트 약 4.1~5.1 g/cm3",
+   "v": "fix",
+   "why": "물성 표의 밀도 범위로 보탬",
+   "url": "https://mdpi.com/2075-4701/12/5/857/html",
+   "src": "Effect of Sulfur Content on Copper Recovery in the Reduction Smelting Process (2022, Metals)",
+   "was": "수치 없음"
+  },
+  {
+   "claim": "교재가 정의하는 '염기도 K'의 정확한 식",
+   "v": "open",
+   "why": "용재상수라는 이름의 식을 실은 공개 자료를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

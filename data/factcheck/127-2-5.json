@@ -1,0 +1,79 @@
+{
+ "id": "127-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "스파이스는 Fe·Co·Ni·Cu와 As·Sb(때로 Sn)의 용융상",
+   "v": "ok",
+   "why": "As·Sb·Sn을 스파이스 형성 원소로 설명",
+   "url": "https://www.mdpi.com/2075-4701/12/1/74",
+   "src": "Fundamental Investigation for Processing of Pb-Cu-S-Bearing Materials (2022, Metals)"
+  },
+  {
+   "claim": "강환원에서는 Fe도 As와 결합해 스파이스를 만든다",
+   "v": "fix",
+   "was": "Fe는 산소 친화력이 커서 슬래그로만 설명",
+   "why": "Fe–As 결합이 Cu–As보다 강하고 강환원에서 Fe-As 스파이스가 생긴다고 설명",
+   "url": "https://www.mdpi.com/2075-4701/12/1/74",
+   "src": "Fundamental Investigation for Processing of Pb-Cu-S-Bearing Materials (2022, Metals)"
+  },
+  {
+   "claim": "Ni는 Cu보다 As 친화력이 크다",
+   "v": "ok",
+   "why": "같은 비교가 본문에 있음(Co는 직접 언급을 확인하지 못함)",
+   "url": "https://www.mdpi.com/2075-4701/12/1/74",
+   "src": "Fundamental Investigation for Processing of Pb-Cu-S-Bearing Materials (2022, Metals)"
+  },
+  {
+   "claim": "S가 부족할수록 스파이스가 늘어난다",
+   "v": "ok",
+   "why": "S 첨가 시 Cu가 매트로 가서 스파이스가 억제된다고 설명",
+   "url": "https://www.mdpi.com/2075-4701/12/1/74",
+   "src": "Fundamental Investigation for Processing of Pb-Cu-S-Bearing Materials (2022, Metals)"
+  },
+  {
+   "claim": "층 순서는 매트 → 스파이스 → 금속(납)",
+   "v": "ok",
+   "why": "매트가 가장 가볍고 납이 바닥",
+   "url": "https://patentimages.storage.googleapis.com/bd/ed/18/6072eb5accff53/US4404026.pdf",
+   "src": "US 4,404,026 Process for separation of dross elements … molten bullion (1983, 특허)"
+  },
+  {
+   "claim": "융점 약 1,000℃, 매트와 부분 혼화, 액체 연과 불혼화",
+   "v": "ok",
+   "why": "본문 내용과 일치",
+   "url": "https://en.wikipedia.org/wiki/Speiss",
+   "src": "Wikipedia — Speiss"
+  },
+  {
+   "claim": "매트 대비 Au 약 100배, 백금족 약 1,000배",
+   "v": "ok",
+   "why": "본문 수치",
+   "url": "https://en.wikipedia.org/wiki/Speiss",
+   "src": "Wikipedia — Speiss"
+  },
+  {
+   "claim": "비화물은 물·산과 만나 AsH3를 낼 수 있다",
+   "v": "ok",
+   "why": "발생 원인으로 설명",
+   "url": "https://inchem.org/documents/pims/chemical/pim044.htm",
+   "src": "Arsine, PIM 044 (IPCS INCHEM)"
+  },
+  {
+   "claim": "Me3(AsO4)2 + 8C → Me3As2 + 8CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 As2 O8 C8 = 우 As2 + C8 O8"
+  },
+  {
+   "claim": "주석 제련의 Fe-Sn-As 스파이스 사례",
+   "v": "open",
+   "why": "이번에 연 자료에서 확인하지 못함"
+  },
+  {
+   "claim": "스파이스 가압 산화 침출로 Ni·Co 회수",
+   "v": "open",
+   "why": "이번에 연 자료에서 확인하지 못함"
+  }
+ ]
+}

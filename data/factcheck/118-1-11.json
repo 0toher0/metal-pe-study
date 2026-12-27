@@ -1,0 +1,65 @@
+{
+ "id": "118-1-11",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "비중: 합금 약 2.8~3.1 > 전해액 약 2.5~2.7 > 순 Al 약 2.3",
+   "v": "fix",
+   "was": "합금 3 이상, 전해액 2.7~2.8",
+   "why": "800℃ 기준 특허값이며 112-2-4 답안과 같은 값이다",
+   "url": "https://patents.google.com/patent/US4222830A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "조업온도 약 750~850℃, 초기 Hoopes법은 약 950℃",
+   "v": "fix",
+   "was": "약 740~800℃",
+   "why": "셀 온도 750~850℃, Hoopes법 950℃로 나온다",
+   "url": "https://arxiv.org/pdf/1710.03150",
+   "src": "arXiv"
+  },
+  {
+   "claim": "Gadeau법은 AlF3–NaF–BaCl2 염화물–불화물계이다",
+   "v": "fix",
+   "was": "불화물계를 Gadeau법 계열로 분류",
+   "why": "원특허의 조성이 AlF3 23, NaF 17, BaCl2 60%이다",
+   "url": "https://patents.google.com/patent/US2034339A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "BaF2–CaF2 불화물계는 S.A.I.A.법이며 약 750℃에서 조업한다",
+   "v": "fix",
+   "was": "현재 주류(Gadeau법 계열)",
+   "why": "문헌 표에 조성 48-18-18-16%, 750℃로 나온다",
+   "url": "https://arxiv.org/pdf/1710.03150",
+   "src": "arXiv"
+  },
+  {
+   "claim": "BaCl2는 일부 분해되어 조성을 관리해야 한다",
+   "v": "fix",
+   "was": "흡습·휘발로 관리 부담",
+   "why": "분해 때문에 조업 중 조성을 감시하고 맞췄다고 적는다",
+   "url": "https://arxiv.org/pdf/1710.03150",
+   "src": "arXiv"
+  },
+  {
+   "claim": "전해액 비중은 순 Al과 양극 합금의 중간이어야 한다",
+   "v": "ok",
+   "why": "특허가 같은 조건을 명시한다",
+   "url": "https://patents.google.com/patent/US2034339A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "셀 전압은 약 5.5 V",
+   "v": "ok",
+   "why": "대표값이 5.5 V로 나온다",
+   "url": "https://patents.google.com/patent/US4552637A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "흡습성·Al 용해도가 낮아야 한다",
+   "v": "open",
+   "why": "일반적인 구비조건으로 타당하나 이번에 본문 근거를 찾지 못했다"
+  }
+ ]
+}

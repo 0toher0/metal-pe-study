@@ -1,0 +1,68 @@
+{
+ "id": "133-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "약 330℃에서 Pb 중 Cu 용해도는 약 0.06%",
+   "v": "ok",
+   "why": "실험값 0.062%, 기존 문헌값 0.065%",
+   "url": "https://repository.mines.edu/server/api/core/bitstreams/81e01770-af5f-440c-adf8-e62adfb6375e/content",
+   "src": "The Influence of Additive Elements on the Decopperizing of Lead (석사논문 T-1069)"
+  },
+  {
+   "claim": "실제 조연의 1차 드로싱 후 Cu는 약 0.02~0.05%",
+   "v": "fix",
+   "was": "공정점 부근 약 0.06%까지만 감소",
+   "why": "공존 불순물 때문에 융점 부근 냉각 뒤 0.02~0.05%가 됨",
+   "url": "https://onemine.org/documents/part-ii-february-1969-papers-the-removal-of-copper-from-lead-with-sulfur",
+   "src": "The Removal of Copper from Lead with Sulfur (1969, AIME) — 초록"
+  },
+  {
+   "claim": "유황 드로싱 드로스는 대부분 PbS와 동반 Pb이고, Cu가 평형보다 낮게 내려감",
+   "v": "fix",
+   "was": "Cu의 황 친화력이 Pb보다 커서 Cu만 선택적으로 황화",
+   "why": "평형 계산값이 실조업보다 약 10배 높아 단순 친화력 차로 설명되지 않음",
+   "url": "https://repository.mines.edu/server/api/core/bitstreams/81e01770-af5f-440c-adf8-e62adfb6375e/content",
+   "src": "The Influence of Additive Elements on the Decopperizing of Lead (석사논문 T-1069)"
+  },
+  {
+   "claim": "유황 드로싱 후 잔류 Cu 약 0.001~0.005%",
+   "v": "ok",
+   "why": "약 330℃에서 유황을 저어 넣은 뒤 통상 농도로 제시",
+   "url": "https://repository.mines.edu/server/api/core/bitstreams/81e01770-af5f-440c-adf8-e62adfb6375e/content",
+   "src": "The Influence of Additive Elements on the Decopperizing of Lead (석사논문 T-1069)"
+  },
+  {
+   "claim": "유황 첨가 온도 약 330~360℃",
+   "v": "ok",
+   "why": "융점 부근에서 약 0.1% 유황을 교반 첨가",
+   "url": "https://onemine.org/documents/part-ii-february-1969-papers-the-removal-of-copper-from-lead-with-sulfur",
+   "src": "The Removal of Copper from Lead with Sulfur (1969, AIME) — 초록"
+  },
+  {
+   "claim": "1차 드로싱은 약 400℃에서 시작",
+   "v": "ok",
+   "why": "hot drossing을 약 400℃ 부근 조작으로 설명",
+   "url": "https://repository.mines.edu/server/api/core/bitstreams/81e01770-af5f-440c-adf8-e62adfb6375e/content",
+   "src": "The Influence of Additive Elements on the Decopperizing of Lead (석사논문 T-1069)"
+  },
+  {
+   "claim": "2Cu + S → Cu2S",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Cu2 S1 = 우 Cu2 S1"
+  },
+  {
+   "claim": "Cu를 먼저 빼야 탈은 공정의 Zn 소모가 줄어듦",
+   "v": "ok",
+   "why": "Cu가 탈은에서 Zn 소비를 크게 늘린다고 명시",
+   "url": "https://repository.mines.edu/server/api/core/bitstreams/81e01770-af5f-440c-adf8-e62adfb6375e/content",
+   "src": "The Influence of Additive Elements on the Decopperizing of Lead (석사논문 T-1069)"
+  },
+  {
+   "claim": "서냉할수록 석출물이 커져 Pb 동반 손실이 줄어듦",
+   "v": "open",
+   "why": "원리상 타당하나 수치 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

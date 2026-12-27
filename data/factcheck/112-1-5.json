@@ -1,0 +1,57 @@
+{
+ "id": "112-1-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "냉입 원인: 연료 부족, 송풍 습분 과다, 풍구 등 누수",
+   "v": "ok",
+   "why": "세 원인이 그대로 제시됨",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "심한 슬립도 냉입을 일으킨다",
+   "v": "ok",
+   "why": "슬립에 의한 냉입은 갑자기 온다고 설명",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "장시간·돌발 휴풍은 대표 원인이다",
+   "v": "ok",
+   "why": "준비 없는 장기 휴풍이 흔한 원인이라고 나옴",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "부착물(scaffold) 탈락도 원인이 된다",
+   "v": "ok",
+   "why": "큰 부착물이 떨어지면 고로가 냉각될 수 있다고 나옴",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "FeO + C = Fe + CO는 강한 흡열이다",
+   "v": "ok",
+   "why": "많은 열을 흡수한다고 명시",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "IspatGuru",
+   "calc": "좌 Fe1 O1 C1 = 우 Fe1 + C1 O1"
+  },
+  {
+   "claim": "H2O + C = CO + H2는 흡열로, 누수 시 노열을 빼앗는다",
+   "v": "ok",
+   "why": "반응열 +131,378 kJ/kmol로 제시됨",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "IspatGuru",
+   "calc": "좌 H2 O1 C1 = 우 C1 O1 + H2"
+  },
+  {
+   "claim": "냉각수 누수는 실제 냉입 사고의 원인이었다",
+   "v": "ok",
+   "why": "냉각수 유입에 따른 냉입을 이틀간 복구하다 폭발했다고 기록",
+   "url": "https://www.icheme.org/media/10689/the-explosion-of-no-5-blast-furnace-corus-uk-ltd-port-talbot.pdf",
+   "src": "영국 HSE 보고서"
+  }
+ ]
+}

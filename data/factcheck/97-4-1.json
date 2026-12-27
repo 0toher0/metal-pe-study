@@ -1,0 +1,69 @@
+{
+ "id": "97-4-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Breakout은 셸이 얇아 용강 기둥을 견디지 못해 파단·유출되는 사고",
+   "v": "ok",
+   "why": "해설이 원인을 같은 식으로 설명하고 가장 해로운 사고로 부름",
+   "url": "https://www.ispatguru.com/breakouts-during-continuous-casting-of-liquid-steel/",
+   "src": "Breakouts during Continuous Casting of Liquid Steel — IspatGuru"
+  },
+  {
+   "claim": "구속성: 메니스커스에서 셸이 붙어 찢어지고 몰드 직하에서 유출",
+   "v": "ok",
+   "why": "본문 설명과 일치, 전체의 75~80%로 소개",
+   "url": "https://www.ispatguru.com/breakouts-during-continuous-casting-of-liquid-steel/",
+   "src": "Breakouts during Continuous Casting of Liquid Steel — IspatGuru"
+  },
+  {
+   "claim": "d = K√t, 0.5분·K 25이면 약 17.7 mm",
+   "v": "ok",
+   "why": "√t 법칙은 본문 식(1), 수치는 검산",
+   "url": "https://www.mdpi.com/1996-1944/16/15/5302",
+   "src": "Research on Solid Shell Growth during Continuous Steel Casting — Materials (MDPI, 오픈액세스)",
+   "calc": "0.8/1.6=0.5 min, 25×√0.5=17.68 mm, 주속 2배면 1/√2=0.707"
+  },
+  {
+   "claim": "메니스커스 아래 0.8 m의 철정압은 약 55 kPa",
+   "v": "ok",
+   "why": "직접 계산",
+   "calc": "7000×9.8×0.8=54,880 Pa"
+  },
+  {
+   "claim": "구속 시 상단 온도가 먼저 오르고 이어 하단이 오르며 역전된다",
+   "v": "fix",
+   "why": "상단은 다시 떨어져 하단보다 낮아지는 단계까지가 신호",
+   "was": "상단→하단 순서로 온도가 비정상 상승한다고만 서술",
+   "url": "https://www.mdpi.com/2072-666X/13/12/2148",
+   "src": "An Intelligent Logic-Based Mold Breakout Prediction System Algorithm for the Con — Micromachines (MDPI, 오픈액세스)"
+  },
+  {
+   "claim": "탕면 변동이 겹침·블리딩 결함을 만든다",
+   "v": "ok",
+   "why": "심한 탕면 변동이 깊은 진동 마크, 겹침, 블리딩을 만든다고 나옴",
+   "url": "https://www.ispatguru.com/role-of-mould-in-continuous-casting-of-steel/",
+   "src": "Role of Mould in Continuous Casting of Steel — IspatGuru"
+  },
+  {
+   "claim": "블리딩이 심해지면 Breakout이 된다",
+   "v": "ok",
+   "why": "논문에 과도한 블리딩이 Breakout을 일으킨다고 나옴",
+   "url": "https://openaccess.city.ac.uk/id/eprint/13703/1/Eon%20Kang%20,Shin.pdf",
+   "src": "Hot ductility of TWIP steels — City Research Online"
+  },
+  {
+   "claim": "주조 종료 시 주편 상단에서 용강이 새는 것도 블리딩이라 부른다",
+   "v": "fix",
+   "why": "마지막 주편 상단의 미응고부 유출을 bleeding으로 설명",
+   "was": "메니스커스 셸 파열·재응고 의미만 서술",
+   "url": "https://www.ispatguru.com/productivity-and-product-quality-in-continuous-casting-machine/",
+   "src": "Productivity and Product Quality in Continuous Casting Machine — IspatGuru"
+  },
+  {
+   "claim": "슬래브 몰드 응고계수 K의 통상 범위 약 20~30",
+   "v": "open",
+   "why": "빌릿 16~22만 확인. 슬래브 범위는 공개 근거를 찾지 못함 — 교재 대조"
+  }
+ ]
+}

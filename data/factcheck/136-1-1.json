@@ -1,0 +1,55 @@
+{
+ "id": "136-1-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "격자상수 a: Zr 0.323 nm, Mg 0.320~0.321 nm",
+   "v": "fix",
+   "was": "0.323 nm vs 0.321 nm",
+   "why": "리뷰는 Mg 0.320, 학회지는 0.32092 nm로 나옴",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "Mg–Zr 포정점은 약 0.44 wt% Zr, 보통 약 0.5~1% 첨가",
+   "v": "fix",
+   "was": "고용 Zr 약 0.4~0.8%",
+   "why": "포정 0.443%, 미용해 입자 확보용으로 통상 최소 1% 첨가로 나옴. 특허는 0.5~1.0%",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "Al·Mn·Si·Fe·Sn·Ni·Co·Sb는 Zr와 안정한 화합물을 만들어 효과를 없앰",
+   "v": "ok",
+   "why": "리뷰에 같은 원소 목록과 이유가 나옴",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "Zr 입자는 무거워 가라앉으므로 교반 후 신속 주입",
+   "v": "ok",
+   "why": "오래 두면 바닥에 침강한다고 나옴. 유효 입자는 1~5 μm",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "성장억제인자 Q = m·C0·(k − 1), 클수록 미세",
+   "v": "ok",
+   "why": "결정립 d = a + b/Q 관계와 함께 나옴",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "Al 무함유 합금에서 Zr가 가장 일반적인 미세화제",
+   "v": "ok",
+   "why": "Al·Mn 등이 불순물 수준이거나 없는 합금에 쓴다고 나옴",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "Mg–Zr 모합금의 Zr 함량(약 30%대)",
+   "v": "open",
+   "why": "이번에 연 자료에서 수치를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "118-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "환원제에 따라 탄소·규소·탄화칼슘·알루미늄으로 구분",
+   "v": "ok",
+   "why": "탄소·규소·알루미늄과 탄화칼슘을 열환원 환원제로 다룸. '4가지'로 묶은 분류 자체는 교재 확인",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "An Assessment of Magnesium Primary Production Technology (1981, MIT·미국 에너지부)"
+  },
+  {
+   "claim": "상압 탄소환원은 약 1,850~1,900℃ 이상",
+   "v": "fix",
+   "was": "약 1,800~2,000℃ 이상",
+   "why": "1,850℃ 이상에서 반응시킨다고 나옴",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "An Assessment of Magnesium Primary Production Technology (1981, MIT·미국 에너지부)"
+  },
+  {
+   "claim": "알루미늄환원 온도는 약 1,200~1,300℃",
+   "v": "fix",
+   "was": "약 1,100~1,200℃",
+   "why": "리뷰에 1,473~1,573 K로 나옴",
+   "calc": "1,473−273=1,200, 1,573−273=1,300",
+   "url": "https://mdpi-res.com/d_attachment/processes/processes-13-02945/article_deploy/processes-13-02945.pdf",
+   "src": "Mineral-Based Magnesium Extraction Technologies (2025, Processes)"
+  },
+  {
+   "claim": "탄화칼슘환원의 약점은 환원제 소비량이 FeSi의 4배 이상인 점",
+   "v": "fix",
+   "was": "CaC2 가격·제조 에너지 부담",
+   "why": "제조 에너지는 오히려 낮고 소비량이 문제라고 나옴",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "An Assessment of Magnesium Primary Production Technology (1981, MIT·미국 에너지부)"
+  },
+  {
+   "claim": "Magnetherm 온도는 약 1,500~1,550℃",
+   "v": "fix",
+   "was": "약 1,550~1,600℃",
+   "why": "학회지 1,500℃, MIT 보고서 1,550℃",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  },
+  {
+   "claim": "3MgO + 2Al → 3Mg + Al2O3",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Mg3 O3 Al2 = 우 Mg3 + Al2 O3"
+  },
+  {
+   "claim": "MgO + CaC2 → Mg + CaO + 2C",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Mg1 O1 Ca1 C2 = 우 Mg1 + Ca1 O1 + C2"
+  },
+  {
+   "claim": "Mg 비점 약 1,090℃",
+   "v": "ok",
+   "why": "1,363 K로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Magnesium",
+   "src": "Wikipedia — Magnesium (Production)"
+  },
+  {
+   "claim": "탄화칼슘환원의 과거 공업화 사례",
+   "v": "open",
+   "why": "공개 자료에서 구체적 공장·시기를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

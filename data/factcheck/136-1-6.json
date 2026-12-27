@@ -1,0 +1,57 @@
+{
+ "id": "136-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "용선의 탄소는 약 4~5%",
+   "v": "ok",
+   "why": "선철 탄소를 3.8~4.7%로 제시. 다른 자료(TU Delft)는 용선 4.5~5.0%",
+   "url": "https://en.wikipedia.org/wiki/Pig_iron",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "열풍 온도는 약 1100~1300℃",
+   "v": "fix",
+   "was": "약 1100~1250℃",
+   "why": "송풍 900~1300℃ 범위. 고로 실적표는 1138~1262℃",
+   "url": "https://en.wikipedia.org/wiki/Blast_furnace",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "환원재비는 용선 1t당 약 500kg 안팎",
+   "v": "ok",
+   "why": "여섯 고로 실적이 493~555kg/t",
+   "url": "https://www.nipponsteel.com/tech/report/nsc/pdf/38402.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "용선 온도는 약 1450~1500℃",
+   "v": "fix",
+   "was": "약 1500℃",
+   "why": "용선 온도 범위로 제시. 고로 실적표는 1496~1516℃",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft 학위논문 (2021)"
+  },
+  {
+   "claim": "국내 고로는 소결광 비율이 높다",
+   "v": "ok",
+   "why": "포스코 3고로(2002) 소결광비 83.1%, 펠릿 4.9%",
+   "url": "https://www.nipponsteel.com/tech/report/nsc/pdf/38402.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "FeO + CO → Fe + CO2는 약 -17kJ/mol 발열, FeO + C → Fe + CO는 약 +155kJ/mol 흡열",
+   "v": "ok",
+   "why": "두 값과 Boudouard +172.45kJ/mol을 나란히 제시",
+   "url": "https://en.wikipedia.org/wiki/Direct_reduction_(blast_furnace)",
+   "src": "Wikipedia",
+   "calc": "-17.45 + 172.45 = +155.0 kJ/mol (헤스 법칙으로 일치)"
+  },
+  {
+   "claim": "연소·간접환원 3단계·직접환원·조재 반응식",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Fe6O9+CO=Fe6O8+CO2 / Fe3O4+CO=Fe3O3+CO2 / FeO+CO=Fe+CO2 / CaCO3=CaO+CO2"
+  }
+ ]
+}

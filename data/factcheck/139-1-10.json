@@ -1,0 +1,69 @@
+{
+ "id": "139-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Be의 표준전위는 약 −1.85 V",
+   "v": "fix",
+   "was": "표에 Be가 없음",
+   "why": "표준전위 표에 −1.847 V. 알칼리토금속에 Be도 있어 추가",
+   "url": "https://en.wikipedia.org/wiki/Standard_electrode_potential_(data_page)",
+   "src": "Wikipedia — 표준전극전위 표"
+  },
+  {
+   "claim": "석출 전위는 수소 발생보다 약 1.0~2.9 V 낮다",
+   "v": "fix",
+   "was": "약 1.5~2.9 V",
+   "why": "Be와 물의 환원(−0.83 V) 기준까지 넣어 다시 계산",
+   "url": "https://en.wikipedia.org/wiki/Standard_electrode_potential_(data_page)",
+   "src": "Wikipedia — 표준전극전위 표",
+   "calc": "1.85−0.83=1.02; 2.91−0=2.91"
+  },
+  {
+   "claim": "수용액에서 Mg는 채취할 수 없고 H2만 나온다",
+   "v": "ok",
+   "why": "Al·Mg는 수용액 채취 불가로 설명",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrowinning-other-metals/",
+   "src": "UBC 오픈교재 Aqueous Pathways"
+  },
+  {
+   "claim": "Mg는 상온의 물과 느리게 반응한다",
+   "v": "fix",
+   "was": "석출되더라도 물과 즉시 반응",
+   "why": "Mg(OH)2 피막이 막아 느림. Ca는 더 빠름",
+   "url": "https://en.wikipedia.org/wiki/Magnesium",
+   "src": "Wikipedia — Magnesium"
+  },
+  {
+   "claim": "Mg 전해 온도 약 680~750℃",
+   "v": "fix",
+   "was": "약 700~750℃",
+   "why": "680~750℃로 제시",
+   "url": "https://en.wikipedia.org/wiki/Magnesium",
+   "src": "Wikipedia — Magnesium"
+  },
+  {
+   "claim": "수분이 있으면 가수분해로 MgOHCl·MgO가 생긴다",
+   "v": "ok",
+   "why": "탈수 단계에서 HCl 분위기가 필요하다고 설명",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "미국 DOE/OSTI 보고서",
+   "calc": "MgCl2+H2O→MgO+2HCl: 양변 Mg1 Cl2 H2 O1"
+  },
+  {
+   "claim": "Dow법은 부분 수화물을 직접 넣는다",
+   "v": "fix",
+   "was": "완전 무수화만 가능한 것으로 표기",
+   "why": "MgCl2·1.7H2O 정도를 투입하나 양극 소모가 큼",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "미국 DOE/OSTI 보고서"
+  },
+  {
+   "claim": "NaCl 801℃, NaCl-CaCl2 혼합염은 약 600℃에서 액상",
+   "v": "ok",
+   "why": "Downs cell 조성과 온도가 일치",
+   "url": "https://en.wikipedia.org/wiki/Downs_cell",
+   "src": "Wikipedia — Downs cell"
+  }
+ ]
+}

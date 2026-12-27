@@ -2,8 +2,8 @@
  "id": "106-2-6",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -45,18 +45,18 @@
   },
   {
    "h": "4. 전해 조건",
-   "body": "| 항목 | 통상 범위(약) | 의미 |\n|---|---|---|\n| 전해욕 | Na3AlF6 + 과잉 AlF3 + CaF2(약 4~6%) | 융점↓, Na 석출 억제 |\n| 빙정석비(CR, NaF/AlF3 몰비) | 약 2.2~2.6 (순 빙정석 3.0) | 산성욕일수록 액상선↓·전류효율↑, 단 Al2O3 용해도·전도도↓ |\n| Al2O3 농도 | 약 2~4 wt% (용해도 한계 약 8~10%) | 너무 낮으면 양극효과, 높으면 슬러지 |\n| 온도 | 약 950~970℃ (과열도 약 5~15℃) | 과열도↑ → Al 재용해·전류효율↓, ↓ → 크러스트·슬러지 |\n| 셀 전압 | 약 4.0~4.5 V | 대부분 욕 IR 강하 |\n| 전류 / 양극 전류밀도 | 약 200~500 kA / 약 0.7~0.9 A/cm² | 대형화로 생산성↑ |\n| 극간거리(ACD) | 약 4~5 cm | 짧으면 재산화(역반응)↑, 길면 전압↑ |\n| 전류효율 | 약 90~95% | 손실 주원인: 용해 Al의 CO2 재산화 |\n| 전력원단위(DC) | 약 13~15 kWh/kg-Al | |\n\n- 전류효율 손실 반응: 2Al(용해) + 3CO2 → Al2O3 + 3CO\n- Al2O3는 점공급(point feeder)으로 소량씩 자주 투입해 농도를 좁은 범위로 유지"
+   "body": "| 항목 | 통상 범위(약) | 의미 |\n|---|---|---|\n| 전해욕 | Na3AlF6 + 과잉 AlF3 + CaF2(약 4~6%) | 융점↓, Na 석출 억제 |\n| 빙정석비(CR, NaF/AlF3 몰비) | 약 2.2~2.6 (순 빙정석 3.0) | 산성욕일수록 액상선↓·전류효율↑, 단 Al2O3 용해도·전도도↓ |\n| Al2O3 농도 | 약 2~4 wt% (조업욕 용해도 한계 약 6~9%) | 너무 낮으면 양극효과, 높으면 슬러지 |\n| 온도 | 약 950~970℃ (과열도 약 5~15℃) | 과열도↑ → Al 재용해·전류효율↓, ↓ → 크러스트·슬러지 |\n| 셀 전압 | 약 4.0~4.5 V | 욕 IR 강하가 가장 큼(예: 4.6V 중 약 1.75V, 38%) |\n| 전류 / 양극 전류밀도 | 약 200~500 kA 이상 / 약 0.7~1.0 A/cm² | 대형화로 생산성↑ |\n| 극간거리(ACD) | 약 4~5 cm | 짧으면 재산화(역반응)↑, 길면 전압↑ |\n| 전류효율 | 약 90~96% | 손실 주원인: 용해 Al의 CO2 재산화 |\n| 전력원단위(DC) | 약 13~15 kWh/kg-Al | |\n\n- 전류효율 손실 반응: 2Al(용해) + 3CO2 → Al2O3 + 3CO\n- Al2O3는 점공급(point feeder)으로 소량씩 자주 투입해 농도를 좁은 범위로 유지"
   },
   {
    "h": "5. 문제점 및 대책",
-   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 양극효과(anode effect) | Al2O3 약 1.5~2% 이하로 결핍 → 양극에 CF4·C2F6 막, 전압 급등(수십 V) | 점공급 자동제어, 저항 추세로 결핍 예측·선제 투입 |\n| 전류효율 저하 | 과열도↑, 극간거리↓, 메탈 패드 요동(자장) | 욕 조성·온도 관리, 버스바 자장 보상 설계 |\n| 탄소 양극 과소모 | 공기 산화, CO2 + C → 2CO, 이상 연소 | 양극 상부 피복, 코크스 품질·소성 관리 |\n| 온실가스 | CO2(양극) + PFC(양극효과 시) | 양극효과 빈도 저감, 불활성 양극 개발 |\n| 음극 수명 | Na 침투로 탄소 블록 팽창·균열, 욕 침투 | 흑연화 음극, 예열·기동 관리 |\n| 불화물 배출 | HF·분진 | 건식 스크러버(Al2O3에 흡착 후 재투입) |"
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 양극효과(anode effect) | Al2O3 약 1~2% 이하로 결핍 → 양극에 CF4·C2F6 막, 전압 급등(약 25~35V) | 점공급 자동제어, 저항 추세로 결핍 예측·선제 투입 |\n| 전류효율 저하 | 과열도↑, 극간거리↓, 메탈 패드 요동(자장) | 욕 조성·온도 관리, 버스바 자장 보상 설계 |\n| 탄소 양극 과소모 | 공기 산화, CO2 + C → 2CO, 이상 연소 | 양극 상부 피복, 코크스 품질·소성 관리 |\n| 온실가스 | CO2(양극) + PFC(양극효과 시) | 양극효과 빈도 저감, 불활성 양극 개발 |\n| 음극 수명 | Na 침투로 탄소 블록 팽창·균열, 욕 침투 | 흑연화 음극, 예열·기동 관리 |\n| 불화물 배출 | HF·분진 | 건식 스크러버(Al2O3에 흡착 후 재투입) |"
   },
   {
    "h": "6. 결론(기술사 의견)",
    "body": "- 최근 동향: 불활성(금속·세라믹) 양극으로 O2를 발생시키는 무탄소 전해(예: ELYSIS), 저전압·고전류 대형 셀, 재생에너지 전력 연계가 핵심이다.\n- 거시 관점: Al 제련은 전력이 원가·탄소의 대부분을 차지하므로 전력원단위와 스크랩 재활용률이 경쟁력이다.\n- 현장 관점: Al2O3 농도·과열도·극간거리 세 가지를 좁은 창 안에 유지하는 것이 전류효율과 양극효과를 동시에 잡는 길이다."
   }
  ],
- "review_notes": "이론분해전압(약 1.2V/2.2V)과 빙정석비·CaF2 함량·전류밀도 범위는 교재의 표기 기준(질량비/몰비)이 다를 수 있으니 확인 필요.",
+ "review_notes": "양극 전류밀도 범위와 빙정석비 표기 기준(질량비/몰비)은 교재 표기로 확인 필요. 이 답안의 CR은 몰비(질량비의 2배)다.",
  "keywords": [
   "Hall-Héroult법",
   "빙정석(Na3AlF6)",
@@ -68,43 +68,61 @@
  "theories": [
   {
    "name": "Hall-Héroult 전해 원리",
-   "summary": "빙정석에 Al2O3를 녹여 탄소 양극으로 전해, 전체 반응 2Al2O3+3C→4Al+3CO2. Al이 바닥 음극 패드를 이루는 구조.",
+   "summary": "빙정석에 녹인 Al2O3를 탄소 양극으로 전해한다. 전체 반응은 2Al2O3+3C→4Al+3CO2이고, 탄소가 산화되며 에너지를 보태 분해전압이 2.2V에서 1.2V로 낮아진다. 용융 Al은 바닥에 고여 음극이 된다.",
    "links": [
     {
      "title": "위키백과: Hall–Héroult process",
      "url": "https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "전해조 구조와 욕 조성, 두 가지 양극 방식"
+    },
+    {
+     "title": "Electrochemistry Encyclopedia — Aluminum production",
+     "url": "https://knowledge.electrochem.org/encycl/art-a01-al-prod.htm",
+     "source": "ECS Electrochemistry Encyclopedia",
+     "verified": "2026-12-27",
+     "why": "프리베이크 셀 구조와 조업, 알루미나 공급 제어"
     },
     {
      "title": "Wikipedia — Aluminium smelting",
      "url": "https://en.wikipedia.org/wiki/Aluminium_smelting",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "전체 반응식과 욕 조성, CO 생성"
     }
    ]
   },
   {
-   "name": "용융염 전해채취 일반",
-   "summary": "수용액에서 석출 불가한 비금속(卑金屬)은 용융염 전해로 얻는다 — Faraday 법칙과 전류효율 개념.",
+   "name": "셀 전압·전력·탄소 소모",
+   "summary": "셀 전압은 반응전압, 과전압, 욕·전극·접속부의 저항 강하를 더한 값이다. 전력원단위는 전압에 비례하고 전류효율에 반비례한다. 탄소는 이론 0.33, 실제 약 0.45 kg/kg이 든다.",
    "links": [
     {
-     "title": "위키백과: Electrowinning",
-     "url": "https://en.wikipedia.org/wiki/Electrowinning",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "U.S. Energy Requirements for Aluminum Production (미국 에너지부 보고서)",
+     "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+     "source": "미국 에너지부(DOE)",
+     "verified": "2026-12-27",
+     "why": "전압 구성(그림 5.7), 이론 최소 에너지, 탄소 소모, ACD와 전력의 관계"
     }
    ]
   },
   {
-   "name": "빙정석 용매",
-   "summary": "빙정석은 Al2O3를 녹이는 용매로 융점을 낮추어 전해를 경제적으로 만든다.",
+   "name": "전해조건과 전류효율",
+   "summary": "실조업 예는 4.45V, 216kA, 960℃, 과잉 AlF3 11.8%, CaF2 5.5%, Al2O3 3%다. 전류효율 손실의 주원인은 욕에 녹은 금속이 CO2로 재산화되는 것이다.",
    "links": [
     {
-     "title": "Wikipedia — Cryolite",
-     "url": "https://en.wikipedia.org/wiki/Cryolite",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Studies on the Hall-Heroult aluminum electrowinning process (2000, J. Braz. Chem. Soc.)",
+     "url": "https://scielo.br/j/jbchs/a/CRbKX9HB3jRNnHC8G8gkCyH/?lang=en",
+     "source": "SciELO",
+     "verified": "2026-12-27",
+     "why": "실제 셀 조건 한 벌과 전류효율 손실 기구"
+    },
+    {
+     "title": "US7192511B2 — Method for regulating an electrolytic cell (Google Patents)",
+     "url": "https://patents.google.com/patent/US7192511B2/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "온도 10℃ 상승 시 전류효율 약 2% 저하 등 조건의 민감도"
     }
    ]
   }

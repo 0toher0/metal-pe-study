@@ -1,0 +1,61 @@
+{
+ "id": "106-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "4상 = 슬래그·매트·스파이스·금속(조연)",
+   "v": "ok",
+   "why": "EPA 보고서가 납 용광로 용융물의 네 층으로 똑같이 나열한다.",
+   "url": "https://semspub.epa.gov/work/HQ/189775.pdf",
+   "src": "미국 EPA"
+  },
+  {
+   "claim": "매트가 스파이스보다 위, 금속이 바닥",
+   "v": "ok",
+   "why": "매트가 가장 가볍고 스파이스가 중간, 납이 바닥이라고 설명한다.",
+   "url": "https://patentimages.storage.googleapis.com/bd/ed/18/6072eb5accff53/US4404026.pdf",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "매트 비중 약 4~5.3",
+   "v": "fix",
+   "was": "약 4.5~5.5",
+   "why": "FeS 3.97~Cu2S 5.27 g/cm³로 주어진다.",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+   "src": "MDPI Processes"
+  },
+  {
+   "claim": "슬래그 비중 약 3~3.7",
+   "v": "ok",
+   "why": "철규산염 슬래그 3.3~3.7 g/cm³.",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+   "src": "MDPI Processes"
+  },
+  {
+   "claim": "금속: 조연 약 10~11, 조동 약 8",
+   "v": "ok",
+   "why": "액체 납 10.66 g/cm³. 액체 구리는 8.02 g/cm³(위키백과 Copper).",
+   "url": "https://en.wikipedia.org/wiki/Lead",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "Stokes 식 v = 2r²(ρ1−ρ2)g/9μ",
+   "v": "ok",
+   "why": "지름식 d²Δρg/18μ와 같다.",
+   "calc": "d=2r → (4r²)Δρg/18μ = 2r²Δρg/9μ"
+  },
+  {
+   "claim": "스파이스는 Au·백금족을 매트보다 강하게 농축한다",
+   "v": "fix",
+   "was": "귀금속 일부 흡수",
+   "why": "매트 대비 백금족 약 1000배, 금 약 100배로 제시된다.",
+   "url": "https://en.wikipedia.org/wiki/Speiss",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "스파이스 비중 약 6~7.5",
+   "v": "open",
+   "why": "수치 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

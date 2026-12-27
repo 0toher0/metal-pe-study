@@ -2,9 +2,9 @@
  "id": "136-2-4",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
- "review_notes": "FeNi 슬래그 화학조성 범위(SiO2·MgO·FeO·Cr2O3), 제품당 발생량, 국내 KS 골재 규격(번호·적용 범위) 포함 여부는 기억에 의존했으므로 '비철금속 고온제련 원리'와 KS·한국콘크리트학회 자료에서 확인할 것.",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
+ "review_notes": "전기로 조업 온도(약 1,550~1,650℃)와 국내 KS 골재 규격의 번호·적용 범위는 '비철금속 고온제련 원리'와 KS에서 확인할 것.",
  "frame": [
   {
    "h": "1. 개요",
@@ -34,7 +34,7 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "페로니켈(FeNi)은 주로 **사프롤라이트형 니켈 라테라이트**(Ni 약 1.5~2.5%, 고 MgO·SiO2)를 로터리킬른에서 건조·예비환원한 뒤 **전기로에서 환원 용해(RKEF 공정)**하여 만든다.\n- 광석 중 Ni 품위가 낮아 **제품 대비 슬래그 발생량이 매우 많고**(FeNi 1t당 수~십수 t 수준), 슬래그는 MgO–SiO2계의 고융점 실리케이트이다.\n- 따라서 슬래그의 특성을 이해하고 대량 활용처를 확보하는 것이 공장 운영·환경 측면의 핵심 과제다."
+   "body": "페로니켈(FeNi)은 주로 **사프롤라이트형 니켈 라테라이트**(Ni 약 1.5~2.5%, 고 MgO·SiO2)를 로터리킬른에서 건조·예비환원한 뒤 **전기로에서 환원 용해(RKEF 공정)**하여 만든다.\n- 광석 중 Ni 품위가 낮아 **제품 대비 슬래그 발생량이 매우 많고**(FeNi 1 t당 약 12~14 t 보고, 원광 품위에 따라 다름), 슬래그는 MgO–SiO2계의 고융점 실리케이트이다.\n- 따라서 슬래그의 특성을 이해하고 대량 활용처를 확보하는 것이 공장 운영·환경 측면의 핵심 과제다."
   },
   {
    "h": "2. 관련 이론 — 생성 반응과 슬래그계",
@@ -42,7 +42,7 @@
   },
   {
    "h": "3. 본론 — 슬래그의 특성",
-   "body": "**(1) 화학적 특성(대략 범위)**\n| 성분 | 함량(통상, 약) | 의미 |\n|---|---|---|\n| SiO2 | 40~55% | 실리케이트 골격, 유리질 시 반응성 실리카 |\n| MgO | 25~35% | 포스테라이트·휘석 형성, 고융점 |\n| FeO(T.Fe) | 5~15% | 고밀도, 일부 금속 Fe 입자 |\n| Al2O3 | 2~8% | 원광 유래 |\n| CaO | 소량(수 % 이하) | 수경성(시멘트성) 낮음 |\n| Cr2O3 | 약 1% 내외 | 용출 관리 대상 |\n| Ni | 0.1% 내외 이하 | 회수 손실 지표 |\n\n**(2) 물리적 특성**\n- 밀도 높음(통상 약 2.9~3.1 g/cm³), 경도·마모저항 우수, 흡수율 낮음\n- 수쇄 슬래그는 모래와 유사한 입도·각진 입형 → 잔골재 대용\n- 내열성 큼(고융점 광물) → 내화·주물 용도 가능\n\n**(3) 광물학적·환경적 특성**\n- 서냉: 포스테라이트, 엔스타타이트(휘석) 결정 → 안정, 반응성 낮음\n- 급랭: 유리상 다량 → 잠재 반응성(알칼리 실리카 반응 우려 / 포졸란성 가능성)\n- 유리 MgO(free MgO)는 대부분 실리케이트에 결합되어 있어 제강 슬래그보다 팽창 위험이 작다는 평가가 일반적이나 확인 시험 필요\n\n**(4) 고로 슬래그와 비교**\n| 항목 | FeNi 슬래그 | 고로 수재 슬래그 |\n|---|---|---|\n| 주성분계 | MgO–SiO2–FeO | CaO–SiO2–Al2O3 |\n| 수경성 | 낮음 | 높음(시멘트 원료·혼화재 주력) |\n| 밀도 | 큼 | 작음 |\n| 주 용도 | 골재·블라스팅·내화 | 시멘트·혼화재 |\n| 주의 성분 | Cr, 반응성 실리카 | S(황화물) |"
+   "body": "**(1) 화학적 특성(대략 범위)**\n| 성분 | 함량(통상, 약) | 의미 |\n|---|---|---|\n| SiO2 | 40~55% | 실리케이트 골격, 유리질 시 반응성 실리카 |\n| MgO | 25~35% | 포스테라이트·휘석 형성, 고융점 |\n| FeO(T.Fe) | 5~17% | 고밀도, 일부 금속 Fe 입자 |\n| Al2O3 | 2~8% | 원광 유래 |\n| CaO | 소량(수 % 이하) | 수경성(시멘트성) 낮음 |\n| Cr2O3 | 약 1~2% | 용출 관리 대상 |\n| Ni | 0.1% 내외 이하 | 회수 손실 지표 |\n\n**(2) 물리적 특성**\n- 밀도 높음(통상 약 2.8~3.1 g/cm³), 경도·마모저항 우수, 흡수율 낮음(약 0.6~0.8%)\n- 수쇄 슬래그는 모래와 유사한 입도·각진 입형 → 잔골재 대용\n- 내열성 큼(고융점 광물) → 내화·주물 용도 가능\n\n**(3) 광물학적·환경적 특성**\n- 서냉: 포스테라이트, 엔스타타이트(휘석) 결정 → 안정, 반응성 낮음\n- 급랭: 유리상 다량 → 잠재 반응성(알칼리 실리카 반응 우려 / 포졸란성 가능성)\n- 유리 MgO(free MgO)는 대부분 실리케이트에 결합되어 있어 제강 슬래그보다 팽창 위험이 작다는 평가가 일반적이나 확인 시험 필요\n\n**(4) 고로 슬래그와 비교**\n| 항목 | FeNi 슬래그 | 고로 수재 슬래그 |\n|---|---|---|\n| 주성분계 | MgO–SiO2–FeO | CaO–SiO2–Al2O3 |\n| 수경성 | 낮음 | 높음(시멘트 원료·혼화재 주력) |\n| 밀도 | 큼 | 작음 |\n| 주 용도 | 골재·블라스팅·내화 | 시멘트·혼화재 |\n| 주의 성분 | Cr, 반응성 실리카 | S(황화물) |"
   },
   {
    "h": "4. 활용방안",
@@ -68,50 +68,89 @@
  ],
  "theories": [
   {
-   "name": "페로니켈 제조(RKEF)",
-   "summary": "라테라이트를 킬른 예비환원 후 전기로 환원하는 FeNi 생산과 슬래그 발생 배경.",
+   "name": "페로니켈 제조(RKEF)와 슬래그 발생",
+   "summary": "라테라이트를 킬른에서 예비환원하고 전기로에서 녹인다. Ni 품위가 낮아 로에서 나오는 것의 대부분이 슬래그다.",
    "links": [
     {
      "title": "위키백과: Ferronickel",
      "url": "https://en.wikipedia.org/wiki/Ferronickel",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "RKEF 공정과 전기로 산출물의 90% 이상이 슬래그라는 설명"
     },
     {
-     "title": "위키백과: Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Mechanical Properties of Concrete Containing Ferronickel Slag as Fine Aggregate Substitute (2023, Buildings)",
+     "url": "https://www.mdpi.com/2075-5309/13/6/1463",
+     "source": "MDPI",
+     "verified": "2026-12-27",
+     "why": "FeNi 1 t당 슬래그 약 12~14 t, 잔골재 대체 시험"
     }
    ]
   },
   {
    "name": "FeNi 슬래그 특성·용출",
-   "summary": "화학조성·광물상과 용출 평가, 아스팔트 골재 활용 시험 사례.",
+   "summary": "주성분은 SiO2와 MgO이고 CaO가 매우 적다. 냉각이 빠르면 유리질, 느리면 포스테라이트·엔스타타이트가 많아진다.",
    "links": [
-    {
-     "title": "Characterization and Leaching Assessment of Ferronickel Slag from a Smelting Plant in Iligan City, Philippines (2012, International Journal of Environmental Science and Development)",
-     "url": "http://www.ijesd.org/papers/269-CD0083.pdf",
-     "source": "오픈액세스 논문(무료 PDF)",
-     "verified": "2026-10-03"
-    },
     {
      "title": "Utilization of ferronickel slag in hot mix asphalt (2021, REM - International Engineering Journal)",
      "url": "http://www.scielo.br/j/remi/a/T4H8QcFg9ymgJ7Z9y5xbjGy/?lang=en&format=pdf",
      "source": "오픈액세스 논문(무료 PDF)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "조성(SiO2 47.8, MgO 30.8%)과 광물상, 아스팔트 골재 시험"
+    },
+    {
+     "title": "Characterization and Leaching Assessment of Ferronickel Slag from a Smelting Plant in Iligan City, Philippines (2012, International Journal of Environmental Science and Development)",
+     "url": "http://www.ijesd.org/papers/269-CD0083.pdf",
+     "source": "오픈액세스 논문(무료 PDF)",
+     "verified": "2026-12-27",
+     "why": "포스테라이트 확인과 TCLP 용출이 기준 이하라는 결과"
+    },
+    {
+     "title": "Characteristics of Mortars with Blast Furnace Slag Powder and Mixed Fine Aggregates Containing Ferronickel-Slag Aggregate (2021, Materials)",
+     "url": "https://www.mdpi.com/1996-1944/14/19/5879",
+     "source": "MDPI",
+     "verified": "2026-12-27",
+     "why": "FeNi 슬래그 잔골재의 밀도 3.05·흡수율 0.6%"
+    }
+   ]
+  },
+  {
+   "name": "골재 활용과 ASR",
+   "summary": "유리질 실리카는 시멘트의 알칼리와 반응할 수 있다. 플라이애시나 고로슬래그 미분말을 함께 쓰면 억제된다.",
+   "links": [
+    {
+     "title": "Value added utilization of by-product electric furnace ferronickel slag as construction materials: A review (초록)",
+     "url": "https://agris.fao.org/search/en/records/65e000ed0f3e94b9e5de6667",
+     "source": "FAO AGRIS",
+     "verified": "2026-12-27",
+     "why": "ASR 위험과 억제 방법, 미분말의 포졸란성, 도로 활용"
+    },
+    {
+     "title": "Performance of fly ash concrete with ferronickel slag fine aggregate against alkali-silica reaction (초록)",
+     "url": "https://www.osti.gov/biblio/23206189",
+     "source": "OSTI.GOV",
+     "verified": "2026-12-27",
+     "why": "플라이애시 병용에 의한 ASR 억제"
+    },
+    {
+     "title": "Standardization of Iron and Steel Slag Products (2015, Nippon Steel Technical Report 109)",
+     "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-30.pdf",
+     "source": "Nippon Steel",
+     "verified": "2026-12-27",
+     "why": "JIS A 5011 슬래그 골재 규격에 FeNi 슬래그가 포함됨"
     }
    ]
   },
   {
    "name": "슬래그 광물탄산화(CO2 고정)",
-   "summary": "휘석이 많은 FeNi 슬래그를 고온 슬래그 설계로 탄산화 반응성을 높이는 연구 — 신규 활용 방향.",
+   "summary": "CaO가 적고 휘석이 많아 그대로는 탄산화가 느리다. 조성을 바꾸거나 천천히 식혀 반응성 있는 상을 만드는 연구가 진행 중이다.",
    "links": [
     {
      "title": "High-temperature slag engineering in pursuit of effective mineral carbonation of pyroxene-rich ferronickel slag (2025, Journal of CO2 Utilization)",
      "url": "https://lirias.kuleuven.be/retrieve/ab6ead0b-3ee3-4539-bf62-ebfefdb999e0",
      "source": "오픈액세스 논문(무료 PDF)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "낮은 Ca 때문에 탄산화가 느린 이유와 CaCO3 첨가·서냉 개질"
     }
    ]
   }

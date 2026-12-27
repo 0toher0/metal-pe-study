@@ -1,0 +1,68 @@
+{
+ "id": "100-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "반사로 연화 약 700~750℃, Harris법 약 450~500℃",
+   "v": "fix",
+   "was": "반사로 약 700~800℃",
+   "why": "출처의 반사로 연화 조업 온도는 700~750℃",
+   "url": "https://arxiv.org/pdf/2403.02025",
+   "src": "A First-Principles Tool to Discover New Pyrometallurgical Refining Options (2021, JOM)"
+  },
+  {
+   "claim": "탈동은 약 340~350℃ 냉각 후 유황 첨가",
+   "v": "ok",
+   "why": "Cu의 제한된 용해도를 이용하고 유황으로 추가 제거한다고 설명",
+   "url": "https://arxiv.org/pdf/2403.02025",
+   "src": "A First-Principles Tool to Discover New Pyrometallurgical Refining Options (2021, JOM)"
+  },
+  {
+   "claim": "산화로 제거되지 않는 것은 Ag·Au·Bi",
+   "v": "ok",
+   "why": "반사로 산화에서 은·금·비스무트만 남는다고 명시",
+   "url": "https://en.wikipedia.org/wiki/Lead",
+   "src": "Wikipedia — Lead (Production)"
+  },
+  {
+   "claim": "탈은 후 잔류 Zn 약 0.5~0.6%를 진공으로 회수·재사용",
+   "v": "ok",
+   "why": "진공 응축 Zn을 탈은 공정에 다시 쓴다고 명시",
+   "url": "https://onemine.org/documents/vacuum-dezincing-in-lead-refining",
+   "src": "Vacuum Dezincing in Lead Refining (1947, AIME) — 초록"
+  },
+  {
+   "claim": "2Bi + Ca + 2Mg → CaMg2Bi2, Bi 약 0.01% 이하",
+   "v": "ok",
+   "why": "반응식과 도달 농도 모두 일치",
+   "url": "https://en.wikipedia.org/wiki/Betterton%E2%80%93Kroll_process",
+   "src": "Wikipedia — Betterton–Kroll process"
+  },
+  {
+   "claim": "탈Te는 금속 Na 첨가로 별도 수행한다는 항목 추가",
+   "v": "fix",
+   "was": "Te 처리 누락",
+   "why": "Te가 은 크러스트를 오염시키므로 연화 또는 탈은 전에 제거한다고 설명",
+   "url": "https://arxiv.org/pdf/2403.02025",
+   "src": "A First-Principles Tool to Discover New Pyrometallurgical Refining Options (2021, JOM)"
+  },
+  {
+   "claim": "Betts법은 PbSiF6-H2SiF6 전해액, Bi·Ag·Au가 양극 슬라임으로 남음",
+   "v": "ok",
+   "why": "전해액 조성과 슬라임 거동이 일치",
+   "url": "https://en.wikipedia.org/wiki/Betts_electrolytic_process",
+   "src": "Wikipedia — Betts electrolytic process"
+  },
+  {
+   "claim": "2Sb + 3PbO → Sb2O3 + 3Pb",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Sb 2=2, Pb 3=3, O 3=3"
+  },
+  {
+   "claim": "정연 순도 약 99.97~99.99%",
+   "v": "open",
+   "why": "공개 본문에서 등급 수치를 확인하지 못함 — 규격 확인 필요"
+  }
+ ]
+}

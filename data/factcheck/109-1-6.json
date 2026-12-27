@@ -1,0 +1,52 @@
+{
+ "id": "109-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "잔여 양극 약 15~20%",
+   "v": "ok",
+   "why": "15~20%로 제시. 오픈교재도 약 85% 소모 후 교체",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town 학위논문"
+  },
+  {
+   "claim": "Co²⁺ 약 100~200 mg/L 첨가로 Pb 부식을 줄인다",
+   "v": "ok",
+   "why": "농도 범위와 PbO2 안정화 효과 확인",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrowinning-fundamentals/",
+   "src": "UBC 오픈교재 — EW Fundamentals"
+  },
+  {
+   "claim": "Pb 합금 양극 수명 약 5~10년",
+   "v": "fix",
+   "was": "수년 사용",
+   "why": "수명 범위를 구체화",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/copper-electrowinning-practice/",
+   "src": "UBC 오픈교재 — Copper EW Practice"
+  },
+  {
+   "claim": "셀 전압 차이 약 7~10배",
+   "v": "fix",
+   "was": "약 10배 차이",
+   "why": "전형값 0.25~0.3 V와 약 2.0 V의 비",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrorefining-23/",
+   "src": "UBC 오픈교재 — Electrorefining",
+   "calc": "2.0/0.3=6.7; 2.0/0.2=10"
+  },
+  {
+   "claim": "채취 이론분해전압 약 0.89 V",
+   "v": "ok",
+   "why": "전체 반응 전위 0.89 V로 제시",
+   "url": "https://mdpi.com/2075-163X/15/9/957",
+   "src": "MDPI Minerals 2025",
+   "calc": "1.23−0.34=0.89"
+  },
+  {
+   "claim": "PbO2 박리가 음극 Pb 오염을 일으킨다",
+   "v": "ok",
+   "why": "PbO2 층의 박리로 음극이 오염된다고 설명",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/copper-electrowinning-practice/",
+   "src": "UBC 오픈교재 — Copper EW Practice"
+  }
+ ]
+}

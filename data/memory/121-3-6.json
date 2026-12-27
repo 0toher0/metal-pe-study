@@ -9,8 +9,8 @@
  "formula": "2(MgO·CaO)(s) + Si(Fe)(s) = 2Mg(g) + 2CaO·SiO2(s) + Fe",
  "numbers": [
   "Mg 끓는점 약 1,090℃",
-  "Pidgeon 약 1,150~1,200℃ 고진공",
-  "전해조 약 700~750℃"
+  "Pidgeon 약 1,150~1,200℃ 진공(약 1~13 Pa)",
+  "전해조 약 650~750℃"
  ],
  "confuse": "문제의 '열분해법'은 단순 가열분해가 아니라 열환원(Pidgeon)으로 해석",
  "recall": [

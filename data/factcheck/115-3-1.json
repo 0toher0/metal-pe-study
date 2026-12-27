@@ -1,0 +1,76 @@
+{
+ "id": "115-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Kroll 스펀지는 약 1000℃ 진공에서 Mg·MgCl2를 증발·응축시켜 분리",
+   "v": "ok",
+   "why": "본문의 분리 온도와 원리가 일치",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)"
+  },
+  {
+   "claim": "MgCl2는 무거워 바닥에 가라앉고 Ar 가압으로 주기 배출",
+   "v": "ok",
+   "why": "실조업 논문에 같은 설명",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/58/3/58_MK201634/_pdf",
+   "src": "Titanium Sponge Production Method by Kroll Process at OTC (2017, MATERIALS TRANSACTIONS)"
+  },
+  {
+   "claim": "진공분리는 10 t 배치 약 90시간, 과열 시 소결·용기 반응",
+   "v": "fix",
+   "why": "분리 약 90시간, 온도를 과도하게 올리면 바람직하지 않다고 나옴",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "시간과 과열 부작용이 빠져 있었음"
+  },
+  {
+   "claim": "Hunter법은 물 또는 약 0.5% HCl로 침출하고 원심분리·진공건조",
+   "v": "fix",
+   "why": "침출액 농도와 후속 공정이 본문에 명시됨",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "묽은 HCl 침출 → 수세 → 건조"
+  },
+  {
+   "claim": "Hunter 침출의 근거는 NaCl의 높은 용해도",
+   "v": "fix",
+   "why": "증기압 비교 근거를 못 찾음. 본문은 NaCl 분리가 쉽다고 설명",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "NaCl은 증기압이 낮아 진공증류보다 침출이 경제적"
+  },
+  {
+   "claim": "전해 석출물은 농염산 5 vol% 수용액으로 1시간 침출한 사례가 있다",
+   "v": "fix",
+   "why": "미국 광산국 전해정련 보고서의 침출 조건",
+   "url": "https://www.osti.gov/servlets/purl/4046543",
+   "src": "Development of a 10,000-Ampere Cell for Electrorefining Titanium (1961, USBM RI 5805)",
+   "was": "조건 없이 '묽은 산 침출'"
+  },
+  {
+   "claim": "Ti는 묽은 염산에 거의 녹지 않는다",
+   "v": "ok",
+   "why": "세척한 Ti 500 g을 5% 용액으로 침출한 뒤 497.5 g",
+   "url": "https://www.osti.gov/servlets/purl/4046543",
+   "src": "Development of a 10,000-Ampere Cell for Electrorefining Titanium (1961, USBM RI 5805)",
+   "calc": "(500−497.5)/500 = 0.5%"
+  },
+  {
+   "claim": "2Na + 2HCl → 2NaCl + H2, Mg + 2HCl → MgCl2 + H2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Na2 H2 Cl2 / Mg1 H2 Cl2 양변 동일"
+  },
+  {
+   "claim": "용융염 전해 석출물을 진공증류로 분리하기도 한다",
+   "v": "open",
+   "why": "본문에서 직접 확인한 자료가 없음 — 교재 대조 필요"
+  },
+  {
+   "claim": "Hunter 제품의 O 수준이 Kroll보다 높다",
+   "v": "open",
+   "why": "비교 수치를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

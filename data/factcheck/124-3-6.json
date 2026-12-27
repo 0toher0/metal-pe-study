@@ -1,0 +1,76 @@
+{
+ "id": "124-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "전력원단위: 개방형 AC 약 4.0~4.3, 예열·펠릿 밀폐로 약 3.1~3.4, 예비환원 병용 약 2.4 MWh/t",
+   "v": "fix",
+   "was": "무예비처리 대략 3.5~4 MWh/t",
+   "why": "노형별 값이 나옴. 전체 범위는 2400~4700 kWh/t",
+   "url": "https://www.mdpi.com/2075-4701/16/3/357",
+   "src": "Metals (2026)"
+  },
+  {
+   "claim": "DC로 약 4.7~5.2, AC로 약 3.8~4.2 MWh/t",
+   "v": "fix",
+   "was": "DC 아크로 전력원단위·전극 비용 상대적으로 큼",
+   "why": "비교표의 수치로 구체화. DC로는 10 mm 이하 분광 사용",
+   "url": "https://knepublishing.com/index.php/KnE-Materials/article/download/3964/8169",
+   "src": "KnE Materials Science (2019)"
+  },
+  {
+   "claim": "HC-FeCr은 C 약 6~8%, Cr 약 50~70%",
+   "v": "ok",
+   "why": "시험 용해 제품이 Cr 67.6~69.7%, C 7.4~8.3%",
+   "url": "https://www.mdpi.com/2075-4701/16/3/357",
+   "src": "Metals (2026)"
+  },
+  {
+   "claim": "Cr2O3 환원은 약 1,200℃ 이상에서 진행되며 1,200℃에서는 미미하다",
+   "v": "ok",
+   "why": "1200℃에서는 Cr2O3 환원이 약간만 관찰됨",
+   "url": "https://www.mdpi.com/2075-4701/16/3/357",
+   "src": "Metals (2026)"
+  },
+  {
+   "claim": "Cr 회수율 통상 약 80~90%",
+   "v": "ok",
+   "why": "시험 결과 83.8~89.7%",
+   "url": "https://www.mdpi.com/2075-4701/16/3/357",
+   "src": "Metals (2026)"
+  },
+  {
+   "claim": "예비환원율 1%당 전력 약 21.5 kWh/t 절감",
+   "v": "ok",
+   "why": "회귀식 SEC = 3403.7 − 21.5 × 예비환원율",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/2022_rewas_towa_id_2235.pdf",
+   "src": "RWTH Aachen IME (2022)"
+  },
+  {
+   "claim": "Perrin법: 크롬광+석회 용융 슬래그에 Si-Cr을 넣어 C 0.1% 이하 LC-FeCr 제조",
+   "v": "ok",
+   "why": "특허의 종래 기술 설명과 일치",
+   "url": "https://patents.google.com/patent/US4927457A/en",
+   "src": "US4927457A (1990)"
+  },
+  {
+   "claim": "2Cr2O3 + 3Si → 4Cr + 3SiO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치, 특허 식 (1)과 같음",
+   "calc": "좌 Cr4 O6 Si3 = 우 Cr4 + Si3 O6",
+   "url": "https://patents.google.com/patent/US4927457A/en",
+   "src": "US4927457A (1990)"
+  },
+  {
+   "claim": "7Cr2O3 + 27C → 2Cr7C3 + 21CO, FeO·Cr2O3 + 4C → Fe + 2Cr + 4CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Cr14 O21 C27 = Cr14 C6 + C21 O21 / Fe1 Cr2 O4 C4 = Fe1 + Cr2 + C4 O4"
+  },
+  {
+   "claim": "출탕 온도 약 1,600~1,700℃",
+   "v": "open",
+   "why": "이번에 연 자료에서 직접 확인하지 못함. 교재 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "100-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "CuFeS2 + 2Fe2(SO4)3 → CuSO4 + 5FeSO4 + 2S",
+   "v": "ok",
+   "why": "문헌에서 확인된 황산제2철 침출식과 같음",
+   "url": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/140cb6e1-64c1-45ae-a7c4-b6c051b05fa5/content",
+   "src": "Studies on the Oxidative Leaching of Chalcopyrite (1986, 박사논문)"
+  },
+  {
+   "claim": "CuFeS2 + 3FeCl3 → CuCl + 4FeCl2 + 2S",
+   "v": "ok",
+   "why": "미분 황동광·진한 FeCl3에서 확인된 화학량론으로 인용됨",
+   "url": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/140cb6e1-64c1-45ae-a7c4-b6c051b05fa5/content",
+   "src": "Studies on the Oxidative Leaching of Chalcopyrite (1986, 박사논문)"
+  },
+  {
+   "claim": "염화제2철 침출이 황산제2철보다 약 10배 빠름",
+   "v": "ok",
+   "why": "황산계 속도가 약 한 자릿수 작다고 보고",
+   "url": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/140cb6e1-64c1-45ae-a7c4-b6c051b05fa5/content",
+   "src": "Studies on the Oxidative Leaching of Chalcopyrite (1986, 박사논문)"
+  },
+  {
+   "claim": "황동광은 세계 구리 매장량의 약 70%",
+   "v": "fix",
+   "was": "세계 구리 매장량의 대부분",
+   "why": "총설의 수치로 구체화",
+   "url": "https://mdpi.com/2075-4701/15/5/531",
+   "src": "Use of Hydrogen Peroxide as Oxidizing Agent in Chalcopyrite Leaching: A Review (2025, Metals)"
+  },
+  {
+   "claim": "4CuFeS2 + 17O2 + 4H2O → 4CuSO4 + 2Fe2O3 + 4H2SO4",
+   "v": "ok",
+   "why": "220℃ 반응식의 2배와 같고 원자 수 일치",
+   "url": "https://mdpi.com/2075-163X/13/8/1065",
+   "src": "The Effects of Chloride on the High-Temperature Pressure Oxidation of Chalcopyrite, Part 1 (2023, Minerals)"
+  },
+  {
+   "claim": "4CuFeS2 + 5O2 + 10H2SO4 → 4CuSO4 + 2Fe2(SO4)3 + 8S + 10H2O",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Cu 4, Fe 4, S 18=4+6+8, O 50=16+24+10, H 20=20"
+  },
+  {
+   "claim": "가압 중온은 고온보다 산소 소비가 적음",
+   "v": "fix",
+   "was": "산 소비 적음",
+   "why": "중온식은 오히려 황산을 소비하고, 줄어드는 것은 산소임",
+   "calc": "CuFeS2 1몰당 O2: 중온 5/4=1.25, 고온 17/4=4.25 → 약 29%"
+  },
+  {
+   "claim": "중온 약 120~160℃, 고온 약 200~225℃",
+   "v": "ok",
+   "why": "중온에서는 황의 표면 피복 방지제가 필요하다고 설명",
+   "url": "https://mdpi.com/2075-163X/13/8/1065",
+   "src": "The Effects of Chloride on the High-Temperature Pressure Oxidation of Chalcopyrite, Part 1 (2023, Minerals)"
+  },
+  {
+   "claim": "부동태층은 원소 황·폴리설파이드·자로사이트로 설명됨",
+   "v": "ok",
+   "why": "세 가지 원인을 정리(반대 결과의 논문도 있음)",
+   "url": "https://mdpi.com/2075-4701/15/5/531",
+   "src": "Use of Hydrogen Peroxide as Oxidizing Agent in Chalcopyrite Leaching: A Review (2025, Metals)"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "118-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "As는 대부분 스파이스로, Sb는 스파이스와 조연에 나뉜다",
+   "v": "fix",
+   "was": "As·Sb를 같은 분배로 설명",
+   "why": "Sb는 두 상에 나뉘어 분포한다고 구분해 설명",
+   "url": "https://www.mdpi.com/2075-4701/12/1/74",
+   "src": "Fundamental Investigation for Processing of Pb-Cu-S-Bearing Materials (2022, Metals)"
+  },
+  {
+   "claim": "드로스를 소다·코크스와 녹이면 조연·매트·스파이스로 갈라진다",
+   "v": "ok",
+   "why": "반사로 조업으로 같은 내용을 설명",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/c12s06.pdf",
+   "src": "AP-42 12.6 Primary Lead Smelting (1995, US EPA)"
+  },
+  {
+   "claim": "드로스 스파이스는 Cu3As·Cu3Sb·Fe2As의 혼합물",
+   "v": "ok",
+   "why": "특허 본문에 같은 조성",
+   "url": "https://patentimages.storage.googleapis.com/bd/ed/18/6072eb5accff53/US4404026.pdf",
+   "src": "US 4,404,026 Process for separation of dross elements … molten bullion (1983, 특허)"
+  },
+  {
+   "claim": "층 순서는 매트 → 스파이스 → 조연",
+   "v": "ok",
+   "why": "매트가 가장 가볍고 스파이스가 가운데",
+   "url": "https://patentimages.storage.googleapis.com/bd/ed/18/6072eb5accff53/US4404026.pdf",
+   "src": "US 4,404,026 Process for separation of dross elements … molten bullion (1983, 특허)"
+  },
+  {
+   "claim": "S가 충분하면 Cu가 매트로 가고 스파이스가 줄어든다",
+   "v": "ok",
+   "why": "S 첨가로 스파이스가 억제된다고 설명",
+   "url": "https://www.mdpi.com/2075-4701/12/1/74",
+   "src": "Fundamental Investigation for Processing of Pb-Cu-S-Bearing Materials (2022, Metals)"
+  },
+  {
+   "claim": "스파이스는 약 1,000℃에서 녹고 액체 연과 섞이지 않는다",
+   "v": "ok",
+   "why": "본문 내용과 일치",
+   "url": "https://en.wikipedia.org/wiki/Speiss",
+   "src": "Wikipedia — Speiss"
+  },
+  {
+   "claim": "Sb는 Na2S-NaOH 용액에 티오안티몬산염으로 녹는다",
+   "v": "ok",
+   "why": "Sb를 선택적으로 녹이고 전해채취 등으로 회수한다고 설명",
+   "url": "https://aseestant.ceon.rs/index.php/jmm/article/download/58523/29598",
+   "src": "Antimony recovery by hydrometallurgy – emphasis on recovery from leach solutions (2025, J. Min. Metall. B)"
+  },
+  {
+   "claim": "비화물이 물·산과 만나면 AsH3가 나올 수 있다",
+   "v": "ok",
+   "why": "제련 공정의 사고 발생 원인으로 설명",
+   "url": "https://inchem.org/documents/pims/chemical/pim044.htm",
+   "src": "Arsine, PIM 044 (IPCS INCHEM)"
+  },
+  {
+   "claim": "Sb2O3 + 3C → 2Sb + 3CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Sb2 O3 C3 = 우 Sb2 + C3 O3"
+  },
+  {
+   "claim": "스파이스에 알칼리 황화물 침출을 적용한 조업 사례",
+   "v": "open",
+   "why": "Sb 원료 일반의 화학은 확인했으나 스파이스 적용은 본문에서 확인 못 함"
+  },
+  {
+   "claim": "SbH3 발생과 스코로다이트의 저용출 안정성",
+   "v": "open",
+   "why": "이번에 연 자료에서 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

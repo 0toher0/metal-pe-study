@@ -1,0 +1,60 @@
+{
+ "id": "118-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "아래쪽 선의 원소가 위쪽 산화물을 환원한다",
+   "v": "ok",
+   "why": "생성 자유에너지가 낮은 금속이 높은 쪽 산화물을 환원한다",
+   "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "2C + O2 = 2CO 선은 온도가 오르면 내려간다",
+   "v": "ok",
+   "why": "기체 몰수 증가로 기울기가 음이라고 설명한다",
+   "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "선철의 탄소는 약 3.8~4.7%",
+   "v": "fix",
+   "was": "약 4%",
+   "why": "대표값 대신 자료의 범위로 적었다",
+   "url": "https://en.wikipedia.org/wiki/Pig_iron",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "WO3 + 3H2 → W + 3H2O",
+   "v": "ok",
+   "why": "텅스텐 분말 제조 반응과 같다",
+   "url": "https://en.wikipedia.org/wiki/Tungsten",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "수소 환원은 W·Mo·Co 등에 쓴다",
+   "v": "ok",
+   "why": "W·Mo 분말과 Co·Ni의 수소 환원을 소개한다",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9766879",
+   "src": "PMC"
+  },
+  {
+   "claim": "TiCl4 + 2Mg → Ti + 2MgCl2",
+   "v": "ok",
+   "why": "Kroll법 반응과 같다",
+   "url": "https://en.wikipedia.org/wiki/Kroll_process",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "Cr2O3 + 2Al → 2Cr + Al2O3",
+   "v": "ok",
+   "why": "양변 원자 수가 맞는다",
+   "calc": "Cr2 O3 Al2 = Cr2 + Al2 O3"
+  },
+  {
+   "claim": "환원제련 3가지는 탄소·수소·금속열 환원이다",
+   "v": "open",
+   "why": "3가지로 못박은 공개 자료를 찾지 못했다. 교재의 분류 기준 확인 필요"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "103-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Al-Si 공정은 577℃, Si 약 12~12.6%",
+   "v": "ok",
+   "why": "577℃에 12.5% 또는 12.6%로 적는다. 11.7%로 적은 대학 자료도 있다.",
+   "url": "https://en.wikipedia.org/wiki/Aluminium%E2%80%93silicon_alloys",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "개량하면 공정점이 고Si·저온 쪽으로 옮겨 간다",
+   "v": "ok",
+   "why": "Na를 넣으면 공정점이 고Si, 저온 쪽으로 이동한다고 설명한다.",
+   "url": "https://www.southampton.ac.uk/%7Epasr1/al-si.htm",
+   "src": "University of Southampton"
+  },
+  {
+   "claim": "공정 Si는 조대한 판상에서 미세한 섬유상으로 바뀐다",
+   "v": "ok",
+   "why": "수백 ppm의 Sr·Na로 섬유상이 되고 강도와 연성이 좋아진다고 적는다.",
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F90BAFA6066BF31E99D36D64F0CCC84E/S0884291418003618a.pdf/chemical-modification-of-degenerate-eutectics-a-review-of-recent-advances-and-current-issues.pdf",
+   "src": "Cambridge University Press (오픈액세스)"
+  },
+  {
+   "claim": "IIT는 유력한 설이며 반론도 있다",
+   "v": "fix",
+   "was": "IIT를 확정된 기구처럼 서술",
+   "why": "쌍정이 관찰되지 않는다는 반대 증거가 함께 소개된다.",
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F90BAFA6066BF31E99D36D64F0CCC84E/S0884291418003618a.pdf/chemical-modification-of-degenerate-eutectics-a-review-of-recent-advances-and-current-issues.pdf",
+   "src": "Cambridge University Press (오픈액세스)"
+  },
+  {
+   "claim": "P가 만든 AlP 핵이 불활성화되어 과냉이 커진다",
+   "v": "fix",
+   "was": "핵생성 쪽 설명이 빠짐",
+   "why": "Na가 인을 붙잡아 Si 핵생성이 어려워진다고 설명한다.",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/abstracts/M7-8.html",
+   "src": "University of Cambridge"
+  },
+  {
+   "claim": "Sr 첨가량은 약 0.01~0.05%",
+   "v": "fix",
+   "was": "0.01~0.03%",
+   "why": "유효 0.008~0.015%, 현장 0.015~0.05%로 적는다.",
+   "url": "https://www.totalmateria.com/articles/modification-of-aluminum-silicon-alloys/",
+   "src": "Total Materia"
+  },
+  {
+   "claim": "Sb 첨가량은 약 0.1~0.5%",
+   "v": "fix",
+   "was": "0.1~0.3%",
+   "why": "실용 범위를 0.10~0.50%로 적는다.",
+   "url": "https://www.totalmateria.com/articles/modification-of-aluminum-silicon-alloys/",
+   "src": "Total Materia"
+  },
+  {
+   "claim": "Na 개량은 유지 중 빨리 사라지고 Sr은 오래간다",
+   "v": "ok",
+   "why": "장시간 유지하면 Na 효과가 비교적 빨리 사라져 Sr을 선호한다고 적는다.",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/abstracts/M7-8.html",
+   "src": "University of Cambridge"
+  },
+  {
+   "claim": "Sr 처리는 기공을 늘리는 경향이 있다",
+   "v": "ok",
+   "why": "Sr이 기공과 수축공 분포에 나쁜 영향을 준다고 확인한다.",
+   "url": "https://ojs.cvut.cz/ojs/index.php/ap/article/download/1580/1412",
+   "src": "Acta Polytechnica (오픈액세스)"
+  },
+  {
+   "claim": "공정 온도가 약 5~10℃ 낮아진다",
+   "v": "open",
+   "why": "저하한다는 방향만 확인, 수치 근거는 찾지 못함"
+  }
+ ]
+}

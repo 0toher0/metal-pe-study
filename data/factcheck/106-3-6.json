@@ -1,0 +1,68 @@
+{
+ "id": "106-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "크게는 침출–정액·농축–금속 회수의 3단계로 묶는다",
+   "v": "fix",
+   "was": "5단계만 제시",
+   "why": "공개 자료의 일반 구분이 3단계라 이를 함께 적었다",
+   "url": "https://en.wikipedia.org/wiki/Hydrometallurgy",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "5단계는 전처리–침출–고액분리–정액–금속 회수이다",
+   "v": "open",
+   "why": "이 구분을 그대로 쓴 공개 본문을 열지 못했다. 교재 대조 필요"
+  },
+  {
+   "claim": "CuFeS2 + 4Fe³⁺ → Cu²⁺ + 5Fe²⁺ + 2S",
+   "v": "ok",
+   "why": "원자 수와 전하가 맞는다",
+   "calc": "전하 4×3 = 12 = 2 + 5×2, Fe 1+4 = 5"
+  },
+  {
+   "claim": "2ZnS + 3O2 → 2ZnO + 2SO2",
+   "v": "ok",
+   "why": "아연 정광 배소 반응과 같다",
+   "calc": "Zn2 S2 O6 = Zn2 O2 + S2 O4",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "Fe³⁺는 수산화물로 침전시켜 없앤다",
+   "v": "ok",
+   "why": "산화 후 Fe(OH)3로 침전시키며 As·Sb 등도 함께 빠진다고 적는다",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria"
+  },
+  {
+   "claim": "Zn 분말로 Cu·Cd 등을 치환해 없앤다",
+   "v": "ok",
+   "why": "치환 정액 흐름도에 Cu·Co·Cd 단계가 나온다",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria"
+  },
+  {
+   "claim": "Co·Ni이 남으면 수소 발생으로 전류효율이 떨어진다",
+   "v": "ok",
+   "why": "미량이어도 수소 발생을 촉진한다고 설명한다",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria"
+  },
+  {
+   "claim": "전해채취에서 생긴 산은 침출로 되돌린다",
+   "v": "ok",
+   "why": "전해에서 생긴 황산을 침출에 다시 쓴다고 적는다",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "철 잔재는 자로사이트·괴타이트·헤마타이트로 나온다",
+   "v": "ok",
+   "why": "세 형태로 철을 제거한다고 적는다",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Wikipedia (영문)"
+  }
+ ]
+}

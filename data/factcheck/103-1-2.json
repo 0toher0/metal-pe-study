@@ -1,0 +1,63 @@
+{
+ "id": "103-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "거시조직은 칠정 → 주상정 → 중심 등축정 순",
+   "v": "ok",
+   "why": "표면 미세 등축정, 주상정, 중심의 큰 등축정 순으로 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_4.htm",
+   "src": "Steelmaking Lecture 32: Mechanism of solidification (NPTEL)"
+  },
+  {
+   "claim": "등축정 기원 3가지: 핵생성, 가지 분리, 주형벽 결정 유리",
+   "v": "ok",
+   "why": "세 기원을 그대로 나란히 제시한 총설",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2013/macro.pdf",
+   "src": "Macrosegregation in Steel Ingots (2013, ISIJ International)"
+  },
+  {
+   "claim": "조성적 과냉 조건 G/R < m·C0(1−k)/(k·D)",
+   "v": "ok",
+   "why": "평활 계면을 유지할 최소 온도구배 식을 뒤집으면 같은 조건",
+   "calc": "안정 조건 G > m·C0(1−k)R/(kD) → 과냉 조건 G/R < ΔT0/D",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/abstracts/L3-5.pdf",
+   "src": "Metals & Alloys Lecture 3–5: Solidification (Bhadeshia)"
+  },
+  {
+   "claim": "계면 앞에서 실제 온도가 액상선 온도보다 낮은 영역이 과냉 영역",
+   "v": "fix",
+   "was": "'실제 액상선 온도보다 실제 온도가 낮아지는'으로만 적어 액상선이 왜 바뀌는지 빠짐",
+   "why": "용질 농화로 액상선 온도가 변해 과냉 영역이 생긴다고 설명",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/abstracts/L3-5.pdf",
+   "src": "Metals & Alloys Lecture 3–5: Solidification (Bhadeshia)"
+  },
+  {
+   "claim": "접종하지 않은 강에서는 파편이 주된 핵이라는 견해가 유력",
+   "v": "fix",
+   "was": "세 기구가 함께 작용한다고만 서술",
+   "why": "접종제가 없으면 모재의 결정 파편이 가장 유력한 핵이라고 설명",
+   "url": "https://ntrs.nasa.gov/api/citations/19970026972/downloads/19970026972.pdf",
+   "src": "Dendrite fragmentation and equiaxed grain formation (NASA 공개 논문)"
+  },
+  {
+   "claim": "저과열 주입일수록 결정이 살아남아 등축정이 늘어난다",
+   "v": "ok",
+   "why": "주입 중 생긴 결정 파편은 특히 저과열에서 도입된다고 설명",
+   "url": "https://ntrs.nasa.gov/api/citations/19970026972/downloads/19970026972.pdf",
+   "src": "Dendrite fragmentation and equiaxed grain formation (NASA 공개 논문)"
+  },
+  {
+   "claim": "EMS는 등축정을 늘린다",
+   "v": "ok",
+   "why": "교반으로 과열이 빨리 빠져 주상정에서 등축정으로 바뀐다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture34/34_2.htm",
+   "src": "Steelmaking Lecture 34: Electromagnetic Stirring (NPTEL)"
+  },
+  {
+   "claim": "교재가 정한 3가지 기구의 명칭",
+   "v": "open",
+   "why": "공개 총설의 3기원과 내용은 일치하나 학설 이름은 교재로 확인 필요"
+  }
+ ]
+}

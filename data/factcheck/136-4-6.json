@@ -1,0 +1,78 @@
+{
+ "id": "136-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Cu-Fe 합금의 통상 용해 온도는 약 1200~1300℃",
+   "v": "fix",
+   "was": "Fe 융점이 높아 약 1400℃에서 용해한다",
+   "why": "C194 특허가 약 1200℃ 용해, Fe 용해를 위해 약 1300℃ 과열로 제시",
+   "url": "https://patents.google.com/patent/US3522039A/en",
+   "src": "US3522039A"
+  },
+  {
+   "claim": "목탄 피복 아래 1250℃에서 유지한 C19400 용해 예",
+   "v": "ok",
+   "why": "조성과 피복·유지 조건을 제시",
+   "url": "https://download.atlantis-press.com/article/25866283.pdf",
+   "src": "IMST 2016"
+  },
+  {
+   "claim": "FeO는 1400℃에서 고상 개재물이 아니다",
+   "v": "fix",
+   "was": "FeO를 고융점 고상 개재물로 분류",
+   "why": "FeO 융점 약 1377℃로 1400℃보다 낮음",
+   "url": "https://en.wikipedia.org/wiki/Iron%28II%29_oxide",
+   "src": "Wikipedia — Iron(II) oxide"
+  },
+  {
+   "claim": "Fe3O4는 융점 약 1590℃로 고상으로 남는다",
+   "v": "ok",
+   "why": "융점 범위 1583~1597℃",
+   "url": "https://en.wikipedia.org/wiki/Magnetite",
+   "src": "Wikipedia — Magnetite"
+  },
+  {
+   "claim": "산화-탈산법은 Fe 첨가 전에 적용",
+   "v": "fix",
+   "was": "Fe가 든 용탕에서 [O]를 높여 탈수소",
+   "why": "산소 1몰당 생성열이 FeO가 Cu2O보다 훨씬 커 Fe가 먼저 산화되므로 [O]를 높이기 어려움(열역학 추론)",
+   "url": "https://en.wikipedia.org/wiki/Standard_enthalpy_of_formation",
+   "src": "Wikipedia — Standard enthalpy of formation",
+   "calc": "FeO −272, Cu2O −168.6 kJ/mol(O 1몰 기준) → 차이 약 103 kJ"
+  },
+  {
+   "claim": "N2·Ar 취입으로 수소와 개재물을 제거",
+   "v": "ok",
+   "why": "불활성 가스 취입이 개재물을 띄운다고 설명",
+   "url": "https://www.totalmateria.com/articles/melting-and-casting-copper-and-aluminum/",
+   "src": "Total Materia"
+  },
+  {
+   "claim": "목탄·유리·붕사계 피복, Cu-P로 마지막에 탈산",
+   "v": "ok",
+   "why": "같은 피복재와 Cu-15P 탈산을 제시",
+   "url": "https://www.totalmateria.com/articles/melting-and-casting-copper-and-aluminum/",
+   "src": "Total Materia"
+  },
+  {
+   "claim": "수소와 산화물이 만나 응고 중 수증기 기공 생성",
+   "v": "ok",
+   "why": "동합금 주물 기공의 원인으로 설명",
+   "url": "https://hrcak.srce.hr/file/407998",
+   "src": "Metalurgija (2023)"
+  },
+  {
+   "claim": "유도로는 주파수가 낮을수록 교반이 강하다",
+   "v": "ok",
+   "why": "주파수와 교반의 관계를 설명",
+   "url": "https://en.wikipedia.org/wiki/Induction_furnace",
+   "src": "Wikipedia — Induction furnace"
+  },
+  {
+   "claim": "세라믹 필터·용제의 적용 온도와 조성",
+   "v": "open",
+   "why": "공개 본문에서 이 합금의 구체 조건을 찾지 못함"
+  }
+ ]
+}

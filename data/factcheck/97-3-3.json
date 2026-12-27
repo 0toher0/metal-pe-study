@@ -1,0 +1,79 @@
+{
+ "id": "97-3-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "정련 전류효율 약 90~98%",
+   "v": "fix",
+   "was": "약 93~98%",
+   "why": "90~96%로 제시되고 손실은 누설·단락·재산화",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrorefining-23/",
+   "src": "UBC 오픈교재 — Electrorefining"
+  },
+  {
+   "claim": "채취 전류효율 약 85~95%, 주 손실은 Fe³⁺/Fe²⁺ 순환",
+   "v": "ok",
+   "why": "범위와 원인이 본문과 일치",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/copper-electrowinning-practice/",
+   "src": "UBC 오픈교재 — Copper EW Practice"
+  },
+  {
+   "claim": "정련 셀 전압 약 0.2~0.4 V",
+   "v": "ok",
+   "why": "0.25~0.3 V, 다른 문헌은 0.15~0.4 V로 제시",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town 학위논문"
+  },
+  {
+   "claim": "채취 셀 전압 약 1.8~2.5 V",
+   "v": "ok",
+   "why": "약 2.0 V에서 1,900~2,000 kWh/t가 되어 범위 안",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/copper-electrowinning-practice/",
+   "src": "UBC 오픈교재 — Copper EW Practice",
+   "calc": "1.95×0.9/0.843=2.08 V"
+  },
+  {
+   "claim": "채취 이론분해전압 약 0.89 V",
+   "v": "ok",
+   "why": "전체 반응 전위 0.89 V로 제시",
+   "url": "https://mdpi.com/2075-163X/15/9/957",
+   "src": "MDPI Minerals 2025",
+   "calc": "1.23−0.34=0.89"
+  },
+  {
+   "claim": "Cu 이론 전기량 약 843 Ah/kg",
+   "v": "ok",
+   "why": "패러데이 법칙 계산",
+   "calc": "2×96485/63.546/3600=0.8435 kAh/kg"
+  },
+  {
+   "claim": "전력: 정련 0.27, 채취 1.87 kWh/kg(약 7배)",
+   "v": "ok",
+   "why": "실측 220~270 kWh/t, 1,900~2,000 kWh/t와 맞음",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/copper-electrowinning-practice/",
+   "src": "UBC 오픈교재 — Copper EW Practice",
+   "calc": "0.843×0.3/0.95=0.266; 0.843×2.0/0.90=1.873; 비 7.0"
+  },
+  {
+   "claim": "채취 음극도 관리하면 LME Grade A(99.993% 이상) 가능",
+   "v": "fix",
+   "was": "채취 약 99.9~99.99%",
+   "why": "Grade A 기준과 Pb 5 ppm 미만 요건이 제시됨",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/copper-electrowinning-practice/",
+   "src": "UBC 오픈교재 — Copper EW Practice"
+  },
+  {
+   "claim": "정련 음극 순도 약 99.99% 이상",
+   "v": "ok",
+   "why": "99.99% 초과로 제시",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrorefining-23/",
+   "src": "UBC 오픈교재 — Electrorefining"
+  },
+  {
+   "claim": "채취에서 Cu 1 mol당 H2SO4 1 mol 재생",
+   "v": "ok",
+   "why": "전체 반응식 계수로 확인",
+   "calc": "CuSO4+H2O→Cu+H2SO4+½O2: 양변 Cu1 S1 H2 O5"
+  }
+ ]
+}

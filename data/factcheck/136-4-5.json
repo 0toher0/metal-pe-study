@@ -1,0 +1,80 @@
+{
+ "id": "136-4-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "순 Al은 용질이 적어 무처리 시 조대 주상정이 된다",
+   "v": "ok",
+   "why": "상용 순 Al의 Q가 거의 0이고 조대한 주상 조직을 보인다.",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/15118/1/Fulltext.pdf",
+   "src": "Brunel University 저장소"
+  },
+  {
+   "claim": "TiB2 표면의 Al3Ti 원자층에서 α-Al이 핵생성한다",
+   "v": "ok",
+   "why": "이 원자층이 핵생성 능력의 핵심이라고 적는다.",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/25273/1/FullText.pdf",
+   "src": "Brunel University 저장소"
+  },
+  {
+   "claim": "Al-5Ti-1B는 Ti/B가 화학양론 2.2보다 크다",
+   "v": "ok",
+   "why": "원자량 검산.",
+   "calc": "TiB2: 47.87÷21.62 = 2.21, 모합금: 5÷1 = 5"
+  },
+  {
+   "claim": "0.5~2 kg/t이면 Ti 약 25~100 ppm, B 약 5~20 ppm 증가",
+   "v": "fix",
+   "was": "B 수 ppm",
+   "why": "첨가량으로 검산해 고쳤다.",
+   "calc": "1 kg/t × 5% Ti = 50 g/t = 50 ppm, × 1% B = 10 ppm → 0.5~2 kg/t면 Ti 25~100, B 5~20 ppm"
+  },
+  {
+   "claim": "Zr은 Al3Ti 층을 바꿔 피독한다",
+   "v": "fix",
+   "was": "Zr·Cr 피독",
+   "why": "Zr의 기구는 확인했고 Cr은 근거를 찾지 못해 뺐다.",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/25273/1/FullText.pdf",
+   "src": "Brunel University 저장소"
+  },
+  {
+   "claim": "Al-Ti-C의 피독 저항은 보고가 엇갈린다",
+   "v": "fix",
+   "was": "응집·피독 저감",
+   "why": "저항성이 있다는 연구와 피독된다는 연구가 모두 소개된다.",
+   "url": "https://mdpi.com/1996-1944/18/13/3000",
+   "src": "MDPI"
+  },
+  {
+   "claim": "결정립이 작아지면 σy = σ0 + k·d^−½로 강도가 오른다",
+   "v": "ok",
+   "why": "Hall-Petch 식을 같은 형태로 적는다.",
+   "url": "https://en.wikipedia.org/wiki/Grain_refinement",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "고용 Ti·V·Cr·Zr은 도전율을 낮추고 붕소로 제거한다",
+   "v": "ok",
+   "why": "붕화물로 만들어 제거하는 산업 처리를 분석한다.",
+   "url": "https://experts.mcmaster.ca/scholarly-works/1439615",
+   "src": "McMaster University"
+  },
+  {
+   "claim": "뭉친 TiB2는 박 핀홀을 만든다",
+   "v": "ok",
+   "why": "TiB2 응집이 박 제품의 구멍을 일으킨다고 적는다.",
+   "url": "https://patents.google.com/patent/US5424031A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "Al-Ti 포정 온도는 약 665℃",
+   "v": "open",
+   "why": "포정 조성 0.15% Ti는 확인했으나 온도를 적은 본문은 찾지 못함"
+  },
+  {
+   "claim": "귀 발생(earing)과 아노다이징 줄무늬가 줄어든다",
+   "v": "open",
+   "why": "근거 본문을 확인하지 못함"
+  }
+ ]
+}

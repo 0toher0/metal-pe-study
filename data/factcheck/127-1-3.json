@@ -1,0 +1,54 @@
+{
+ "id": "127-1-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "석출량은 전하량과 화학당량에 비례(제1·2법칙)",
+   "v": "ok",
+   "why": "두 법칙과 식을 그대로 설명",
+   "url": "https://en.wikipedia.org/wiki/Faraday%27s_laws_of_electrolysis",
+   "src": "Wikipedia — Faraday's laws"
+  },
+  {
+   "claim": "Cu 1 A·h당 약 1.186 g",
+   "v": "ok",
+   "why": "손계산 확인",
+   "calc": "63.55×3600/(2×96485)=228780/192970=1.1856 g"
+  },
+  {
+   "claim": "300 A/m²에서 하루 약 8.5 kg/m², 약 0.95 mm",
+   "v": "ok",
+   "why": "손계산 확인",
+   "calc": "300×86400×63.55/(2×96485)=8536 g/m²; 8536/8.96e6 m=0.953 mm"
+  },
+  {
+   "claim": "확산층이 얇아지면 한계전류밀도가 올라간다",
+   "v": "ok",
+   "why": "교반으로 경계층이 얇아지면 한계전류밀도가 커진다고 설명",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrowinning-fundamentals/",
+   "src": "Aqueous Pathways"
+  },
+  {
+   "claim": "실조업 전류밀도는 한계의 약 1/3~2/3",
+   "v": "fix",
+   "was": "i_L의 일부",
+   "why": "전해채취는 약 2/3, 전해정련은 30~40%라는 두 자료를 묶어 구체화",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/copper-electrowinning-practice/",
+   "src": "Aqueous Pathways"
+  },
+  {
+   "claim": "전해정련은 한계전류밀도의 30~40%에서 조업",
+   "v": "ok",
+   "why": "본문에 같은 비율과 주기적 역전류 설명",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town"
+  },
+  {
+   "claim": "전류효율 기호를 과전압 η와 구분",
+   "v": "fix",
+   "was": "전류효율과 과전압을 모두 η로 표기",
+   "why": "한 답안에서 η를 두 뜻으로 써 혼동되므로 전류효율을 ε로 바꿈",
+   "calc": "r = i·ε/(nF), 차원 A/m² ÷ C/mol = mol/m²·s"
+  }
+ ]
+}

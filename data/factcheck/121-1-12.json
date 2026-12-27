@@ -1,0 +1,53 @@
+{
+ "id": "121-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "가압 직접침출은 약 150℃, Fe3+를 산소로 재생하며 침출",
+   "v": "ok",
+   "why": "Dynatec(옛 Sherritt) 공정 설명과 일치",
+   "url": "https://open.uct.ac.za/bitstreams/afd295b7-6e65-44bf-a6a1-d05f1defa31a/download",
+   "src": "Skorpion Zinc 황화아연 정광 처리 공정 비교 (논문)"
+  },
+  {
+   "claim": "체류시간은 가압 약 2시간, 상압 약 20~30시간",
+   "v": "fix",
+   "was": "빠름·길다로만 표현",
+   "why": "자료의 조업 시간을 숫자로 보탬",
+   "url": "https://open.uct.ac.za/bitstreams/afd295b7-6e65-44bf-a6a1-d05f1defa31a/download",
+   "src": "Skorpion Zinc 황화아연 정광 처리 공정 비교 (논문)"
+  },
+  {
+   "claim": "상압식은 약 90~100℃로 황 융점 아래에서 조업한다",
+   "v": "ok",
+   "why": "100℃ 부근 조업, 계면활성제가 필요 없다고 나옴",
+   "url": "https://open.uct.ac.za/bitstreams/afd295b7-6e65-44bf-a6a1-d05f1defa31a/download",
+   "src": "Skorpion Zinc 황화아연 정광 처리 공정 비교 (논문)"
+  },
+  {
+   "claim": "ZnS + H2SO4 + ½O2 → ZnSO4 + S0 + H2O",
+   "v": "ok",
+   "why": "Fe3+ 반응과 Fe2+ 재산화를 더하면 전체 식이 됨",
+   "calc": "ZnS+Fe2(SO4)3→ZnSO4+2FeSO4+S 와 2FeSO4+H2SO4+½O2→Fe2(SO4)3+H2O 의 합"
+  },
+  {
+   "claim": "직접침출은 기존 RLE 공장 증설에 병행된 사례가 많다",
+   "v": "ok",
+   "why": "세 공정 모두 RLE 공장 옆에 설치해 증산에 쓰였다고 나옴",
+   "url": "https://open.uct.ac.za/bitstreams/afd295b7-6e65-44bf-a6a1-d05f1defa31a/download",
+   "src": "Skorpion Zinc 황화아연 정광 처리 공정 비교 (논문)"
+  },
+  {
+   "claim": "배소를 하면 아연 일부가 페라이트가 된다",
+   "v": "ok",
+   "why": "배소 온도에서 Zn 약 10%가 페라이트가 된다고 나옴",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Wikipedia — Zinc smelting"
+  },
+  {
+   "claim": "직접침출이 황산 수요가 없는 지역에서 유리하다",
+   "v": "open",
+   "why": "원소 황 회수가 장점이라는 것은 확인했으나 입지 비교 자료는 찾지 못함"
+  }
+ ]
+}

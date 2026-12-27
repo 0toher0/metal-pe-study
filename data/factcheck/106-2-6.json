@@ -1,0 +1,92 @@
+{
+ "id": "106-2-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "전체 반응 2Al2O3 + 3C → 4Al + 3CO2",
+   "v": "ok",
+   "why": "양변 원자 수가 같다.",
+   "calc": "좌 Al4 O6 C3 = 우 Al4 + C3 O6",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "이론분해전압: 탄소 양극 약 1.2V, 불활성 양극 약 2.2V",
+   "v": "ok",
+   "why": "불활성 양극은 2.2V, Hall-Héroult는 1.2V라고 비교한다.",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "Al 1kg에 약 2,980Ah가 필요하다",
+   "v": "ok",
+   "why": "Faraday 법칙 검산.",
+   "calc": "3×96485÷26.98÷3.6 = 2,980 Ah/kg"
+  },
+  {
+   "claim": "4.2V, 93%이면 약 13.5 kWh/kg",
+   "v": "ok",
+   "why": "검산 결과 일치.",
+   "calc": "2.98×4.2÷0.93 = 13.46 kWh/kg"
+  },
+  {
+   "claim": "탄소 소모는 이론 0.33, 실제 약 0.4~0.45 kg/kg-Al",
+   "v": "ok",
+   "why": "이론 0.33, 실제 통상 0.45로 이론보다 35% 많다고 적는다.",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "욕 IR 강하는 셀 전압에서 가장 큰 성분(4.6V 중 약 1.75V, 38%)",
+   "v": "fix",
+   "was": "셀 전압은 대부분 욕 IR 강하",
+   "why": "극간 전압이 약 38%라서 가장 크지만 \"대부분\"은 아니다.",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "조업욕의 Al2O3 용해도 한계는 약 6~9%",
+   "v": "fix",
+   "was": "약 8~10%",
+   "why": "첨가제가 든 욕은 포화가 약 7%, 낮으면 6% 수준이다.",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 에너지부(DOE)"
+  },
+  {
+   "claim": "양극효과 때 셀 전압은 약 25~35V로 뛴다",
+   "v": "fix",
+   "was": "수십 V",
+   "why": "미국 EPA 자료의 통상값으로 구체화했다.",
+   "url": "https://www.epa.gov/sites/production/files/2016-02/documents/factors_affecting.pdf",
+   "src": "미국 환경보호청(EPA)"
+  },
+  {
+   "claim": "양극 전류밀도 약 0.7~1.0 A/cm²",
+   "v": "fix",
+   "was": "약 0.7~0.9 A/cm²",
+   "why": "최적 전류밀도를 약 1 A/cm²로 적은 논문이 있어 상한을 넓혔다.",
+   "url": "https://scielo.br/j/jbchs/a/CRbKX9HB3jRNnHC8G8gkCyH/?lang=en",
+   "src": "SciELO"
+  },
+  {
+   "claim": "전류효율은 약 90~96%",
+   "v": "fix",
+   "was": "약 90~95%",
+   "why": "우수 제련소의 상한을 95~96%로 적는다.",
+   "url": "https://scielo.br/j/jbchs/a/CRbKX9HB3jRNnHC8G8gkCyH/?lang=en",
+   "src": "SciELO"
+  },
+  {
+   "claim": "욕 온도가 오르면 전류효율이 떨어진다",
+   "v": "ok",
+   "why": "약 10℃ 상승에 전류효율이 약 2% 떨어진다고 적는다.",
+   "url": "https://patents.google.com/patent/US7192511B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "건식 스크러버(Al2O3 흡착 후 재투입), ELYSIS 무탄소 전해",
+   "v": "open",
+   "why": "공정 설명을 담은 본문을 이번에 확인하지 않음"
+  }
+ ]
+}

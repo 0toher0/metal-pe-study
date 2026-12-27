@@ -1,0 +1,84 @@
+{
+ "id": "121-2-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "전해액 Cu 약 40~50 g/L",
+   "v": "ok",
+   "why": "여러 문헌의 조업조건 표가 40~50 g/L 안팎이다",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town"
+  },
+  {
+   "claim": "H2SO4 약 150~220 g/L",
+   "v": "fix",
+   "was": "약 150~200 g/L",
+   "why": "표의 값이 150~220, 170~200 등이라 상한을 넓혔다",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town"
+  },
+  {
+   "claim": "전류밀도 약 200~350 A/m²(최대 약 420)",
+   "v": "fix",
+   "was": "약 250~350 A/m²",
+   "why": "표는 180~290 등, 다른 자료는 최대 420까지 가능하다고 적는다",
+   "url": "https://en.wikipedia.org/wiki/Copper_extraction",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "셀 전압은 약 0.2~0.4 V",
+   "v": "ok",
+   "why": "전해정련에 0.2~0.4 V면 된다고 적는다",
+   "url": "https://en.wikipedia.org/wiki/Copper_extraction",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "전해액 온도는 약 60~65℃",
+   "v": "ok",
+   "why": "표의 값이 60~65, 55~65, 60~70℃이다",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town"
+  },
+  {
+   "claim": "잔양극은 약 15~20%, 양극 수명은 약 3주",
+   "v": "fix",
+   "was": "잔양극 약 15% 내외",
+   "why": "잔양극 15~20%, 양극 용해 약 21일로 나온다",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town"
+  },
+  {
+   "claim": "As는 약 3/4이 전해액, Sb·Bi는 약 60%가 슬라임으로 간다",
+   "v": "fix",
+   "was": "일부 용해·일부 슬라임",
+   "why": "원소별 분배표의 값으로 구체화했다",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town"
+  },
+  {
+   "claim": "Au·Ag·Se·Te·Pb는 거의 전부 슬라임으로 간다",
+   "v": "ok",
+   "why": "슬라임 비율이 98~100%로 나온다",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town"
+  },
+  {
+   "claim": "Ni·Fe·Zn·Co는 전해액에 쌓인다",
+   "v": "ok",
+   "why": "전해액 비율이 99~100%로 나온다",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town"
+  },
+  {
+   "claim": "Cu 전기화학당량 약 1.186 g/A·h",
+   "v": "ok",
+   "why": "계산이 맞는다",
+   "calc": "63.546 × 3600 / (2 × 96,485) = 1.1855"
+  },
+  {
+   "claim": "극간거리 약 9~10 cm, 음극 수확 약 7~10일",
+   "v": "open",
+   "why": "공개 본문에서 이 수치를 찾지 못했다. 교재 대조 필요"
+  }
+ ]
+}

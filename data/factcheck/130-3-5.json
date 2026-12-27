@@ -1,0 +1,73 @@
+{
+ "id": "130-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "매트 Cu:S = x/(36.5 − 0.205x)",
+   "v": "ok",
+   "why": "물질수지로 다시 유도해 같은 식을 얻음",
+   "calc": "S=0.2525x+0.365(100−1.2525x)=36.5−0.205x; x=40→28.3, 비 1.41"
+  },
+  {
+   "claim": "예제: 제거할 S 약 17.3 kg, 탈황률 약 50%",
+   "v": "ok",
+   "why": "재계산과 일치",
+   "calc": "25/0.40=62.5 kg; ×0.283=17.7; 35−17.7=17.3; 17.3/35=49%"
+  },
+  {
+   "claim": "부분배소에서 S의 약 절반을 제거한다",
+   "v": "ok",
+   "why": "약 50% 제거 후 반사로에 장입하는 조업을 설명",
+   "url": "https://stacks.cdc.gov/view/cdc/237283/cdc_237283_DS1.pdf",
+   "src": "Double Roast-Leach-Electrowinning Process for Chalcopyrite Concentrates, RI 7996 (1975, US Bureau of Mines)"
+  },
+  {
+   "claim": "배소 온도 약 500~700℃(예: 약 650℃, S 20~50% 제거)",
+   "v": "ok",
+   "why": "약 650℃와 탈황 비율이 본문에 있음",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/c12s03.pdf",
+   "src": "AP-42 12.3 Primary Copper Smelting (1986·1995 개정판, US EPA)"
+  },
+  {
+   "claim": "유동배소 배가스 SO2 약 10~15%",
+   "v": "fix",
+   "was": "SO2 농도 높음(수치 없음)",
+   "why": "부분배소 배가스 농도로 제시된 값",
+   "url": "https://stacks.cdc.gov/view/cdc/237283/cdc_237283_DS1.pdf",
+   "src": "Double Roast-Leach-Electrowinning Process for Chalcopyrite Concentrates, RI 7996 (1975, US Bureau of Mines)"
+  },
+  {
+   "claim": "페라이트는 고온(약 700℃ 이상), 황산염은 저온에서 생긴다",
+   "v": "fix",
+   "was": "황산염·페라이트 모두 저온·산소 과잉이 원인",
+   "why": "공기 배소에서 700℃ 무렵 구리 페라이트가 생기기 시작한다고 설명",
+   "url": "https://stacks.cdc.gov/view/cdc/237283/cdc_237283_DS1.pdf",
+   "src": "Double Roast-Leach-Electrowinning Process for Chalcopyrite Concentrates, RI 7996 (1975, US Bureau of Mines)"
+  },
+  {
+   "claim": "S 부족 정광은 배소 생략, 필요하면 황화물 배합",
+   "v": "ok",
+   "why": "일부 구리 광석·정광은 S 보충이 필요하다고 설명",
+   "url": "https://stacks.cdc.gov/view/cdc/237637/cdc_237637_DS1.pdf",
+   "src": "Oxidation Roasting of Chalcocite Concentrate, RI 7339 (1970, US Bureau of Mines)"
+  },
+  {
+   "claim": "4FeS2 + 11O2 = 2Fe2O3 + 8SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Fe4 S8 O22 = 우 Fe4 O6 + S8 O16"
+  },
+  {
+   "claim": "플래시 용련은 배소를 따로 두지 않는다",
+   "v": "ok",
+   "why": "배소와 용련을 합친 공정으로 설명",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/c12s03.pdf",
+   "src": "AP-42 12.3 Primary Copper Smelting (1986·1995 개정판, US EPA)"
+  },
+  {
+   "claim": "Cu:S ≈ 1 구간을 경배소 또는 직접 용련으로 나누는 기준",
+   "v": "open",
+   "why": "공개 자료에서 이 비를 기준으로 한 구간 구분을 찾지 못함"
+  }
+ ]
+}

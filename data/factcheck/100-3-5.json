@@ -1,0 +1,85 @@
+{
+ "id": "100-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Zn 표준전위 약 −0.76 V, 수소 발생이 느려서 석출 가능",
+   "v": "ok",
+   "why": "논문·오픈교재 모두 같은 값과 이유를 제시",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria 학위논문"
+  },
+  {
+   "claim": "Co·Ni·Ge·Sb·As는 미량으로도 수소 발생을 촉진해 전류효율을 낮춘다",
+   "v": "ok",
+   "why": "유해도 순서까지 정리되어 있고 Ge·Sb가 가장 해로운 그룹",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria 학위논문"
+  },
+  {
+   "claim": "치환 온도 Cu·Cd 약 60~65℃, Co·Ni 약 70~100℃",
+   "v": "fix",
+   "was": "1차는 비교적 저온, 2차는 고온이라고만 표기",
+   "why": "통상 조업 온도로 제시된 범위. 공장에 따라 저온에서 Cu·Cd를 먼저 빼기도 함",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria 학위논문"
+  },
+  {
+   "claim": "Co·Ni 치환에는 As2O3·Sb2O3 등 활성제가 필요",
+   "v": "ok",
+   "why": "논문과 EPA 공장 자료(안티몬 첨가) 모두 일치",
+   "url": "https://archive.epa.gov/epawaste/nonhaz/industrial/special/web/pdf/id4-zin.pdf",
+   "src": "미국 EPA 아연 공정 자료"
+  },
+  {
+   "claim": "Co 침전용 유기 시약은 α-니트로소-β-나프톨",
+   "v": "fix",
+   "was": "니트로소-β-나프톨",
+   "why": "시약의 정식 이름으로 고침. 남은 유기물은 활성탄으로 제거",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria 학위논문"
+  },
+  {
+   "claim": "Cl은 CuCl 침전으로 제거",
+   "v": "ok",
+   "why": "CuSO4 + Cu + 2Cl⁻ → 2CuCl + SO4²⁻ 반응이 제시됨",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria 학위논문"
+  },
+  {
+   "claim": "F는 소성광·더스트를 소다 용액으로 세척해 줄인다",
+   "v": "fix",
+   "was": "배소 단계 휘발, 원료 세척",
+   "why": "배소 휘발은 본문에서 못 찾았고 소다 세척은 확인됨",
+   "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP0247713NWA1/document.pdf",
+   "src": "EP0247713"
+  },
+  {
+   "claim": "Cl은 Pb 합금 양극의 부식을 촉진한다",
+   "v": "ok",
+   "why": "구리 전해채취용 Pb 합금 양극 연구에서 확인",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/61/8/61_M-M2020831/_pdf",
+   "src": "Materials Transactions"
+  },
+  {
+   "claim": "Pb는 주로 양극 부식에서 들어오고 MnO2 피막이 이를 막는다",
+   "v": "fix",
+   "was": "Pb 유입 경로를 적지 않음",
+   "why": "오염 경로와 보호 피막 역할이 함께 설명됨",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria 학위논문"
+  },
+  {
+   "claim": "Fe(OH)3 침전에 As·Sb·Ge·Al이 공침, Fe²⁺/Fe³⁺ 왕복은 전류를 낭비",
+   "v": "ok",
+   "why": "중성 침출 설명과 일치",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "University of Pretoria 학위논문"
+  },
+  {
+   "claim": "F가 Al 음극 산화피막을 파괴해 Zn 박리를 어렵게 한다",
+   "v": "open",
+   "why": "검색 요약에서만 보았고 본문 확인은 못 함"
+  }
+ ]
+}

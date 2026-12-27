@@ -8,9 +8,10 @@
  ],
  "formula": "TiCl4(g) + 2Mg(l) = Ti(s) + 2MgCl2(l)",
  "numbers": [
-  "염화 약 900~1000℃",
+  "염화 약 1000℃ 전후",
   "환원 약 800~900℃",
-  "MgCl2 융점 약 714℃"
+  "MgCl2 융점 약 714℃",
+  "10 t 배치 10일 이상"
  ],
  "confuse": "Kroll은 Mg 환원·진공 분리, Hunter는 Na 환원(TiCl4 + 4Na = Ti + 4NaCl)·침출 분리로 미세 분말, 현재 거의 안 씀",
  "recall": [

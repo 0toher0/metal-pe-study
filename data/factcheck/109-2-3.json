@@ -1,0 +1,69 @@
+{
+ "id": "109-2-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Hg 비점 약 357℃",
+   "v": "ok",
+   "why": "356.73℃로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Mercury_(element)",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "광액은 고체 약 20% 이하, 경사는 모래가 쌓이지 않을 정도로 한다",
+   "v": "fix",
+   "was": "적정 농도, 일정 유속이라고만 기재",
+   "why": "답안에 수치가 없어 출처 값으로 보충",
+   "url": "https://www.911metallurgist.com/blog/mercury-amalgamation/",
+   "src": "911Metallurgist"
+  },
+  {
+   "claim": "sickening은 수은 표면이 기름·황화물 등의 막으로 덮이는 현상이다",
+   "v": "fix",
+   "was": "판 오염(sickening)",
+   "why": "판의 오염만이 아니라 수은 자체의 피막화. 원인 물질도 확인",
+   "url": "https://www.911metallurgist.com/blog/mercury-amalgamation/",
+   "src": "911Metallurgist"
+  },
+  {
+   "claim": "flouring은 수은이 지나치게 잘게 쪼개져 손실되는 현상이다",
+   "v": "ok",
+   "why": "수은의 과도한 세분화로 설명",
+   "url": "https://www.911metallurgist.com/blog/mercury-gold-amalgamation-works/",
+   "src": "911Metallurgist"
+  },
+  {
+   "claim": "약알칼리(석회)와 소량의 Na 아말감이 오염된 수은을 되살린다",
+   "v": "ok",
+   "why": "산성 광석에 석회, 활성화에 Na 아말감을 쓴다고 설명",
+   "url": "https://www.911metallurgist.com/blog/mercury-amalgamation/",
+   "src": "911Metallurgist"
+  },
+  {
+   "claim": "아말감은 천·섀미로 짜서 과잉 수은을 분리한 뒤 레토르트로 증류한다",
+   "v": "ok",
+   "why": "압착 후 약한 불에서 강한 불로 가열하는 순서 확인",
+   "url": "https://www.911metallurgist.com/blog/mercury-amalgamation/",
+   "src": "911Metallurgist"
+  },
+  {
+   "claim": "미세한 금에는 청화법이 아말감법보다 유리하다",
+   "v": "ok",
+   "why": "사금 시료에서 아말감 회수율 약 27%, 미립금에는 청화법이 낫다고 결론",
+   "url": "https://www.econ-environ-geol.org/index.php/ojs/article/download/347/218",
+   "src": "IJEEG (2019)"
+  },
+  {
+   "claim": "미나마타 협약은 금 채굴의 수은 사용 감축을 요구한다",
+   "v": "ok",
+   "why": "감축 조치 의무와 가능한 경우 퇴출을 규정",
+   "url": "https://en.wikipedia.org/wiki/Minamata_Convention_on_Mercury",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "레토르트 가열 통상 약 500~600℃",
+   "v": "open",
+   "why": "비점 이상이어야 함은 확실하나 이 범위는 이번에 연 자료에서 확인하지 못함"
+  }
+ ]
+}

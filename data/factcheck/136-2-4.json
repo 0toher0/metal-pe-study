@@ -1,0 +1,84 @@
+{
+ "id": "136-2-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "FeNi 1 t당 슬래그 약 12~14 t",
+   "v": "fix",
+   "was": "수~십수 t 수준",
+   "why": "생산량 대비 슬래그 발생량을 12~14 t으로 제시",
+   "url": "https://www.mdpi.com/2075-5309/13/6/1463",
+   "src": "Buildings (2023)"
+  },
+  {
+   "claim": "주성분은 SiO2 약 40~55%, MgO 약 25~35%",
+   "v": "ok",
+   "why": "SiO2 47.8%, MgO 30.8% 분석값이 범위 안에 있음",
+   "url": "http://www.scielo.br/j/remi/a/T4H8QcFg9ymgJ7Z9y5xbjGy/?lang=en&format=pdf",
+   "src": "REM (2021)"
+  },
+  {
+   "claim": "철 산화물 약 5~17%, Cr2O3 약 1~2%",
+   "v": "fix",
+   "was": "FeO 5~15%, Cr2O3 약 1% 내외",
+   "why": "Fe2O3 17.3%, Cr2O3 2.0% 분석값을 반영해 상한을 넓힘",
+   "url": "http://www.scielo.br/j/remi/a/T4H8QcFg9ymgJ7Z9y5xbjGy/?lang=en&format=pdf",
+   "src": "REM (2021)"
+  },
+  {
+   "claim": "밀도 약 2.8~3.1 g/cm³, 흡수율 약 0.6~0.8%",
+   "v": "fix",
+   "was": "밀도 약 2.9~3.1",
+   "why": "2.88과 3.05 측정값을 함께 반영",
+   "url": "https://www.mdpi.com/2571-6131/6/3/114",
+   "src": "Ceramics (2023)"
+  },
+  {
+   "claim": "CaO가 매우 적어 고로 슬래그와 계가 다르다",
+   "v": "ok",
+   "why": "저칼슘 슬래그로 분류",
+   "url": "https://www.mdpi.com/2571-6131/6/3/114",
+   "src": "Ceramics (2023)"
+  },
+  {
+   "claim": "서냉 시 포스테라이트·엔스타타이트가 주 결정상",
+   "v": "ok",
+   "why": "비정질 실리카, 엔스타타이트, 포스테라이트를 확인",
+   "url": "http://www.scielo.br/j/remi/a/T4H8QcFg9ymgJ7Z9y5xbjGy/?lang=en&format=pdf",
+   "src": "REM (2021)"
+  },
+  {
+   "claim": "수쇄하면 유리질(비정질)이 많아진다",
+   "v": "ok",
+   "why": "수쇄 슬래그의 비정질이 50%를 넘는다고 보고",
+   "url": "https://www.mdpi.com/2673-7108/4/3/28",
+   "src": "Construction Materials (2024)"
+  },
+  {
+   "claim": "골재 사용 시 ASR 위험, 플라이애시 병용으로 억제",
+   "v": "ok",
+   "why": "ASR 우려와 혼화재 억제 효과를 정리",
+   "url": "https://agris.fao.org/search/en/records/65e000ed0f3e94b9e5de6667",
+   "src": "FAO AGRIS"
+  },
+  {
+   "claim": "CaO가 적어 팽창 우려가 작다",
+   "v": "ok",
+   "why": "낮은 Ca 함량으로 팽창 우려가 줄어든다고 설명",
+   "url": "https://www.mdpi.com/2071-1050/16/19/8642",
+   "src": "Sustainability (2024)"
+  },
+  {
+   "claim": "중금속 용출은 시험 사례에서 기준 이하",
+   "v": "ok",
+   "why": "TCLP 결과가 기준 아래",
+   "url": "http://www.ijesd.org/papers/269-CD0083.pdf",
+   "src": "IJESD (2012)"
+  },
+  {
+   "claim": "전기로 조업 온도 약 1,550~1,650℃, KS 규격 번호",
+   "v": "open",
+   "why": "공개 본문에서 확인하지 못함 — 교재·KS 대조 필요"
+  }
+ ]
+}

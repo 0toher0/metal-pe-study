@@ -1,0 +1,69 @@
+{
+ "id": "100-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "ΔE° = 0.34 − (−0.44) = 0.78 V",
+   "v": "ok",
+   "why": "Cu 0.337 V, Fe −0.44 V로 표에 나온다",
+   "calc": "0.337 + 0.44 = 0.777 ≈ 0.78 V",
+   "url": "https://en.wikipedia.org/wiki/Standard_electrode_potential_(data_page)",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "ΔG° ≈ −150 kJ/mol",
+   "v": "ok",
+   "why": "계산이 맞는다",
+   "calc": "−2 × 96,485 × 0.78 = −150.5 kJ/mol"
+  },
+  {
+   "claim": "log K ≈ 26이므로 반응은 사실상 끝까지 간다",
+   "v": "fix",
+   "was": "통상 0.3~0.4 V 이상이면 실용적",
+   "why": "근거 없는 기준 전위 대신 평형상수 계산으로 바꿨다",
+   "calc": "2 × 0.78 / 0.0592 = 26.4"
+  },
+  {
+   "claim": "대부분 확산 율속이고 1차 반응이다",
+   "v": "ok",
+   "why": "시멘테이션은 대개 확산 지배, 1차 반응이라고 정리한다",
+   "url": "https://orbi.uliege.be/bitstream/2268/320182/1/Aatach_et_al_2024_MineralsEngineering_Author_Postprint_Reconstructed.pdf",
+   "src": "리에주대학 ORBi"
+  },
+  {
+   "claim": "ln(C0/C) = k·(A/V)·t",
+   "v": "ok",
+   "why": "회분 반응기 물질수지에서 같은 형태의 식을 쓴다",
+   "url": "https://hrcak.srce.hr/file/5835",
+   "src": "Hrčak"
+  },
+  {
+   "claim": "산성에서는 수소가 발생해 철이 더 든다",
+   "v": "ok",
+   "why": "산에 의한 용해가 경쟁해 철을 과잉 소비한다고 설명한다",
+   "url": "https://orbi.uliege.be/bitstream/2268/320182/1/Aatach_et_al_2024_MineralsEngineering_Author_Postprint_Reconstructed.pdf",
+   "src": "리에주대학 ORBi"
+  },
+  {
+   "claim": "Fe 이론 소비량은 Cu 1 kg당 약 0.88 kg",
+   "v": "ok",
+   "why": "원자량 비로 검산했다",
+   "calc": "55.85 / 63.55 = 0.879"
+  },
+  {
+   "claim": "실제 철 소비량은 산도와 Fe³⁺에 따라 이론보다 많다",
+   "v": "fix",
+   "was": "통상 수 배 이내",
+   "why": "수 배라는 숫자의 근거를 찾지 못해 조건 의존으로 바꿨다",
+   "url": "https://orbi.uliege.be/bitstream/2268/320182/1/Aatach_et_al_2024_MineralsEngineering_Author_Postprint_Reconstructed.pdf",
+   "src": "리에주대학 ORBi"
+  },
+  {
+   "claim": "대규모 구리 회수는 SX–EW로 대체되었다",
+   "v": "ok",
+   "why": "시멘트 구리의 낮은 품질 등 한계와 전환 과정을 설명한다",
+   "url": "https://www.scielo.org.za/j/jsaimm/a/sTtg9rFnyBzLgfQNgQWHtjB/?lang=en",
+   "src": "SAIMM (SciELO)"
+  }
+ ]
+}

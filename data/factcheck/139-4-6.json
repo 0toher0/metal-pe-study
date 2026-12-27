@@ -1,0 +1,78 @@
+{
+ "id": "139-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "SO2 + ½O2 ⇌ SO3, SO2 1 mol당 약 −99 kJ",
+   "v": "ok",
+   "why": "같은 반응열을 제시",
+   "url": "https://www.diquima.upm.es/old_diquima/docencia/tqi/docs/sulfurico99.pdf",
+   "src": "EFMA·ESA"
+  },
+  {
+   "claim": "황산의 원료 SO2 발생 예: Cu2S + O2 → 2Cu + SO2",
+   "v": "fix",
+   "was": "2Cu2S·…",
+   "why": "쓰다 만 식을 완성함. 양변 원자 수 일치",
+   "calc": "좌 Cu2 S1 O2 = 우 Cu2 + S1 O2"
+  },
+  {
+   "claim": "촉매 조업 온도 약 400~620℃",
+   "v": "fix",
+   "was": "약 400~600℃",
+   "why": "촉매 작동 범위가 420~620℃로 나와 상한을 넓힘",
+   "url": "https://en.wikipedia.org/wiki/Contact_process",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "이중접촉 전화율 약 99.6~99.7%, 단일접촉 약 96~98.5%",
+   "v": "fix",
+   "was": "최종 전화율 통상 99.7% 이상",
+   "why": "이중 99~99.7%(신설 일평균 99.6%), 단일 96~98.5%",
+   "url": "https://www.diquima.upm.es/old_diquima/docencia/tqi/docs/sulfurico99.pdf",
+   "src": "EFMA·ESA"
+  },
+  {
+   "claim": "이중접촉은 통상 SO2 약 6% 이상 가스에 쓰고 전화기 입구는 약 12% 이하",
+   "v": "fix",
+   "was": "대략 수 % 이상",
+   "why": "6% 초과 시 이중흡수, 공급 가스 12% 이하 기준을 제시",
+   "url": "https://www.diquima.upm.es/old_diquima/docencia/tqi/docs/sulfurico99.pdf",
+   "src": "EFMA·ESA"
+  },
+  {
+   "claim": "건조탑 산 농도 약 96~98.5%",
+   "v": "fix",
+   "was": "93~96% 황산",
+   "why": "건조산 농도 범위를 이 값으로 제시",
+   "url": "https://www.diquima.upm.es/old_diquima/docencia/tqi/docs/sulfurico99.pdf",
+   "src": "EFMA·ESA"
+  },
+  {
+   "claim": "흡수에는 약 98.3% 황산을 쓴다",
+   "v": "ok",
+   "why": "흡수산 농도 98.5~99.5%로 비슷한 수준. 98.3%는 끓는점 부근 조성",
+   "url": "https://www.diquima.upm.es/old_diquima/docencia/tqi/docs/sulfurico99.pdf",
+   "src": "EFMA·ESA"
+  },
+  {
+   "claim": "가스 정제는 냉각→건식 집진→습식 세정→습식 전기집진→건조 순서이다",
+   "v": "ok",
+   "why": "설비 설명의 순서와 일치",
+   "url": "https://www.metso.com/insights/blog/mining-and-metals/gas-cleaning-plant-designs-for-the-smooth-operation-of-metallurgical-smelting-facilities/",
+   "src": "Metso"
+  },
+  {
+   "claim": "자용로 배가스 SO2 약 20~30%",
+   "v": "ok",
+   "why": "자용 제련 배가스 농도로 제시",
+   "url": "https://www.mdpi.com/2075-4701/10/9/1229/htm",
+   "src": "Metals (2020)"
+  },
+  {
+   "claim": "황 회수율 통상 95~99% 이상",
+   "v": "open",
+   "why": "제련소 전체 황 회수율 값은 이번에 연 자료에서 확인하지 못함. 교재 대조 필요"
+  }
+ ]
+}

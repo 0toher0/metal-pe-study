@@ -1,0 +1,85 @@
+{
+ "id": "106-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "S로·CL로·C로를 탕도로 이어 용탕을 중력으로 흘린다",
+   "v": "ok",
+   "why": "세 로를 높이 순서로 놓고 탕도로 중력 이송한다고 적는다",
+   "url": "https://patents.google.com/patent/US5205859A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "랜스는 이중관이며 정광·용제·산소부화 공기를 넣는다",
+   "v": "ok",
+   "why": "이중관 랜스를 로 지붕에 꽂아 원료와 공기를 공급한다",
+   "url": "https://patents.google.com/patent/US5205859A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "CL로는 전기로이며 비중차로 나눈 매트를 사이펀으로 보낸다",
+   "v": "ok",
+   "why": "전극이 달린 분리로와 사이펀 구조가 같다",
+   "url": "https://patents.google.com/patent/US5205859A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "C로 슬래그는 수쇄·건조해 S로로 반송한다",
+   "v": "ok",
+   "why": "구리가 많아 물로 부수고 말려 용련로로 되돌린다",
+   "url": "https://patents.google.com/patent/US5205859A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "매트 품위는 약 65~70% Cu",
+   "v": "fix",
+   "was": "약 65~68%",
+   "why": "C로에 넣는 매트가 약 65%, 매트 용련의 상한이 65~70%로 나온다",
+   "url": "https://patents.google.com/patent/US6843827B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "C로는 석회 용제로 칼슘 페라이트 슬래그를 만들어 마그네타이트 석출을 피한다",
+   "v": "ok",
+   "why": "MI법 전로가 이 슬래그로 마그네타이트를 피한다고 적는다",
+   "url": "https://patents.google.com/patent/US6843827B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "C로 슬래그 Cu는 약 13~15%",
+   "v": "fix",
+   "was": "높다고만 서술",
+   "why": "빠져 있던 반송 이유의 수치를 보탰다",
+   "url": "https://patents.google.com/patent/US6843827B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "칼슘 페라이트는 As·Sb에는 유리하고 Pb 제거에는 불리하다",
+   "v": "fix",
+   "was": "As·Sb·Bi가 휘발 기회 감소로 잔류",
+   "why": "As·Sb 제거는 규산철보다 좋고 Pb는 조동에 농축된다고 적는다",
+   "url": "https://patents.google.com/patent/US6843827B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "SO2 누출이 최소화된다",
+   "v": "fix",
+   "was": "SO2 완전 포집",
+   "why": "누출을 막는다는 설명은 있으나 완전 포집이라는 근거는 없다",
+   "url": "https://patents.google.com/patent/US5205859A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "2CuFeS2 + O2 → Cu2S + 2FeS + SO2",
+   "v": "fix",
+   "was": "2CuFeS2 + O2 → Cu2S·FeS + …",
+   "why": "생략된 식을 완성했다",
+   "calc": "좌 Cu2 Fe2 S4 O2 = 우 Cu2 Fe2 S(1+2+1) O2"
+  },
+  {
+   "claim": "S로 1,230~1,250℃, C로 1,220~1,250℃, 폐기 슬래그 Cu 1% 미만",
+   "v": "open",
+   "why": "공개 본문에서 로별 수치를 찾지 못했다. 교재 대조 필요"
+  }
+ ]
+}

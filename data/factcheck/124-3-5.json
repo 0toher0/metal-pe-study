@@ -1,0 +1,92 @@
+{
+ "id": "124-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "HCl 선택 용해 pH는 약 3~3.7",
+   "v": "fix",
+   "was": "약 3~4",
+   "why": "pH 3.2~3.7 침출 조건으로 나옴",
+   "url": "https://research.chalmers.se/publication/554597/file/554597_Fulltext.pdf",
+   "src": "희토류 습식제련의 Th·U 거동 리뷰 (2026, Hydrometallurgy)"
+  },
+  {
+   "claim": "Th 용출률은 pH 3.5에서 0%, pH 3에서 3%, pH 2에서 41%",
+   "v": "fix",
+   "was": "수치 없음",
+   "why": "60℃ HCl 침출 실험 표의 값",
+   "url": "https://open.uct.ac.za/bitstreams/49914d20-389f-4049-b110-bde56662ce73/download",
+   "src": "모나자이트 가성소다 분해와 황산 분해 비교 (학위논문)"
+  },
+  {
+   "claim": "황산법 분해 온도는 약 200~220℃",
+   "v": "fix",
+   "was": "약 200~250℃",
+   "why": "200~220℃로 나오고 300℃ 이상은 Th 피로인산염이 생김",
+   "url": "https://www.osti.gov/servlets/purl/1908155",
+   "src": "Ammonium Sulfate Leaching of NaOH-Treated Monazite"
+  },
+  {
+   "claim": "NaOH 분해는 약 60~70% NaOH, 140℃ 이상",
+   "v": "ok",
+   "why": "고품위 정광에 널리 쓰는 조건으로 나옴",
+   "url": "https://research.chalmers.se/publication/554597/file/554597_Fulltext.pdf",
+   "src": "희토류 습식제련의 Th·U 거동 리뷰 (2026, Hydrometallurgy)"
+  },
+  {
+   "claim": "원료는 약 45 μm 이하로 미분쇄",
+   "v": "fix",
+   "was": "수십 μm 이하",
+   "why": "가성소다법은 45 μm 이하가 필요하다고 나옴",
+   "url": "https://www.osti.gov/servlets/purl/1908155",
+   "src": "Ammonium Sulfate Leaching of NaOH-Treated Monazite"
+  },
+  {
+   "claim": "U 일부는 알칼리 여액으로 녹아 나온다",
+   "v": "fix",
+   "was": "U는 전부 고상에 남는다",
+   "why": "U 용해 15~40%가 보고되었다고 나옴",
+   "url": "https://research.chalmers.se/publication/554597/file/554597_Fulltext.pdf",
+   "src": "희토류 습식제련의 Th·U 거동 리뷰 (2026, Hydrometallurgy)"
+  },
+  {
+   "claim": "NaOH법은 고품위, 황산법은 저품위 정광에 적용",
+   "v": "ok",
+   "why": "REO 55~65%는 가성소다, 낮은 품위는 황산으로 나옴",
+   "url": "https://www.osti.gov/servlets/purl/1908155",
+   "src": "Ammonium Sulfate Leaching of NaOH-Treated Monazite"
+  },
+  {
+   "claim": "REPO4 + 3NaOH → RE(OH)3 + Na3PO4",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 RE1 P1 O7 Na3 H3 = 우 RE1 O3 H3 + Na3 P1 O4"
+  },
+  {
+   "claim": "Th3(PO4)4 + 12NaOH → 3Th(OH)4 + 4Na3PO4",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Th3 P4 O28 Na12 H12 = 우 Th3 O12 H12 + Na12 P4 O16"
+  },
+  {
+   "claim": "인산은 Na3PO4 결정으로 회수하고 NaOH 용액은 재사용한다",
+   "v": "ok",
+   "why": "식히면 결정이 나오고 47% NaOH 용액을 순환한다고 나옴",
+   "url": "https://open.uct.ac.za/bitstreams/49914d20-389f-4049-b110-bde56662ce73/download",
+   "src": "모나자이트 가성소다 분해와 황산 분해 비교 (학위논문)"
+  },
+  {
+   "claim": "분해율은 약 90% 이상",
+   "v": "fix",
+   "was": "통상 약 95% 이상",
+   "why": "회수율 89%, 분해율 90~98%로 자료마다 달라 낮춰 적음",
+   "url": "https://research.chalmers.se/publication/554597/file/554597_Fulltext.pdf",
+   "src": "희토류 습식제련의 Th·U 거동 리뷰 (2026, Hydrometallurgy)"
+  },
+  {
+   "claim": "Ra는 BaSO4 공침으로 제거한다",
+   "v": "open",
+   "why": "황산라듐이 난용성인 것은 확인했으나 이 공정의 조업 자료는 찾지 못함"
+  }
+ ]
+}

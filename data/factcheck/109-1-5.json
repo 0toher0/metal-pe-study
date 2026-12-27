@@ -1,0 +1,60 @@
+{
+ "id": "109-1-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "조동은 약 98.5~99.5% Cu",
+   "v": "ok",
+   "why": "같은 범위로 적는다.",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/c12s03.pdf",
+   "src": "미국 EPA"
+  },
+  {
+   "claim": "소다회·석회 플럭스로 As·Sb를 제거한다",
+   "v": "ok",
+   "why": "용동에 염기성 플럭스를 넣어 As·Sb를 슬래그로 뺀다.",
+   "url": "https://patentimages.storage.googleapis.com/06/67/ac/97c7a82aefa6c2/US5849061.pdf",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "Bi는 소다회·석회로 거의 제거되지 않는다",
+   "v": "fix",
+   "was": "염기성 플럭스로 일부만 제거된다",
+   "why": "소다·석회 플럭싱이 Bi를 빼지 못한다고 적는다.",
+   "url": "https://patentimages.storage.googleapis.com/06/67/ac/97c7a82aefa6c2/US5849061.pdf",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "산소만으로는 As가 거의 줄지 않아 플럭스가 필요하다",
+   "v": "ok",
+   "why": "1200℃ 자료에서 산소만으로는 As가 거의 변하지 않고, Na2O가 CaO보다 잘 듣는다.",
+   "url": "https://mdpi.com/2075-4701/13/1/85",
+   "src": "MDPI Metals"
+  },
+  {
+   "claim": "SF6 취입이 As·Sb·Bi 제거법으로 제안되었다",
+   "v": "fix",
+   "was": "언급 없음",
+   "why": "일반 화염정련의 한계를 넘어 약 10 ppm까지 낮춘 특허가 있다.",
+   "url": "https://patents.google.com/patent/US4010030A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "As2O5 + 3Na2O → 2Na3AsO4",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "As 2=2, Na 6=6, O 5+3=8"
+  },
+  {
+   "claim": "As2O5 + 3CaO → Ca3(AsO4)2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Ca 3=3, As 2=2, O 5+3=8"
+  },
+  {
+   "claim": "NaNO3(산화제)·CaF2(유동제)도 첨가 화합물로 쓴다",
+   "v": "open",
+   "why": "공개 자료에서 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

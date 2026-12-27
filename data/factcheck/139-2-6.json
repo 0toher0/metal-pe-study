@@ -1,0 +1,69 @@
+{
+ "id": "139-2-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "작업 순서: 흡착 → 역세·세척 → 용리 → 재생 → 수세",
+   "v": "fix",
+   "was": "역세를 재생 뒤 마지막 단계(⑤)에 배치",
+   "why": "흡착 후 수지를 역세해 부유물·미분을 없앤 뒤 용리탑으로 보낸다고 나옴",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/trs359_web.pdf",
+   "src": "IAEA TRS-359 (1993)"
+  },
+  {
+   "claim": "이온교환 운전은 흡착과 용리의 반복이며 농축과 정제가 함께 일어난다",
+   "v": "ok",
+   "why": "보고서의 이온교환 개요 설명과 일치",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/trs359_web.pdf",
+   "src": "IAEA TRS-359 (1993)"
+  },
+  {
+   "claim": "황산 침출액의 U는 UO2(SO4)3⁴⁻로 강염기성 음이온수지에 선택 흡착",
+   "v": "ok",
+   "why": "대부분의 산성 침출액에서 삼황산 착이온이 우세하고 4급 암모늄 수지가 선택적이라고 설명",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/trs359_web.pdf",
+   "src": "IAEA TRS-359 (1993)"
+  },
+  {
+   "claim": "수지 피독 물질은 실리카·Mo·폴리티온산·유기물 등",
+   "v": "fix",
+   "was": "실리카·유기물·석고·부유물",
+   "why": "대표적 피독 물질 목록에 Mo·폴리티온산·실리카·황이 나옴",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/trs359_web.pdf",
+   "src": "IAEA TRS-359 (1993)"
+  },
+  {
+   "claim": "RIP는 여과가 어려운 광액에 수지를 직접 넣는 방식이다",
+   "v": "ok",
+   "why": "비싼 여과의 대안으로 RIP를 검토했다고 설명",
+   "url": "https://www-pub.iaea.org/iaeameetings/cn216pn/Thursday/Session12/014-Sreenivas.pdf",
+   "src": "IAEA URAM (2014)"
+  },
+  {
+   "claim": "원자가가 클수록 수지에 대체로 강하게 붙는다",
+   "v": "ok",
+   "why": "2가·3가 이온이 1가보다 강하게 결합한다고 설명. 수화 반경 부분은 이 자료에 없음",
+   "url": "https://en.wikipedia.org/wiki/Ion-exchange_resin",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "전해액 정제 예: 동 전해액의 Sb를 킬레이트 수지로 제거",
+   "v": "fix",
+   "was": "전해액 중 Bi·Sb, 아연 전해액 Co 제거",
+   "why": "Sb는 근거 확인. 아연 전해액 Co 제거는 근거를 찾지 못해 답안에서 뺌",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/61/8/61_M-M2020831/_pdf",
+   "src": "Materials Transactions (2020)"
+  },
+  {
+   "claim": "U 흡착 반응식의 전하 균형",
+   "v": "ok",
+   "why": "수지 4당량이 4가 음이온 1개와 교환",
+   "calc": "좌: 4Cl⁻형 수지 + 4가 음이온 = 우: 4당량 수지염 + 4Cl⁻ (전하 −4 = −4)"
+  },
+  {
+   "claim": "용리액으로 수십~수백 배 농축",
+   "v": "open",
+   "why": "이번에 연 자료에서 일반 농축비 범위를 확인하지 못함. 교재 대조 필요"
+  }
+ ]
+}

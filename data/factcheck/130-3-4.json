@@ -1,0 +1,84 @@
+{
+ "id": "130-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "과열처리는 Al 1% 미만, 탄소접종은 Al 약 2% 이하에서 효과가 없음",
+   "v": "fix",
+   "was": "Al 약 3% 이상에서 효과 뚜렷",
+   "why": "리뷰에 과열은 1% 미만에서 불가, 탄소는 보통 2% 초과 필요로 나옴",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "과열처리는 액상선보다 약 150~300℃ 높게(약 750~900℃) 가열 후 급속 냉각·주입",
+   "v": "fix",
+   "was": "약 850~900℃대",
+   "why": "액상선+150~300℃, 처리 온도 750~850℃ 또는 850~900℃로 자료마다 다름",
+   "url": "https://mdpi.com/2075-4701/12/3/464",
+   "src": "Grain Refining Mechanisms and Melt Superheat Treatment of Al-Bearing Mg Alloys (2022, Metals)"
+  },
+  {
+   "claim": "탄소접종의 핵은 Al4C3(또는 Al–C–O계)",
+   "v": "ok",
+   "why": "두 설이 함께 소개되고 기구는 아직 확정되지 않음",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "Elfinal법은 무수 FeCl3 첨가이며 약 740~780℃에서 처리",
+   "v": "ok",
+   "why": "명칭·첨가제·온도 확인",
+   "url": "https://mdpi.com/2075-4701/12/3/464",
+   "src": "Grain Refining Mechanisms and Melt Superheat Treatment of Al-Bearing Mg Alloys (2022, Metals)"
+  },
+  {
+   "claim": "FeCl3 첨가는 Fe 증가로 내식성을 떨어뜨리고 Cl2·HCl 흄이 나옴",
+   "v": "ok",
+   "why": "리뷰에 두 단점이 모두 나옴",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "C2Cl6는 염소계 유해 배출 때문에 사용이 제한되는 추세",
+   "v": "ok",
+   "why": "다이옥신이 생겨 허용되지 않는다고 서술",
+   "url": "https://patents.google.com/patent/US6616729B2/en",
+   "src": "US6616729B2 — Method of grain refining cast magnesium alloy"
+  },
+  {
+   "claim": "Mg–Zr 포정점은 약 0.44 wt% Zr, 보통 약 0.5~1% 첨가",
+   "v": "fix",
+   "was": "고용 Zr 약 0.4~0.8%",
+   "why": "포정 0.443%, 미용해 입자 확보용으로 통상 최소 1% 첨가로 나옴. 특허는 0.5~1.0%",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "Al·Mn·Si·Fe·Sn·Ni·Co·Sb는 Zr와 안정한 화합물을 만들어 효과를 없앰",
+   "v": "ok",
+   "why": "리뷰에 같은 원소 목록과 이유가 나옴",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "Zr 입자는 무거워 가라앉으므로 교반 후 신속 주입",
+   "v": "ok",
+   "why": "오래 두면 바닥에 침강한다고 나옴. 유효 입자는 1~5 μm",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "성장억제인자 Q = m·C0·(k − 1), 클수록 미세",
+   "v": "ok",
+   "why": "결정립 d = a + b/Q 관계와 함께 나옴",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  },
+  {
+   "claim": "격자부정합도가 수 % 이하일 때 유효한 핵",
+   "v": "open",
+   "why": "이번에 연 자료에서 구체 기준값을 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

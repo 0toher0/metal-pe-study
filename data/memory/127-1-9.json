@@ -8,7 +8,7 @@
  ],
  "formula": "Fe2(SO4)3 + 3ZnO + 3H2O → 2Fe(OH)3↓ + 3ZnSO4",
  "numbers": [
-  "종점 pH 약 5 전후"
+  "종점 pH 약 5.0~5.4 (Zn은 약 pH 6 이상에서 침전)"
  ],
  "confuse": "중화로 제거되는 것(Fe·Al·As·Sb·Ge)과 안 되는 것(Cu·Cd·Co·Ni, 아연말 치환). pH 낮으면 Fe·As·Ge 잔류, 높으면 Zn 손실",
  "recall": [

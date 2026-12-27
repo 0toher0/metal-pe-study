@@ -1,0 +1,75 @@
+{
+ "id": "97-2-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Fe(OH)3 Ksp 약 10^-38, Fe(OH)2 Ksp 약 10^-15",
+   "v": "ok",
+   "why": "표의 값은 6.3×10^-38, 7.9×10^-15 (자료마다 차이 있음)",
+   "url": "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm",
+   "src": "Solubility Product Constants at 25℃ (표)"
+  },
+  {
+   "claim": "Fe3+를 10^-5 M까지 제거하는 pH는 약 3",
+   "v": "ok",
+   "why": "용해도적 계산과 일치",
+   "calc": "[OH-]=(1e-38/1e-5)^(1/3)=1e-11 → pH 3.0 (Ksp 6.3e-38이면 3.3)"
+  },
+  {
+   "claim": "Fe2+를 10^-5 M까지 제거하는 pH는 약 9",
+   "v": "ok",
+   "why": "용해도적 계산과 일치",
+   "calc": "[OH-]=(1e-15/1e-5)^(1/2)=1e-5 → pH 9.0"
+  },
+  {
+   "claim": "Fe2+는 유가금속과 비슷하거나 더 높은 pH에서 침전",
+   "v": "fix",
+   "was": "유가금속과 거의 같은 pH에서 침전",
+   "why": "같은 용해도적 표로 계산하면 Cu 약 5, Zn 약 5.5~6, Ni 약 6.7로 Fe2+보다 낮음",
+   "url": "https://www2.chem.wisc.edu/deptfiles/genchem/tables/KspTable.htm",
+   "src": "Solubility Product Constants at 25℃ (표)",
+   "calc": "0.1 M 개시 pH: Cu 5.1, Ni 6.7, Fe2+ 7.45 / Zn 2 M 5.7"
+  },
+  {
+   "claim": "공기 산화는 pH 3.5 이상에서 빠르고 산성에서 느림",
+   "v": "fix",
+   "was": "공기·O2 산화는 느림(pH 조건 없음)",
+   "why": "산소가 있을 때 pH 3.5 이상에서 Fe2+가 빠르게 산화된다고 설명",
+   "url": "https://zenodo.org/records/4270054/files/Georgiev,%20P.,%20M.-F.%20Ivanova,%20M.%20Nicolova,%20I.%20Spasova,%20S.%20Groudev.%20Review%20of%20the%20iron%20recovery%20processes%20from%20laden%20leach%20liquors%20in%20hydrometallurgy.pdf",
+   "src": "Review of the iron recovery processes from laden leach liquors in hydrometallurgy (2020)"
+  },
+  {
+   "claim": "Fe3+/Fe2+ 표준전위 약 +0.77 V",
+   "v": "ok",
+   "why": "표의 값 0.771 V",
+   "url": "https://en.wikipedia.org/wiki/Standard_electrode_potential_(data_page)",
+   "src": "Wikipedia — Standard electrode potential (data page)"
+  },
+  {
+   "claim": "2Fe2+ + MnO2 + 4H+ → 2Fe3+ + Mn2+ + 2H2O",
+   "v": "ok",
+   "why": "원자·전하 일치",
+   "calc": "Fe 2, Mn 1, O 2=2, H 4=4, 전하 +8=+6+2"
+  },
+  {
+   "claim": "수산화철과 As·Sb·Ge·In이 공침",
+   "v": "ok",
+   "why": "중성침출에서 함께 빠지는 원소로 열거",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "Optimisation of the purification process of a zinc sulfate leach solution for zinc electrowinning (2014, 석사논문)"
+  },
+  {
+   "claim": "적철석법은 185℃ 이상·산소 가압 조건",
+   "v": "fix",
+   "was": "조건 없음",
+   "why": "pO2 5 bar 초과, 185℃ 초과로 제시",
+   "url": "https://zenodo.org/records/4270054/files/Georgiev,%20P.,%20M.-F.%20Ivanova,%20M.%20Nicolova,%20I.%20Spasova,%20S.%20Groudev.%20Review%20of%20the%20iron%20recovery%20processes%20from%20laden%20leach%20liquors%20in%20hydrometallurgy.pdf",
+   "src": "Review of the iron recovery processes from laden leach liquors in hydrometallurgy (2020)"
+  },
+  {
+   "claim": "MnO2가 공기보다 산성에서 산화가 빠름",
+   "v": "open",
+   "why": "속도를 직접 비교한 본문을 확인하지 못해 답안 표현을 완화"
+  }
+ ]
+}

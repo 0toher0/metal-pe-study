@@ -1,0 +1,68 @@
+{
+ "id": "109-4-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Boliden이 1976년 Kaldo로를 연 제련에 적용",
+   "v": "ok",
+   "why": "연 적용 연도와 회사가 본문에 있음",
+   "url": "https://en.wikipedia.org/wiki/Kaldo_converter",
+   "src": "Wikipedia — Kaldo converter"
+  },
+  {
+   "claim": "노체 경사 약 15~30°, 회전하며 상취",
+   "v": "ok",
+   "why": "특허가 같은 경사 범위와 회전수 10~60 rpm을 제시",
+   "url": "https://patentimages.storage.googleapis.com/b6/98/4b/0e948fb78c523f/US4008075.pdf",
+   "src": "US4008075A"
+  },
+  {
+   "claim": "1단계 온도 약 1,000~1,200℃",
+   "v": "fix",
+   "was": "약 1,100~1,200℃",
+   "why": "특허의 자열 용련 온도 900~1200℃를 반영해 하한을 낮춤",
+   "url": "https://patentimages.storage.googleapis.com/b6/98/4b/0e948fb78c523f/US4008075.pdf",
+   "src": "US4008075A"
+  },
+  {
+   "claim": "2단계는 코크스로 환원하며 예시 조업이 약 1300℃",
+   "v": "ok",
+   "why": "코크스 투입 후 약 1300℃에서 100분 환원한 예",
+   "url": "https://patents.google.com/patent/US4584017",
+   "src": "US4584017A"
+  },
+  {
+   "claim": "1단계 슬래그 PbO 약 20~50%",
+   "v": "ok",
+   "why": "1단계 슬래그 조성 범위로 제시됨",
+   "url": "https://patents.google.com/patent/US4584017",
+   "src": "US4584017A"
+  },
+  {
+   "claim": "Zn은 보통 슬래그에 남고 강환원에서만 휘발",
+   "v": "fix",
+   "was": "2단계에서 Zn을 휘발시켜 분진으로 회수",
+   "why": "슬래그 Pb를 5% 아래로 더 낮추면 Zn이 환원·휘발한다고 설명",
+   "url": "https://patentimages.storage.googleapis.com/b6/98/4b/0e948fb78c523f/US4008075.pdf",
+   "src": "US4008075A"
+  },
+  {
+   "claim": "환원 후 슬래그 Pb 약 5% 내외",
+   "v": "ok",
+   "why": "조업 예에서 환원 후 슬래그 4.7% Pb",
+   "url": "https://patents.google.com/patent/US4584017",
+   "src": "US4584017A"
+  },
+  {
+   "claim": "2ZnS + 3O2 → 2ZnO + 2SO2, ZnO + C → Zn(g) + CO",
+   "v": "ok",
+   "why": "원자 수 검산",
+   "calc": "Zn 2=2, S 2=2, O 6=2+4 / Zn 1, O 1, C 1 양변 동일"
+  },
+  {
+   "claim": "'사이클론 용해기술'이 가리키는 공정과 TBRC의 관계",
+   "v": "open",
+   "why": "출제 의도에 맞는 분류를 공개 자료로 확정하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

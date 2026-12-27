@@ -1,0 +1,60 @@
+{
+ "id": "112-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "깁사이트 증해는 약 135~150℃",
+   "v": "fix",
+   "was": "약 140~150℃",
+   "why": "논문이 135~150℃로 적는다",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/methods_for_alk_id_5625.pdf",
+   "src": "아헨공대 IME"
+  },
+  {
+   "claim": "보에마이트 약 205~245℃, 다이어스포어 약 250℃ 이상",
+   "v": "fix",
+   "was": "둘 다 약 200~250℃ 이상",
+   "why": "두 광물의 온도를 나누어 적었다",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/methods_for_alk_id_5625.pdf",
+   "src": "아헨공대 IME"
+  },
+  {
+   "claim": "깁사이트는 약 10~20분에 녹지만 체류시간은 약 40~100분이다",
+   "v": "fix",
+   "was": "수십 분 내외",
+   "why": "탈규 생성물이 자랄 시간이 필요해 더 길게 둔다고 설명한다",
+   "url": "https://patents.google.com/patent/US5122349A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "보에마이트·다이어스포어는 더 높은 온도와 긴 시간이 필요하다",
+   "v": "ok",
+   "why": "같은 내용을 비용 차이와 함께 설명한다",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "U.S. DOE"
+  },
+  {
+   "claim": "탈규 생성물은 Na와 Al을 붙잡아 손실시킨다",
+   "v": "ok",
+   "why": "실리카·소다·알루미나가 함께 침전해 소다를 잃는다고 적는다",
+   "url": "https://patents.google.com/patent/US4661328A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "AlOOH + NaOH + H2O → NaAl(OH)4",
+   "v": "ok",
+   "why": "양변 원자 수가 맞는다",
+   "calc": "좌 Al1 Na1 O4 H4 = 우 Na1 Al1 O4 H4"
+  },
+  {
+   "claim": "시간 과다 때 조기 역석출 위험이 있다",
+   "v": "open",
+   "why": "검색 요약에서만 보았고 본문을 직접 확인하지 못했다"
+  },
+  {
+   "claim": "속도식은 미반응핵 모델을 따른다",
+   "v": "open",
+   "why": "가정으로 제시한 식이며 이번에 적용 논문의 본문을 열지 못했다"
+  }
+ ]
+}

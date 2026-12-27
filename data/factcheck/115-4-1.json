@@ -1,0 +1,84 @@
+{
+ "id": "115-4-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Sn 융점 약 232℃, 액체 밀도 약 7.0 g/cm³",
+   "v": "ok",
+   "why": "231.93℃, 6.99 g/cm³로 나온다.",
+   "url": "https://en.wikipedia.org/wiki/Tin",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "용리는 저융점 성분만 녹여 흘리는 분리법으로 주석 정련에 쓰인다",
+   "v": "ok",
+   "why": "정의와 주석 적용을 확인했다.",
+   "url": "https://en.wikipedia.org/wiki/Liquation",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "경사 노상 반사로로 Fe 드로스에서 Sn을 녹여 냈다",
+   "v": "ok",
+   "why": "경사진 노상의 작은 반사로를 썼다고 설명한다.",
+   "url": "https://historicalmetallurgy.org/media/3opjhxub/hmsdatasheet203.pdf",
+   "src": "Historical Metallurgy Society"
+  },
+  {
+   "claim": "Fe는 FeSn2(hardhead)로 정출한다",
+   "v": "ok",
+   "why": "Fe 19%의 FeSn2를 hard head로 부르고, 냉각으로 정출시켜 뺀다.",
+   "url": "https://patents.google.com/patent/US4638074A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "드로싱은 약 500℃와 융점 바로 위에서 두 번 한다",
+   "v": "fix",
+   "was": "약 240~260℃ 한 번",
+   "why": "496℃ 약간 위에서 1차, 232℃ 약간 위에서 2차 드로스를 걷는다.",
+   "url": "https://patents.google.com/patent/US4356033A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "Fe–Sn 결정은 일부 바닥에 가라앉아 교반·취입으로 띄운다",
+   "v": "fix",
+   "was": "화합물이 Sn보다 가볍거나 젖지 않아 떠오름",
+   "why": "특허가 결정 일부의 바닥 침강을 적는다.",
+   "url": "https://patents.google.com/patent/US4356033A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "As·Sb는 Al 첨가로 제거하며 드로스가 물과 만나면 AsH3 위험",
+   "v": "ok",
+   "why": "Al 드로스에 물이 닿으면 아르신·스티빈이 생긴다고 경고한다.",
+   "url": "https://patents.google.com/patent/US11913091B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "잔류 Al은 NaOH로 제거한다",
+   "v": "fix",
+   "was": "공기 취입·NH4Cl 처리",
+   "why": "특허는 NaOH 처리를 제시한다. NH4Cl 근거는 찾지 못했다.",
+   "url": "https://patents.google.com/patent/US11913091B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "Pb는 Sn과 저융점 공정(183℃)을 이뤄 드로싱으로 안 빠진다",
+   "v": "fix",
+   "was": "Pb·Bi는 Sn과 전부 고용",
+   "why": "Sn–Pb는 전율 고용계가 아니라 공정계다.",
+   "url": "https://en.wikipedia.org/wiki/Solder",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "2[Cu] + S → Cu2S",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Cu 2=2, S 1=1"
+  },
+  {
+   "claim": "용리로 온도 약 250~300℃",
+   "v": "open",
+   "why": "융점보다 약간 위라는 원리는 맞으나 구체 범위의 출처를 찾지 못함"
+  }
+ ]
+}

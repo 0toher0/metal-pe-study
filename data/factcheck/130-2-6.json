@@ -1,0 +1,68 @@
+{
+ "id": "130-2-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "[H]²·[O] = K·pH2O — 산소를 낮추면 수소가 높아진다",
+   "v": "ok",
+   "why": "특허에 평형상수식과 두 농도의 역관계가 나옴",
+   "url": "https://patents.google.com/patent/US6944930B2/en",
+   "src": "US6944930B2 (2005)"
+  },
+  {
+   "claim": "기포는 응고 시 용해도 감소로 H와 O가 결합한 수증기이다",
+   "v": "ok",
+   "why": "기포(hole)의 원인을 같은 기구로 설명",
+   "url": "https://patents.google.com/patent/US6944930B2/en",
+   "src": "US6944930B2 (2005)"
+  },
+  {
+   "claim": "O와 H가 함께 남아 있을 때 기포가 생기며 한쪽을 충분히 낮추면 억제된다",
+   "v": "fix",
+   "was": "산소와 수소가 모두 중간 수준일 때 가장 위험하다",
+   "why": "기공의 원인은 수증기 반응이고 양쪽이 모두 낮을 때 결과가 가장 좋았음. 중간 수준이 최악이라는 근거는 없음",
+   "url": "https://www.osti.gov/etdeweb/servlets/purl/20066161",
+   "src": "SKI 보고서(OSTI)"
+  },
+  {
+   "claim": "폴링(생목·탄화수소)은 수소를 다시 넣을 수 있으므로 차폐·탈가스가 필요하다",
+   "v": "fix",
+   "was": "주입 직전 P(Cu-P)·폴링으로 탈산",
+   "why": "폴링 때 수소의 재흡수를 용탕 차폐로 막아야 한다고 설명",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/07/2333.pdf",
+   "src": "RWTH Aachen IME"
+  },
+  {
+   "claim": "불활성 가스 취입은 가스 중 pH2가 낮아 수소를 뽑아낸다",
+   "v": "ok",
+   "why": "불활성 가스의 수소 분압이 매우 낮아 용동의 수소가 옮겨 간다고 설명",
+   "url": "https://patents.google.com/patent/US6944930B2/en",
+   "src": "US6944930B2 (2005)"
+  },
+  {
+   "claim": "N2는 용동에 거의 녹지 않아 탈가스에 쓸 수 있다",
+   "v": "ok",
+   "why": "질소는 불활성이며 동 용탕에 녹지 않는다고 명시",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/07/2333.pdf",
+   "src": "RWTH Aachen IME"
+  },
+  {
+   "claim": "P는 탈수소를 마친 뒤 넣는다",
+   "v": "ok",
+   "why": "탈가스 단계 다음에 P를 첨가하는 순서로 되어 있음",
+   "url": "https://patents.google.com/patent/US6944930B2/en",
+   "src": "US6944930B2 (2005)"
+  },
+  {
+   "claim": "[O]를 1/4로 낮추면 평형 [H]는 2배",
+   "v": "ok",
+   "why": "평형식에서 직접 유도",
+   "calc": "[H]=√(K·pH2O/[O]) → [O]/4이면 √4=2배"
+  },
+  {
+   "claim": "온도가 높을수록 평형상수 K가 커진다",
+   "v": "open",
+   "why": "이번에 연 자료에서 K의 온도식을 확인하지 못함. 교재 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "100-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "액경막 확산 율속이면 X = k·t",
+   "v": "ok",
+   "why": "세 모델 식 가운데 액막 확산식으로 제시",
+   "url": "https://www.jstage.jst.go.jp/article/serdj/22/2/22_159/_pdf",
+   "src": "Leaching of Copper from Malachite with Methane-sulfonic Acid (2015, SERDJ)"
+  },
+  {
+   "claim": "잔류층 확산 율속이면 1 − 3(1−X)^(2/3) + 2(1−X) = k·t",
+   "v": "ok",
+   "why": "다공층 확산 지배식으로 제시",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/12/53_2056/_pdf",
+   "src": "Dephosphorization Treatment of High Phosphorus Oolitic Iron Ore by Hydrometallurgical Process and Leaching Kinetics (2013, ISIJ International)"
+  },
+  {
+   "claim": "화학반응 율속이면 1 − (1−X)^(1/3) = k·t",
+   "v": "ok",
+   "why": "표면 화학반응 지배식으로 제시",
+   "url": "https://www.jstage.jst.go.jp/article/serdj/22/2/22_159/_pdf",
+   "src": "Leaching of Copper from Malachite with Methane-sulfonic Acid (2015, SERDJ)"
+  },
+  {
+   "claim": "화학반응 율속의 Ea는 보통 약 40~100 kJ/mol",
+   "v": "fix",
+   "was": "약 40 kJ/mol 이상(상한·예외 설명 없음)",
+   "why": "확산 21 이하, 화학반응 40~100 kJ/mol로 제시되어 범위를 명시",
+   "url": "https://www.jmma.tfbor.bg.ac.rs/Volumes/2015/04.pdf",
+   "src": "Kinetic Study of the Manganese Mine Tailings Leaching by Organic Reductant in Sulfuric Acid Solution (2015, J. Min. Metall. A)"
+  },
+  {
+   "claim": "교반에 둔감하면 액경막 확산은 율속이 아님",
+   "v": "ok",
+   "why": "교반 속도에 둔감하므로 액막 확산이 율속이 아니라고 판정",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/12/53_2056/_pdf",
+   "src": "Dephosphorization Treatment of High Phosphorus Oolitic Iron Ore by Hydrometallurgical Process and Leaching Kinetics (2013, ISIJ International)"
+  },
+  {
+   "claim": "교반을 높이면 액경막이 얇아져 확산 율속일 때 빨라짐",
+   "v": "ok",
+   "why": "액막 두께 감소로 용해 속도가 커진다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/62/1/62_ISIJINT-2021-121/_pdf",
+   "src": "Kinetics of Calcium Leaching from Particulate Steelmaking Slag in Acetic Acid Solution (2022, ISIJ International)"
+  },
+  {
+   "claim": "율속단계는 반응 중 바뀔 수 있음",
+   "v": "ok",
+   "why": "황동광에서 초기 화학반응, 후기 확산 지배로 전환됨",
+   "url": "https://www.mdpi.com/2075-163X/6/3/83",
+   "src": "Kinetics and Mechanisms of Chalcopyrite Dissolution at Controlled Redox Potential of 750 mV (2016, Minerals)"
+  },
+  {
+   "claim": "ZnO + 2H+ → Zn2+ + H2O",
+   "v": "ok",
+   "why": "원자·전하 일치",
+   "calc": "Zn 1=1, O 1=1, H 2=2, 전하 +2=+2"
+  }
+ ]
+}

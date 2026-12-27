@@ -1,0 +1,74 @@
+{
+ "id": "124-4-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "과열도↑ → 주상정↑·등축정↓",
+   "v": "ok",
+   "why": "과열도가 매우 높으면 등축정대가 없고, 매우 낮으면 등축정만 될 수 있다고 설명",
+   "url": "http://journals.pan.pl/Content/113580/PDF/AMM-2019-4-11-Drozdz.pdf",
+   "src": "The Influence of the Superheat Temperature on the Slab Structure in the Continuous Steel Casting Process (2019, Archives of Metallurgy and Materials)"
+  },
+  {
+   "claim": "고탄소 레일강 블룸: 과열도 15→40℃에서 등축정률 약 45→20%",
+   "v": "fix",
+   "was": "수치 없이 그래프 경향만 제시",
+   "why": "해석 결과 44.6%에서 20.1%로 감소 — 경향을 수치로 보강",
+   "url": "https://www.mdpi.com/2075-4701/7/11/483",
+   "src": "Numerical Study on Solidification Behavior and Structure of Continuously Cast U71Mn Steel (2017, Metals)"
+  },
+  {
+   "claim": "과열도 통상 약 15~30℃, 강종·단면별로 다르고 턴디시 가열 시 20℃ 이하도 가능",
+   "v": "fix",
+   "was": "통상 약 15~30℃ 범위(조건 표시 없음)",
+   "why": "고탄소강은 25~30 K가 보통이고 턴디시 가열·단열로 20 K 이내까지 낮춘다고 나옴",
+   "url": "https://www.mdpi.com/2075-4701/7/11/483",
+   "src": "Numerical Study on Solidification Behavior and Structure of Continuously Cast U71Mn Steel (2017, Metals)"
+  },
+  {
+   "claim": "0.15%C-0.2%Si-1.0%Mn 강의 액상선 온도 약 1518℃",
+   "v": "ok",
+   "why": "두 경험식의 결과가 1℃ 안팎으로 일치",
+   "calc": "1536−(78×0.15+7.6×0.2+4.9×1.0)=1517.9 / 1537−(73.1×0.15+14×0.2+4×1.0)=1519.2",
+   "url": "https://content.steeluniversity.org/simulators/sc13/bos/help/BOS_User_Guide_EN_ver02.pdf",
+   "src": "BOS User Guide — 액상선 온도 계산식 (steeluniversity)"
+  },
+  {
+   "claim": "저과열은 노즐 막힘을 일으킨다",
+   "v": "ok",
+   "why": "과열도가 낮고 예열이 부족하면 노즐 안에서 강이 굳어 붙는다고 설명",
+   "url": "https://www.ispatguru.com/nozzle-clogging/",
+   "src": "Nozzle Clogging (IspatGuru)"
+  },
+  {
+   "claim": "과열도 관리는 브레이크아웃 저감에 필요",
+   "v": "ok",
+   "why": "모든 몰드에서 과열도를 제어해야 브레이크아웃이 줄어든다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture33/33_3.htm",
+   "src": "Steelmaking Lecture 33: Tundish의 역할 (NPTEL)"
+  },
+  {
+   "claim": "턴디시 플라즈마 가열로 과열도를 일정하게 유지",
+   "v": "ok",
+   "why": "과열도를 10℃ 범위로 정밀 제어하고 저과열 주조를 지원한다고 보고",
+   "url": "https://www.mdpi.com/1996-1944/15/7/2590",
+   "src": "Application of Graphite Electrode Plasma Heating Technology in Continuous Casting (2022, Materials)"
+  },
+  {
+   "claim": "재산화 반응 2[Al] + 3[O] → Al2O3",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Al 2, O 3 = 우 Al 2, O 3"
+  },
+  {
+   "claim": "액상선 식의 계수 78·7.6·4.9·34·38·1.5",
+   "v": "open",
+   "why": "이 계수 조합의 원 출처를 열어 보지 못함. 계산 결과는 다른 공개식과 1℃ 차이"
+  },
+  {
+   "claim": "과열도가 낮으면 오실레이션 마크가 깊어지고 훅이 커진다",
+   "v": "open",
+   "why": "이번에 연 자료에서 직접 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

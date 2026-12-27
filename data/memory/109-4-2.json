@@ -8,7 +8,9 @@
  ],
  "formula": "2Mg(l) + O2 → 2MgO",
  "numbers": [
-  "MgO의 PBR 약 0.8"
+  "MgO의 PBR 약 0.81",
+  "SF6 농도 0.5% 이하",
+  "Be 약 5~30 ppm"
  ],
  "confuse": "SF6는 고GWP라 HFC·불화케톤·CO2 기반으로 전환, 플럭스는 염화물 개재물·부식 우려",
  "recall": [

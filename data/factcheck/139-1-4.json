@@ -1,0 +1,52 @@
+{
+ "id": "139-1-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "출선은 드릴 개공으로 시작해 노내 가스가 뿜어 나올 때 머드로 막아 끝난다",
+   "v": "ok",
+   "why": "같은 출선 주기가 본문에 설명됨",
+   "url": "https://www.ispatguru.com/importance-of-hearth-dead-man-and-tapping-in-blast-furnace-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "로드 방식은 폐쇄 직후 머드에 강봉을 박아 두었다가 뽑아 개공한다",
+   "v": "ok",
+   "why": "폐쇄 직후 환강을 삽입하고 뒤에 빼내는 방법이 특허에 나옴",
+   "url": "https://patents.google.com/patent/JPS5839711A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "머드재로 출선구를 길게 유지하면 노상이 보호된다",
+   "v": "ok",
+   "why": "출선구 길이 증가가 노상 보호에 좋았다고 보고",
+   "url": "https://www.ceramicsrefractories.saint-gobain.com/de/files/2156/view",
+   "src": "Saint-Gobain 기술 자료"
+  },
+  {
+   "claim": "출선류 비산의 주원인은 출선구로의 가스 혼입이다(보강)",
+   "v": "ok",
+   "why": "가스 혼입이 튀는 출선류의 가장 유력한 원인이라고 결론",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/42/3/42_3_235/_pdf",
+   "src": "ISIJ International (2002)"
+  },
+  {
+   "claim": "출선구 경사는 약 10° 안팎",
+   "v": "ok",
+   "why": "출선구를 급경사로 뚫는 추세이며 일반적으로 8°를 넘는다고 나옴",
+   "url": "https://patents.google.com/patent/US4201373A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "출선 속도 ∝ 구경² × √(노내압 + 용탕 헤드)",
+   "v": "ok",
+   "why": "단면적과 베르누이 유속의 곱, 관 마찰 무시",
+   "calc": "Q = (πd²/4)·√(2(ΔP/ρ + gh)) → d²에 비례, 압력+헤드 합의 제곱근에 비례"
+  },
+  {
+   "claim": "무수 수지계 머드의 사용과 출선구 길이의 표준 범위",
+   "v": "open",
+   "why": "고로마다 달라 일반 범위를 공개 본문에서 확인하지 못함"
+  }
+ ]
+}

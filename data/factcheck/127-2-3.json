@@ -1,0 +1,70 @@
+{
+ "id": "127-2-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "성립 조건은 무결함 주편·고온 확보·폭 변경·통합 관리",
+   "v": "ok",
+   "why": "무결함 주편, 압연 가능 온도, 온라인 폭 변경, 제강 전체 관리의 네 가지로 정리",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/27/2/27_2_81/_pdf",
+   "src": "Technologies that have made direct concatenation of continuous casting and hot rolling possible (1987, Transactions of the ISIJ)"
+  },
+  {
+   "claim": "모서리 온도는 에지 히터(유도가열)로 보상",
+   "v": "ok",
+   "why": "온도 수준은 확보해도 모서리가 문제로 남아 유도가열로 보상했다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/27/2/27_2_81/_pdf",
+   "src": "Technologies that have made direct concatenation of continuous casting and hot rolling possible (1987, Transactions of the ISIJ)"
+  },
+  {
+   "claim": "HCR 목표 장입 온도 약 650~700℃",
+   "v": "fix",
+   "was": "HCR의 온도 기준 없음",
+   "why": "주편의 50%를 650~700℃로 장입하는 것이 도전적 목표라고 설명",
+   "url": "https://steelonthenet.com/hot-charging.html",
+   "src": "Hot Charging of Steel Billets & Slabs for Cost Savings (2025, Steelonthenet)"
+  },
+  {
+   "claim": "가열로 스케일 손실은 주편 중량의 약 0.5~1.0%",
+   "v": "fix",
+   "was": "스케일 손실 감소라고만 서술",
+   "why": "가스 가열로에서 스케일이 주편 중량의 0.5~1.0%를 소모한다고 설명",
+   "url": "https://steelonthenet.com/hot-charging.html",
+   "src": "Hot Charging of Steel Billets & Slabs for Cost Savings (2025, Steelonthenet)"
+  },
+  {
+   "claim": "고온 직송재는 조대 γ가 남고 석출·재결정이 달라져 인성이 낮아질 수 있다",
+   "v": "fix",
+   "was": "AlN·MnS 석출과 γ 입도가 달라진다고만 서술",
+   "why": "Nb강 고온 장입재에서 새 석출물이 재결정을 막아 결정립이 커지고 인성이 떨어짐",
+   "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/76976/ISIJ%20Int.%2030(3)%20241-247.pdf",
+   "src": "Effect of Hot Charge Rolling Condition on Mechanical Properties of Nb Bearing Steel Plate (1990, ISIJ International)"
+  },
+  {
+   "claim": "복사 열손실 q = εσ(T_s⁴−T_0⁴), σ=5.67×10⁻⁸ W/m²K⁴",
+   "v": "ok",
+   "why": "방사율을 곱한 4제곱식과 상수 값 확인",
+   "url": "https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law",
+   "src": "Wikipedia — Stefan–Boltzmann law"
+  },
+  {
+   "claim": "박슬래브 두께 약 50~90 mm급에서 직결 압연",
+   "v": "ok",
+   "why": "CSP의 슬래브 두께 50~90 mm, 터널로를 거쳐 바로 압연",
+   "url": "https://www.ispatguru.com/thin-slab-casting-and-rolling/",
+   "src": "Thin Slab Casting and Rolling (IspatGuru)"
+  },
+  {
+   "claim": "압연 롤 교체 주기가 직결의 제약",
+   "v": "ok",
+   "why": "롤 교체 사이 압연 일정 때문에 고온 장입이 약 50%로 제한된다고 설명",
+   "url": "https://steelonthenet.com/hot-charging.html",
+   "src": "Hot Charging of Steel Billets & Slabs for Cost Savings (2025, Steelonthenet)"
+  },
+  {
+   "claim": "CCR·HCR·DHCR·HDR의 온도 경계값과 HDR의 압연 전 목표 온도",
+   "v": "open",
+   "why": "문헌마다 정의가 달라 하나의 기준표를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

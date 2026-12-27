@@ -1,0 +1,87 @@
+{
+ "id": "121-4-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "깁사이트 약 135~150℃, 보에마이트 약 205~245℃",
+   "v": "fix",
+   "was": "약 140~150℃, 약 220~250℃",
+   "why": "논문의 광물형별 온도에 맞췄다",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/methods_for_alk_id_5625.pdf",
+   "src": "아헨공대 IME"
+  },
+  {
+   "claim": "전력원단위는 약 13~16 MWh/t-Al",
+   "v": "fix",
+   "was": "약 13~15 MWh/t-Al",
+   "why": "14~16 MWh, 15.37 kWh/kg이라는 값이 나와 상한을 넓혔다",
+   "url": "https://en.wikipedia.org/wiki/Aluminium_smelting",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "4.2 V, 전류효율 94%이면 약 13.3 kWh/kg",
+   "v": "ok",
+   "why": "하한값을 계산으로 확인했다",
+   "calc": "4.2 ÷ 0.3355 g/A·h ÷ 0.94 = 13.3 kWh/kg"
+  },
+  {
+   "claim": "알루미나 약 1.9~2 t → Al 1 t",
+   "v": "fix",
+   "was": "약 2 t",
+   "why": "1,930 kg이 든다. 화학양론은 1.89 t이다",
+   "calc": "101.96 ÷ 53.96 = 1.89",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "U.S. DOE"
+  },
+  {
+   "claim": "이론 분해전압은 약 1.2 V",
+   "v": "ok",
+   "why": "탄소 양극, 960℃에서 1.2 V라고 적는다",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "U.S. DOE"
+  },
+  {
+   "claim": "탄소 양극 소모는 약 0.4~0.45 t/t-Al",
+   "v": "ok",
+   "why": "Al 1 t에 탄소 446 kg, 이론값은 약 0.33 t이다",
+   "calc": "3 × 12.01 ÷ (4 × 26.98) = 0.334",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "U.S. DOE"
+  },
+  {
+   "claim": "극간거리는 약 4~5 cm",
+   "v": "ok",
+   "why": "대표값을 4~5 cm로 적는다",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "U.S. DOE"
+  },
+  {
+   "claim": "Al2O3가 약 1% 아래면 양극효과가 일어난다",
+   "v": "fix",
+   "was": "Al2O3 농도 저하",
+   "why": "농도 저하라고만 쓴 것에 기준을 보탰다",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "U.S. DOE"
+  },
+  {
+   "claim": "용융 Al 약 2.3, 욕 약 2.1 g/cm³라 Al이 가라앉는다",
+   "v": "ok",
+   "why": "두 밀도 값이 같게 나온다",
+   "url": "https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "재생 Al의 에너지는 1차의 약 5~6%",
+   "v": "fix",
+   "was": "약 5%",
+   "why": "약 6%라고 적는다",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "U.S. DOE"
+  },
+  {
+   "claim": "석출 온도 약 50~70℃, 과열도 약 5~10℃",
+   "v": "open",
+   "why": "이번에 연 본문에서 확인하지 못했다"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "109-1-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "3층은 하부 Al–Cu 합금(양극), 중간 불화물, 상부 순 Al(음극)이다",
+   "v": "ok",
+   "why": "층 구성과 전극 극성이 같다.",
+   "url": "https://en.wikipedia.org/wiki/Hoopes_process",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "비중(약): 순 Al 2.3 < 전해질 2.5~2.7 < Al–Cu 합금 2.8~3.1",
+   "v": "fix",
+   "was": "비중 순서만 있고 수치 없음",
+   "why": "800℃ 기준 세 층의 밀도를 확인해 넣었다.",
+   "url": "https://patents.google.com/patent/US4222830A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "Al보다 귀한 Cu·Si·Fe·Ti는 양극 합금에 남는다",
+   "v": "ok",
+   "why": "귀한 성분은 양극에서 녹지 않고 남는다고 설명한다.",
+   "url": "https://patents.google.com/patent/US4552637A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "제품 순도는 약 99.99%급이다",
+   "v": "ok",
+   "why": "3층 전해로 4N~4N6 등급을 얻는다고 적는다.",
+   "url": "https://icsoba.org/assets/files/publications/2025/Papers/AL24 - Study and Judgement on the Technological Dilemma and Trend of Three-Layer Liquid Electrolysis of Refined Aluminium.pdf",
+   "src": "ICSOBA"
+  },
+  {
+   "claim": "Ti·V·Cr·Zr 제거는 편석법보다 3층 전해가 유리하다",
+   "v": "fix",
+   "was": "장점에 없던 내용",
+   "why": "편석법은 이 원소를 20~70%만, 3층 전해는 최대 99.5% 제거한다고 비교한다.",
+   "url": "https://icsoba.org/assets/files/publications/2025/Papers/AL24 - Study and Judgement on the Technological Dilemma and Trend of Three-Layer Liquid Electrolysis of Refined Aluminium.pdf",
+   "src": "ICSOBA"
+  },
+  {
+   "claim": "전력원단위는 약 11~18 kWh/kg",
+   "v": "fix",
+   "was": "크다고만 서술",
+   "why": "과거 17~18, 최근 11~13 kWh/kg으로 확인된다.",
+   "url": "https://icsoba.org/assets/files/publications/2025/Papers/AL24 - Study and Judgement on the Technological Dilemma and Trend of Three-Layer Liquid Electrolysis of Refined Aluminium.pdf",
+   "src": "ICSOBA"
+  },
+  {
+   "claim": "주 용도는 전해 콘덴서용 Al박",
+   "v": "ok",
+   "why": "정제 Al의 약 80%가 전해 콘덴서용 박이라고 적는다.",
+   "url": "https://icsoba.org/assets/files/publications/2025/Papers/AL24 - Study and Judgement on the Technological Dilemma and Trend of Three-Layer Liquid Electrolysis of Refined Aluminium.pdf",
+   "src": "ICSOBA"
+  },
+  {
+   "claim": "Na·Mg·Ca는 녹지만 석출되지 않고 전해질에 남는다",
+   "v": "open",
+   "why": "전위 서열로는 타당하나 원소별 거동을 적은 본문을 찾지 못함"
+  }
+ ]
+}

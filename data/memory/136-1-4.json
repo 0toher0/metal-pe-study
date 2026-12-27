@@ -8,7 +8,9 @@
  ],
  "formula": "Cu²⁺ + Zn = Cu + Zn²⁺",
  "numbers": [
-  "Fe(OH)3 가수분해 pH 약 5 부근"
+  "Fe(OH)3 가수분해 pH 약 4~5",
+  "치환 온도: Cu·Cd 약 50~70℃, Co·Ni 약 70~100℃",
+  "불순물 관리 약 0.05 mg/L 미만"
  ],
  "confuse": "Cu·Cd는 1단 저온 치환, Co·Ni는 고온 + 활성제(As·Sb)로 구분",
  "recall": [

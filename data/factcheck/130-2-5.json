@@ -1,0 +1,83 @@
+{
+ "id": "130-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "인산동 생성 예: 6Cu2O + 2P → 2CuPO3 + 10Cu",
+   "v": "fix",
+   "was": "2[P] + 5Cu2O → P2O5·(Cu2O)x + Cu (개략)",
+   "why": "계수가 맞지 않던 개략식을 맞는 식으로 교체",
+   "calc": "좌 Cu12 O6 P2 = 우 Cu2 P2 O6 + Cu10"
+  },
+  {
+   "claim": "Li2O는 융점 약 1438℃로 동 용해 온도에서 액상이 아니다",
+   "v": "fix",
+   "was": "Li2O(액상)",
+   "why": "융점이 구리 용해 온도보다 훨씬 높음",
+   "url": "https://en.wikipedia.org/wiki/Lithium_oxide",
+   "src": "Wikipedia — Lithium oxide"
+  },
+  {
+   "claim": "DHP의 P는 약 0.015~0.040%, 도전율 79% IACS 이상",
+   "v": "fix",
+   "was": "P 잔류 많음, 수치 없음",
+   "why": "제조사 규격표의 값을 보탬",
+   "url": "https://www.aurubis.com/dam/jcr:1c92bc25-e000-4851-a265-1ffe873aee8f/PNA%20219_Cu-DHP_C12200-EN.pdf",
+   "src": "Cu-DHP (C12200) Material Datasheet"
+  },
+  {
+   "claim": "무산소동 O는 0.001% 이하, 터프피치동 O는 0.02~0.04%",
+   "v": "fix",
+   "was": "수치 없음",
+   "why": "동 종류별 산소 함량을 보탬",
+   "url": "https://en.wikipedia.org/wiki/Oxygen-free_copper",
+   "src": "Wikipedia — Oxygen-free copper"
+  },
+  {
+   "claim": "인은 산소 친화력이 커 동 탈산제로 쓰인다",
+   "v": "ok",
+   "why": "인의 높은 산소 친화력을 이용한 탈산으로 설명",
+   "url": "https://patents.google.com/patent/US5306329A/en",
+   "src": "US5306329A Phosphorous deoxidation of metal (특허 전문)"
+  },
+  {
+   "claim": "Cu–P 모합금은 경제적이고 유동성을 높인다",
+   "v": "ok",
+   "why": "가장 경제적인 탈산법이며 유동성이 좋아진다고 나옴",
+   "url": "https://www.azom.com/article.aspx?ArticleID=8748",
+   "src": "Copper Phosphorus (CuP) Master Alloy"
+  },
+  {
+   "claim": "Cu–P 공정 온도는 약 714℃",
+   "v": "ok",
+   "why": "조직 사진 설명에 공정 온도 714℃로 나옴",
+   "url": "https://www.doitpoms.ac.uk/miclib/full_record.php?id=700",
+   "src": "Cu-P 합금 조직 사진과 공정 온도 (Micrograph 700)"
+  },
+  {
+   "claim": "잔류 P는 전기전도도를 크게 떨어뜨린다",
+   "v": "ok",
+   "why": "약 0.02% P만으로도 크게 낮아진다고 나옴",
+   "url": "https://patents.google.com/patent/US1969702A/en",
+   "src": "US1969702A High electro-conductive copper alloy (1934, 특허 전문)"
+  },
+  {
+   "claim": "산소가 남은 구리는 수소와 반응해 수증기 균열이 생긴다",
+   "v": "ok",
+   "why": "Cu2O와 수소가 수증기를 만들어 압력으로 균열",
+   "url": "https://en.wikipedia.org/wiki/Hydrogen_embrittlement",
+   "src": "Wikipedia — Hydrogen embrittlement (구리 항목)"
+  },
+  {
+   "claim": "2P + 5Cu2O → P2O5 + 10Cu",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 P2 Cu10 O5 = 우 P2 O5 + Cu10"
+  },
+  {
+   "claim": "생성물 CuPO3의 액상 여부와 내화물 침식",
+   "v": "open",
+   "why": "생성물 형태와 노체 침식을 직접 설명한 공개 자료를 찾지 못함"
+  }
+ ]
+}

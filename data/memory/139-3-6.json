@@ -8,9 +8,11 @@
  ],
  "formula": "4Au + 8NaCN + O2 + 2H2O → 4Na[Au(CN)2] + 4NaOH",
  "numbers": [
-  "NaCN 통상 0.02~0.05%",
-  "pH 10~11",
-  "침출 24~48 h"
+  "NaCN 통상 약 0.01~0.05%(광석에 따라 그 이상)",
+  "pH 10~11(목표 약 10.5), HCN pKa 약 9.2",
+  "[CN⁻]/[O2] 몰비 약 6~8",
+  "용존 O2 약 8 mg/L(상온 공기)",
+  "침출 24~48 h(광석에 따라 다름)"
  ],
  "confuse": "Merrill-Crowe(Zn 치환)와 CIP·CIL(활성탄 흡착), preg-robbing은 CIL로 대응",
  "recall": [

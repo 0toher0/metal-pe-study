@@ -1,0 +1,85 @@
+{
+ "id": "139-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "4Au + 8NaCN + O2 + 2H2O → 4Na[Au(CN)2] + 4NaOH",
+   "v": "ok",
+   "why": "Elsner 식으로 소개, 원자 수 확인",
+   "url": "https://en.wikipedia.org/wiki/Gold_cyanidation",
+   "src": "Wikipedia — Gold cyanidation",
+   "calc": "Na 8=4+4, C·N 8=8, O 4=4, H 4=4"
+  },
+  {
+   "claim": "NaCN 농도는 통상 약 0.01~0.05%",
+   "v": "fix",
+   "was": "통상 0.02~0.05%",
+   "why": "실조업 농도를 100~500 ppm으로 제시",
+   "url": "http://dx.doi.org/10.62252/nss.2024.1004",
+   "src": "Naturalis Scientias (2024)",
+   "calc": "100~500 ppm = 0.01~0.05%"
+  },
+  {
+   "claim": "석회 사용 시 pH 11 부근부터 용해가 급감",
+   "v": "fix",
+   "was": "약 12 이상에서 금 용해 속도 저하",
+   "why": "pH 11 부근에서 급감하고 12.2에서 무시할 수준이라고 설명",
+   "url": "http://dx.doi.org/10.62252/nss.2024.1004",
+   "src": "Naturalis Scientias (2024)"
+  },
+  {
+   "claim": "[CN⁻]/[O2] 몰비 약 6~8이 율속 전환점",
+   "v": "fix",
+   "was": "약 4~6",
+   "why": "임계비 6~8, 아래는 시안 확산, 위는 산소 확산 율속",
+   "url": "https://patents.google.com/patent/US4431614A/en",
+   "src": "US4431614A"
+  },
+  {
+   "claim": "상온 공기 포화 용존 O2 약 8 mg/L",
+   "v": "ok",
+   "why": "8.2 mg/L로 제시",
+   "url": "https://patents.google.com/patent/US4431614A/en",
+   "src": "US4431614A"
+  },
+  {
+   "claim": "HCN pKa 약 9.2, pH가 낮으면 HCN 휘발",
+   "v": "ok",
+   "why": "pKa 9.21",
+   "url": "https://en.wikipedia.org/wiki/Hydrogen_cyanide",
+   "src": "Wikipedia — Hydrogen cyanide"
+  },
+  {
+   "claim": "Zn 치환 전에 진공 탈기가 필요",
+   "v": "ok",
+   "why": "용존 산소가 Zn을 산화시켜 소모하므로 탈기한다고 설명",
+   "url": "https://www.saimm.co.za/Conferences/ExtractiveMetallurgyOfGold/0831-Chapter15.pdf",
+   "src": "SAIMM Chapter 15"
+  },
+  {
+   "claim": "2[Au(CN)2]⁻ + Zn → 2Au + [Zn(CN)4]²⁻",
+   "v": "ok",
+   "why": "원자·전하 검산",
+   "calc": "CN 4=4, 전하 −2=−2"
+  },
+  {
+   "claim": "탄질물이 있는 광석은 CIL이 유리",
+   "v": "ok",
+   "why": "preg-robbing 광석에 CIL을 쓴다고 설명",
+   "url": "https://www.911metallurgist.com/wp-content/uploads/2016/01/MODELING-OF-GOLD-CYANIDATION.pdf",
+   "src": "LUT 학위논문"
+  },
+  {
+   "claim": "티오황산염·글리신 등 비시안 침출 연구 진행",
+   "v": "ok",
+   "why": "비시안 공정을 비교한 총설",
+   "url": "https://www.mdpi.com/2075-4701/16/6/569",
+   "src": "Metals (2026)"
+  },
+  {
+   "claim": "탄소 용리 온도·농도의 교재 기재값",
+   "v": "open",
+   "why": "Zadra 95℃ 예는 확인했으나 교재 조건과 대조하지 못함"
+  }
+ ]
+}

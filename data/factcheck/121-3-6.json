@@ -1,0 +1,88 @@
+{
+ "id": "121-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "전해 온도는 약 650~750℃",
+   "v": "fix",
+   "was": "약 700~750℃",
+   "why": "상업 전해조 표에 652~700℃, 다른 자료에 680~750℃로 나옴",
+   "url": "https://j-kirr.or.kr/articles/pdf/jP9v/kirr-2020-029-04-0.pdf",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링)"
+  },
+  {
+   "claim": "MgCl2 이론 분해전압 약 2.5 V",
+   "v": "ok",
+   "why": "750℃에서 2.51 V로 나옴. 실제 전해조는 5~7 V 이상",
+   "url": "https://j-kirr.or.kr/articles/pdf/jP9v/kirr-2020-029-04-0.pdf",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링)"
+  },
+  {
+   "claim": "Pidgeon법 진공도는 약 1~13 Pa",
+   "v": "fix",
+   "was": "수 Pa~수십 Pa",
+   "why": "학회지에 10⁻¹~10⁻² mmHg로 나옴",
+   "calc": "10⁻²~10⁻¹ mmHg × 133.3 = 1.3~13.3 Pa",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  },
+  {
+   "claim": "2(MgO·CaO) + Si → 2Mg + Ca2SiO4",
+   "v": "ok",
+   "why": "같은 반응식이 본문에 있음",
+   "calc": "좌 Mg2 Ca2 Si1 O4 = 우 Mg2 + Ca2 Si1 O4",
+   "url": "https://en.wikipedia.org/wiki/Pidgeon_process",
+   "src": "Wikipedia — Pidgeon process"
+  },
+  {
+   "claim": "세계 1차 Mg의 대부분을 중국이 생산(2025년 추정 약 86%)",
+   "v": "ok",
+   "why": "중국 950, 세계 1,100천 톤(추정). 중국은 대부분 Pidgeon법",
+   "calc": "950 / 1,100 = 86%",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-magnesium-metal.pdf",
+   "src": "Mineral Commodity Summaries 2026 — Magnesium Metal"
+  },
+  {
+   "claim": "Dow법은 해수에 석회를 넣어 Mg(OH)2 침전 → HCl 용해 → 부분 탈수 후 전해",
+   "v": "ok",
+   "why": "학회지에 같은 순서와 MgCl2·1.25H2O까지 탈수한다고 나옴",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  },
+  {
+   "claim": "IG법은 MgO와 탄소 단광을 Cl2로 염화해 무수 MgCl2 제조",
+   "v": "ok",
+   "why": "약 1,000℃에서 염화한다고 나옴",
+   "calc": "MgO + C + Cl2 = MgCl2 + CO, 좌우 원자 수 일치",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  },
+  {
+   "claim": "MgCl2 탈수는 HCl을 포함한 가스 분위기에서 함",
+   "v": "ok",
+   "why": "염화수소를 포함한 고온 가스로 유동층 탈수",
+   "url": "https://pops.int/Portals/0/docs/from_old_website/documents/guidance/batbep/batbepguide_en.pdf",
+   "src": "BAT/BEP 지침 초안 — 마그네슘 생산 (2006, 스톡홀름협약)"
+  },
+  {
+   "claim": "Magnetherm은 Al2O3를 넣어 약 1,500~1,550℃ 용융 슬래그에서 조업",
+   "v": "fix",
+   "was": "온도·알루미나 첨가 언급 없음",
+   "why": "학회지 1,500℃와 알루미나 첨가 이유 확인. 온도가 빠져 있어 보탬",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  },
+  {
+   "claim": "전해 전력 원단위 약 12~18 kWh/kg, 셀 전압 약 5~7 V",
+   "v": "ok",
+   "why": "전해조별 비교표의 값",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "An Assessment of Magnesium Primary Production Technology (1981, MIT·미국 에너지부)"
+  },
+  {
+   "claim": "돌로마이트 하소 온도 약 1,100℃대",
+   "v": "open",
+   "why": "이번에 연 자료에서 수치를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "127-4-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "2FeS + 3O2 → 2FeO + 2SO2, ΔH ≈ −940 kJ",
+   "v": "ok",
+   "why": "표준생성열로 검산",
+   "calc": "2(−272)+2(−296.8)−2(−100) = −937.6 kJ"
+  },
+  {
+   "claim": "총괄 2CuFeS2 + 5/2O2 → Cu2S·FeS + FeO + 2SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Cu2 Fe2 S4 O5 = 우 Cu2 Fe2 S(2+2) O(1+4)"
+  },
+  {
+   "claim": "반응이 강발열이라 자열 조업이 된다",
+   "v": "ok",
+   "why": "같은 설명이 있고 노 온도는 1,250~1,350℃로 유지",
+   "url": "https://www.mdpi.com/2075-4701/10/9/1229/htm",
+   "src": "Copper Flash Smelting Process Balance Modeling (2020, Metals)"
+  },
+  {
+   "claim": "배가스 SO2 약 10~60 vol%",
+   "v": "fix",
+   "was": "통상 수십 %",
+   "why": "논문에 10~60 vol%로 제시됨",
+   "url": "https://www.mdpi.com/2075-4701/10/9/1229/htm",
+   "src": "Copper Flash Smelting Process Balance Modeling (2020, Metals)"
+  },
+  {
+   "claim": "N2는 열을 싣고 나가므로 부화도로 온도를 조절한다",
+   "v": "ok",
+   "why": "N2의 역할을 냉각재로 설명하고 부화도를 온도 조절 수단으로 듦",
+   "url": "https://www.mdpi.com/2075-4701/10/9/1229/htm",
+   "src": "Copper Flash Smelting Process Balance Modeling (2020, Metals)"
+  },
+  {
+   "claim": "매트품위는 산소/정광 비로 조절한다",
+   "v": "ok",
+   "why": "산소계수로 매트품위를 맞춘다고 설명",
+   "url": "https://www.mdpi.com/2075-4701/10/9/1229/htm",
+   "src": "Copper Flash Smelting Process Balance Modeling (2020, Metals)"
+  },
+  {
+   "claim": "매트품위를 올리면 발열이 커진다",
+   "v": "ok",
+   "why": "매트품위가 황화물 연소의 발열과 직접 연결된다고 설명",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/39233730/CHEM_Taskinen_et_al_Modelling_Copper_Smelting_2019_MineralProces.pdf",
+   "src": "Modelling copper smelting – the flash smelting plant, process and equipment (2020, Mineral Processing and Extractive Metallurgy)"
+  },
+  {
+   "claim": "Inco형은 끝벽 버너, Outokumpu형은 반응탑 구조",
+   "v": "ok",
+   "why": "두 노형의 버너·배가스 위치 차이를 설명",
+   "url": "https://en.wikipedia.org/wiki/Flash_smelting",
+   "src": "Wikipedia — Flash smelting"
+  },
+  {
+   "claim": "입자는 수 초 이내에 반응한다",
+   "v": "fix",
+   "was": "수 초 동안 산화·용융",
+   "why": "반응탑의 시간 규모를 1초 미만으로 언급해 상한 표현으로 바꿈",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/39233730/CHEM_Taskinen_et_al_Modelling_Copper_Smelting_2019_MineralProces.pdf",
+   "src": "Modelling copper smelting – the flash smelting plant, process and equipment (2020, Mineral Processing and Extractive Metallurgy)"
+  },
+  {
+   "claim": "정광 수분 약 0.3% 이하",
+   "v": "open",
+   "why": "건조한 정광을 쓴다는 점은 확인했으나 수치는 본문에서 찾지 못함"
+  }
+ ]
+}

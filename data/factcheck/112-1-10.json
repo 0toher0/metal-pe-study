@@ -1,0 +1,61 @@
+{
+ "id": "112-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "입도가 미세할수록 표면적이 커져 속도가 빨라짐",
+   "v": "ok",
+   "why": "미세 입자는 비표면적과 확산 거리에서 유리하다고 설명",
+   "url": "https://www.mdpi.com/2673-4591/117/1/61",
+   "src": "Evaluation of Copper Extraction on Low-Grade Oxide Ores Using Column Heap Leaching (Engineering Proceedings)"
+  },
+  {
+   "claim": "과분쇄는 에너지·산 소비·투수성 면에서 불리",
+   "v": "ok",
+   "why": "파쇄 에너지 증가, 투수성 저하, 맥석 산 소비 증가를 지적",
+   "url": "https://www.mdpi.com/2673-4591/117/1/61",
+   "src": "Evaluation of Copper Extraction on Low-Grade Oxide Ores Using Column Heap Leaching (Engineering Proceedings)"
+  },
+  {
+   "claim": "온도는 k = k0·exp(−Ea/RT)로 지수적으로 영향",
+   "v": "ok",
+   "why": "아레니우스식의 정의",
+   "url": "https://en.wikipedia.org/wiki/Arrhenius_equation",
+   "src": "Wikipedia — Arrhenius equation"
+  },
+  {
+   "claim": "온도를 올리면 용존 O2는 줄어 산소 의존 침출에는 불리한 면이 있음",
+   "v": "fix",
+   "was": "온도 상승의 역효과로 증발·부식만 기재",
+   "why": "금 시안화에서 온도가 오르면 용존산소가 크게 준다고 설명",
+   "url": "http://dx.doi.org/10.62252/nss.2024.1004",
+   "src": "Review of gold cyanide leaching and the main factors affecting gold dissolution rate (2024, Naturalis Scientias)"
+  },
+  {
+   "claim": "교반은 액막을 얇게 해 확산 율속일 때 속도를 높임",
+   "v": "ok",
+   "why": "교반 속도 증가로 액막이 얇아진다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/62/1/62_ISIJINT-2021-121/_pdf",
+   "src": "Kinetics of Calcium Leaching from Particulate Steelmaking Slag in Acetic Acid Solution (2022, ISIJ International)"
+  },
+  {
+   "claim": "펄프 농도가 높으면 침출 속도가 떨어질 수 있음",
+   "v": "ok",
+   "why": "높은 펄프 농도는 유동성과 침출률을 낮춘다고 설명",
+   "url": "http://dx.doi.org/10.62252/nss.2024.1004",
+   "src": "Review of gold cyanide leaching and the main factors affecting gold dissolution rate (2024, Naturalis Scientias)"
+  },
+  {
+   "claim": "공존 이온·광물 특성도 인자",
+   "v": "ok",
+   "why": "금 침출 인자로 공존 이온과 광물학적 특성을 열거",
+   "url": "http://dx.doi.org/10.62252/nss.2024.1004",
+   "src": "Review of gold cyanide leaching and the main factors affecting gold dissolution rate (2024, Naturalis Scientias)"
+  },
+  {
+   "claim": "산화광이 황화광보다 침출이 빠르고 페라이트·규산염은 난용",
+   "v": "open",
+   "why": "일반론으로 타당하나 광종 전체를 비교한 본문은 확인하지 못함"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "97-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Ag는 일부 녹았다가 Ag2Se·AgCl로 다시 침전",
+   "v": "fix",
+   "was": "Ag도 녹지 않고 금속 입자로 탈락",
+   "why": "Ag 용해 뒤 셀렌화물·AgCl로 재침전한다고 설명",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrorefining-23/",
+   "src": "UBC 오픈교재 Aqueous Pathways"
+  },
+  {
+   "claim": "Au는 사실상 전부, Se·Te·Pb는 약 98%가 슬라임으로 간다",
+   "v": "ok",
+   "why": "원소별 분배율 표와 일치",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town 학위논문"
+  },
+  {
+   "claim": "슬라임 발생량 약 5~10 kg/t-Cu",
+   "v": "fix",
+   "was": "조동 품위에 따라 다르다고만 표기",
+   "why": "리뷰에 제시된 범위를 추가",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2686",
+   "src": "MDPI Processes 2024 리뷰"
+  },
+  {
+   "claim": "슬라임의 Cu 약 8~35%",
+   "v": "fix",
+   "was": "대개 가장 많음",
+   "why": "성분 범위 표에서 확인",
+   "url": "https://www.ije.ir/article_167894_2dbf58cab24bb49f8b69bf414e89d813.pdf",
+   "src": "IJE 2023"
+  },
+  {
+   "claim": "처리 순서: 탈동 → Se → 도레 → Ag 전해(Moebius) → Au 전해(Wohlwill)",
+   "v": "ok",
+   "why": "전통 공정 흐름과 일치. Se를 도레 용련 중에 빼는 공장도 있음",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2686",
+   "src": "MDPI Processes 2024 리뷰"
+  },
+  {
+   "claim": "Pb는 PbSO4로 침전",
+   "v": "ok",
+   "why": "황산 전해액에서 황산연으로 가라앉음",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/electrorefining-23/",
+   "src": "UBC 오픈교재 Aqueous Pathways"
+  },
+  {
+   "claim": "Ni 산화물은 녹지 않고 슬라임에 남는다",
+   "v": "ok",
+   "why": "Ni가 많은 양극에서 NiO가 생겨 불용으로 남음",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/853fcf4f-ac17-47f6-bc04-5c5cc3087b54/content",
+   "src": "University of Cape Town 학위논문"
+  }
+ ]
+}

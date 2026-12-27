@@ -1,0 +1,53 @@
+{
+ "id": "103-1-11",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "수소막은 역기전력을 만들고 내부저항을 높인다",
+   "v": "ok",
+   "why": "구리극에 붙은 수소막이 기전력을 줄이고 저항이 크다고 설명",
+   "url": "https://eugenereut.github.io/Physics-Books/book3/chapter9/book3-101.html",
+   "src": "Physics Book Three"
+  },
+  {
+   "claim": "다니엘 전지는 수소 대신 Cu를 석출시키고, MnO2는 수소를 물로 산화한다",
+   "v": "ok",
+   "why": "금속염 감극제와 산화성 감극제로 나누어 같은 예를 제시",
+   "url": "https://en.wikipedia.org/wiki/Depolarizer",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "교반하면 분극이 줄어든다",
+   "v": "ok",
+   "why": "강한 교반으로 분극을 억제할 수 있다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Polarization_(electrochemistry)",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "백금흑(platinized Pt)은 수소 과전압이 가장 작은 편이다",
+   "v": "ok",
+   "why": "표에서 백금흑 −0.01 V, 매끈한 Pt −0.09 V, Pb −0.88 V",
+   "url": "https://en.wikipedia.org/wiki/Overpotential",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "Zn 전해채취에서는 수소 과전압이 클수록 유리하다",
+   "v": "fix",
+   "was": "전해제련 전반에서 수소 분극이 전류효율까지 악화시킨다고 일반화",
+   "why": "과전압을 낮추는 불순물이 아연 대신 수소를 발생시킨다고 나옴. 조건 구분을 추가함",
+   "url": "https://patents.google.com/patent/US4637832A/en",
+   "src": "US4637832A"
+  },
+  {
+   "claim": "2MnO2 + 2H → Mn2O3 + H2O",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Mn2 O4 H2 = 우 Mn2 O3 + H2 O1"
+  },
+  {
+   "claim": "전해액 가온이 수소 과전압을 낮춘다",
+   "v": "open",
+   "why": "일반 원리이나 이번에 연 자료에서 직접 확인하지 못함. 교재 대조 필요"
+  }
+ ]
+}

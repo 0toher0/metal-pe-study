@@ -1,0 +1,61 @@
+{
+ "id": "136-1-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "5Cu2O + 2P → P2O5 + 10Cu",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Cu10 O5 P2 = 우 P2 O5 + Cu10"
+  },
+  {
+   "claim": "Cu–P 모합금은 통상 약 15% P",
+   "v": "fix",
+   "was": "통상 약 8~15% P",
+   "why": "가장 흔한 인동 모합금이 P 15%·Cu 85%로 나옴",
+   "url": "https://patents.google.com/patent/US5306329A/en",
+   "src": "US5306329A"
+  },
+  {
+   "claim": "생성 P2O5는 일부 기체로 빠지고 일부는 액상 인산동으로 부상",
+   "v": "fix",
+   "was": "P2O5가 모두 액상 인산동이 되어 부상하는 것처럼 서술",
+   "why": "Cu2O 환원으로 생긴 P2O5가 기체로 빠져나간다는 설명이 있어 경로를 추가함",
+   "url": "https://www.osti.gov/etdeweb/servlets/purl/20066161",
+   "src": "SKI 보고서(OSTI)"
+  },
+  {
+   "claim": "DHP는 P 0.015~0.040%·79% IACS 이상, DLP는 P 0.005~0.013%·90% IACS 이상",
+   "v": "ok",
+   "why": "제조사 데이터시트에서 DHP 값을 확인. DLP는 같은 회사 별도 시트에서 확인",
+   "url": "https://aurubis.com/dam/jcr:1c92bc25-e000-4851-a265-1ffe873aee8f/PNA%20219_Cu-DHP_C12200-E.N.pdf",
+   "src": "Aurubis (2026)"
+  },
+  {
+   "claim": "고용된 P 10 ppm당 도전율이 약 0.7% 떨어진다",
+   "v": "ok",
+   "why": "60 ppm까지 10 ppm당 0.73% 감소로 나옴",
+   "url": "https://www.osti.gov/etdeweb/servlets/purl/20066161",
+   "src": "SKI 보고서(OSTI)"
+  },
+  {
+   "claim": "P는 용탕 유동성을 높인다",
+   "v": "ok",
+   "why": "인동 합금이 용탕 유동성을 높이고 산소를 제거한다고 설명",
+   "url": "https://patents.google.com/patent/US5306329A/en",
+   "src": "US5306329A"
+  },
+  {
+   "claim": "Cu2O가 남은 동은 고온 수소와 만나 수증기로 취화된다",
+   "v": "ok",
+   "why": "산소 함유 동의 steam embrittlement 설명 확인",
+   "url": "https://en.wikipedia.org/wiki/Oxygen-free_copper",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "P 탈산으로 용동 O가 수~수십 ppm까지 내려간다",
+   "v": "open",
+   "why": "이번에 연 자료에서 이 수치를 직접 확인하지 못함. 교재 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "133-1-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "비숍 스크러버는 환상 간극형 습식 스크러버이다",
+   "v": "ok",
+   "why": "Bischoff가 발명한 환상 간극 스크러버로 소개됨",
+   "url": "https://gea.com/en/products/emission-control/gas-scrubbers/annular-gap-scrubber",
+   "src": "GEA"
+  },
+  {
+   "claim": "간극 요소가 냉각·청정·노정압 제어를 함께 맡는다",
+   "v": "ok",
+   "why": "가동 원추를 넣은 벤투리가 세 기능의 해법이 되었다고 설명",
+   "url": "https://www.seaisi.org/storage/adminUploads/newsroom/NR_5d0447c5d457b.pdf",
+   "src": "Paul Wurth (SEAISI)"
+  },
+  {
+   "claim": "벤투리 방식은 노정압 제어에 별도 셉텀 밸브가 필요하다",
+   "v": "ok",
+   "why": "벤투리는 셉텀 밸브와 함께 써야 압력 제어가 됐다고 나옴",
+   "url": "https://www.seaisi.org/storage/adminUploads/newsroom/NR_5d0447c5d457b.pdf",
+   "src": "Paul Wurth (SEAISI)"
+  },
+  {
+   "claim": "포집 효율은 차압이 클수록 높아진다",
+   "v": "fix",
+   "was": "포집 효율은 차압에 비례해 커진다",
+   "why": "압력손실 증가로 효율이 오르나 정비례는 아님",
+   "url": "https://en.wikipedia.org/wiki/Venturi_scrubber",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "청정도는 TRT 요구 수준(약 5 mg/Nm³ 이하)을 목표로 한다",
+   "v": "fix",
+   "was": "비숍 스크러버 통상 수 mg/Nm³",
+   "why": "장치 자체의 출구값은 못 찾아 TRT 요구값으로 바꿈",
+   "url": "https://www.ispatguru.com/blast-furnace-gas-top-pressure-recovery-turbine/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "건식은 가스 현열을 보존해 TRT 출력이 커진다",
+   "v": "ok",
+   "why": "건식이 온도가 높고 통상 30% 더 발전한다고 나옴",
+   "url": "https://www.ispatguru.com/blast-furnace-gas-top-pressure-recovery-turbine/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "Zn·Pb는 습식 단계에서 걸러져 슬러지에 모인다",
+   "v": "ok",
+   "why": "아연·납 입자가 습식 세정 단계에서 분리된다고 설명",
+   "url": "https://www.seaisi.org/storage/adminUploads/newsroom/NR_5d0447c5d457b.pdf",
+   "src": "Paul Wurth (SEAISI)"
+  },
+  {
+   "claim": "비숍 스크러버 출구 분진 농도의 보증값",
+   "v": "open",
+   "why": "제조사 공개 본문에서 고로용 수치를 확인하지 못함"
+  }
+ ]
+}

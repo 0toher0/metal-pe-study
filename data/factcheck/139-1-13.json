@@ -1,0 +1,60 @@
+{
+ "id": "139-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "드로스는 고상, 슬래그는 액상이라는 점이 다르다",
+   "v": "ok",
+   "why": "고상 불순물 덩어리로 정의하고 액상 슬래그와 구분한다.",
+   "url": "https://en.wikipedia.org/wiki/Dross",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "납 연화에서 걷는 것은 스킴(슬래그), 탈동에서 걷는 것은 드로스",
+   "v": "ok",
+   "why": "특허가 연화 산물을 'slag or skim'으로, 탈동 산물을 dross로 쓴다.",
+   "url": "https://patents.google.com/patent/US1285714A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "연화는 Sb·As·Sn을 산화해 슬래그로 걷어낸다",
+   "v": "ok",
+   "why": "공기를 불어 산화물 슬래그를 만들고 걷는다고 설명한다.",
+   "url": "https://semspub.epa.gov/work/HQ/189775.pdf",
+   "src": "미국 EPA"
+  },
+  {
+   "claim": "드로스는 금속을 많이 품는다",
+   "v": "ok",
+   "why": "Al 드로스의 유리 금속이 30~90%라고 적는다.",
+   "url": "https://patents.google.com/patent/US4772320A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "스킴에도 금속 알갱이가 섞일 수 있고, 두 용어는 혼용되기도 한다",
+   "v": "fix",
+   "was": "혼용 언급 없음",
+   "why": "특허가 연화 스킴에 금속 알갱이가 있다고 적는다.",
+   "url": "https://patents.google.com/patent/US1285714A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "Parkes법에서 은을 머금은 Zn층이 납과 갈라져 걷힌다",
+   "v": "ok",
+   "why": "Zn이 납에 섞이지 않아 따로 층을 이루고 쉽게 걷힌다고 적는다.",
+   "url": "https://en.wikipedia.org/wiki/Parkes_process",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "2[Sb] + 3PbO → Sb2O3 + 3Pb",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Sb 2=2, Pb 3=3, O 3=3"
+  },
+  {
+   "claim": "'액상 산화물층 vs 고상 덩어리'가 교재의 공식 구분 기준",
+   "v": "open",
+   "why": "문헌마다 용어가 섞여 있어 교재 대조가 필요함"
+  }
+ ]
+}

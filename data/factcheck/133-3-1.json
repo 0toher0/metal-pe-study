@@ -1,0 +1,85 @@
+{
+ "id": "133-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "단독 염화 ΔG° ≈ +160 kJ(298 K), 약 +100 kJ(1000℃)",
+   "v": "ok",
+   "why": "NIST 생성열·엔트로피로 계산",
+   "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7550450&Mask=1",
+   "src": "NIST Chemistry WebBook — Titanium tetrachloride",
+   "calc": "ΔH°=180.8 kJ, ΔS°≈61.6 J/K → 298 K +162, 1273 K +102 kJ"
+  },
+  {
+   "claim": "TiO2 + 2Cl2 + C → TiCl4 + CO2, ΔG° ≈ −235 kJ",
+   "v": "ok",
+   "why": "NIST 루틸 값과 CO2 생성 자유에너지로 계산",
+   "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C1317802&Mask=2",
+   "src": "NIST Chemistry WebBook — Rutile (TiO2)",
+   "calc": "+162 − 395 = −233 kJ(298 K)"
+  },
+  {
+   "claim": "1000℃의 2CO 경로는 ΔG° 약 −345 kJ",
+   "v": "fix",
+   "was": "−400 이하로 표시(−400~)",
+   "why": "같은 자료로 다시 계산하면 −345 안팎",
+   "calc": "+102 + (−223 − 0.175×1273) = −344 kJ"
+  },
+  {
+   "claim": "CaCl2 융점 약 772℃",
+   "v": "fix",
+   "was": "CaCl2·MgCl2 약 700~800℃대",
+   "why": "본문 수치로 구체화",
+   "url": "https://en.wikipedia.org/wiki/Calcium_chloride",
+   "src": "Wikipedia — Calcium chloride"
+  },
+  {
+   "claim": "MgCl2 융점 약 714℃",
+   "v": "fix",
+   "was": "CaCl2·MgCl2 약 700~800℃대",
+   "why": "본문 수치로 구체화",
+   "url": "https://en.wikipedia.org/wiki/Magnesium_chloride",
+   "src": "Wikipedia — Magnesium chloride"
+  },
+  {
+   "claim": "녹은 MgCl2·CaCl2가 입자를 엉기게 해 유동층을 막는다",
+   "v": "ok",
+   "why": "쌓인 염화물이 응집과 막힘을 일으킨다고 설명",
+   "url": "https://patentimages.storage.googleapis.com/da/f4/c3/ef60072c3bb92f/US10421054.pdf",
+   "src": "US 10,421,054 B2 Fluidized bed reaction system and method of producing titanium tetrachloride (2019, 특허)"
+  },
+  {
+   "claim": "유동층 염화 온도 약 900~1000℃",
+   "v": "ok",
+   "why": "특허는 800~1000℃를 제시하며 답안 범위를 포함",
+   "url": "https://patentimages.storage.googleapis.com/da/f4/c3/ef60072c3bb92f/US10421054.pdf",
+   "src": "US 10,421,054 B2 Fluidized bed reaction system and method of producing titanium tetrachloride (2019, 특허)"
+  },
+  {
+   "claim": "TiCl4 비점 약 136℃",
+   "v": "ok",
+   "why": "본문 136.4℃",
+   "url": "https://en.wikipedia.org/wiki/Titanium_tetrachloride",
+   "src": "Wikipedia — Titanium tetrachloride"
+  },
+  {
+   "claim": "V 성분은 화학 처리로 환원해 제거한다",
+   "v": "ok",
+   "why": "바나듐 염화물을 화학 환원으로 분리한다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Chloride_process",
+   "src": "Wikipedia — Chloride process"
+  },
+  {
+   "claim": "TiCl4로 Fe를 선택 염화해 고품위 TiO2를 얻는 연구가 있다",
+   "v": "ok",
+   "why": "1100 K에서 98% TiO2를 얻었다고 보고",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/55/3/55_M-M2013843/_pdf",
+   "src": "Production of Titanium Dioxide Directly from Titanium Ore through Selective Chlorination Using TiCl4 (2014, Materials Transactions)"
+  },
+  {
+   "claim": "CCl4·COCl2를 대체 염화제로 쓰는 방법",
+   "v": "open",
+   "why": "이번에 연 자료 본문에서 확인하지 못함"
+  }
+ ]
+}

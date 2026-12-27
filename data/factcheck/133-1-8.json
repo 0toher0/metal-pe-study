@@ -1,0 +1,58 @@
+{
+ "id": "133-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "막힘 원인은 탈산 생성물, 공기 흡인, 내화물 반응, 용강 응고의 4가지",
+   "v": "ok",
+   "why": "해설이 막힘을 같은 네 유형으로 나눔",
+   "url": "https://www.ispatguru.com/nozzle-clogging/",
+   "src": "Nozzle Clogging — IspatGuru"
+  },
+  {
+   "claim": "SiO2 + C → SiO + CO, 3CO + 2[Al] = Al2O3 + 3[C]",
+   "v": "ok",
+   "why": "첫 식은 리뷰 식(4), CO가 Al을 산화하는 기구도 본문에 있음",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-376/_pdf",
+   "src": "Formation and Prevention of Nozzle Clogging during the Continuous Casting of Ste — ISIJ International (J-STAGE)",
+   "calc": "둘째 식: 좌 C3 O3 Al2 = 우 Al2 O3 C3"
+  },
+  {
+   "claim": "Ca 처리 목표는 12CaO·7Al2O3 부근의 액상",
+   "v": "ok",
+   "why": "주조 온도에서 액상은 C12A7과 C3A뿐이라고 나옴",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-376/_pdf",
+   "src": "Formation and Prevention of Nozzle Clogging during the Continuous Casting of Ste — ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "Ca 부족 시 CaO·6Al2O3, S가 높으면 CaS가 생겨 오히려 막힌다",
+   "v": "fix",
+   "why": "Ca 부족도 막힘을 늘린다고 명시됨",
+   "was": "Ca 과다 시 CaS 생성만 언급",
+   "url": "https://www.ispatguru.com/nozzle-clogging/",
+   "src": "Nozzle Clogging — IspatGuru"
+  },
+  {
+   "claim": "CaO 함유 노즐은 부착 Al2O3를 액상화해 막힘을 줄인다",
+   "v": "fix",
+   "why": "CaO가 Al2O3와 반응하는 것이 원리이므로 비반응성이 아님",
+   "was": "CaO·ZrO2계 등 비반응성 재질 적용",
+   "url": "https://www.ispatguru.com/nozzle-clogging/",
+   "src": "Nozzle Clogging — IspatGuru"
+  },
+  {
+   "claim": "같은 주속에서 스토퍼·게이트가 더 열리면 막힘 진행 신호",
+   "v": "ok",
+   "why": "스토퍼 상승량이 현장 지표이며 심하면 노즐을 교환한다고 나옴",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-376/_pdf",
+   "src": "Formation and Prevention of Nozzle Clogging during the Continuous Casting of Ste — ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "예열 불량·낮은 과열도에서 노즐 내 용강이 응고한다",
+   "v": "ok",
+   "why": "주조 초기 예열 부족과 낮은 과열도에서 응고가 쉽다고 나옴",
+   "url": "https://www.ispatguru.com/nozzle-clogging/",
+   "src": "Nozzle Clogging — IspatGuru"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "127-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "침출 장치는 원위치·힙·조(vat)·탱크·오토클레이브로 나뉜다",
+   "v": "ok",
+   "why": "침출 반응기 구성으로 다섯 가지를 열거",
+   "url": "https://en.wikipedia.org/wiki/Hydrometallurgy",
+   "src": "Wikipedia — Hydrometallurgy"
+  },
+  {
+   "claim": "퇴적 침출 기간은 산화광 1~2개월, 길면 약 2년",
+   "v": "fix",
+   "was": "수개월",
+   "why": "단순 산화광 1~2개월, 니켈 라테라이트 2년으로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Heap_leaching",
+   "src": "Wikipedia — Heap leaching"
+  },
+  {
+   "claim": "덤프 침출 회수율은 약 60%, 퇴적은 광석 따라 크게 다르다",
+   "v": "fix",
+   "was": "회수율 낮음",
+   "why": "덤프는 대체로 약 60%, 쉬운 산화금광은 90% 초과로 나옴",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/in-situ-leaching/",
+   "src": "Aqueous Pathways 5장: 원위치·덤프·힙·조·교반 침출"
+  },
+  {
+   "claim": "침지 침출은 비교적 저품위 조립 광석을 쓴다",
+   "v": "fix",
+   "was": "중품위 조립 광석",
+   "why": "비교적 저품위 광석을 부수어 조에 채운다고 나옴",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/in-situ-leaching/",
+   "src": "Aqueous Pathways 5장: 원위치·덤프·힙·조·교반 침출"
+  },
+  {
+   "claim": "미분이 많으면 조 바닥이 막혀 통액이 나빠진다",
+   "v": "ok",
+   "why": "미분을 제거하거나 응집시킨다고 나옴",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/in-situ-leaching/",
+   "src": "Aqueous Pathways 5장: 원위치·덤프·힙·조·교반 침출"
+  },
+  {
+   "claim": "교반 침출은 미분(10~200 μm)이라 반응이 빠르다",
+   "v": "ok",
+   "why": "분에서 시간 단위로 반응한다고 나옴",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/in-situ-leaching/",
+   "src": "Aqueous Pathways 5장: 원위치·덤프·힙·조·교반 침출"
+  },
+  {
+   "claim": "라테라이트 가압침출에는 산소가 필요 없다",
+   "v": "fix",
+   "was": "가압침출은 모두 O2 가압",
+   "why": "원료별 표에 산화제 없음으로 나옴",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/?p=66",
+   "src": "Aqueous Pathways 4장: Overview of Types of Leaching Methods"
+  },
+  {
+   "claim": "4Au + 8NaCN + O2 + 2H2O = 4NaAu(CN)2 + 4NaOH",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Au4 Na8 C8 N8 O4 H4 양변 동일"
+  },
+  {
+   "claim": "'침출법 5가지'를 접촉 방식 기준으로 묻는 것이 맞다",
+   "v": "open",
+   "why": "교재에 따라 용매 기준일 수 있어 분류 기준 대조 필요"
+  }
+ ]
+}

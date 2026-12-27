@@ -1,0 +1,70 @@
+{
+ "id": "100-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "세계 알루미나의 약 95%가 Bayer법",
+   "v": "fix",
+   "was": "대부분을 차지",
+   "why": "95% 이상으로 제시됨",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/methods_for_alk_id_5625.pdf",
+   "src": "RWTH Aachen, J. Sustain. Metall."
+  },
+  {
+   "claim": "증해: gibbsite 약 135~150℃, boehmite 약 205~250℃, diaspore 250℃ 이상",
+   "v": "fix",
+   "was": "gibbsite 약 140~150℃, boehmite 약 240~250℃",
+   "why": "gibbsite 135~150, boehmite 205~245, diaspore 250 초과로 제시",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/methods_for_alk_id_5625.pdf",
+   "src": "RWTH Aachen, J. Sustain. Metall."
+  },
+  {
+   "claim": "증해 온도 전체 범위는 약 140~280℃",
+   "v": "ok",
+   "why": "광물에 따라 달라진다는 설명과 함께 제시",
+   "url": "https://alustory.international-aluminium.org/?p=374",
+   "src": "국제알루미늄협회"
+  },
+  {
+   "claim": "하소 약 1,000~1,200℃",
+   "v": "fix",
+   "was": "약 1,000℃ 이상",
+   "why": "자료별로 1,000 초과, 최대 1,100, 약 1,200, 980~1,300℃로 제시",
+   "url": "https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theoretical.pdf",
+   "src": "미국 DOE"
+  },
+  {
+   "claim": "석출은 약 40~80℃로 식혀 종자를 넣는다",
+   "v": "fix",
+   "was": "약 50~80℃, 수십 시간 체류",
+   "why": "2단 석출 예가 66~77℃ 뒤 약 40℃. 하한을 넓힘",
+   "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP0166053NWA1/document.pdf",
+   "src": "EP0166053"
+  },
+  {
+   "claim": "SiO2는 소달라이트계로 침전해 Al·Na를 함께 잃는다",
+   "v": "ok",
+   "why": "소달라이트·칸크리나이트 생성으로 설명",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/methods_for_alk_id_5625.pdf",
+   "src": "RWTH Aachen, J. Sustain. Metall."
+  },
+  {
+   "claim": "플래시 탱크로 감압·냉각하고 소다액을 재순환",
+   "v": "ok",
+   "why": "4단계 설명에 포함",
+   "url": "https://aluminium.org.au/?p=227",
+   "src": "호주알루미늄협의회"
+  },
+  {
+   "claim": "증해·하소 반응식의 계수",
+   "v": "ok",
+   "why": "원자 수지가 맞음",
+   "calc": "Al(OH)3+NaOH: Al1 Na1 O4 H4; 2Al(OH)3→Al2O3+3H2O: Al2 O6 H6"
+  },
+  {
+   "claim": "예비 탈규는 약 100℃에서 수 시간",
+   "v": "open",
+   "why": "특허 검색 요약에 100℃ 8시간 예가 있으나 본문은 열지 못함"
+  }
+ ]
+}

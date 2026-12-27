@@ -1,0 +1,85 @@
+{
+ "id": "118-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "가압식 온도는 약 100~280℃(라테라이트 250~280℃)",
+   "v": "fix",
+   "was": "약 100~250℃",
+   "why": "라테라이트 고압 산침출이 250~280℃, 4.5~6.0 MPa로 나옴",
+   "url": "https://www.redalyc.org/pdf/6617/661772498002.pdf",
+   "src": "Pressure Hydrometallurgy – A New Chance to Non-Polluting Processes (2011)"
+  },
+  {
+   "claim": "상압에서는 100℃에 가까울수록 산소 분압이 0에 가까워진다",
+   "v": "fix",
+   "was": "온도가 오르면 용해도가 줄어드는 것만 설명",
+   "why": "가압이 필요한 이유를 분압으로 정확히 고침",
+   "calc": "100℃ 물의 수증기압 = 1 atm → p(O2) = 1 − 1 = 0 atm"
+  },
+  {
+   "claim": "Zn 정광 가압침출은 약 150℃, 10~11 bar",
+   "v": "ok",
+   "why": "1단 오토클레이브 조건으로 나옴",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/6ae31035-5ff7-45e2-abe8-371e717ae09e/content",
+   "src": "Skorpion Zinc 황화아연 공정 선정 (학위논문)"
+  },
+  {
+   "claim": "150℃에서 총 약 2시간이면 Zn 약 98% 침출",
+   "v": "ok",
+   "why": "단당 약 1시간, 2단 합계 약 2시간으로 나옴",
+   "url": "https://open.uct.ac.za/bitstreams/afd295b7-6e65-44bf-a6a1-d05f1defa31a/download",
+   "src": "Skorpion Zinc 황화아연 정광 처리 공정 비교 (논문)"
+  },
+  {
+   "claim": "라테라이트·보크사이트 가압침출에는 산소가 필요 없다",
+   "v": "fix",
+   "was": "가압식을 모두 산소 가압으로 설명",
+   "why": "표에 산화제 없음으로 나옴",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/?p=66",
+   "src": "Aqueous Pathways 4장: Overview of Types of Leaching Methods"
+  },
+  {
+   "claim": "용융 황 피복은 계면활성제로 막는다",
+   "v": "ok",
+   "why": "리그닌설폰산염·케브라초를 쓴다고 나옴",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/6ae31035-5ff7-45e2-abe8-371e717ae09e/content",
+   "src": "Skorpion Zinc 황화아연 공정 선정 (학위논문)"
+  },
+  {
+   "claim": "4FeS2 + 15O2 + 2H2O → 2Fe2(SO4)3 + 2H2SO4",
+   "v": "ok",
+   "why": "180℃ 초과에서 황산염이 생기는 반응으로 나오고 계수도 맞음",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/6ae31035-5ff7-45e2-abe8-371e717ae09e/content",
+   "src": "Skorpion Zinc 황화아연 공정 선정 (학위논문)",
+   "calc": "좌 Fe4 S8 O32 H4 = 우 Fe4 S6 O24 + H4 S2 O8"
+  },
+  {
+   "claim": "파추카는 공기로 펄프를 끌어올려 순환시키는 원추 바닥 탱크",
+   "v": "ok",
+   "why": "중앙 공기 양수관과 60° 원추 바닥으로 설명",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/in-situ-leaching/",
+   "src": "Aqueous Pathways 5장: 원위치·덤프·힙·조·교반 침출"
+  },
+  {
+   "claim": "Ti는 내식성이 좋지만 고온·고압 산소에서 발화할 수 있다",
+   "v": "fix",
+   "was": "언급 없음",
+   "why": "오토클레이브 재질의 안전 핵심이라 보탬",
+   "url": "https://www.redalyc.org/pdf/6617/661772498002.pdf",
+   "src": "Pressure Hydrometallurgy – A New Chance to Non-Polluting Processes (2011)"
+  },
+  {
+   "claim": "가압침출은 스케일로 정기 정지가 필요하다",
+   "v": "ok",
+   "why": "연 2회 정지해 청소한다고 나옴",
+   "url": "https://open.uct.ac.za/bitstreams/afd295b7-6e65-44bf-a6a1-d05f1defa31a/download",
+   "src": "Skorpion Zinc 황화아연 정광 처리 공정 비교 (논문)"
+  },
+  {
+   "claim": "교반식 회수율 높음, 가압식 매우 높음이라는 등급 비교",
+   "v": "open",
+   "why": "광종마다 달라 한 자료로 비교한 근거를 찾지 못함"
+  }
+ ]
+}

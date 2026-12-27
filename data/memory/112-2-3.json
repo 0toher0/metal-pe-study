@@ -11,7 +11,7 @@
   "FeO + CO = Fe + CO2 ΔH ≈ −17 kJ/mol",
   "FeO + C = Fe + CO ΔH ≈ +155 kJ/mol",
   "Boudouard ΔH ≈ +172 kJ/mol",
-  "rd 통상 약 0.3~0.45"
+  "rd 약 0.3~0.5"
  ],
  "confuse": "직접환원은 사실상 가스환원+Boudouard의 합. rd를 너무 낮추면 평형 한계로 오히려 연료비↑.",
  "recall": [

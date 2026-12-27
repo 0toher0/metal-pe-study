@@ -1,0 +1,79 @@
+{
+ "id": "127-4-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "염화는 유동층에서 약 1000℃ 전후",
+   "v": "fix",
+   "why": "국가별 유동층 온도 950~1050℃, 800~1000℃로 정리됨",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "약 900~1000℃"
+  },
+  {
+   "claim": "10 t 배치는 환원·증류·냉각 각 약 4일, 합계 10일 이상",
+   "v": "fix",
+   "why": "본문에 10일 이상 소요로 명시됨",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "1 사이클 수일~1주"
+  },
+  {
+   "claim": "Mg는 약 15~30% 과잉으로 넣는다",
+   "v": "fix",
+   "why": "리뷰에 15~30% 과잉으로 나옴",
+   "url": "https://par.nsf.gov/servlets/purl/10248468",
+   "src": "티타늄 추출·저가 제조 공정 리뷰 (2021, Journal of The Electrochemical Society 168 042502)",
+   "was": "Mg 과잉(수치 없음)"
+  },
+  {
+   "claim": "MgCl2 전해가 전체 전력의 70% 이상",
+   "v": "fix",
+   "why": "전력 비중이 본문에 명시됨",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "원료비 절감만 언급"
+  },
+  {
+   "claim": "탄소 없는 염화는 공업 온도에서 불가",
+   "v": "ok",
+   "why": "ΔG°가 음이 되는 온도가 약 2973℃",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "calc": "174450/53.73 = 3247 K"
+  },
+  {
+   "claim": "MgCl2는 바닥에 가라앉고 Ar 가압으로 배출",
+   "v": "ok",
+   "why": "실조업 논문 설명과 일치",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/58/3/58_MK201634/_pdf",
+   "src": "Titanium Sponge Production Method by Kroll Process at OTC (2017, MATERIALS TRANSACTIONS)"
+  },
+  {
+   "claim": "환원 약 800~900℃, 분리 약 1000℃",
+   "v": "ok",
+   "why": "환원 900℃ 제어, 분리 1000℃로 나옴",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)"
+  },
+  {
+   "claim": "광유로 V를 제거한다",
+   "v": "ok",
+   "why": "정제 공정에 광물유에 의한 탈V가 포함됨",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)"
+  },
+  {
+   "claim": "반응기 대형화의 걸림돌은 열수지",
+   "v": "ok",
+   "why": "수율이 커질수록 열수지 제어가 어렵다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/58/3/58_MK201634/_pdf",
+   "src": "Titanium Sponge Production Method by Kroll Process at OTC (2017, MATERIALS TRANSACTIONS)"
+  },
+  {
+   "claim": "Mg 비점 약 1090℃",
+   "v": "open",
+   "why": "이번에 연 자료에 수치가 없음 — 교재 물성표로 확인"
+  }
+ ]
+}

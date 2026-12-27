@@ -1,0 +1,72 @@
+{
+ "id": "136-1-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "침출과 전해채취 사이의 공정은 정액이다",
+   "v": "ok",
+   "why": "침출 → 정액 → 전해채취 순서로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Wikipedia — Zinc smelting"
+  },
+  {
+   "claim": "Fe(OH)3 가수분해는 pH 약 4~5",
+   "v": "fix",
+   "was": "pH 약 5 부근",
+   "why": "중성침출 종점이 pH 4~5로 나옴",
+   "url": "https://open.uct.ac.za/server/api/core/bitstreams/6ae31035-5ff7-45e2-abe8-371e717ae09e/content",
+   "src": "Skorpion Zinc 황화아연 공정 선정 (학위논문)"
+  },
+  {
+   "claim": "Cu·Cd는 저온에서 활성제 없이 치환된다",
+   "v": "ok",
+   "why": "50~55℃에서 활성제 없이 제거한다고 나옴",
+   "url": "https://patents.google.com/patent/US4637832A/en",
+   "src": "US4637832A Process for purifying solutions of zinc sulphate (특허 전문)"
+  },
+  {
+   "claim": "Co·Ni 치환은 약 70~100℃와 As·Sb 활성제가 필요",
+   "v": "fix",
+   "was": "온도 수치 없음",
+   "why": "통상 순서의 온도 70~100℃를 보탬",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "비소 활성화 코발트 치환 정액 연구 (학위논문)"
+  },
+  {
+   "claim": "정액 후 불순물은 약 0.05 mg/L 미만으로 관리",
+   "v": "fix",
+   "was": "ppm 이하 수준",
+   "why": "아연 정액의 허용 수준으로 나온 값을 보탬",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Wikipedia — Zinc smelting"
+  },
+  {
+   "claim": "Cu는 순도 저하와 함께 수소 발생도 촉진한다",
+   "v": "fix",
+   "was": "순도 저하만 표기",
+   "why": "구리는 함께 석출되고 수소과전압을 낮춘다고 나옴",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "비소 활성화 코발트 치환 정액 연구 (학위논문)"
+  },
+  {
+   "claim": "Fe는 산화·환원을 반복해 전류효율을 낮춘다",
+   "v": "ok",
+   "why": "양극 산화, 음극 환원의 반복으로 설명",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "비소 활성화 코발트 치환 정액 연구 (학위논문)"
+  },
+  {
+   "claim": "Zn 치환은 Cu, Ni, Co, Cd 모두 전위상 가능",
+   "v": "ok",
+   "why": "표준전위가 모두 Zn(−0.76 V)보다 높음",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "비소 활성화 코발트 치환 정액 연구 (학위논문)",
+   "calc": "Cu +0.34, Ni −0.25, Co −0.28, Cd −0.40 > Zn −0.76 V"
+  },
+  {
+   "claim": "Cl·F가 Pb 양극 부식과 음극 박리 불량을 일으킨다",
+   "v": "open",
+   "why": "염화물 제거 단계가 있는 것은 확인했으나 영향 설명은 직접 확인하지 못함"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "139-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "재산화는 연주 단계에서 청정도를 떨어뜨리는 주된 원인",
+   "v": "ok",
+   "why": "제강사 논문이 연주기 청정도 저하의 주범으로 재산화를 지목",
+   "url": "https://documents.thermofisher.com/TFS-Assets/MSD/Reference-Materials/Steel-Cleanliness-Paper.pdf",
+   "src": "An Overview of Steel Cleanliness From an Industry Perspective — Thermo Fisher Scientific"
+  },
+  {
+   "claim": "질소 픽업은 레이들→몰드 통상 1~3 ppm, 우수 시 1 ppm 미만",
+   "v": "fix",
+   "why": "구간과 수치를 본문 값으로 구체화",
+   "was": "레이들–턴디시 간 ΔN 통상 수 ppm 이내",
+   "url": "https://www.ispatguru.com/steel-cleanliness-and-clean-steel-technologies/",
+   "src": "Steel Cleanliness and Clean Steel Technologies — IspatGuru"
+  },
+  {
+   "claim": "롱노즐 이음부는 개스킷과 Ar로 공기 흡인을 막는다",
+   "v": "ok",
+   "why": "레이들 노즐과 롱노즐 사이 개스킷·Ar 사용이 나옴",
+   "url": "https://www.ispatguru.com/tundish-metallurgy-2/",
+   "src": "Tundish Metallurgy — IspatGuru"
+  },
+  {
+   "claim": "레이들 개공·교환·말기에 턴디시가 오염되기 쉽다",
+   "v": "ok",
+   "why": "비정상 구간이 오염의 주요 시점으로 설명됨",
+   "url": "https://www.ispatguru.com/tundish-metallurgy-2/",
+   "src": "Tundish Metallurgy — IspatGuru"
+  },
+  {
+   "claim": "레이들 교환 때 롱노즐을 용강에 담근 채 개공하면 재산화가 준다",
+   "v": "fix",
+   "why": "침지 개방이 효과적인 수단으로 소개돼 답안에 추가",
+   "was": "개방 주입 문제만 적고 침지 개방 대책이 없음",
+   "url": "https://www.ispatguru.com/steel-cleanliness-and-clean-steel-technologies/",
+   "src": "Steel Cleanliness and Clean Steel Technologies — IspatGuru"
+  },
+  {
+   "claim": "레이들 말기 와류로 슬래그가 유출되며 잔탕을 남겨 막는다",
+   "v": "ok",
+   "why": "슬래그 와류와 잔탕 관리가 본문에 있음",
+   "url": "https://www.ispatguru.com/steel-cleanliness-and-clean-steel-technologies/",
+   "src": "Steel Cleanliness and Clean Steel Technologies — IspatGuru"
+  },
+  {
+   "claim": "완전 밀폐 덮개와 불활성 분위기로 턴디시 공기를 차단한다",
+   "v": "ok",
+   "why": "불활성 분위기 턴디시와 산소 감시가 나옴",
+   "url": "https://www.ispatguru.com/tundish-metallurgy-2/",
+   "src": "Tundish Metallurgy — IspatGuru"
+  },
+  {
+   "claim": "4[Al]+3O2=2Al2O3, 3SiO2+4[Al]=2Al2O3+3[Si]",
+   "v": "ok",
+   "why": "원자 수 검산",
+   "calc": "Al4 O6=Al4 O6 / Si3 O6 Al4=Al4 O6 Si3"
+  },
+  {
+   "claim": "레이들 슬래그 검지는 전자기식·진동식을 쓴다",
+   "v": "open",
+   "why": "방식 이름을 공개 본문에서 확인하지 못해 답안에서는 방식을 뺌"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "97-4-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "FeS + Cu2O = Cu2S + FeO",
+   "v": "ok",
+   "why": "매트 용련의 주 평형 반응으로 제시됨",
+   "url": "https://en.wikipedia.org/wiki/Copper_extraction",
+   "src": "위키백과: Copper extraction",
+   "calc": "Fe1 S1 Cu2 O1 양변 일치"
+  },
+  {
+   "claim": "컨버팅 조동기 Cu2S + O2 = 2Cu + SO2",
+   "v": "ok",
+   "why": "주반응으로 제시됨",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/32861341/CHEM_Taskinen_et_al_Copper_Matte_Converting_2018_Mineral_Processing.pdf",
+   "src": "Copper Matte Converting (Taskinen 외, 2018)"
+  },
+  {
+   "claim": "Cu2S + 2Cu2O = 6Cu + SO2",
+   "v": "ok",
+   "why": "매트-슬래그 반응식으로 제시됨",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/41844214/CHEM_Wan_et_al_2020_Experimental_approach_to_matte_slag.pdf",
+   "src": "Experimental approach to matte–slag reactions in flash smelting (Wan 외, 2020)",
+   "calc": "Cu 2+4=6, S1, O2"
+  },
+  {
+   "claim": "조재기 2FeS + 3O2 + SiO2 = 2FeO·SiO2 + 2SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Fe2 S2 Si1 O 6+2=8 / 2+2+4=8"
+  },
+  {
+   "claim": "조동 순도는 약 97~99%",
+   "v": "fix",
+   "why": "EPA는 97~98.5%, 다른 자료는 98%로 적음",
+   "url": "https://www.epa.gov/sites/production/files/2020-11/documents/b12s03.pdf",
+   "src": "AP-42 Section 12.3 Primary Copper Smelting — Background Report",
+   "was": "약 98~99%"
+  },
+  {
+   "claim": "컨버팅은 발열이라 외부 열이 필요 없다",
+   "v": "ok",
+   "why": "황화철·황화구리 산화열로 유지된다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104060/lecture33/33_2.htm",
+   "src": "NPTEL Lecture 33: Converting"
+  },
+  {
+   "claim": "매트 품위가 높을수록 Cu2O 손실이 커진다",
+   "v": "ok",
+   "why": "산소 포텐셜 상승과 함께 설명됨",
+   "url": "https://en.wikipedia.org/wiki/Copper_extraction",
+   "src": "위키백과: Copper extraction"
+  },
+  {
+   "claim": "슬래그의 Cu 손실 중 품위와 함께 커지는 것은 Cu2O 쪽이다",
+   "v": "fix",
+   "why": "황화물 Cu의 용해도는 품위 40%를 넘으면 오히려 줄어든다",
+   "url": "https://en.wikipedia.org/wiki/Copper_extraction",
+   "src": "위키백과: Copper extraction",
+   "was": "화학적 손실 전체가 커진다고 씀"
+  },
+  {
+   "claim": "Fe/SiO2가 2.04를 넘으면 Fe3O4가 먼저 석출",
+   "v": "fix",
+   "why": "1200℃ 상태도 계산값으로 제시됨",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/32861341/CHEM_Taskinen_et_al_Copper_Matte_Converting_2018_Mineral_Processing.pdf",
+   "src": "Copper Matte Converting (Taskinen 외, 2018)",
+   "was": "SiO2 부족 시 과산화로만 씀"
+  },
+  {
+   "claim": "교환반응의 K가 1200℃에서 매우 크다",
+   "v": "open",
+   "why": "방향은 확인되나 평형상수 수치를 실은 공개 자료를 찾지 못함"
+  },
+  {
+   "claim": "Cu2S와 FeS의 안정도 차이가 산화물 차이보다 훨씬 작다",
+   "v": "open",
+   "why": "원문을 연 자료로 확인하지 못함 — 교재 엘링감도로 대조"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "118-2-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "상압 탄소환원 개시온도는 약 1,850~1,900℃",
+   "v": "fix",
+   "was": "약 1,800~2,000℃ 이상",
+   "why": "1 atm에서 2,173 K 이상으로 나옴. MIT 보고서는 1,850℃",
+   "url": "https://www.czasopisma.pan.pl//Content/124052/PDF/AMM-2022-3-27-Tang.pdf",
+   "src": "Thermodynamics and Kinetics Analysis on Carbothermic Reduction of Calcined Magnesite in Vacuum (2022, Arch. Metall. Mater.)"
+  },
+  {
+   "claim": "감압하면 개시온도가 낮아짐(1 atm 약 1,900℃ → 100 Pa 약 1,250℃)",
+   "v": "ok",
+   "why": "논문에 2,173 K → 1,523 K로 나옴",
+   "calc": "2,173−273=1,900, 1,523−273=1,250",
+   "url": "https://www.czasopisma.pan.pl//Content/124052/PDF/AMM-2022-3-27-Tang.pdf",
+   "src": "Thermodynamics and Kinetics Analysis on Carbothermic Reduction of Calcined Magnesite in Vacuum (2022, Arch. Metall. Mater.)"
+  },
+  {
+   "claim": "K = P²/4",
+   "v": "ok",
+   "why": "p(Mg)=p(CO)=P/2를 대입",
+   "calc": "(P/2)×(P/2) = P²/4",
+   "url": "https://www.czasopisma.pan.pl//Content/124052/PDF/AMM-2022-3-27-Tang.pdf",
+   "src": "Thermodynamics and Kinetics Analysis on Carbothermic Reduction of Calcined Magnesite in Vacuum (2022, Arch. Metall. Mater.)"
+  },
+  {
+   "claim": "ΔG° = 647,929 + 30.84T·logT − 404.43T의 영점은 약 1,875℃",
+   "v": "ok",
+   "why": "논문 식을 수치로 풀어 확인",
+   "calc": "T=2,148 K에서 ΔG°≈0 → 1,875℃",
+   "url": "https://www.czasopisma.pan.pl//Content/124052/PDF/AMM-2022-3-27-Tang.pdf",
+   "src": "Thermodynamics and Kinetics Analysis on Carbothermic Reduction of Calcined Magnesite in Vacuum (2022, Arch. Metall. Mater.)"
+  },
+  {
+   "claim": "역반응은 약 1,850~450℃ 구간에서 일어남",
+   "v": "ok",
+   "why": "보고서가 이 구간을 급랭으로 통과해야 한다고 설명",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "An Assessment of Magnesium Primary Production Technology (1981, MIT·미국 에너지부)"
+  },
+  {
+   "claim": "급랭은 약 200℃까지",
+   "v": "fix",
+   "was": "수백 ℃ 이하로 순간 냉각",
+   "why": "수소·천연가스로 희석해 약 200℃로 식힌다고 나옴",
+   "url": "https://par.nsf.gov/servlets/purl/10088785",
+   "src": "Investigation of continuous carbothermal reduction of magnesia (2019, Powder Technology)"
+  },
+  {
+   "claim": "분말 회수물은 Mg 약 53%, MgO 20%, C 20%이고 재증류가 필요",
+   "v": "ok",
+   "why": "보고서에 조성과 800℃·48시간 승화 조건이 나옴",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "An Assessment of Magnesium Primary Production Technology (1981, MIT·미국 에너지부)"
+  },
+  {
+   "claim": "회수된 미분 Mg는 자연발화성이라 취급이 어려움",
+   "v": "ok",
+   "why": "응축 회수율 약 50%, 발화성 분말 취급 곤란으로 서술",
+   "url": "https://par.nsf.gov/servlets/purl/10088785",
+   "src": "Investigation of continuous carbothermal reduction of magnesia (2019, Powder Technology)"
+  },
+  {
+   "claim": "탄소환원은 2차대전 뒤 공업적으로 쓰이지 않음",
+   "v": "ok",
+   "why": "비효율과 위험 때문에 중단되었다고 나옴",
+   "url": "https://www.osti.gov/scitech/servlets/purl/6509836",
+   "src": "An Assessment of Magnesium Primary Production Technology (1981, MIT·미국 에너지부)"
+  },
+  {
+   "claim": "MgO 중 SiO2·Fe2O3도 환원되어 Mg 품위가 떨어짐",
+   "v": "open",
+   "why": "열역학적으로 타당하나 직접 설명한 자료를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

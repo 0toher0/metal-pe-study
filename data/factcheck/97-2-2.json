@@ -6,7 +6,7 @@
    "claim": "소결광 배합비는 고로마다 달라 약 40~90%",
    "v": "fix",
    "was": "국내 고로 철원료의 통상 약 60~80%",
-   "why": "고로 비교표에 43~87.6%로 나옴. 국내 비율은 공개 근거를 찾지 못해 범위로 바꿈",
+   "why": "고로 비교표에 43~87.6%(포스코 3고로는 83.1%)로 넓게 나와 범위로 바꿈",
    "url": "https://www.nipponsteel.com/tech/report/nsc/pdf/38402.pdf",
    "src": "Nippon Steel Technical Report"
   },

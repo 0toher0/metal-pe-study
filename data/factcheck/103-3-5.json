@@ -1,0 +1,86 @@
+{
+ "id": "103-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "흡수 반응 2Al + 3H2O → Al2O3 + 6[H]",
+   "v": "ok",
+   "why": "양변 원자 수 일치, 문헌에도 같은 반응이 나온다.",
+   "calc": "좌 Al2 H6 O3 = 우 Al2O3 + H6",
+   "url": "https://koreascience.kr/article/JAKO202331358514273.pdf",
+   "src": "한국주조공학회지(KoreaScience)"
+  },
+  {
+   "claim": "알루미늄에 녹는 가스는 사실상 수소뿐이다",
+   "v": "ok",
+   "why": "수소가 유일한 가스성 원소라고 적는다.",
+   "url": "https://koreascience.kr/article/JAKO202331358514273.pdf",
+   "src": "한국주조공학회지(KoreaScience)"
+  },
+  {
+   "claim": "융점 액상 용해도는 약 0.7~0.9 mL/100g",
+   "v": "fix",
+   "was": "약 0.69",
+   "why": "고전값은 0.69, 최근 식은 0.92로 자료차가 있다.",
+   "calc": "log S = 2.830 − 2675/933.5 → S = 0.92",
+   "url": "https://www.mdpi.com/2075-4701/10/3/368",
+   "src": "MDPI"
+  },
+  {
+   "claim": "융점 고상 용해도는 약 0.036~0.042 mL/100g",
+   "v": "fix",
+   "was": "약 0.036",
+   "why": "식으로 계산하면 0.042다.",
+   "calc": "log S = 1.674 − 2849/933.5 → S = 0.042",
+   "url": "https://www.mdpi.com/2075-4701/10/3/368",
+   "src": "MDPI"
+  },
+  {
+   "claim": "융점에서 액상 용해도는 고상의 약 20배",
+   "v": "ok",
+   "why": "약 22배라고 적는다.",
+   "calc": "0.92 ÷ 0.042 = 22",
+   "url": "https://www.mdpi.com/2075-4701/10/3/368",
+   "src": "MDPI"
+  },
+  {
+   "claim": "Mg는 수소 용해도를 높이고 Si는 낮춘다",
+   "v": "ok",
+   "why": "활동도계수 변화로 설명하고 합금별 그림을 보인다.",
+   "url": "https://koreascience.kr/article/JAKO202331358514273.pdf",
+   "src": "한국주조공학회지(KoreaScience)"
+  },
+  {
+   "claim": "회전식은 기포를 잘게 부숴 효율이 높고 랜스는 비효율적이다",
+   "v": "ok",
+   "why": "랜스는 거의 효과가 없고 고속 회전식이 가장 작은 기포를 만든다고 비교한다.",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/07/2333.pdf",
+   "src": "RWTH Aachen"
+  },
+  {
+   "claim": "C2Cl6 정제는 유독한 염소가 나와 사용이 제한된다",
+   "v": "ok",
+   "why": "염소 기포가 독성이라 이제 제한적으로 쓴다고 적는다.",
+   "url": "https://etheses.bham.ac.uk/id/eprint/6018/1/Greenwood15MRes.pdf",
+   "src": "University of Birmingham"
+  },
+  {
+   "claim": "기공이 생기는 문턱 수소량은 약 0.1~0.2 mL/100g",
+   "v": "fix",
+   "was": "관리 목표만 있고 근거 없음",
+   "why": "일곱 개 자료를 모은 문턱값 범위다. 산화물이 많으면 더 낮아진다.",
+   "url": "https://www.mdpi.com/2075-4701/10/3/368",
+   "src": "MDPI"
+  },
+  {
+   "claim": "Cu가 수소 용해도를 낮춘다",
+   "v": "open",
+   "why": "초록 수준에서만 언급되고 본문을 열지 못함"
+  },
+  {
+   "claim": "항공·박판용 관리 목표 0.1 mL/100g 이하",
+   "v": "open",
+   "why": "규격 원문을 확인하지 못함"
+  }
+ ]
+}

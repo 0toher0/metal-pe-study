@@ -1,0 +1,61 @@
+{
+ "id": "109-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "연주 수율 통상 95% 안팎, 강괴법보다 약 10~15%p 유리",
+   "v": "fix",
+   "was": "통상 95% 이상(차이 언급 없음)",
+   "why": "강괴법은 10~15% 손실이 따르고 연속주조가 그만큼 유리하다고 서술",
+   "url": "https://www.mdpi.com/2075-4701/12/5/862",
+   "src": "Continuous Casting Practices for Steel: Past, Present and Future (2022, Metals)"
+  },
+  {
+   "claim": "연속주조 수율은 약 96%까지 가능",
+   "v": "ok",
+   "why": "킬드강 연속주조의 수율이 96%에 가깝다고 나옴",
+   "url": "https://en.wikipedia.org/wiki/Killed_steel",
+   "src": "Wikipedia — Deoxidized steel (림드·킬드·캡드)"
+  },
+  {
+   "claim": "강괴가 크고 냉각이 느릴수록 편석이 커진다",
+   "v": "ok",
+   "why": "응고가 빠르면 편석이 줄고 큰 강괴일수록 편석되기 쉽다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_6.htm",
+   "src": "Steelmaking Lecture 32: Segregation (NPTEL)"
+  },
+  {
+   "claim": "강괴에는 A편석·V편석·하부 부편석이 생긴다",
+   "v": "ok",
+   "why": "세 가지 편석 형태를 그림과 함께 정리",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2013/macro.pdf",
+   "src": "Macrosegregation in Steel Ingots (2013, ISIJ International)"
+  },
+  {
+   "claim": "경화능은 탄소·합금원소·결정립도의 함수",
+   "v": "ok",
+   "why": "탄소량과 합금 원소, 오스테나이트 결정립도의 함수라고 정의",
+   "url": "https://en.wikipedia.org/wiki/Hardenability",
+   "src": "Wikipedia — Hardenability"
+  },
+  {
+   "claim": "220 mm 연주 슬래브의 응고시간은 약 15분",
+   "v": "ok",
+   "why": "√t 법칙으로 계산(K=28 mm/min^½ 가정)",
+   "calc": "(110/28)² = 15.4분 — 강괴는 36톤급에서 5시간 뒤에도 응고 중(Frontiers 2020)"
+  },
+  {
+   "claim": "연주도 중심편석부는 국부적으로 경화능이 높아 주의",
+   "v": "fix",
+   "was": "연주는 경화능 편차가 작다고만 서술",
+   "why": "정편석부가 모재보다 약 80 HV 단단했다는 보고(강괴 자료) — 편석이 있으면 연주도 같은 원리",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2013/macro.pdf",
+   "src": "Macrosegregation in Steel Ingots (2013, ISIJ International)"
+  },
+  {
+   "claim": "연주재의 조미니 밴드가 강괴재보다 좁다는 비교 자료",
+   "v": "open",
+   "why": "직접 비교한 공개 측정값을 찾지 못함 — 성분 균일성에서 끌어낸 추론"
+  }
+ ]
+}

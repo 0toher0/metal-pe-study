@@ -1,0 +1,64 @@
+{
+ "id": "124-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "용리는 융점 차로 주 금속과 불순물을 나누는 정련이다",
+   "v": "ok",
+   "why": "정의가 같다.",
+   "url": "https://en.wikipedia.org/wiki/Liquation",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "Pb 탈동은 약 400℃ 1차, 약 330℃ S 첨가 2차",
+   "v": "fix",
+   "was": "약 330~350℃ 서냉 1회",
+   "why": "학위논문이 두 단계의 온도와 도달 Cu(0.05% → 0.001~0.005%)를 적는다.",
+   "url": "https://repository.mines.edu/server/api/core/bitstreams/81e01770-af5f-440c-adf8-e62adfb6375e/content",
+   "src": "Colorado School of Mines"
+  },
+  {
+   "claim": "Sn 중 Fe는 FeSn2로 정출해 빠진다",
+   "v": "ok",
+   "why": "냉각으로 FeSn2를 정출시켜 탈철한다.",
+   "url": "https://patents.google.com/patent/US4638074A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "Zn을 융점 바로 위에서 정치하면 Pb·Fe 화합물이 가라앉는다",
+   "v": "ok",
+   "why": "정치 분리 방법을 설명한다.",
+   "url": "https://www.911metallurgist.com/blog/refining-iron-contaminated-zinc/",
+   "src": "911Metallurgist"
+  },
+  {
+   "claim": "하드징크 FeZn13은 Zn보다 무겁고 융점이 높다",
+   "v": "ok",
+   "why": "밀도 7.3(Zn 7.14), 융점 530℃, Fe 용해도 0.03%로 적는다.",
+   "url": "https://hrcak.srce.hr/file/314545",
+   "src": "Hrčak"
+  },
+  {
+   "claim": "Pb 중 Ag는 공정계라 용리로 못 뺀다",
+   "v": "fix",
+   "was": "Pb 중 Bi·Ag는 전율 고용체",
+   "why": "Pb–Ag는 공정을 이루는 계다.",
+   "url": "https://en.wikipedia.org/wiki/Pattinson%27s_process",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "Pb 중 Bi도 공정계(Pb 44.5–Bi 55.5)다",
+   "v": "fix",
+   "was": "Pb 중 Bi·Ag는 전율 고용체",
+   "why": "공정 조성이 나와 있어 전율 고용계가 아니다.",
+   "url": "https://en.wikipedia.org/wiki/Lead%E2%80%93bismuth_eutectic",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "2[Cu] + S → Cu2S",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Cu 2=2, S 1=1"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "112-4-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "WO3 + 3H2 → W + 3H2O는 흡열",
+   "v": "ok",
+   "why": "원자 수가 맞고 생성열 계산에서 흡열",
+   "calc": "O 3=3, H 6=6; ΔH°298 ≈ 3(−241.8)−(−842.9) = +117.5 kJ"
+  },
+  {
+   "claim": "W 융점 약 3,422℃",
+   "v": "ok",
+   "why": "본문 물성표와 일치",
+   "url": "https://en.wikipedia.org/wiki/Tungsten",
+   "src": "Wikipedia — Tungsten"
+  },
+  {
+   "claim": "철망간중석은 NaOH 가압 침출로 분해(약 175~190℃, 약 7~10%)",
+   "v": "ok",
+   "why": "바람직한 침출 조건으로 같은 범위를 제시",
+   "url": "https://patents.google.com/patent/US4092400A/en",
+   "src": "US4092400A"
+  },
+  {
+   "claim": "APT 하소 온도는 약 600~900℃",
+   "v": "fix",
+   "was": "약 500~800℃",
+   "why": "APT를 산화물로 분해하는 온도가 약 600~900℃로 제시됨",
+   "url": "https://patents.google.com/patent/US5125964A/en",
+   "src": "US5125964A"
+  },
+  {
+   "claim": "APT 하소 반응식 계수",
+   "v": "fix",
+   "was": "APT → WO3 + NH3 + H2O",
+   "why": "계수가 없던 식을 화학식 기준으로 맞춤",
+   "calc": "W12, N10, H 40+2+8=50=30+20, O 42+4=46=36+10"
+  },
+  {
+   "claim": "Na2CO3 용융으로도 분해 가능하며 이후 APT → WO3 → W로 이어진다",
+   "v": "ok",
+   "why": "철망간중석을 Na2CO3와 1050~1200℃에서 반응시켜 수침출, APT 하소·환원 순서 서술",
+   "url": "https://mdpi.com/2075-4701/13/2/312",
+   "src": "Metals (2023)"
+  },
+  {
+   "claim": "WO3 → WO2.9는 약 600℃, WO2까지는 약 600~800℃",
+   "v": "ok",
+   "why": "푸셔로 보트 환원 조건으로 제시됨",
+   "url": "https://patents.google.com/patent/WO2022138156A1/ja",
+   "src": "WO2022138156A1"
+  },
+  {
+   "claim": "수증기가 WO2(OH)2를 만들어 입자를 조대화",
+   "v": "ok",
+   "why": "층에 갇힌 수증기가 휘발성 화합물을 만들어 비정상 조대 입자까지 유발한다고 설명",
+   "url": "https://arxiv.org/pdf/1808.08028",
+   "src": "arXiv 1808.08028"
+  },
+  {
+   "claim": "환원 온도가 높을수록 입자가 커진다",
+   "v": "ok",
+   "why": "환원 온도가 높으면 평균 입경이 커진다고 명시",
+   "url": "https://patents.google.com/patent/US5125964A/en",
+   "src": "US5125964A"
+  },
+  {
+   "claim": "수소를 광석과 향류로 흘리는 것이 통상적",
+   "v": "ok",
+   "why": "병류로 흘리는 점을 종래로와 다른 특징으로 설명",
+   "url": "https://patents.google.com/patent/US3850614A/en",
+   "src": "US3850614A"
+  },
+  {
+   "claim": "단계 환원의 중간 산화물 WO2.72",
+   "v": "open",
+   "why": "열어 본 본문에서 직접 확인하지 못함(원문 접속 불가) — 교재 대조 필요"
+  }
+ ]
+}

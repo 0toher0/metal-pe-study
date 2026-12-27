@@ -1,0 +1,79 @@
+{
+ "id": "109-2-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "막힘은 이송 → 부착 → 소결·성장 단계로 진행한다",
+   "v": "ok",
+   "why": "리뷰 본문이 이송·부착·소결/퇴적·성장 순으로 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-376/_pdf",
+   "src": "Formation and Prevention of Nozzle Clogging during the Continuous Casting of Ste — ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "Al2O3는 용강에 젖지 않아(접촉각 큼) 잘 붙는다",
+   "v": "ok",
+   "why": "1600℃ 용철과의 접촉각 135~144°로 소개됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-376/_pdf",
+   "src": "Formation and Prevention of Nozzle Clogging during the Continuous Casting of Ste — ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "SiO2 + C = SiO(g) + CO(g), 3SiO + 2[Al] = Al2O3 + 3[Si]",
+   "v": "ok",
+   "why": "첫 식은 리뷰 식(4)와 같고 둘째 식은 원자 수 일치",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-376/_pdf",
+   "src": "Formation and Prevention of Nozzle Clogging during the Continuous Casting of Ste — ISIJ International (J-STAGE)",
+   "calc": "둘째 식: 좌 Si3 O3 Al2 = 우 Al2 O3 Si3"
+  },
+  {
+   "claim": "가스 취입 위치는 스토퍼, 상부 노즐, 침지노즐이 대표적",
+   "v": "ok",
+   "why": "논문 서론이 세 가지 취입 방식을 듦",
+   "url": "https://mdpi.com/2075-4701/13/12/2010",
+   "src": "Numerical Simulation of Flow and Argon Bubble Distribution in a Continuous Casti — Metals (MDPI, 오픈액세스)"
+  },
+  {
+   "claim": "Ar은 노즐 내부 압력을 높여 공기 흡인을 줄인다(부압 완화)",
+   "v": "fix",
+   "why": "깊은 턴디시·고속에서는 Ar로 부압을 없애기 어렵다고 설명됨",
+   "was": "노즐 내부를 양압으로 유지해 공기 흡인 차단",
+   "url": "https://www.ispatguru.com/nozzle-clogging/",
+   "src": "Nozzle Clogging — IspatGuru"
+  },
+  {
+   "claim": "Ar은 난류를 키워 부착물을 떨어뜨리고 용강–내화물 반응을 막는다",
+   "v": "fix",
+   "why": "해설은 난류 증가에 의한 박리를 효과로 듦(반대 가설도 있음)",
+   "was": "노즐 내 난류·편류를 줄여 벽 충돌 빈도 감소",
+   "url": "https://www.ispatguru.com/nozzle-clogging/",
+   "src": "Nozzle Clogging — IspatGuru"
+  },
+  {
+   "claim": "Ar 유량은 약 5 L/min 전후가 대표값이고 설비에 따라 다름",
+   "v": "fix",
+   "why": "본문에 전형 취입량 5 L/min(표준상태)로 나옴",
+   "was": "통상 수~수십 NL/min",
+   "url": "https://www.ispatguru.com/nozzle-clogging/",
+   "src": "Nozzle Clogging — IspatGuru"
+  },
+  {
+   "claim": "CaO 함유 노즐은 부착 Al2O3를 액상으로 만들어 막힘을 줄인다",
+   "v": "fix",
+   "why": "CaO는 Al2O3와 반응해 액상화하므로 '비반응성'이 아님",
+   "was": "CaO계를 비반응성 노즐 내층으로 분류",
+   "url": "https://www.ispatguru.com/nozzle-clogging/",
+   "src": "Nozzle Clogging — IspatGuru"
+  },
+  {
+   "claim": "Ar 과다 → 탕면 변동, 기포가 쉘에 포집되어 핀홀",
+   "v": "ok",
+   "why": "해석에서 4 L/min 초과 시 탕면 변동 심화, 작은 기포는 쉘에 포집",
+   "url": "https://mdpi.com/2075-4701/13/12/2010",
+   "src": "Numerical Simulation of Flow and Argon Bubble Distribution in a Continuous Casti — Metals (MDPI, 오픈액세스)"
+  },
+  {
+   "claim": "슬라이드 게이트 플레이트 취입을 별도 방식으로 분류",
+   "v": "open",
+   "why": "공개 자료에서 분류 근거를 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

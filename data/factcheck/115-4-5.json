@@ -1,0 +1,68 @@
+{
+ "id": "115-4-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "상주법은 비산 때문에 표면결함이 많다",
+   "v": "ok",
+   "why": "상주의 표면결함은 주로 비산에서 오며 손질이 늘어난다고 설명",
+   "url": "https://patents.google.com/patent/US4069859A/en",
+   "src": "US4069859A Direct pouring method using self-fluxing sheets (특허 전문)"
+  },
+  {
+   "claim": "하주법에는 탕도 내화물 유래 개재물이 생긴다",
+   "v": "ok",
+   "why": "주입관·탕도 벽돌의 침식이 개재물을 만들며 상주는 이를 줄인다고 설명",
+   "url": "https://patents.google.com/patent/US4069859A/en",
+   "src": "US4069859A Direct pouring method using self-fluxing sheets (특허 전문)"
+  },
+  {
+   "claim": "하주법은 비용이 높고 고청정·고급강에 쓴다",
+   "v": "ok",
+   "why": "상주보다 비용이 크게 높아 고청정강 위주로 쓴다고 설명",
+   "url": "https://patents.google.com/patent/US5067552A/en",
+   "src": "US5067552A Shrouding for top pouring of ingots (특허 전문)"
+  },
+  {
+   "claim": "하주법은 단조용 대형 강괴(47 t 사례)에도 적용",
+   "v": "fix",
+   "was": "적용: 상주=대형 강괴, 하주=소형 강괴 다수로 이분",
+   "why": "하주법으로 47 t 단조 강괴를 생산하는 제강소 사례가 있어 이분법을 정정",
+   "url": "https://library.e.abb.com/public/8374eb181aba4555a95811a82c6a568a/Hydrogen%20Control%20of%20Large%20Bottom-Poured%20Forging%20Ingots%20at%20Ellwood%20Quality%20Steels%20with%20LF-EMS.pdf",
+   "src": "Hydrogen Control of Large Bottom-Poured Forging Ingots at Ellwood Quality Steels (ABB 공개 기술논문)"
+  },
+  {
+   "claim": "하주법은 탕도 관리가 좋으면 재산화가 적어 청정강에 유리",
+   "v": "fix",
+   "was": "하주의 개재물을 단점으로만 서술",
+   "why": "탕면 윗면만 공기에 닿아 대기에 의한 품질 저하가 적다고 설명",
+   "url": "https://patents.google.com/patent/US5067552A/en",
+   "src": "US5067552A Shrouding for top pouring of ingots (특허 전문)"
+  },
+  {
+   "claim": "상주 낙하류는 주형 바닥을 상하게 한다",
+   "v": "ok",
+   "why": "큰 압력의 주입류가 주형 바닥을 때려 손상시키고 비산한다고 설명",
+   "url": "https://patents.google.com/patent/US1298035A/en",
+   "src": "US1298035A Method of teeming ingot-molds (특허 전문)"
+  },
+  {
+   "claim": "낙하 높이 2 m에서 유속 약 6.3 m/s",
+   "v": "ok",
+   "why": "자유낙하 식으로 계산",
+   "calc": "√(2×9.8×2)=√39.2=6.26 m/s"
+  },
+  {
+   "claim": "대형 강괴는 진공 중 상주로 탈가스를 겸한다",
+   "v": "ok",
+   "why": "진공실에 주형을 두고 위에서 부어 탈가스하는 방식 설명",
+   "url": "https://www.ispatguru.com/vacuum-degassing-processes-for-liquid-steel/",
+   "src": "Vacuum Degassing Processes for Liquid Steel (IspatGuru)"
+  },
+  {
+   "claim": "상주는 강괴 상부가 고온, 하주는 상부가 저온이라 압탕에 불리",
+   "v": "open",
+   "why": "원리상 타당하나 공개 자료에서 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "133-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "공침은 그 조건에서 본래 녹아 있어야 할 성분이 함께 침전하는 현상",
+   "v": "fix",
+   "was": "단독으로는 용해도 이하라 침전하지 않을 성분",
+   "why": "정의가 \"그 조건에서 보통 녹아 있는 물질\"로 나와 문장을 바로잡음",
+   "url": "https://en.wikipedia.org/wiki/Coprecipitation",
+   "src": "Wikipedia — Coprecipitation"
+  },
+  {
+   "claim": "기구는 고용(inclusion)·흡장(occlusion)·흡착 세 가지",
+   "v": "ok",
+   "why": "세 기구와 각각의 설명이 답안과 일치",
+   "url": "https://en.wikipedia.org/wiki/Coprecipitation",
+   "src": "Wikipedia — Coprecipitation"
+  },
+  {
+   "claim": "Fe(OH)3 침전 때 As·Sb·Ge가 공침·흡착으로 제거된다",
+   "v": "ok",
+   "why": "아연 침출액의 철 제거 단계 설명에 나옴",
+   "url": "https://repository.up.ac.za/bitstreams/006bf220-6dd5-425b-80e9-bbddcc58ce92/download",
+   "src": "비소 활성화 코발트 치환 정액 연구 (학위논문)"
+  },
+  {
+   "claim": "In·Ga는 함께 침전하지만 유해 원소가 아니라 회수 대상 유가금속이다",
+   "v": "fix",
+   "was": "In·Ga를 미량 유해 원소로 분류",
+   "why": "함께 침전하는 것은 맞고, 기업 자료에서 회수 부산물로 다룸",
+   "url": "https://metso.com/globalassets/industry-pages/metals-refining/hydrometallurgy/outotec_hydrometallurgical_zinc_plants_and_processes_lowres.pdf",
+   "src": "Hydrometallurgical Zinc Plants and Processes (기업 자료)"
+  },
+  {
+   "claim": "잔재 Zn은 자로사이트 약 4~6%, 헤마타이트 약 0.5~1%",
+   "v": "fix",
+   "was": "손실이 적다고만 표현",
+   "why": "철 침전물 비교표의 수치를 보탬",
+   "url": "https://zenodo.org/records/4270054/files/Georgiev,%20P.,%20M.-F.%20Ivanova,%20M.%20Nicolova,%20I.%20Spasova,%20S.%20Groudev.%20Review%20of%20the%20iron%20recovery%20processes%20from%20laden%20leach%20liquors%20in%20hydrometallurgy.pdf",
+   "src": "Review of the Iron Recovery Processes from Laden Leach Liquors (2020)"
+  },
+  {
+   "claim": "Fe3+ + 3H2O = Fe(OH)3 + 3H+",
+   "v": "ok",
+   "why": "원자 수와 전하 일치",
+   "calc": "전하 좌 3 = 우 3, Fe1 H6 O3 양변 동일"
+  },
+  {
+   "claim": "빠른 중화와 국부 고pH가 Zn 공침 손실을 키운다",
+   "v": "open",
+   "why": "원리로는 타당하나 직접 비교한 자료를 찾지 못함"
+  }
+ ]
+}

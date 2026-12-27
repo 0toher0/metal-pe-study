@@ -9,8 +9,8 @@
  "formula": "2Ag + Cl2 → 2AgCl (슬래그로 부상)",
  "numbers": [
   "Miller법 약 99.5%",
-  "Wohlwill법 약 99.99% 이상",
-  "분금 적용 시 Au 통상 약 25% 이하"
+  "Wohlwill법 약 99.99% 이상(양극 Au 95% 이상, Ag 약 6% 이하)",
+  "분금 적용 시 Au 약 25%(Au 1 : Ag 3)"
  ],
  "confuse": "Ag 많은 조금은 건식(AgCl 제거), Ag 적고 PGM 있는 원료는 습식",
  "recall": [

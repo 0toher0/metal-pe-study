@@ -1,0 +1,62 @@
+{
+ "id": "121-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "탈가스 대상은 사실상 수소뿐이다",
+   "v": "ok",
+   "why": "수소만 화합물을 만들지 않고 녹는 가스라고 적는다.",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/07/2333.pdf",
+   "src": "RWTH Aachen"
+  },
+  {
+   "claim": "2Al + 3H2O → Al2O3 + 6[H]",
+   "v": "ok",
+   "why": "양변 원자 수 일치.",
+   "calc": "좌 Al2 H6 O3 = 우 Al2O3 + H6",
+   "url": "https://koreascience.kr/article/JAKO202331358514273.pdf",
+   "src": "한국주조공학회지(KoreaScience)"
+  },
+  {
+   "claim": "불활성 가스 기포의 수소 분압이 거의 0이라 수소가 빠진다",
+   "v": "ok",
+   "why": "기포 속 수소 분압이 0에 가까워 확산해 들어간다고 설명한다.",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/07/2333.pdf",
+   "src": "RWTH Aachen"
+  },
+  {
+   "claim": "Na·Ca 등 알칼리·알칼리토 금속은 염소나 염으로 제거한다",
+   "v": "ok",
+   "why": "취입 가스에 염소를 더하거나 염을 저어 넣어 뺀다고 적는다.",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/07/2333.pdf",
+   "src": "RWTH Aachen"
+  },
+  {
+   "claim": "처리 순서는 탈가스 → 미세화제 → 필터 → 주조",
+   "v": "ok",
+   "why": "가스 취입 장치와 여과 장치 사이에 와이어로 넣는다고 적는다.",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/07/2333.pdf",
+   "src": "RWTH Aachen"
+  },
+  {
+   "claim": "Fe·Si·Cu·Mn은 용탕처리로 제거되지 않는다",
+   "v": "fix",
+   "was": "한계에 대한 언급 없음",
+   "why": "전혀 제거할 수 없어 순 Al로 희석한다고 적는다.",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/07/2333.pdf",
+   "src": "RWTH Aachen"
+  },
+  {
+   "claim": "10 μm를 넘는 개재물은 박에 구멍을 낸다",
+   "v": "ok",
+   "why": "청정화가 박판 핀홀과 직결된다는 근거다.",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/07/2333.pdf",
+   "src": "RWTH Aachen"
+  },
+  {
+   "claim": "Na·Ca·Li가 열간취성·가장자리 균열을 일으킨다",
+   "v": "open",
+   "why": "원리를 설명한 본문을 이번에 찾지 못함"
+  }
+ ]
+}

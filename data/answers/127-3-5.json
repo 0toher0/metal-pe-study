@@ -2,9 +2,8 @@
  "id": "127-3-5",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
- "review_notes": "재용융 정제 용제 조성(MgCl2-KCl-BaCl2-CaF2 등 비율), 정제·정치 온도, Mn 첨가에 의한 Fe 제거 한도와 잔류 Fe 수준은 기억에 의존한 대략치이므로 '비철금속 고온제련 원리' Mg 장과 Mg 용해 실무서에서 확인할 것.",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -38,15 +37,15 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 용제 정련의 원리**\n- 용제(MgCl2-KCl 기반 + BaCl2·CaF2 등)는 MgO·질화물 개재물을 **잘 적셔 흡수**하고, 용탕 표면 연소를 막는 피복 역할도 한다.\n- MgCl2가 MgO 표면을 적셔 응집시키며, 일부는 옥시염화물로 결합해 슬러지화\n- **BaCl2** 첨가로 용제 밀도를 Mg(약 1.58 g/cm³, 액상)보다 크게 만들어 개재물을 품은 용제가 **바닥으로 침강**\n\n**(2) 불순물 제거 반응**\n- Ca 제거: [Ca] + MgCl2(용제) → CaCl2 + Mg\n- Na·K 제거: 2[Na] + MgCl2 → 2NaCl + Mg (염화물로 용제에 흡수)\n- Fe 제거: Mn 첨가(MnCl2 또는 Al-Mn) → MnCl2 + Mg → MgCl2 + [Mn],  [Fe] + [Mn] → Fe-Mn(Al) 금속간화합물 → 고밀도 입자로 침강\n- Zr 첨가(Al 비함유 합금): Fe와 결합해 침전 제거\n\n**(3) 침강 분리(Stokes)**\n- v = 2·g·r²·Δρ / (9·η) → 용제 액적·금속간화합물은 Mg보다 무거워 정치 시 바닥으로 이동, Mg의 점도가 낮아 정치가 효과적\n```\n  보호 피복(용제·보호가스)\n  ┌───────────────────────┐\n  │  정제 Mg  (상부 → 주조) │\n  │      ↓  ↓  ↓  침강     │\n  │  ▓▓ 슬러지(용제+MgO+Fe-Mn) │ ← 바닥에서 주기적 배출\n  └───────────────────────┘  강제 도가니\n```"
+   "body": "**(1) 용제 정련의 원리**\n- 용제(MgCl2-KCl 기반 + BaCl2·CaF2 등)는 MgO·질화물 개재물을 **잘 적셔 흡수**하고, 용탕 표면 연소를 막는 피복 역할도 한다.\n- MgCl2가 MgO 표면을 적셔 응집시키며, 일부는 옥시염화물로 결합해 슬러지화\n- **BaCl2**(독성 때문에 CaCl2로 대체하기도 함) 첨가로 용제 밀도를 Mg(약 1.58 g/cm³, 액상)보다 크게 만들어 개재물을 품은 용제가 **바닥으로 침강**\n\n**(2) 불순물 제거 반응**\n- Ca 제거: [Ca] + MgCl2(용제) → CaCl2 + Mg\n- Na·K 제거: 2[Na] + MgCl2 → 2NaCl + Mg (염화물로 용제에 흡수)\n- Fe 제거: Mn을 정치 온도의 용해도 가까이 녹이면 Fe가 거의 불용(약 0.002% 이하)이 되어 석출. Mn 첨가(MnCl2 또는 Al-Mn) → MnCl2 + Mg → MgCl2 + [Mn],  [Fe] + [Mn] → Fe-Mn(Al) 금속간화합물 → 고밀도 입자로 침강\n- Zr 첨가(Al 비함유 합금): Fe와 결합해 침전 제거\n\n**(3) 침강 분리(Stokes)**\n- v = 2·g·r²·Δρ / (9·η) → 용제 액적·금속간화합물은 Mg보다 무거워 정치 시 바닥으로 이동, Mg의 점도가 낮아 정치가 효과적\n```\n  보호 피복(용제·보호가스)\n  ┌───────────────────────┐\n  │  정제 Mg  (상부 → 주조) │\n  │      ↓  ↓  ↓  침강     │\n  │  ▓▓ 슬러지(용제+MgO+Fe-Mn) │ ← 바닥에서 주기적 배출\n  └───────────────────────┘  강제 도가니\n```"
   },
   {
    "h": "3. 본론① 조Mg의 불순물과 영향",
-   "body": "| 출처 | 주 불순물 | 영향 |\n|---|---|---|\n| 용융염 전해 | 염화물(MgCl2·NaCl·KCl) 혼입, Na·K | 흡습·부식 핵(염화물 잔류 → 공식) |\n| 열환원(Pidgeon) | Si, Ca, Fe(환원 레토르트), Mn, MgO | Fe·Ni·Cu는 미량도 내식성 급락 |\n| 공통 | MgO·Mg3N2 개재물, 수소 | 기계적 성질·표면 결함 |\n| 용기 | Fe(강제 도가니 용출) | 고온 장시간 유지 시 증가 |\n\n- 특히 Fe·Ni·Cu는 Mg와 국부전지를 만들어 부식을 가속 → 허용 한도(Fe 수십 ppm 수준) 관리가 핵심"
+   "body": "| 출처 | 주 불순물 | 영향 |\n|---|---|---|\n| 용융염 전해 | 염화물(MgCl2·NaCl·KCl) 혼입, Na·K | 흡습·부식 핵(염화물 잔류 → 공식) |\n| 열환원(Pidgeon) | Si, Ca, Fe(환원 레토르트), Mn, MgO | Fe·Ni·Cu는 미량도 내식성 급락 |\n| 공통 | MgO·Mg3N2 개재물, 수소 | 기계적 성질·표면 결함 |\n| 용기 | Fe(강제 도가니 용출) | 고온 장시간 유지 시 증가 |\n\n- 특히 Fe·Ni·Cu는 Mg와 국부전지를 만들어 부식을 가속 → 허용 한도 관리가 핵심(예: 순 Mg에서 Fe 약 170 ppm·Ni 약 5 ppm, 합금은 Fe/Mn 비 약 0.032 이하)"
   },
   {
    "h": "4. 본론② 재용융 정제 공정",
-   "body": "**(1) 흐름도**\n```\n 조Mg 크라운·괴 ─▶ 강제 도가니 장입(예열·건조)\n        │       보호: 용제 피복 또는 SF6/SO2/HFC 혼합가스\n        ▼\n 용해(약 680~720℃) ─▶ 정제 용제 첨가 + 교반(개재물 흡수)\n        │\n        ▼\n 원소 첨가: Mn(Fe 제거), 필요 시 Zr, (합금화)\n        │\n        ▼\n 정치·침강(수십 분 이상, 온도 낮춰 Fe 용해도↓)\n        │\n        ▼\n 상부 용탕만 펌프·경사 주입 ─▶ 주괴 주조(보호가스)   / 바닥 슬러지 배출\n```\n\n**(2) 주요 조업 변수**\n| 변수 | 관리 포인트 |\n|---|---|\n| 온도 | 과열 시 연소·Fe 용출↑, 정치는 낮은 온도에서(Fe 용해도↓) |\n| 용제 조성·양 | 젖음성(MgCl2), 밀도(BaCl2), 유동성(CaF2·KCl) |\n| 교반 | 용제-용탕 접촉 충분, 과교반 시 용제 혼입 |\n| 정치 시간 | 침강 완료까지 확보 |\n| 주조 | 상부 용탕만 채취, 슬러지 교란 금지 |\n\n**(3) 보조·고순도 정제법**\n- 무용제 정제: Ar 버블링 + 세라믹·강망 필터(용제 혼입 없음)\n- 진공 증류(승화) 정제: Mg의 높은 증기압 이용 → 99.99% 이상 고순도"
+   "body": "**(1) 흐름도**\n```\n 조Mg 크라운·괴 ─▶ 강제 도가니 장입(예열·건조)\n        │       보호: 용제 피복 또는 SF6/SO2/HFC 혼합가스\n        ▼\n 용해(약 680~730℃) ─▶ 정제 용제 첨가 + 교반(개재물 흡수)\n        │\n        ▼\n 원소 첨가: Mn(Fe 제거), 필요 시 Zr, (합금화)\n        │\n        ▼\n 정치·침강(약 30분~1시간, 온도 낮춰 Fe 용해도↓)\n        │\n        ▼\n 상부 용탕만 펌프·경사 주입 ─▶ 주괴 주조(보호가스)   / 바닥 슬러지 배출\n```\n\n**(2) 주요 조업 변수**\n| 변수 | 관리 포인트 |\n|---|---|\n| 온도 | 과열 시 연소·Fe 용출↑, 정치는 낮은 온도에서(Fe 용해도↓) |\n| 용제 조성·양 | 젖음성(MgCl2), 밀도(BaCl2), 유동성(CaF2·KCl) |\n| 교반 | 용제-용탕 접촉 충분, 과교반 시 용제 혼입 |\n| 정치 시간 | 침강 완료까지 확보 |\n| 주조 | 상부 용탕만 채취, 슬러지 교란 금지 |\n\n**(3) 보조·고순도 정제법**\n- 무용제 정제: Ar 버블링 + 세라믹·강망 필터(용제 혼입 없음)\n- 진공 증류(승화) 정제: Mg의 높은 증기압 이용 → 99.99% 이상 고순도"
   },
   {
    "h": "5. 문제점 및 대책",
@@ -68,48 +67,80 @@
  ],
  "theories": [
   {
-   "name": "Mg 제련(Pidgeon·전해)과 조Mg",
-   "summary": "열환원·전해 조Mg의 불순물 출처 — 재용융 정제가 필요한 이유.",
+   "name": "용제 정련",
+   "summary": "MgCl2–KCl 기반 용제가 용탕 속 산화물·염화물 개재물과 Ca을 흡수한다. 용제를 Mg보다 무겁게 만들어 정치하면 바닥에 가라앉아 갈라진다.",
    "links": [
     {
-     "title": "위키백과: Pidgeon process",
-     "url": "https://en.wikipedia.org/wiki/Pidgeon_process",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    },
-    {
-     "title": "Wikipedia — Magnesium (Production)",
-     "url": "https://en.wikipedia.org/wiki/Magnesium",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "용제 정련에 의한 Ca 제거",
-   "summary": "염화물 용제로 Mg 용탕 중 Ca를 제거하는 반응과 조건.",
-   "links": [
-    {
-     "title": "Removal of Ca from Magnesium Melt by Flux Refining (2016, MATERIALS TRANSACTIONS)",
+     "title": "Removal of Ca from Magnesium Melt by Flux Refining (2016, Materials Transactions)",
      "url": "https://www.jstage.jst.go.jp/article/matertrans/57/7/57_M2015426/_pdf",
-     "source": "오픈액세스 논문(무료 PDF)",
-     "verified": "2026-10-03"
+     "source": "일본금속학회(J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "용제 조성표, BaCl2·CaCl2의 밀도 조절 역할, 680~730℃ 교반·60분 정치 조건"
     }
    ]
   },
   {
-   "name": "Mg 합금 용해·보호",
-   "summary": "Mg 합금의 Fe·Ni 허용 한도와 용해 시 보호 분위기.",
+   "name": "Mn에 의한 Fe 제거",
+   "summary": "Mn을 포화에 가깝게 녹이면 용탕 중 Fe의 용해도가 크게 떨어져 석출한다. 낮은 정치 온도에서 가라앉힌 뒤 위쪽 용탕만 따라낸다.",
    "links": [
+    {
+     "title": "US2267862A — Removal of iron from magnesium-base alloys (1941)",
+     "url": "https://patents.google.com/patent/US2267862A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "Mn 포화 시 Fe 0.002% 이하, 냉각·정치·디캔팅 순서, MnCl2 투입"
+    }
+   ]
+  },
+  {
+   "name": "불순물 허용 한도와 부식",
+   "summary": "Fe·Ni·Cu는 수소 과전압이 낮은 음극으로 작용해 Mg의 미세 갈바닉 부식을 키운다. 한도를 넘으면 부식 속도가 급증한다.",
+   "links": [
+    {
+     "title": "Corrosion and Surface Treatment of Magnesium Alloys (2014, IntechOpen)",
+     "url": "https://doi.org/10.5772/58929",
+     "source": "IntechOpen",
+     "verified": "2026-12-27",
+     "why": "Fe·Ni·Cu 허용 한도 표와 Fe/Mn 비 0.032의 의미"
+    },
     {
      "title": "Wikipedia — Magnesium alloy",
      "url": "https://en.wikipedia.org/wiki/Magnesium_alloy",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "Ni·Cu 불순물을 줄여 내식성을 높인다는 설명"
+    }
+   ]
+  },
+  {
+   "name": "용탕 보호와 조Mg",
+   "summary": "Mg 용탕은 쉽게 타므로 용제 피복이나 SF6 혼합가스로 덮는다. SF6는 온실효과가 커서 HFC-134a·희석 SO2 등으로 바뀌고 있다.",
+   "links": [
+    {
+     "title": "Melt Protection of Mg-Al Based Alloys (2016, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/6/6/131",
+     "source": "MDPI",
+     "verified": "2026-12-27",
+     "why": "SF6 대체 보호가스(HFC-134a, 플루오린화 케톤, 희석 SO2)"
+    },
+    {
+     "title": "Wikipedia — Magnesium",
+     "url": "https://en.wikipedia.org/wiki/Magnesium",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "액상 밀도 1.584 g/cm³와 전해·Pidgeon 생산법"
+    },
+    {
+     "title": "Wikipedia — Pidgeon process",
+     "url": "https://en.wikipedia.org/wiki/Pidgeon_process",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "조Mg를 만드는 열환원 공정"
     }
    ]
   }
  ],
  "pitfalls": "제련법(Pidgeon·전해) 설명으로 지면을 쓰면 안 된다 — 질문은 '정제(재용융)'다. 제련법은 121-3-6·136-1-2 답안, 수소 흡수는 139-3-5, 산화 억제는 109-4-2 문항 참고.",
- "books": "비철금속 고온제련 원리"
+ "books": "비철금속 고온제련 원리",
+ "review_notes": "상품 Mg 순도(99.8~99.9%), 진공 증류품 순도(99.99% 이상), Zr에 의한 Fe 제거는 교재에서 확인할 것."
 }

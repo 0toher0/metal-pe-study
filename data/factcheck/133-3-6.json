@@ -1,0 +1,66 @@
+{
+ "id": "133-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "탈은 후 잔류 Zn 약 0.5~0.6%",
+   "v": "ok",
+   "why": "논문 초록 첫 문장에 같은 범위로 제시",
+   "url": "https://onemine.org/documents/vacuum-dezincing-in-lead-refining",
+   "src": "Vacuum Dezincing in Lead Refining (1947, AIME) — 초록"
+  },
+  {
+   "claim": "진공법은 금속 Zn을 회수해 탈은 공정에 재사용",
+   "v": "ok",
+   "why": "종 모양 용기의 냉각부에 모인 Zn을 다시 쓴다고 설명",
+   "url": "https://onemine.org/documents/vacuum-dezincing-in-lead-refining",
+   "src": "Vacuum Dezincing in Lead Refining (1947, AIME) — 초록"
+  },
+  {
+   "claim": "진공 탈아연 약 500~600℃",
+   "v": "fix",
+   "was": "약 550~600℃",
+   "why": "출처는 진공에서 약 500℃로 재가열한다고 제시",
+   "url": "https://arxiv.org/pdf/2403.02025",
+   "src": "A First-Principles Tool to Discover New Pyrometallurgical Refining Options (2021, JOM)"
+  },
+  {
+   "claim": "Zn은 약 579℃에서 1 kPa, Pb는 705℃에서 1 Pa",
+   "v": "ok",
+   "why": "증기압 표의 CRC 값으로 비교",
+   "url": "https://en.wikipedia.org/wiki/Vapor_pressures_of_the_elements_(data_page)",
+   "src": "Wikipedia — Vapor pressures of the elements (data page)"
+  },
+  {
+   "claim": "산화법은 약 650~800℃, 드로스가 납의 약 3~5%",
+   "v": "fix",
+   "was": "온도·손실 수치 없이 \"고온, 손실 큼\"",
+   "why": "1200~1300°F(649~704℃), 드로스 3~5%로 제시(진공법 초록은 1400~1500°F)",
+   "url": "https://onemine.org/documents/chlorine-dezincing-in-lead-refining",
+   "src": "Chlorine Dezincing in Lead Refining (1933, AIME) — 초록"
+  },
+  {
+   "claim": "5Zn + 2NaNO3 + 8NaOH → 5Na2ZnO2 + N2 + 4H2O",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Zn 5=5, Na 10=10, N 2=2, O 14=10+4, H 8=8"
+  },
+  {
+   "claim": "Zn + Cl2 → ZnCl2, 염소로 잔류 Zn을 염화물 슬래그로 제거",
+   "v": "ok",
+   "why": "특허가 염소로 Zn·Ca를 염화물로 뺀다고 설명",
+   "url": "https://patentimages.storage.googleapis.com/cb/67/fe/3b8acb2bda2745/US1853535.pdf",
+   "src": "US 1,853,535 — Betterton의 탈은·탈Bi·염소 처리 특허 (1932)"
+  },
+  {
+   "claim": "염소법 처리 온도 약 400℃ 전후",
+   "v": "open",
+   "why": "열어 본 본문에서 온도 수치를 확인하지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "알칼리법에서 Zn이 Na2ZnO2로 흡수됨",
+   "v": "open",
+   "why": "Harris법에서 Zn이 ZnO로 빠진다는 자료도 있어 형태는 교재 확인 필요"
+  }
+ ]
+}

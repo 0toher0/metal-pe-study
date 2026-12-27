@@ -1,0 +1,76 @@
+{
+ "id": "139-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "조동 품위 약 98.5~99.5% Cu",
+   "v": "ok",
+   "why": "본문에 같은 범위(다른 문단은 98~99%)",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/c12s03.pdf",
+   "src": "AP-42 12.3 Primary Copper Smelting (1986·1995 개정판, US EPA)"
+  },
+  {
+   "claim": "1단계에서 Fe를 슬래그로, 2단계에서 S를 제거한다",
+   "v": "ok",
+   "why": "조재기·조동기 두 단계로 설명",
+   "url": "https://www.metso.com/portfolio/ps-converting-process/",
+   "src": "Peirce Smith Converting process (Metso 기술 소개)"
+  },
+  {
+   "claim": "1단계 끝에 거의 순수한 Cu2S(백매트)가 남는다",
+   "v": "ok",
+   "why": "본문 설명과 같고 Cu 함량은 계산과 맞음",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/c12s03.pdf",
+   "src": "AP-42 12.3 Primary Copper Smelting (1986·1995 개정판, US EPA)",
+   "calc": "Cu2S 중 Cu = 127.1/159.2 = 79.8%"
+  },
+  {
+   "claim": "Cu2S + 2Cu2O → 6Cu + SO2는 단독으로 흡열, 전체는 발열",
+   "v": "fix",
+   "was": "모든 반응이 발열",
+   "why": "표준생성열로 검산하면 이 반응만 양수",
+   "calc": "−296.8−(−79.5−2×168.6)=+120 kJ; 전체 Cu2S+O2: −296.8+79.5=−217 kJ"
+  },
+  {
+   "claim": "Peirce-Smith 전로는 수평 회전 원통형이고 마그네시아-크롬 벽돌을 쓴다",
+   "v": "ok",
+   "why": "구조와 내화물을 같은 내용으로 설명",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/32861341/CHEM_Taskinen_et_al_Copper_Matte_Converting_2018_Mineral_Processing.pdf",
+   "src": "Matte converting in copper smelting (2019, Mineral Processing and Extractive Metallurgy)"
+  },
+  {
+   "claim": "풍구 막힘은 펀칭으로 뚫는다",
+   "v": "ok",
+   "why": "펀칭 기계의 목적을 풍구를 열어 두는 것으로 설명",
+   "url": "https://www.metso.com/portfolio/ps-converting-process/",
+   "src": "Peirce Smith Converting process (Metso 기술 소개)"
+  },
+  {
+   "claim": "SO2 누출이 회분식 전로의 약점",
+   "v": "ok",
+   "why": "현대 동제련소에서 가장 큰 SO2 배출원으로 지목",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/32861341/CHEM_Taskinen_et_al_Copper_Matte_Converting_2018_Mineral_Processing.pdf",
+   "src": "Matte converting in copper smelting (2019, Mineral Processing and Extractive Metallurgy)"
+  },
+  {
+   "claim": "플래시 컨버팅은 배가스가 일정하고 SO2가 진해 황산화에 유리",
+   "v": "fix",
+   "was": "SO2 완전 포집",
+   "why": "본문은 안정된 고농도 배가스와 설비비 절감을 설명할 뿐 완전 포집이라 하지 않음",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/32861341/CHEM_Taskinen_et_al_Copper_Matte_Converting_2018_Mineral_Processing.pdf",
+   "src": "Matte converting in copper smelting (2019, Mineral Processing and Extractive Metallurgy)"
+  },
+  {
+   "claim": "SiO2 용제는 FeO의 과산화(Fe3O4)를 막는다",
+   "v": "ok",
+   "why": "용제의 목적으로 설명",
+   "url": "https://www.mdpi.com/2075-4701/15/10/1070",
+   "src": "Specific Features of Using High-Silica Flux Ore in Copper Smelting Units (2025, Metals)"
+  },
+  {
+   "claim": "전로 조업 온도 약 1,150~1,250℃",
+   "v": "open",
+   "why": "논문의 전로 슬래그 1,124~1,174℃, 계산 기준 1,200℃와 어긋나지 않으나 범위 자체는 확인 못 함"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "109-1-3",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 원리",
-   "body": "**(1) 직접 환원이 어려운 이유**\n- 탄소 환원: TiO2 + 3C = TiC + 2CO → 금속 대신 **탄화물(TiC)·산탄화물**이 생성, 필요 온도도 매우 높음\n- Mg·Ca 환원: TiO2 + 2Mg = Ti + 2MgO → Ti가 산소를 고용(α-Ti는 수십 at%까지)해 **잔류 산소가 높은 취약한 Ti**\n- 고온 Ti는 노재·대기(O2·N2)와도 반응\n\n**(2) 염화물 경유의 열역학**\n- TiO2 + 2Cl2 = TiCl4 + O2 : ΔG° > 0 (Cl2 단독 불가)\n- 탄소가 O를 CO2/CO로 제거 → TiO2 + 2Cl2 + C = TiCl4 + CO2 : ΔG° < 0 (자발)\n- 환원: TiCl4 + 2Mg = Ti + 2MgCl2 (ΔG° 큰 음수, 산소 없는 계)\n```\n TiO2 --(Cl2 + C, ~1000 C)--> TiCl4(bp ~136 C) --distill--> pure TiCl4 --(Mg, Ar)--> Ti sponge\n          산소 제거                    정제(Fe·V·Si 분리)                    무산소 환원\n```"
+   "body": "**(1) 직접 환원이 어려운 이유**\n- 탄소 환원: TiO2 + 3C = TiC + 2CO → 금속 대신 **탄화물(TiC)·산탄화물**이 생성, 필요 온도도 매우 높음\n- Mg·Ca 환원: TiO2 + 2Mg = Ti + 2MgO → Ti가 산소를 고용(α-Ti는 최대 약 33 at%, 약 14 wt%)해 **잔류 산소가 높은 취약한 Ti**\n- 고온 Ti는 노재·대기(O2·N2)와도 반응\n\n**(2) 염화물 경유의 열역학**\n- TiO2 + 2Cl2 = TiCl4 + O2 : ΔG° > 0 (Cl2 단독으로는 실용 온도에서 불가)\n- 탄소가 O를 CO2/CO로 제거 → TiO2 + 2Cl2 + C = TiCl4 + CO2 : ΔG° < 0 (자발)\n- 환원: TiCl4 + 2Mg = Ti + 2MgCl2 (ΔG° 큰 음수, 산소 없는 계)\n```\n TiO2 --(Cl2 + C, ~1000 C)--> TiCl4(bp ~136 C) --distill--> pure TiCl4 --(Mg, Ar)--> Ti sponge\n          산소 제거                    정제(Fe·V·Si 분리)                    무산소 환원\n```"
   },
   {
    "h": "3. 특징 — 직접 환원과 비교",
-   "body": "| 항목 | 산화물 직접 환원 | 염화물(TiCl4) 경유 |\n|---|---|---|\n| 산소 제거 | 불완전(O 고용) | 염화 단계에서 O를 CO2/CO로 제거 |\n| 생성물 | TiC·저급산화물·취약 Ti | 연성 스펀지 Ti |\n| 불순물 정제 | 고체라 어려움 | TiCl4가 저비점 액체 → 분별증류로 FeCl3·SiCl4·VOCl3 분리 |\n| 환원 용이성 | 매우 어려움 | Mg·Na로 쉽게 환원(강한 발열) |\n| 부산물 처리 | MgO·CaO 분리 곤란 | MgCl2 → 전해로 Mg·Cl2 재순환 |"
+   "body": "| 항목 | 산화물 직접 환원 | 염화물(TiCl4) 경유 |\n|---|---|---|\n| 산소 제거 | 불완전(O 고용) | 염화 단계에서 O를 CO2/CO로 제거 |\n| 생성물 | TiC·저급산화물·취약 Ti | 연성 스펀지 Ti |\n| 불순물 정제 | 고체라 어려움 | TiCl4가 저비점 액체 → 증류로 FeCl3·SiCl4 등 분리(VOCl3는 끓는점이 비슷해 환원제로 처리한 뒤 증류) |\n| 환원 용이성 | 매우 어려움 | Mg·Na로 쉽게 환원(강한 발열) |\n| 부산물 처리 | MgO·CaO 분리 곤란 | MgCl2 → 전해로 Mg·Cl2 재순환 |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -50,32 +50,76 @@
  ],
  "theories": [
   {
-   "name": "염소법과 TiCl4",
-   "summary": "탄소 존재하 TiO2 염화로 TiCl4를 만들고 증류 정제하는 과정.",
+   "name": "산소·탄소와 Ti의 친화력",
+   "summary": "Ti는 산소·탄소와 매우 강하게 결합하고 산소를 α상에 약 33 at%까지 녹여 취성을 띤다. 그래서 C·Al로 직접 환원하면 오염되고, 산소를 1,000 ppm 아래로 낮출 수 있는 환원제는 Ca·희토류 정도다.",
    "links": [
     {
-     "title": "Wikipedia — Titanium tetrachloride",
-     "url": "https://en.wikipedia.org/wiki/Titanium_tetrachloride",
+     "title": "Direct reduction processes for titanium oxide in molten salt (2007, JOM·홋카이도대 저장소)",
+     "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/50035/JOM59-1_68-71.pdf",
+     "source": "Hokkaido University",
+     "verified": "2026-12-27",
+     "why": "직접 환원의 조건과 환원제별 한계, Ca·CaCl2 공정"
+    },
+    {
+     "title": "Interstitial Oxygen Engineering in Titanium Alloys (IntechOpen)",
+     "url": "https://www.intechopen.com/chapters/1258257",
+     "source": "IntechOpen",
+     "verified": "2026-12-27",
+     "why": "α-Ti의 산소 고용한도와 취화"
+    },
+    {
+     "title": "Wikipedia — Titanium",
+     "url": "https://en.wikipedia.org/wiki/Titanium",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "탄소로 환원하면 TiC가 생긴다는 설명"
+    }
+   ]
+  },
+  {
+   "name": "탄소 염화와 TiCl4 정제",
+   "summary": "TiO2를 탄소 존재하에 약 1,000℃에서 염화하면 산소가 CO·CO2로 빠지고 TiCl4가 생긴다. TiCl4는 136℃에서 끓는 액체라 증류로 정제한다.",
+   "links": [
+    {
+     "title": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링)",
+     "url": "https://j-kirr.or.kr/articles/pdf/jP9v/kirr-2020-029-04-0.pdf",
+     "source": "한국자원리싸이클링학회지",
+     "verified": "2026-12-27",
+     "why": "염화 반응의 자유에너지, 유동층 염화, 불순물 염화물의 분리"
     },
     {
      "title": "Wikipedia — Chloride process",
      "url": "https://en.wikipedia.org/wiki/Chloride_process",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "바나듐 염화물이 함께 증류되어 화학적 환원이 필요하다는 점"
+    },
+    {
+     "title": "Wikipedia — Titanium tetrachloride",
+     "url": "https://en.wikipedia.org/wiki/Titanium_tetrachloride",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "TiCl4 끓는점과 불순물"
     }
    ]
   },
   {
    "name": "Kroll 공정",
-   "summary": "TiCl4의 Mg 환원으로 스펀지 Ti 생산(Kroll법), TiCl4 환원 초기 연구 사례.",
+   "summary": "정제한 TiCl4를 800~850℃에서 Mg로 환원해 스펀지 Ti를 얻고, 부산물 MgCl2는 전해해 Mg와 Cl2로 되돌린다.",
    "links": [
+    {
+     "title": "Titanium Sponge Production Method by Kroll Process at OTC (2017, Materials Transactions)",
+     "url": "https://www.jstage.jst.go.jp/article/matertrans/58/3/58_MK201634/_pdf",
+     "source": "Materials Transactions (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "염화·증류·환원·전해 네 단계와 산소 200 ppm 미만 품질"
+    },
     {
      "title": "Wikipedia — Kroll process",
      "url": "https://en.wikipedia.org/wiki/Kroll_process",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "환원 온도와 반응식"
     },
     {
      "title": "Production of titanium from TiCl4 in an arc furnace (1950, JOM)",
@@ -84,21 +128,9 @@
      "verified": "2026-10-03"
     }
    ]
-  },
-  {
-   "name": "산화물 안정성",
-   "summary": "엘링감 도표에서 TiO2의 위치로 직접 환원의 어려움을 확인.",
-   "links": [
-    {
-     "title": "Wikipedia — Ellingham diagram",
-     "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
   }
  ],
  "pitfalls": "'TiO2가 안정해서'로만 끝내면 부족 — 산소 고용·TiC 생성(직접 환원의 문제)과 증류 정제(염화의 장점)를 함께 써야 한다. TiO2 염화가 어려운 이유 → 133-3-1, Kroll법 → 118-1-13·127-4-3 답안 참고.",
  "books": "비철금속 고온제련 원리",
- "review_notes": "α-Ti의 산소 고용 한도와 TiO2 탄소 환원 시 생성상(TiC·산탄화물) 서술을 교재로 대조할 것."
+ "review_notes": "TiO2 탄소 환원 때 생기는 상(TiC·산탄화물)과 온도를 교재로 대조할 것."
 }

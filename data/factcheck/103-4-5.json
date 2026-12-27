@@ -1,0 +1,73 @@
+{
+ "id": "103-4-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "1기는 FeS를 산화해 규석과 슬래그로 제거, 백매트 생성",
+   "v": "ok",
+   "why": "두 단계와 백매트, 규석 용제를 설명",
+   "url": "https://www.911metallurgist.com/wp-content/uploads/2015/12/Converting.pdf",
+   "src": "911Metallurgist — Converting"
+  },
+  {
+   "claim": "조업 온도 약 1,200~1,300℃",
+   "v": "fix",
+   "was": "약 1,150~1,250℃",
+   "why": "욕 온도를 약 1300℃로 제시하므로 상한을 올림",
+   "url": "https://www.911metallurgist.com/wp-content/uploads/2015/12/Converting.pdf",
+   "src": "911Metallurgist — Converting"
+  },
+  {
+   "claim": "매트 Cu 약 45~75%, 노 형식에 따라 다름",
+   "v": "fix",
+   "was": "통상 약 50~65%",
+   "why": "최근 제련로 매트가 65~75% Cu로 제시되어 범위를 넓힘",
+   "url": "https://www.mdpi.com/2075-163x/16/2/206",
+   "src": "Minerals (2026)"
+  },
+  {
+   "claim": "조동 약 98~99% Cu",
+   "v": "fix",
+   "was": "약 98.5~99.5%",
+   "why": "조동 품위가 98~99%로 제시됨",
+   "url": "https://www.mdpi.com/2075-163x/16/2/206",
+   "src": "Minerals (2026)"
+  },
+  {
+   "claim": "1기 종점은 백매트 Cu 약 78% 이상, Fe 약 0.3% 미만",
+   "v": "ok",
+   "why": "이 조건을 못 맞추면 점성 높은 마그네타이트 슬래그가 생긴다고 설명",
+   "url": "https://patents.google.com/patent/US3984235A/en",
+   "src": "US3984235A",
+   "calc": "Cu2S 중 Cu = 127.1/159.2 = 79.85%"
+  },
+  {
+   "claim": "1기는 여러 번 반복, 2기는 한 번 길게 취련",
+   "v": "ok",
+   "why": "슬래그 취련 반복 뒤 동 취련 단일 단계로 설명",
+   "url": "https://www.mdpi.com/2227-9717/9/11/2004",
+   "src": "Processes (2021)"
+  },
+  {
+   "claim": "전로 슬래그 Cu는 약 1~15%로 폭이 넓고 용련로로 반송",
+   "v": "fix",
+   "was": "Cu 수 %",
+   "why": "2~15% Cu 슬래그를 용련로로 되돌린다고 설명, 다른 문헌은 1~2%",
+   "url": "https://www.911metallurgist.com/wp-content/uploads/2016/04/Copper-Production-Technology.pdf",
+   "src": "Copper Production Technology"
+  },
+  {
+   "claim": "냉재(스크랩·반송물)로 과열을 조절",
+   "v": "ok",
+   "why": "온도 조절에 냉재를 쓴다고 설명",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/32861341/CHEM_Taskinen_et_al_Copper_Matte_Converting_2018_Mineral_Processing.pdf",
+   "src": "Aalto University"
+  },
+  {
+   "claim": "Cu2S + O2 → 2Cu + SO2는 두 반응의 합",
+   "v": "ok",
+   "why": "2기 단계 반응을 더해 확인",
+   "calc": "(2Cu2S+3O2→2Cu2O+2SO2)+(Cu2S+2Cu2O→6Cu+SO2)=3Cu2S+3O2→6Cu+3SO2"
+  }
+ ]
+}

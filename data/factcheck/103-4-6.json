@@ -1,0 +1,81 @@
+{
+ "id": "103-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "TiB2 표면의 Al3Ti 원자층이 α-Al 핵생성의 핵심이다",
+   "v": "ok",
+   "why": "원자층이 생기면 격자 불일치가 4.22%에서 0.09%로 준다고 적는다.",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/25273/1/FullText.pdf",
+   "src": "Brunel University 저장소"
+  },
+  {
+   "claim": "성장제한인자 Q = m·c0·(k−1)",
+   "v": "ok",
+   "why": "같은 식을 쓰고 Ti 0.09%에서 Q 26.7, 0.3%에서 88.9로 계산한다.",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/33297/5/FullText.pdf",
+   "src": "Brunel University 저장소"
+  },
+  {
+   "claim": "포정 농도는 약 0.15% Ti",
+   "v": "ok",
+   "why": "포정 농도를 0.15 wt% Ti로 적는다.",
+   "url": "https://www.osti.gov/biblio/6311552",
+   "src": "OSTI"
+  },
+  {
+   "claim": "Al-Ti 포정 온도는 약 665℃",
+   "v": "open",
+   "why": "포정 조성 0.15% Ti는 확인했으나 온도를 적은 본문은 찾지 못함"
+  },
+  {
+   "claim": "TiB2의 Ti/B 질량비는 약 2.2이고 5Ti-1B는 Ti 과잉이다",
+   "v": "ok",
+   "why": "원자량 검산.",
+   "calc": "47.87÷(2×10.81) = 2.21 < 5"
+  },
+  {
+   "claim": "0.5~2 kg/t이면 Ti 약 0.0025~0.01%, B 약 5~20 ppm 증가",
+   "v": "fix",
+   "was": "Ti 약 0.005~0.01%",
+   "why": "첨가량 하한과 Ti 증가량이 맞지 않아 검산으로 고쳤다.",
+   "calc": "1 kg/t × 5% Ti = 50 g/t = 50 ppm, × 1% B = 10 ppm → 0.5~2 kg/t면 Ti 25~100, B 5~20 ppm"
+  },
+  {
+   "claim": "Zr은 Al3Ti 층을 Ti-Zr 층으로 바꿔 피독한다",
+   "v": "fix",
+   "was": "Zr·Cr이 TiB2 표면을 피복",
+   "why": "Al3Ti 층 대신 Ti2Zr 층이 생긴다고 설명한다. Cr은 근거를 못 찾아 뺐다.",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/25273/1/FullText.pdf",
+   "src": "Brunel University 저장소"
+  },
+  {
+   "claim": "Si 피독은 약 3% 이상, 계면 편석이 원인이다",
+   "v": "fix",
+   "was": "약 4% 이상, Ti 실리사이드",
+   "why": "3 wt%를 넘으면 듣지 않고 Si 계면 편석이 Al3Ti 층을 녹인다고 적는다.",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/23223/1/FullText.pdf",
+   "src": "Brunel University 저장소"
+  },
+  {
+   "claim": "Al-Ti-C의 Zr 피독 저항은 보고가 엇갈린다",
+   "v": "fix",
+   "was": "Al-Ti-C를 피독 대책으로 단정",
+   "why": "저항성이 있다는 연구와 피독된다는 연구가 함께 소개된다.",
+   "url": "https://mdpi.com/1996-1944/18/13/3000",
+   "src": "MDPI"
+  },
+  {
+   "claim": "fading은 입자의 침강·응집 때문이다",
+   "v": "ok",
+   "why": "미세화 입자의 침강을 fading으로 설명하고 TiB2 응집이 박 구멍을 만든다고 적는다.",
+   "url": "https://patents.google.com/patent/US5424031A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "B가 Sr과 SrB6를 만들어 개량 효과를 낮춘다",
+   "v": "open",
+   "why": "이번에 근거 본문을 확인하지 못함"
+  }
+ ]
+}

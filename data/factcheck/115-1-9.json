@@ -1,0 +1,67 @@
+{
+ "id": "115-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "세계 구리 생산의 약 20%가 L–SX–EW로 나온다",
+   "v": "ok",
+   "why": "전기동 생산의 약 20%라고 적는다",
+   "url": "https://www.scielo.org.za/j/jsaimm/a/sTtg9rFnyBzLgfQNgQWHtjB/?lang=en",
+   "src": "SAIMM (SciELO)"
+  },
+  {
+   "claim": "산화광은 황산 침출로 처리하고 부선이 어렵다",
+   "v": "ok",
+   "why": "산화광은 부선으로 농축하기 어려워 침출한다고 적는다",
+   "url": "https://en.wikipedia.org/wiki/Copper_extraction",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "고온은 필요 없지만 EW 전력은 약 1.8~2.5 kWh/kg이다",
+   "v": "fix",
+   "was": "고온 불필요(상온~중온)만 서술",
+   "why": "에너지에서 무조건 유리한 것처럼 쓴 부분을 바로잡았다",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/29701578/CHEM_Hannula_et_al_Energy_efficient_copper_2018_Journal_of_Cleaner_Production.pdf",
+   "src": "Aalto University"
+  },
+  {
+   "claim": "힙침출은 산화광도 1~2개월 이상 걸린다",
+   "v": "fix",
+   "was": "수개월",
+   "why": "단순 산화광 1~2개월로 나온다",
+   "url": "https://en.wikipedia.org/wiki/Heap_leaching",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "힙침출은 투자·운전비가 적고 회수율은 낮다",
+   "v": "ok",
+   "why": "짧은 공정, 낮은 비용, 낮은 회수율을 함께 적는다",
+   "url": "https://www.mdpi.com/2075-163X/14/8/808",
+   "src": "MDPI"
+  },
+  {
+   "claim": "황동광은 표면 막 때문에 침출이 어렵다",
+   "v": "ok",
+   "why": "황과 자로사이트 막이 부동태를 만든다고 설명한다",
+   "url": "https://mdpi.com/2075-4701/15/5/531",
+   "src": "MDPI"
+  },
+  {
+   "claim": "Cu2(OH)2CO3 + 2H2SO4 → 2CuSO4 + CO2 + 3H2O",
+   "v": "ok",
+   "why": "양변 원자 수가 맞는다",
+   "calc": "Cu2 C1 S2 H6 O13 = Cu2 S2 O8 + C1 O2 + H6 O3"
+  },
+  {
+   "claim": "Cu2S + 2Fe2(SO4)3 → 2CuSO4 + 4FeSO4 + S",
+   "v": "ok",
+   "why": "양변 원자 수가 맞는다",
+   "calc": "Cu2 Fe4 S7 O24 = Cu2 S2 O8 + Fe4 S4 O16 + S1"
+  },
+  {
+   "claim": "저품위의 기준은 대략 1% 미만",
+   "v": "open",
+   "why": "0.5% 이하라는 단정의 근거를 찾지 못해 넓혀 적었다. 교재 대조 필요"
+  }
+ ]
+}

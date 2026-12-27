@@ -1,0 +1,78 @@
+{
+ "id": "109-3-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "SeO2는 약 315℃에서 승화",
+   "v": "ok",
+   "why": "승화점 315℃로 표기",
+   "url": "https://en.wikipedia.org/wiki/Selenium_dioxide",
+   "src": "Wikipedia — Selenium dioxide"
+  },
+  {
+   "claim": "소다배소 온도 약 350~550℃",
+   "v": "fix",
+   "was": "약 500~650℃",
+   "why": "청구 범위 350~500℃, 550℃에서는 회수율이 떨어짐. Te 쪽 자료는 약 500℃",
+   "url": "https://data.epo.org/publication-server/rest/v1.2/publication-dates/19810107/patents/EP0021744NWA1/document.html",
+   "src": "EP0021744"
+  },
+  {
+   "claim": "소다배소 후 중화로 TeO2 침전, 약 pH 4.5~6",
+   "v": "fix",
+   "was": "약 pH 5~6",
+   "why": "EPA 자료는 pH 6~6.2, 다른 문헌은 pH 4.5로 제시",
+   "url": "https://archive.epa.gov/epawaste/nonhaz/industrial/special/web/pdf/id4-tel.pdf",
+   "src": "미국 EPA 텔루륨 공정 자료"
+  },
+  {
+   "claim": "가압 황산 산화침출은 Cu·Te를 녹이고 Se는 잔재에 남긴다",
+   "v": "fix",
+   "was": "가압 황산침출로 Se·Te를 직접 용해",
+   "why": "침출액의 Te는 Cu로 치환, Se는 잔재 배소로 제거",
+   "url": "https://patents.google.com/patent/US4047939",
+   "src": "US4047939"
+  },
+  {
+   "claim": "염소화 침출은 Se·Te·Au를 함께 녹인다",
+   "v": "ok",
+   "why": "HCl-Cl2, HCl-H2O2 계 침출로 설명",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2686",
+   "src": "MDPI Processes 2024 리뷰"
+  },
+  {
+   "claim": "황산 배소에서 Se는 SeO2로 휘발",
+   "v": "ok",
+   "why": "슬라임 처리법의 하나로 제시",
+   "url": "https://patents.google.com/patent/US2948591",
+   "src": "US2948591"
+  },
+  {
+   "claim": "슬라임의 Cu 함량 약 8~35%",
+   "v": "fix",
+   "was": "수~수십 %",
+   "why": "성분 범위 표와 일치. 공장에 따라 더 높은 예도 있음",
+   "url": "https://www.ije.ir/article_167894_2dbf58cab24bb49f8b69bf414e89d813.pdf",
+   "src": "IJE 2023"
+  },
+  {
+   "claim": "아셀렌산은 SO2로 환원해 Se로 회수",
+   "v": "ok",
+   "why": "SO2를 불어 넣어 Se를 침전시킴",
+   "url": "https://archive.epa.gov/epawaste/nonhaz/industrial/special/web/pdf/id4-sel.pdf",
+   "src": "미국 EPA 셀레늄 공정 자료",
+   "calc": "H2SeO3+2SO2+H2O→Se+2H2SO4: 양변 H4 Se1 S2 O8"
+  },
+  {
+   "claim": "Cu2Se + 6H2SO4 → 2CuSO4 + SeO2 + 4SO2 + 6H2O",
+   "v": "ok",
+   "why": "원자 수지가 맞음",
+   "calc": "양변 Cu 2, Se 1, S 6, H 12, O 24"
+  },
+  {
+   "claim": "황산화배소 온도 약 300~600℃",
+   "v": "open",
+   "why": "특허 검색 요약에는 500~700℃ 예도 있음. 본문 확인 못 함"
+  }
+ ]
+}

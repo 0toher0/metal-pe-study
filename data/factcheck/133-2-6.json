@@ -1,0 +1,77 @@
+{
+ "id": "133-2-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "3Fe3O4 + FeS → 10FeO + SO2",
+   "v": "ok",
+   "why": "두 논문에 같은 식이 있고 양변 원자 수도 일치",
+   "calc": "좌 Fe10 O12 S1 = 우 Fe10 O10 + S1 O2",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+   "src": "Processes (2024)"
+  },
+  {
+   "claim": "3FeS + 5O2 → Fe3O4 + 3SO2",
+   "v": "ok",
+   "why": "같은 논문의 식 (5)와 일치",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+   "src": "Processes (2024)"
+  },
+  {
+   "claim": "SiO2는 FeO를 파얄라이트로 묶어 Fe3O4로의 과산화를 막는다",
+   "v": "ok",
+   "why": "전로 용제의 주된 목적으로 설명",
+   "url": "https://www.mdpi.com/2075-4701/15/10/1070",
+   "src": "Metals (2025)"
+  },
+  {
+   "claim": "Fe3O4 융점 약 1,583~1,597℃",
+   "v": "fix",
+   "was": "약 1,600℃ 부근",
+   "why": "범위로 확인해 표기를 구체화",
+   "url": "https://en.wikipedia.org/wiki/Magnetite",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "전로 슬래그 SiO2 약 25%, 1,200℃에서 Fe/SiO2 약 2.0이 동시 포화점",
+   "v": "fix",
+   "was": "적정 범위라고만 쓰고 수치 없음",
+   "why": "순수 FeO–Fe2O3–SiO2계 기준 2.04(SiO2 27.2%). 현장 최적 25%는 별도 논문(Metals 2025)",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/32861341/CHEM_Taskinen_et_al_Copper_Matte_Converting_2018_Mineral_Processing.pdf",
+   "src": "Aalto University (2018)"
+  },
+  {
+   "claim": "저온에서는 자철광 용해도가 떨어져 노바닥과 중간층에 쌓인다",
+   "v": "ok",
+   "why": "노바닥 석출과 자철광 많은 중간층 형성을 설명",
+   "url": "https://www.mdpi.com/2075-4701/15/10/1070",
+   "src": "Metals (2025)"
+  },
+  {
+   "claim": "칼슘 페라이트 슬래그는 Cu2O–CaO–Fe2O3계이며 자철광 석출을 피한다",
+   "v": "fix",
+   "was": "Cu2O–CaO–Fe3O4계",
+   "why": "페라이트 슬래그가 산화철을 넓은 범위로 녹인다고 설명. 표기는 3가 철 산화물로 바로잡음",
+   "url": "https://patents.google.com/patent/USRE44850E1/en",
+   "src": "USRE44850E1"
+  },
+  {
+   "claim": "적당한 자철광은 내화물 위에 보호층을 만든다",
+   "v": "ok",
+   "why": "자철광 초정이 벽돌 위에 자생 라이닝을 형성한다고 설명",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/32861341/CHEM_Taskinen_et_al_Copper_Matte_Converting_2018_Mineral_Processing.pdf",
+   "src": "Aalto University (2018)"
+  },
+  {
+   "claim": "FeS에 의한 Fe3O4 환원은 흡열이라 고온이 유리하다",
+   "v": "ok",
+   "why": "표준 생성열 어림으로 큰 양의 값",
+   "calc": "10(−272)+(−297)−3(−1118)−(−100) ≈ +437 kJ (FeO −272, SO2 −297, Fe3O4 −1118, FeS −100)"
+  },
+  {
+   "claim": "파얄라이트 융점 약 1,200℃ 부근",
+   "v": "open",
+   "why": "이번에 연 자료에서 직접 확인하지 못함. 교재 대조 필요"
+  }
+ ]
+}

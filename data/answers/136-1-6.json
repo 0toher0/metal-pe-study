@@ -2,8 +2,8 @@
  "id": "136-1-6",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 공정 흐름",
-   "body": "```\n [원료 처리]                        [고로]                   [후공정]\n 분광 → 소결공장 → 소결광 ┐      노정 장입(벨리스)\n 펠렛·괴광 ───────────────┼──▶   ↓ 괴상대: 간접환원\n 원료탄 → 코크스로 → 코크스┘      ↓ 융착대: 연화·용융\n                                   ↓ 적하대\n 열풍로(약 1100~1250℃) ═══▶ 풍구 ⇒ 레이스웨이: 코크스·미분탄 연소\n                                   ↓ 노상 → 출선구 → 용선(→ 제강) / 슬래그(→ 수재·서냉)\n                           노정 가스 → 집진 → 열풍로·발전 연료\n```\n\n**핵심 반응**\n- 연소: C + ½O2 → CO (풍구 앞, 발열 — 열원·환원가스)\n- 간접환원: 3Fe2O3 + CO → 2Fe3O4 + CO2 , Fe3O4 + CO → 3FeO + CO2 , FeO + CO → Fe + CO2\n- 직접환원(solution loss 연계): FeO + C → Fe + CO (고온, 흡열)\n- 조재: CaCO3 → CaO + CO2 , CaO + SiO2 → CaSiO3 (슬래그)"
+   "body": "```\n [원료 처리]                        [고로]                   [후공정]\n 분광 → 소결공장 → 소결광 ┐      노정 장입(벨리스)\n 펠렛·괴광 ───────────────┼──▶   ↓ 괴상대: 간접환원\n 원료탄 → 코크스로 → 코크스┘      ↓ 융착대: 연화·용융\n                                   ↓ 적하대\n 열풍로(약 1100~1300℃) ═══▶ 풍구 ⇒ 레이스웨이: 코크스·미분탄 연소\n                                   ↓ 노상 → 출선구 → 용선(→ 제강) / 슬래그(→ 수재·서냉)\n                           노정 가스 → 집진 → 열풍로·발전 연료\n```\n\n**핵심 반응**\n- 연소: C + ½O2 → CO (풍구 앞, 발열 — 열원·환원가스)\n- 간접환원: 3Fe2O3 + CO → 2Fe3O4 + CO2 , Fe3O4 + CO → 3FeO + CO2 , FeO + CO → Fe + CO2\n- 직접환원(solution loss 연계): FeO + C → Fe + CO (고온, 흡열)\n- 조재: CaCO3 → CaO + CO2 , CaO + SiO2 → CaSiO3 (슬래그)"
   },
   {
    "h": "3. 투입·산출물",
-   "body": "| 구분 | 항목 | 비고(통상) |\n|---|---|---|\n| 철원 | 소결광·펠렛·괴광 | 국내는 소결광 비율이 높음 |\n| 환원재 | 코크스 + 미분탄(PCI) | 환원재비 약 500 kg/t-p 내외 |\n| 송풍 | 열풍(+산소부화) | 열풍로에서 예열 |\n| 용선 | 약 1500℃, C 약 4.5%, Si·Mn·P·S 함유 | 제강용·주물용 |\n| 슬래그 | CaO-SiO2-Al2O3-MgO계 | 시멘트 원료 등 재활용 |\n| 고로가스 | CO·CO2·N2 | 열풍로·발전 연료, 노정압 발전 |"
+   "body": "| 구분 | 항목 | 비고(통상) |\n|---|---|---|\n| 철원 | 소결광·펠렛·괴광 | 국내는 소결광 비율이 높음(약 80% 수준 사례) |\n| 환원재 | 코크스 + 미분탄(PCI) | 환원재비 약 500 kg/t-p 내외 |\n| 송풍 | 열풍(+산소부화) | 열풍로에서 예열 |\n| 용선 | 약 1450~1500℃, C 약 4~5%, Si·Mn·P·S 함유 | 제강용·주물용 |\n| 슬래그 | CaO-SiO2-Al2O3-MgO계 | 시멘트 원료 등 재활용 |\n| 고로가스 | CO·CO2·N2 | 열풍로·발전 연료, 노정압 발전 |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -51,42 +51,65 @@
  "theories": [
   {
    "name": "고로 공정",
-   "summary": "고로의 구조·원료·반응·산출물 전반.",
+   "summary": "위로 철광석과 코크스를 넣고 아래 풍구로 열풍을 분다. 내려오는 고체와 올라가는 가스가 만나 환원·용융이 이어지는 향류 반응기다.",
    "links": [
     {
-     "title": "위키백과: Blast furnace",
+     "title": "Blast furnace (Wikipedia)",
      "url": "https://en.wikipedia.org/wiki/Blast_furnace",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "고로 구조, 열풍 온도 범위, 반응식"
+    },
+    {
+     "title": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)",
+     "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "노내 온도대, 레이스웨이 온도, 코크스비 수준"
+    },
+    {
+     "title": "Nippon Steel Technical Report — 고로 조업 비교표",
+     "url": "https://www.nipponsteel.com/tech/report/nsc/pdf/38402.pdf",
+     "source": "Nippon Steel",
+     "verified": "2026-12-27",
+     "why": "고로별 환원재비·열풍온도·용선온도·소결광비 실적"
     }
    ]
   },
   {
-   "name": "선철",
-   "summary": "고로 용선(선철)의 조성과 용도.",
+   "name": "고로 내 화학반응",
+   "summary": "풍구 앞에서 생긴 CO가 올라가며 산화철을 환원하고(간접환원), 고온부에서는 탄소가 최종적으로 산소를 가져간다(직접환원).",
    "links": [
     {
-     "title": "Wikipedia — Pig iron",
+     "title": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+     "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "단계별 환원 반응식과 반응열, 슬래그 생성"
+    },
+    {
+     "title": "Direct reduction (blast furnace) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Direct_reduction_(blast_furnace)",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "직접환원과 간접환원의 열 차이"
+    }
+   ]
+  },
+  {
+   "name": "용선(선철)",
+   "summary": "고로에서 나오는 탄소 포화에 가까운 철로 대부분 제강 원료가 된다.",
+   "links": [
+    {
+     "title": "Pig iron (Wikipedia)",
      "url": "https://en.wikipedia.org/wiki/Pig_iron",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "고로 노내 구역",
-   "summary": "괴상대·융착대·적하대 등 노내 구역별 반응 — Boudouard 반응과 연계.",
-   "links": [
-    {
-     "title": "Wikipedia — Boudouard reaction",
-     "url": "https://en.wikipedia.org/wiki/Boudouard_reaction",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "선철의 탄소 함량과 용도"
     }
    ]
   }
  ],
  "pitfalls": "10점 문항이므로 흐름도 1개 + 반응식 3~4개로 압축할 것. 노내 구역 상세 → 133-2-2, 직접·간접환원 → 112-2-3 답안 참고.",
- "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
- "review_notes": "환원재비·열풍 온도·용선 조성의 통상값은 교재(제철공학 고로 개요)와 대조할 것."
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)"
 }

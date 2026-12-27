@@ -1,0 +1,78 @@
+{
+ "id": "109-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "직접제동은 저Fe 휘동석·반동석 정광에 맞는다",
+   "v": "ok",
+   "why": "저철 휘동석·반동석 정광용 단일 공정으로 소개한다.",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/65/10/65_MT-D2023014/_pdf",
+   "src": "MATERIALS TRANSACTIONS (J-STAGE)"
+  },
+  {
+   "claim": "상용 예: Głogów, Olympic Dam, Chingola",
+   "v": "fix",
+   "was": "폴란드 Głogów 등",
+   "why": "상용 제련소로 세 곳을 든다.",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/65/10/65_MT-D2023014/_pdf",
+   "src": "MATERIALS TRANSACTIONS (J-STAGE)"
+  },
+  {
+   "claim": "슬래그 Cu 약 5~10%, 별도 처리 필수",
+   "v": "fix",
+   "was": "종래 대비 수 배",
+   "why": "단일로 공정의 공통 문제로 5~10% 슬래그를 든다.",
+   "url": "https://office.journal-ams.org/index.php/AMS/article/download/2289/1059",
+   "src": "Acta Metallurgica Slovaca"
+  },
+  {
+   "claim": "조동 S 약 1% 이하(정제로에서 추가 탈황)",
+   "v": "fix",
+   "was": "S 약 0.1% 이하 목표",
+   "why": "특허는 1% 미만을 저황 조동으로 본다. 이때 슬래그 Cu가 최대 25%까지 오른다.",
+   "url": "https://patents.google.com/patent/CA2459962C/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "조업 온도 약 1,250~1,300℃",
+   "v": "ok",
+   "why": "실험 최적값 1280℃, 다른 논문은 1300℃를 쓴다.",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/65/10/65_MT-D2023014/_pdf",
+   "src": "MATERIALS TRANSACTIONS (J-STAGE)"
+  },
+  {
+   "claim": "장점: 공정 단축, 높은 생산성, 낮은 SO2 오염",
+   "v": "ok",
+   "why": "논문이 세 가지를 그대로 든다.",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/65/10/65_MT-D2023014/_pdf",
+   "src": "MATERIALS TRANSACTIONS (J-STAGE)"
+  },
+  {
+   "claim": "전로 생략으로 간헐적 비산 SO2가 연속 가스로 바뀐다",
+   "v": "ok",
+   "why": "배치 전로가 비산 SO2의 주원인이라고 설명한다.",
+   "url": "https://office.journal-ams.org/index.php/AMS/article/download/2289/1059",
+   "src": "Acta Metallurgica Slovaca"
+  },
+  {
+   "claim": "전기로 처리 후 폐슬래그 Cu 약 0.6% 이하",
+   "v": "fix",
+   "was": "수치 없음",
+   "why": "Głogów 공정의 환원 목표가 0.6% 미만이다.",
+   "url": "https://www.cmms.agh.edu.pl/public_repo/2009_3_0260.pdf",
+   "src": "CMMS (무료 PDF)"
+  },
+  {
+   "claim": "Cu2S + O2 → 2Cu + SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Cu 2=2, S 1=1, O 2=2"
+  },
+  {
+   "claim": "2Cu2S + 3O2 → 2Cu2O + 2SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Cu 4=4, S 2=2, O 6=2+4"
+  }
+ ]
+}

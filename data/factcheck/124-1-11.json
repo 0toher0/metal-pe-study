@@ -1,0 +1,66 @@
+{
+ "id": "124-1-11",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "황산법 하소 온도는 약 800~1100℃",
+   "v": "fix",
+   "was": "약 800~1000℃",
+   "why": "회전로에서 800~1100℃로 가열해 아나타제·루틸을 만든다고 나옴",
+   "url": "https://patents.google.com/patent/US5744108A/en",
+   "src": "US5744108A Thermal treatment of titanium dioxide (특허 전문)"
+  },
+  {
+   "claim": "FeTiO3 + 2H2SO4 → TiOSO4 + FeSO4 + 2H2O",
+   "v": "ok",
+   "why": "특허의 침출 반응식과 같음",
+   "url": "https://patents.google.com/patent/US8728437B2/en",
+   "src": "US8728437B2 Sulfate process (특허 전문)",
+   "calc": "좌 Fe1 Ti1 O11 H4 S2 = 우 Ti1 S1 O5 + Fe1 S1 O4 + H4 O2"
+  },
+  {
+   "claim": "TiOSO4 + 2H2O → TiO(OH)2 + H2SO4",
+   "v": "ok",
+   "why": "특허의 가수분해 반응식과 같음",
+   "url": "https://patents.google.com/patent/US8728437B2/en",
+   "src": "US8728437B2 Sulfate process (특허 전문)"
+  },
+  {
+   "claim": "Becher법은 NH4Cl 용액에서 폭기해 금속 Fe를 산화철로 제거한다",
+   "v": "ok",
+   "why": "1% 염화암모늄 용액에 공기를 불어 녹슬게 한다고 나옴",
+   "url": "https://en.wikipedia.org/wiki/Becher_process",
+   "src": "Wikipedia — Becher process"
+  },
+  {
+   "claim": "Becher법 환원 온도 약 1050~1150℃, 묽은 황산으로 Fe·Mn 세척",
+   "v": "fix",
+   "was": "온도 없음, 잔류 Fe만 제거",
+   "why": "회전로 조건과 산 세척 목적을 보탬",
+   "url": "https://repository.up.ac.za/bitstreams/1ed73eb8-cc52-477b-846c-bf282a776ee1/download",
+   "src": "일메나이트 처리법 연구·개관 (학위논문)"
+  },
+  {
+   "claim": "Benelite법은 18~20% HCl, 약 140℃로 Fe2+를 녹인다",
+   "v": "fix",
+   "was": "염산 농도·온도 없음",
+   "why": "염산 침출의 대표 조업값을 보탬",
+   "url": "https://repository.up.ac.za/bitstreams/1ed73eb8-cc52-477b-846c-bf282a776ee1/download",
+   "src": "일메나이트 처리법 연구·개관 (학위논문)"
+  },
+  {
+   "claim": "합성 루틸의 TiO2는 약 90% 이상",
+   "v": "ok",
+   "why": "Becher 90~93%, Benelite 94%로 나옴",
+   "url": "https://repository.up.ac.za/bitstreams/1ed73eb8-cc52-477b-846c-bf282a776ee1/download",
+   "src": "일메나이트 처리법 연구·개관 (학위논문)"
+  },
+  {
+   "claim": "일메나이트의 TiO2는 약 45~55%",
+   "v": "ok",
+   "why": "이론값 52.6%, 황산법 원료 45~60%로 나옴",
+   "url": "https://repository.up.ac.za/bitstreams/1ed73eb8-cc52-477b-846c-bf282a776ee1/download",
+   "src": "일메나이트 처리법 연구·개관 (학위논문)"
+  }
+ ]
+}

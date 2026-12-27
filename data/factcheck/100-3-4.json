@@ -1,0 +1,77 @@
+{
+ "id": "100-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Fe/SiO2비는 통상 약 1.5~2.0",
+   "v": "fix",
+   "why": "통상 1.5~2.0으로 나옴(1 부근 조업 예도 있어 공정별 상이)",
+   "url": "https://mdpi.com/2075-4701/12/5/857/html",
+   "src": "Effect of Sulfur Content on Copper Recovery in the Reduction Smelting Process (2022, Metals)",
+   "was": "약 1.2~2.0"
+  },
+  {
+   "claim": "슬래그 약 3.2~4.0, 매트 약 4.1~5.1 g/cm3",
+   "v": "fix",
+   "why": "매트 4.13~4.98, 슬래그 3.5~4.0(다른 논문은 3.15와 5.1)",
+   "url": "https://mdpi.com/2075-4701/12/5/857/html",
+   "src": "Effect of Sulfur Content on Copper Recovery in the Reduction Smelting Process (2022, Metals)",
+   "was": "슬래그 3.3~3.8, 매트 4.5~5.5"
+  },
+  {
+   "claim": "기계적 손실은 약 절반이라는 추정이 있다",
+   "v": "fix",
+   "why": "Rosenqvist가 약 절반으로 보았다고 인용됨",
+   "url": "https://en.wikipedia.org/wiki/Copper_extraction",
+   "src": "위키백과: Copper extraction",
+   "was": "대부분은 기계적 손실이 크다"
+  },
+  {
+   "claim": "매트 품위가 높으면 Cu2O 용해 손실이 커진다",
+   "v": "ok",
+   "why": "산소 포텐셜과 함께 산화물 손실이 증가한다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Copper_extraction",
+   "src": "위키백과: Copper extraction"
+  },
+  {
+   "claim": "SiO2를 충분히 넣어야 슬래그 층이 분리된다",
+   "v": "ok",
+   "why": "황화구리와 산화철은 섞이지만 SiO2가 있으면 층이 나뉨",
+   "url": "https://en.wikipedia.org/wiki/Copper_extraction",
+   "src": "위키백과: Copper extraction"
+  },
+  {
+   "claim": "FeS + Cu2O → Cu2S + FeO",
+   "v": "ok",
+   "why": "매트-슬래그 반응식으로 제시됨",
+   "url": "https://acris.aalto.fi/ws/portalfiles/portal/41844214/CHEM_Wan_et_al_2020_Experimental_approach_to_matte_slag.pdf",
+   "src": "Experimental approach to matte–slag reactions in flash smelting (Wan 외, 2020)"
+  },
+  {
+   "claim": "파얄라이트 융점 약 1,200℃",
+   "v": "ok",
+   "why": "1기압 융점 1477 K",
+   "url": "https://par.nsf.gov/servlets/purl/10335619",
+   "src": "Fe-FeO 산소 버퍼 열역학 논문 (철감람석 융점 인용)",
+   "calc": "1477−273 = 1204℃"
+  },
+  {
+   "claim": "3Fe3O4 + FeS → 10FeO + SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Fe 9+1=10, O 12=10+2, S 1=1"
+  },
+  {
+   "claim": "용련 슬래그의 Cu는 보통 약 1~2%",
+   "v": "ok",
+   "why": "본문 수치와 일치",
+   "url": "https://www.mdpi.com/2075-4701/11/7/1098",
+   "src": "Settling of Copper Phases in Lime Modified Iron Silicate Slag (2021, Metals)"
+  },
+  {
+   "claim": "슬래그 청정 후 Cu 약 0.5~1% 이하",
+   "v": "open",
+   "why": "이번에 연 자료에서 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

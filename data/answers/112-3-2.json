@@ -2,8 +2,8 @@
  "id": "112-3-2",
  "type": "compare",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -41,7 +41,7 @@
   },
   {
    "h": "3. 본론 — 삼투식 침출의 3가지 분류와 특징",
-   "body": "**① 현장(원위치) 침출(in-situ leaching)**\n- 광체를 채굴하지 않고 주입정으로 용매를 넣어 광체 내부를 통과시킨 후 회수정으로 침출액을 뽑아 올림\n- 대상: 투수성 있는 사암형 U 광상, 폐광 잔존 Cu 광체 등\n- 특징: 채광·운반·파쇄 비용 없음, 지표 교란 적음 / 지하수 오염 위험, 회수율 낮고 통제 어려움\n```\n  주입정        회수정\n    |  용매 ->    ^  침출액\n    v             |\n ~~~~~~~~~~~~~~~~~~~~~~~  <- 불투수층\n  [ ore body  --> --> ]   <- 광체\n ~~~~~~~~~~~~~~~~~~~~~~~  <- 불투수층\n```\n\n**② 퇴적(더미) 침출(heap / dump leaching)**\n- 채굴한 광석을 불투수 라이너(HDPE·점토) 위에 수 m 높이로 쌓고 상부에서 스프링클러·점적으로 용매 살포\n- dump: 파쇄하지 않은 극저품위 폐석을 그대로 대규모 퇴적(수개월~수년)\n- heap: 파쇄(필요시 응집)한 광석을 정형 퇴적(수주~수개월)\n- 특징: 설비 단순·대용량·저비용 / 회수율 중간, 기후(강우·동결) 영향, 기간 김\n```\n      살포 ↓ ↓ ↓ ↓\n      /'''''''''''''\\       <- 광석 더미\n     /'''''''''''''''\\\n  ==========================  <- 라이너 + 집수관\n                   └-> 침출액 집수조\n```\n\n**③ 조(통) 침출(vat leaching)**\n- 파쇄한 광석(수 mm~수십 mm)을 콘크리트·강제 조(vat)에 채우고 용매를 위에서 흘리거나 아래서 올려 침지·순환, 여러 조를 향류로 연결\n- 특징: 침출 기간이 짧고(수일) 회수율·용액 농도 높음, 조건 제어 용이 / 설비·파쇄 비용 높음, 세립분 많으면 막힘\n\n**비교표**\n\n| 항목 | 현장 침출 | 퇴적(더미) 침출 | 조(통) 침출 |\n|---|---|---|---|\n| 광석 채굴·파쇄 | 없음 | 채굴(heap은 파쇄) | 채굴·파쇄 |\n| 대상 품위 | 극저품위·잔존 광체 | 저품위 | 중품위 |\n| 침출 기간 | 매우 김 | 수주~수년 | 수일 |\n| 회수율 | 낮음·불확실 | 중간 | 높음 |\n| 설비비 | 시추·펌프 | 낮음(라이너·살포) | 높음(조·순환) |\n| 환경 위험 | 지하수 오염 | 라이너 누출 | 비교적 작음 |\n\n- 선택 기준: 품위·광체 조건 → 극저품위는 현장/덤프, 저품위는 힙, 상대적으로 고품위·소량은 조 침출"
+   "body": "**① 현장(원위치) 침출(in-situ leaching)**\n- 광체를 채굴하지 않고 주입정으로 용매를 넣어 광체 내부를 통과시킨 후 회수정으로 침출액을 뽑아 올림\n- 대상: 투수성 있는 사암형 U 광상, 폐광 잔존 Cu 광체 등\n- 특징: 채광·운반·파쇄 비용 없음, 지표 교란 적음 / 지하수 오염 위험, 회수율 낮고 통제 어려움\n```\n  주입정        회수정\n    |  용매 ->    ^  침출액\n    v             |\n ~~~~~~~~~~~~~~~~~~~~~~~  <- 불투수층\n  [ ore body  --> --> ]   <- 광체\n ~~~~~~~~~~~~~~~~~~~~~~~  <- 불투수층\n```\n\n**② 퇴적(더미) 침출(heap / dump leaching)**\n- 채굴한 광석을 쌓고 상부에서 스프링클러·점적으로 용매 살포\n- dump: 파쇄하지 않은 극저품위 폐석을 라이너 없이 천연 불투수 지반 위에 대규모 퇴적(수년 이상, 회수율 약 60%)\n- heap: 파쇄(필요시 응집)한 광석을 불투수 라이너(HDPE·점토) 위에 1단 약 10 m 이하로 정형 퇴적(수주~수년, 회수율 약 80%)\n- 특징: 설비 단순·대용량·저비용 / 회수율 중간, 기후(강우·동결) 영향, 기간 김\n```\n      살포 ↓ ↓ ↓ ↓\n      /'''''''''''''\\       <- 광석 더미\n     /'''''''''''''''\\\n  ==========================  <- 라이너 + 집수관 (heap)\n                   └-> 침출액 집수조\n```\n\n**③ 조(통) 침출(vat leaching)**\n- 파쇄한 광석(수 cm 급)을 콘크리트·강제 조(vat)에 채우고 용매를 위에서 흘리거나 아래서 올려 침지·순환, 여러 조를 향류로 연결\n- 특징: 침출 기간이 짧고(수일~수주) 회수율(최대 약 90%)·용액 농도 높음, 조건 제어 용이 / 설비·파쇄·장입 비용 높음, 세립분 많으면 막힘 → 오늘날 대부분 힙 침출로 대체\n\n**비교표**\n\n| 항목 | 현장 침출 | 퇴적(더미) 침출 | 조(통) 침출 |\n|---|---|---|---|\n| 광석 채굴·파쇄 | 없음 | 채굴(heap은 파쇄) | 채굴·파쇄 |\n| 대상 품위 | 극저품위·잔존 광체 | 저품위(dump는 극저품위) | 저~중품위 |\n| 침출 기간 | 매우 김(수년~수십 년) | 수주~수년(dump는 더 김) | 수일~수주(약 10~30일 예) |\n| 회수율 | 낮음·불확실 | dump 약 60%, heap 약 80% | 최대 약 90% |\n| 설비비 | 시추·펌프 | 낮음(라이너·살포) | 높음(조·순환) |\n| 환경 위험 | 지하수 오염 | 라이너 누출 | 비교적 작음 |\n\n- 선택 기준: 품위·광체 조건 → 극저품위는 현장/덤프, 저품위는 힙, 상대적으로 고품위·소량은 조 침출"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -66,49 +66,60 @@
  ],
  "theories": [
   {
-   "name": "퇴적 침출과 관련 침출법",
-   "summary": "Heap·dump·in-situ 침출의 개념 비교와 적용 금속.",
+   "name": "삼투식 침출의 분류와 비교",
+   "summary": "광석을 움직이지 않고 용액만 스며들게 하는 침출이다. 채굴 없이 하면 현장 침출, 쌓아서 하면 덤프·힙, 통에 담아서 하면 조 침출이며 뒤로 갈수록 비용과 회수율이 함께 오른다.",
+   "links": [
+    {
+     "title": "Aqueous Pathways: In Situ, Dump, Heap, Percolation(Vat) and Agitation Leaching (공개 교재)",
+     "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/in-situ-leaching/",
+     "source": "BCcampus Pressbooks",
+     "verified": "2026-12-27",
+     "why": "in-situ·dump·heap·vat의 구조, 기간, 회수율을 한 장에서 비교"
+    },
+    {
+     "title": "Biohydrometallurgy of Uranium – Dump, Heap and In-situ Leaching (Lecture 17)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113108055/module3/lecture17.pdf",
+     "source": "NPTEL / IISc Bangalore",
+     "verified": "2026-12-27",
+     "why": "우라늄 침출에서 방식별 기간(vat 10~30일, heap 1~2년 등)"
+    }
+   ]
+  },
+  {
+   "name": "퇴적 침출의 투수성과 누출",
+   "summary": "파쇄한 광석을 라이너 위에 쌓고 용액을 뿌린다. 세립분이 많으면 용액이 한 길로만 흐르므로 응집으로 투수성을 지킨다.",
    "links": [
     {
      "title": "Wikipedia — Heap leaching",
      "url": "https://en.wikipedia.org/wiki/Heap_leaching",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "대상 금속, 침출 기간과 회수율 범위"
     },
     {
-     "title": "Percolation, Collection and Recirculation in Heap Leaching: Hydraulic Design, Solution Chemistry Management, and System Reliability – A Critical Review (2026, JIRRS)",
+     "title": "Percolation, Collection and Recirculation in Heap Leaching – A Critical Review (2026, JIRRS)",
      "url": "https://jirrs.org.uk/jirrs/article/download/7824/7143",
      "source": "Journal International Review of Research Studies",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "적층 투과·집수·재순환 설계를 정리한 총설"
     }
    ]
   },
   {
-   "name": "습식제련 일반",
-   "summary": "침출 → 정액 → 회수의 습식제련 흐름과 침출 방식 분류.",
+   "name": "현장 침출",
+   "summary": "주입정과 회수정으로 광체 속을 통과시켜 녹인다. 채광이 없는 대신 지하수 복원이 최대 과제다.",
    "links": [
     {
-     "title": "위키백과: Hydrometallurgy",
-     "url": "https://en.wikipedia.org/wiki/Hydrometallurgy",
+     "title": "Wikipedia — In situ leach",
+     "url": "https://en.wikipedia.org/wiki/In_situ_leach",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "퇴적·조 침출 적용 사례",
-   "summary": "알루나이트 광석의 퇴적 침출과 조 침출 비교 사례.",
-   "links": [
-    {
-     "title": "PROCESSING OF ZAGLIK ALUNITE ORE BY HEAP AND TANK LEACHING (2021, Azerbaijan Chemical Journal)",
-     "url": "https://doi.org/10.32737/0005-2531-2021-2-42-49",
-     "source": "Azerbaijan Chemical Journal",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "정(井) 배치와 지하수 복원 단계"
     }
    ]
   }
  ],
- "pitfalls": "교반식·가압식은 삼투식이 아니므로 3분류에 넣으면 오답 — 정지층에 용매가 스며드는 방식만 고른다. 교반·가압 침출 → 118-3-6 답안 참고.",
+ "pitfalls": "'percolation leaching'을 조(vat) 침출만의 이름으로 쓰는 책도 있으니 개요에 정의를 먼저 밝힌다. 교반식·가압식은 삼투식이 아니므로 3분류에 넣으면 오답 — 정지층에 용매가 스며드는 방식만 고른다. 교반·가압 침출 → 118-3-6 답안 참고.",
  "books": "보유 도서 범위 밖(습식·전해) → 오른쪽 링크·원서 참고",
  "review_notes": "교재의 '삼투식 침출 3분류'가 현장·퇴적·조 침출인지(덤프와 힙을 별도로 나누는지) 확인할 것."
 }

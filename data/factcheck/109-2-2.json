@@ -1,0 +1,81 @@
+{
+ "id": "109-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Hunter 1단계는 약 200~235℃의 저온에서 TiCl4 + 2Na → TiCl2 + 2NaCl",
+   "v": "fix",
+   "why": "235℃에서 교반하며 연속 반응시킨다고 나옴(다른 리뷰는 약 200℃)",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "온도를 '비교적 저온'으로만 씀"
+  },
+  {
+   "claim": "Hunter 2단계는 약 1000℃에서 TiCl2를 Na로 환원한다",
+   "v": "fix",
+   "why": "혼합물을 1000℃ 반응용기로 옮겨 Na로 완결한다고 나옴",
+   "url": "https://www.mdpi.com/1996-1944/18/3/525",
+   "src": "Electrolytic Routes to Titanium (2025, Materials 18(3) 525)",
+   "was": "고온(NaCl 용융 부근 이상)"
+  },
+  {
+   "claim": "Hunter법은 1단법에서 2단법으로 개선됐다",
+   "v": "fix",
+   "why": "1단법은 고압과 800~877℃의 좁은 조업 온도가 문제였다고 설명됨",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "1단법 설명이 빠져 있었음"
+  },
+  {
+   "claim": "Kroll 10 t 배치는 환원·증류·냉각 각 약 4일, 합계 10일 이상",
+   "v": "fix",
+   "why": "논문에 각 4일 정도, 10일 이상으로 명시됨",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "was": "한 사이클이 수일 단위"
+  },
+  {
+   "claim": "OS법은 TiO2의 Ca 환원과 CaO 전해를 결합한 공정",
+   "v": "fix",
+   "why": "CaO-CaCl2 염에서 칼슘 열환원과 CaO 전해를 함께 한다고 설명됨",
+   "url": "https://par.nsf.gov/servlets/purl/10248468",
+   "src": "티타늄 추출·저가 제조 공정 리뷰 (2021, Journal of The Electrochemical Society 168 042502)",
+   "was": "Ca 환원 + CaCl2 전해 결합"
+  },
+  {
+   "claim": "탄소 없는 TiO2 염화는 공업 온도에서 일어나지 않는다",
+   "v": "ok",
+   "why": "ΔG° = 174,450 − 53.73T, 음이 되는 온도가 매우 높음",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)",
+   "calc": "174450/53.73 = 3247 K ≈ 2974℃"
+  },
+  {
+   "claim": "Hunter 1·2단계 식을 더하면 TiCl4 + 4Na → Ti + 4NaCl",
+   "v": "ok",
+   "why": "단계식의 합과 원자 수가 맞음",
+   "url": "https://en.wikipedia.org/wiki/Hunter_process",
+   "src": "위키백과: Hunter process",
+   "calc": "(TiCl4+2Na)+(TiCl2+2Na): Ti1 Cl4 Na4 양변 일치"
+  },
+  {
+   "claim": "Kroll 환원은 약 800~900℃, Ar 분위기, Mg 과잉 15~30%",
+   "v": "ok",
+   "why": "리뷰 본문 수치와 일치",
+   "url": "https://par.nsf.gov/servlets/purl/10248468",
+   "src": "티타늄 추출·저가 제조 공정 리뷰 (2021, Journal of The Electrochemical Society 168 042502)"
+  },
+  {
+   "claim": "진공증류는 약 1000℃",
+   "v": "ok",
+   "why": "환원조를 약 1000℃로 가열하고 진공배기한다고 나옴",
+   "url": "https://j-kirr.or.kr/articles/xml/jP9v/",
+   "src": "Production Technology of Titanium by Kroll Process (2020, 자원리싸이클링 29-4)"
+  },
+  {
+   "claim": "Hunter 제품은 침출 때 O가 혼입되기 쉽다",
+   "v": "open",
+   "why": "공개 자료에서 직접 비교 수치를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

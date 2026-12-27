@@ -8,7 +8,7 @@
  ],
  "formula": "2Bi + Ca + 2Mg → CaMg2Bi2 (고체)",
  "numbers": [
-  "도달 Bi 통상 약 0.01% 이하"
+  "도달 Bi 약 0.01% 이하 / 투입 380~500℃ → 320~380℃로 냉각해 스키밍"
  ],
  "confuse": "건식(Ca·Mg, Kroll-Betterton)과 전해정련(Betts법, Bi가 양극 슬라임) 구분",
  "recall": [

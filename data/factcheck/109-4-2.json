@@ -1,0 +1,84 @@
+{
+ "id": "109-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "MgO의 PBR은 약 0.8로 1보다 작아 막이 비보호성",
+   "v": "ok",
+   "why": "표에 0.81로 나옴",
+   "calc": "(40.30/3.58)÷(24.31/1.738)=0.805",
+   "url": "https://en.wikipedia.org/wiki/Pilling%E2%80%93Bedworth_ratio",
+   "src": "Wikipedia — Pilling–Bedworth ratio"
+  },
+  {
+   "claim": "SF6·HFC-134a·불화케톤은 MgO + MgF2 막을 만든다",
+   "v": "ok",
+   "why": "반응 생성물이 MgO와 MgF2라고 나옴",
+   "url": "https://www.mdpi.com/2075-4701/6/6/131",
+   "src": "Melt Protection of Mg-Al Based Alloys (2016, Metals)"
+  },
+  {
+   "claim": "SO2는 MgSO4·MgO·MgS를 만든다",
+   "v": "ok",
+   "why": "리뷰에 같은 생성물이 나옴",
+   "url": "https://www.mdpi.com/2075-4701/6/6/131",
+   "src": "Melt Protection of Mg-Al Based Alloys (2016, Metals)"
+  },
+  {
+   "claim": "SF6 농도는 0.5% 이하로 관리",
+   "v": "ok",
+   "why": "높은 농도에서는 HF·SO2로 분해되어 도가니를 부식. 국제마그네슘협회 권고",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  },
+  {
+   "claim": "SF6의 온난화지수는 CO2의 약 23,900배로 대체 추세",
+   "v": "ok",
+   "why": "환경보호청 자료에 100년 GWP 23,900으로 나옴",
+   "url": "https://www.epa.gov/sites/default/files/2016-02/documents/magbrochure_english.pdf",
+   "src": "Alternatives to SF6 for Magnesium Melt Protection (미국 환경보호청)"
+  },
+  {
+   "claim": "플럭스는 MgCl2 주성분에 KCl·NaCl 등을 섞은 염",
+   "v": "ok",
+   "why": "조성표가 나오고 혼입 문제로 현재 거의 쓰지 않는다고 서술",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  },
+  {
+   "claim": "Be는 약 5~30 ppm 첨가하며 독성이 있음",
+   "v": "ok",
+   "why": "첨가량과 유독성이 함께 나옴",
+   "url": "https://koreascience.or.kr/article/JAKO200805441022159.pdf",
+   "src": "마그네슘의 특징 및 용해 (2008, 한국주조공학회지)"
+  },
+  {
+   "claim": "Ca를 넣으면 CaO/CaO+MgO 층이 생겨 보호성이 커짐",
+   "v": "ok",
+   "why": "Mg–1.5Ca에서 바깥 CaO, 안쪽 혼합층 확인",
+   "url": "https://www.mdpi.com/2075-4701/6/6/131",
+   "src": "Melt Protection of Mg-Al Based Alloys (2016, Metals)"
+  },
+  {
+   "claim": "대체 불소가스는 분해 시 HF가 나올 수 있음",
+   "v": "ok",
+   "why": "시험한 대체가스 오프가스에서 HF가 검출됨",
+   "url": "https://www.epa.gov/sites/production/files/2016-02/documents/sintef_report83104.pdf",
+   "src": "SINTEF Report — SF6 대체 보호가스 평가"
+  },
+  {
+   "claim": "희석 SO2(약 1.5%)도 SF6 대체 방식",
+   "v": "ok",
+   "why": "상용 대체기술로 소개됨. 독성·설비 개조 부담",
+   "url": "https://www.epa.gov/sites/default/files/2016-02/documents/magbrochure_english.pdf",
+   "src": "Alternatives to SF6 for Magnesium Melt Protection (미국 환경보호청)"
+  },
+  {
+   "claim": "Be는 Mg–Al 합금 결정립을 크게 만들 수 있음",
+   "v": "ok",
+   "why": "고순도 Mg–Al에 소량 넣으면 결정립이 커진다고 나옴",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/17826/4/FullText.pdf",
+   "src": "Past, present and future of grain refining of magnesium castings (2019, J. Magnesium and Alloys)"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "133-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "용광로 용융물은 조연·스파이스·매트·슬래그 네 층으로 나뉜다",
+   "v": "ok",
+   "why": "EPA 보고서가 네 층을 그대로 나열하고, 스파이스·매트는 동제련소로 보낸다고 적는다.",
+   "url": "https://semspub.epa.gov/work/HQ/189775.pdf",
+   "src": "미국 EPA"
+  },
+  {
+   "claim": "층 순서는 매트(위) → 스파이스 → 조연(바닥)",
+   "v": "ok",
+   "why": "특허가 매트가 가장 가볍고 스파이스가 중간, 납이 바닥이라고 설명한다.",
+   "url": "https://patentimages.storage.googleapis.com/bd/ed/18/6072eb5accff53/US4404026.pdf",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "스파이스는 Fe·Ni·Co·Cu의 비화물·안티몬화물 상이다",
+   "v": "ok",
+   "why": "합금 원소와 As·Sb 조성을 확인했다.",
+   "url": "https://en.wikipedia.org/wiki/Speiss",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "스파이스는 Au·백금족을 강하게 끌어모은다",
+   "v": "fix",
+   "was": "농축하는 경우가 있음",
+   "why": "매트 대비 백금족은 약 1000배, 금은 약 100배로 농축된다고 나온다.",
+   "url": "https://en.wikipedia.org/wiki/Speiss",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "매트 밀도 약 4~5.3 g/cm³, 품위가 높을수록 무겁다",
+   "v": "fix",
+   "was": "약 4.5~5.5",
+   "why": "FeS 3.97, Cu2S 5.27로 주어져 상한과 하한이 모두 조금 높게 적혀 있었다.",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+   "src": "MDPI Processes"
+  },
+  {
+   "claim": "슬래그 밀도 약 3~4 g/cm³",
+   "v": "ok",
+   "why": "철규산염 슬래그 3.3~3.7, 다른 논문은 3.5~4.0으로 제시한다.",
+   "url": "https://www.mdpi.com/2227-9717/12/12/2795",
+   "src": "MDPI Processes"
+  },
+  {
+   "claim": "조연 밀도 약 10~11 g/cm³",
+   "v": "ok",
+   "why": "융점에서 액체 납 10.66 g/cm³.",
+   "url": "https://en.wikipedia.org/wiki/Lead",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "Cu2S + 2Cu2O → 6Cu + SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Cu 2+4=6, S 1=1, O 2=2"
+  },
+  {
+   "claim": "Cu2O + FeS → Cu2S + FeO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Cu 2=2, O 1=1, Fe 1=1, S 1=1"
+  },
+  {
+   "claim": "'반제품 3상' = 조금속·매트·스파이스",
+   "v": "open",
+   "why": "이 이름의 정의를 공개 자료에서 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "스파이스 비중 약 6~7.5",
+   "v": "open",
+   "why": "순서는 확인했으나 수치 근거를 찾지 못함"
+  }
+ ]
+}

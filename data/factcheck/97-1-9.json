@@ -1,0 +1,67 @@
+{
+ "id": "97-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "스파이스는 Fe·Co·Ni·Cu와 As·Sb가 결합한 용융상",
+   "v": "ok",
+   "why": "같은 정의",
+   "url": "https://en.wikipedia.org/wiki/Speiss",
+   "src": "Wikipedia — Speiss"
+  },
+  {
+   "claim": "녹는 온도는 약 1,000℃ 부근",
+   "v": "ok",
+   "why": "본문 수치",
+   "url": "https://en.wikipedia.org/wiki/Speiss",
+   "src": "Wikipedia — Speiss"
+  },
+  {
+   "claim": "층은 매트 → 스파이스 → 납 순으로 무거워진다",
+   "v": "ok",
+   "why": "매트가 가장 가볍고 스파이스가 가운데, 납이 바닥이라고 설명",
+   "url": "https://patentimages.storage.googleapis.com/bd/ed/18/6072eb5accff53/US4404026.pdf",
+   "src": "US 4,404,026 Process for separation of dross elements … molten bullion (1983, 특허)"
+  },
+  {
+   "claim": "매트 대비 Au 약 100배, 백금족 약 1,000배 농축",
+   "v": "ok",
+   "why": "본문 수치",
+   "url": "https://en.wikipedia.org/wiki/Speiss",
+   "src": "Wikipedia — Speiss"
+  },
+  {
+   "claim": "S가 부족할수록 스파이스가 생기기 쉽다",
+   "v": "ok",
+   "why": "S를 더하면 Cu가 매트로 가서 스파이스가 억제된다고 설명",
+   "url": "https://www.mdpi.com/2075-4701/12/1/74",
+   "src": "Fundamental Investigation for Processing of Pb-Cu-S-Bearing Materials (2022, Metals)"
+  },
+  {
+   "claim": "금속 비화물은 물·산과 만나 AsH3를 낼 수 있다",
+   "v": "ok",
+   "why": "비화물과 물, 비소 함유물과 산의 접촉을 발생 원인으로 듦",
+   "url": "https://inchem.org/documents/pims/chemical/pim044.htm",
+   "src": "Arsine, PIM 044 (IPCS INCHEM)"
+  },
+  {
+   "claim": "스파이스·매트는 동 제련소로 보내 처리한다",
+   "v": "fix",
+   "was": "배소 후 용련 또는 침출만 언급",
+   "why": "드로스에서 나온 매트와 스파이스를 동 제련소로 보낸다고 설명",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/c12s06.pdf",
+   "src": "AP-42 12.6 Primary Lead Smelting (1995, US EPA)"
+  },
+  {
+   "claim": "As2O3 + 3C → 2As + 3CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 As2 O3 C3 = 우 As2 + C3 O3"
+  },
+  {
+   "claim": "스파이스의 비중 수치와 배소 처리 조건",
+   "v": "open",
+   "why": "층 순서는 확인했으나 비중 수치와 배소 조건은 공개 자료에서 확인 못 함"
+  }
+ ]
+}

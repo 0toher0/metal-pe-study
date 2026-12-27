@@ -1,0 +1,87 @@
+{
+ "id": "115-4-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "분리 반응 온도는 약 700~750℃",
+   "v": "fix",
+   "was": "약 700~800℃",
+   "why": "초기 두 공장과 광산국 시험 모두 700~750℃로 조업",
+   "url": "https://www.911metallurgist.com/blog/copper-segregation-process/",
+   "src": "Copper Segregation Process (미 광산국 연구 소개)"
+  },
+  {
+   "claim": "식염 약 1~1.5%, 코크스 약 0.5~1% 첨가",
+   "v": "fix",
+   "was": "통상 수 % 이하",
+   "why": "시험에서 가장 좋은 결과를 낸 범위로 구체화",
+   "url": "https://www.911metallurgist.com/blog/copper-segregation-process/",
+   "src": "Copper Segregation Process (미 광산국 연구 소개)"
+  },
+  {
+   "claim": "TORCO 대상은 산 소비 맥석·점토가 많은 산화광과 규산동",
+   "v": "fix",
+   "was": "규산동 등 산 침출 곤란 산화광",
+   "why": "산 침출이 안 되는 주된 이유가 방해석의 산 소비와 점토 때문이라고 나옴",
+   "url": "https://www.911metallurgist.com/blog/copper-segregation-process/",
+   "src": "Copper Segregation Process (미 광산국 연구 소개)"
+  },
+  {
+   "claim": "Cu2O + 2HCl → Cu2Cl2 + H2O",
+   "v": "fix",
+   "was": "(2/3)Cu3Cl3으로 표기",
+   "why": "자료의 염화제일구리 표기 Cu2Cl2로 통일",
+   "url": "https://www.911metallurgist.com/blog/copper-segregation-process/",
+   "src": "Copper Segregation Process (미 광산국 연구 소개)",
+   "calc": "좌 Cu2 O1 H2 Cl2 = 우 Cu2 Cl2 + H2 O1"
+  },
+  {
+   "claim": "탄소 입자 표면에서 염화구리가 금속 Cu로 환원된다",
+   "v": "ok",
+   "why": "뜨거운 탄소 입자와 닿아 바로 금속 Cu로 환원된다고 나옴",
+   "url": "https://www.911metallurgist.com/blog/copper-segregation-process/",
+   "src": "Copper Segregation Process (미 광산국 연구 소개)"
+  },
+  {
+   "claim": "TORCO의 율속 단계는 염화 반응",
+   "v": "ok",
+   "why": "남아공 학회 논문 초록의 결론",
+   "url": "https://onemine.org/documents/kinetics-of-copper-segregation-by-the-torco-process",
+   "src": "Kinetics of Copper Segregation by the Torco Process (초록)"
+  },
+  {
+   "claim": "2NaCl + H2O + SiO2 → Na2SiO3 + 2HCl",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Na2 Cl2 H2 O3 Si1 = 우 Na2 Si1 O3 + H2 Cl2"
+  },
+  {
+   "claim": "LPF 침출 pH 1.5~2.0·45분, 치환 10~15분, pH 3.5~4.0",
+   "v": "fix",
+   "was": "조업 수치 없음",
+   "why": "선광 플로시트 자료의 조업값을 보탬",
+   "url": "https://www.911metallurgist.com/blog/copper-lpf-leach-precipitation-flotation-process/",
+   "src": "Copper LPF Leach Precipitation and Flotation Process"
+  },
+  {
+   "claim": "LPF는 고액분리 없이 펄프에서 침출·치환·부선한다",
+   "v": "ok",
+   "why": "펄프 상태로 전 과정을 진행하는 것을 장점으로 설명",
+   "url": "https://www.911metallurgist.com/blog/copper-lpf-leach-precipitation-flotation-process/",
+   "src": "Copper LPF Leach Precipitation and Flotation Process"
+  },
+  {
+   "claim": "분리법은 1923년 발견, LPF는 1929년 시험·1934년 실조업",
+   "v": "fix",
+   "was": "두 방법은 1950~70년대에 쓰였다",
+   "why": "더 이른 시기에 시작된 기록이 있음",
+   "url": "https://www.911metallurgist.com/blog/copper-lpf-leach-precipitation-flotation-process/",
+   "src": "Copper LPF Leach Precipitation and Flotation Process"
+  },
+  {
+   "claim": "치환의 철 과잉 소비는 Fe3+·산과의 부반응 때문",
+   "v": "open",
+   "why": "반응 원리로는 맞지만 LPF 조업 자료에서 직접 확인하지 못함"
+  }
+ ]
+}

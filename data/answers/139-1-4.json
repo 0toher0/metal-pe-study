@@ -2,8 +2,8 @@
  "id": "139-1-4",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 작업 방법",
-   "body": "```\n 노 내부(노상)                  노 외부\n ┌───────────┐  출선구(경사 약 10° 내외)\n │ 용선·슬래그 │═══════════════════▶ 출선통 → 스키머 → 용선/슬래그 분리\n │           │   ↑ 머드 버섯(mushroom)\n └───────────┘   (노내측 머드 덩어리 → 노상벽 보호)\n                 ← 개공기 드릴 비트 / 산소 랜스\n```\n- **드릴 개공**: 개공기 비트로 머드를 천공(공압·유압 회전+타격), 마지막 얇은 층은 타격으로 관통\n- **산소 랜싱**: 노상 냉각·고화물로 드릴이 통하지 않을 때 산소관으로 용융 개공(보조 수단)\n- **로드 방식(rod method)**: 폐쇄 직후 덜 굳은 머드에 강봉을 박아두었다가 다음 출선 때 뽑아 개공 — 구경 일정·시간 단축\n- 폐쇄: 출선 말기 가스·슬래그 분출 시 머드건으로 머드 충전 → 머드가 노내에서 굳으며 출선구 깊이 확보"
+   "body": "```\n 노 내부(노상)                  노 외부\n ┌───────────┐  출선구(경사 약 10° 내외)\n │ 용선·슬래그 │═══════════════════▶ 출선통 → 스키머 → 용선/슬래그 분리\n │           │   ↑ 머드 버섯(mushroom)\n └───────────┘   (노내측 머드 덩어리 → 노상벽 보호)\n                 ← 개공기 드릴 비트 / 산소 랜스\n```\n- **드릴 개공**: 개공기 비트로 머드를 천공(공압·유압 회전+타격), 마지막 얇은 층은 타격으로 관통\n- **산소 랜싱**: 노상 냉각·고화물로 드릴이 통하지 않을 때 산소관으로 용융 개공(보조 수단)\n- **로드 방식(rod method)**: 폐쇄 직후 덜 굳은 머드에 환강(강봉)을 박아두었다가 다음 출선 때 뽑아 개공 — 구경 일정·시간 단축\n- 폐쇄: 출선 말기 가스·슬래그 분출 시 머드건으로 머드 충전 → 머드가 노내에서 굳으며 출선구 깊이 확보"
   },
   {
    "h": "3. 관리 항목",
-   "body": "| 항목 | 관리 내용 |\n|---|---|\n| 출선구 깊이 | 노상벽 보호용 머드 버섯 확보, 통상 수 m 수준 유지(짧으면 노상벽 침식·위험) |\n| 출선구 각도 | 잔선량·출선 흐름 안정에 맞춘 경사 유지 |\n| 개공 구경 | 출선 속도 결정 — 과대 시 조기 분출, 과소 시 출선 지연 |\n| 출선 시간·간격 | 노내 용선·슬래그 레벨 관리(출선 지연 시 풍구 침수·노황 악화) |\n| 머드재 품질 | 충전성·소결성·내식성(무수 수지계 머드 등) |\n| 개공 중 이상 | 용선 비산·가스 분출, 개공 불능(고화물) |\n\n- 출선 시간 관계(개념): 출선 속도 ∝ 구경² × √(노내압 + 용탕 헤드)"
+   "body": "| 항목 | 관리 내용 |\n|---|---|\n| 출선구 깊이 | 노상벽 보호용 머드 버섯 확보, 통상 수 m(예: 3.5 m) 수준 유지(짧으면 노상벽 침식·조기 가스 분출) |\n| 출선구 각도 | 잔선량·출선 흐름 안정에 맞춘 경사 유지 |\n| 개공 구경 | 출선 속도 결정(예: 70 mm) — 과대 시 조기 분출, 과소 시 출선 지연 |\n| 출선 시간·간격 | 노내 용선·슬래그 레벨 관리(출선 지연 시 풍구 침수·노황 악화) |\n| 머드재 품질 | 충전성·소결성·내식성(무수 수지계 머드 등) |\n| 개공 중 이상 | 용선 비산(출선구로 송풍 가스가 새어 들어가는 것이 주원인)·가스 분출, 개공 불능(고화물) |\n\n- 출선 시간 관계(개념): 출선 속도 ∝ 구경² × √(노내압 + 용탕 헤드)"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -50,43 +50,74 @@
  ],
  "theories": [
   {
-   "name": "고로 구조와 출선",
-   "summary": "노상·출선구·출선통으로 이어지는 출선 계통 개요.",
+   "name": "출선 주기와 노상 관리",
+   "summary": "출선구를 드릴로 뚫어 출선을 시작하고, 노내 가스가 뿜어 나오면 머드건으로 막아 한 주기가 끝난다. 출선구 상태와 길이가 출선 속도와 노상 침식을 좌우한다.",
    "links": [
     {
-     "title": "위키백과: Blast furnace",
+     "title": "Importance of Hearth, Dead Man and Tapping (IspatGuru)",
+     "url": "https://www.ispatguru.com/importance-of-hearth-dead-man-and-tapping-in-blast-furnace-operation/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "개공부터 폐쇄까지의 출선 주기와 출선 속도"
+    },
+    {
+     "title": "Operation Practices and Campaign Life of a Blast Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/operation-practices-and-campaign-life-of-a-blast-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "출선구 길이가 노상 측벽 마모에 주는 영향"
+    },
+    {
+     "title": "Wikipedia — Blast furnace",
      "url": "https://en.wikipedia.org/wiki/Blast_furnace",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "출선구·출선통·스키머의 배치"
     }
    ]
   },
   {
-   "name": "출선 흐름과 출선통 손모",
-   "summary": "출선구 유출 흐름 특성과 출선통 내화물 마모 영향.",
+   "name": "출선구 머드재",
+   "summary": "머드재가 노 안쪽에 버섯 모양 덩어리를 만들어 출선구 주변 노벽을 보호한다. 좋은 머드재는 출선구를 길게 유지한다.",
    "links": [
     {
-     "title": "Flow Characteristics of a Blast Furnace Taphole Stream and Its Effects on Trough Refractory Wear. (2002, ISIJ International)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/42/3/42_3_235/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "title": "High-Performance Taphole Clay: A Key for Blast Furnace Hearth Protection and a Tool for Cost Reduction",
+     "url": "https://www.ceramicsrefractories.saint-gobain.com/de/files/2156/view",
+     "source": "Saint-Gobain 기술 자료",
+     "verified": "2026-12-27",
+     "why": "머드재 개선으로 출선구 길이를 늘린 사례"
     }
    ]
   },
   {
-   "name": "유압 개공기 적용",
-   "summary": "대형 고로에서 유압식 출선구 개공기 적용 사례.",
+   "name": "개공 방법과 출선류",
+   "summary": "드릴 개공이 기본이고, 막은 직후 환봉을 박아 두었다 뽑는 방법도 있다. 출선구로 가스가 새어 들면 출선류가 튀어 출선통 마모가 커진다.",
    "links": [
+    {
+     "title": "JPS5839711A — Opening method for tap hole of blast furnace",
+     "url": "https://patents.google.com/patent/JPS5839711A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "환봉을 박아 두었다 뽑아 개공하는 로드 방식"
+    },
+    {
+     "title": "Flow Characteristics of a Blast Furnace Taphole Stream and Its Effects on Trough Refractory Wear (2002, ISIJ International)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/42/3/42_3_235/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "출선류가 튀는 원인과 출선통 내화물 마모"
+    },
     {
      "title": "Application of Hydraulic Taphole Drill in the Large Blast Furnace (2017, Metallurgical Engineering)",
      "url": "https://pdf.hanspub.org/MEng20170100000_97396074.pdf",
      "source": "Hans Publishers (오픈액세스, 중문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "대형 고로의 유압 개공기 적용 사례"
     }
    ]
   }
  ],
  "pitfalls": "개공만 쓰지 말고 '폐쇄(머드건)–개공' 주기와 출선구 깊이 관리 의의를 함께 쓸 것. 노상·출선구 구조 → 127-3-1, 노상 냉각 → 112-1-5 답안 참고.",
  "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
- "review_notes": "출선구 깊이·경사각·개공 구경의 통상 범위와 로드 방식 명칭은 교재(제선기능장 출선 작업)와 대조할 것."
+ "review_notes": "출선구 깊이·경사각·개공 구경의 통상 범위와 머드재 종류(무수 수지계)를 교재(제선기능장 출선 작업)와 대조할 것."
 }

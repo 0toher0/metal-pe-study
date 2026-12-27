@@ -1,0 +1,73 @@
+{
+ "id": "118-4-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "T_L ≈ 1536 − 78[%C]: 0.1/0.45/0.8%C → 약 1528/1501/1474℃",
+   "v": "ok",
+   "why": "식에 대입한 계산값",
+   "calc": "1536−7.8=1528.2, 1536−35.1=1500.9, 1536−62.4=1473.6"
+  },
+  {
+   "claim": "탄소가 늘면 액상선 온도가 내려간다",
+   "v": "ok",
+   "why": "다른 공개식도 0.5%C 미만에서 73.1, 이상에서 61.5를 탄소에 곱해 뺀다",
+   "url": "https://content.steeluniversity.org/simulators/sc13/bos/help/BOS_User_Guide_EN_ver02.pdf",
+   "src": "BOS User Guide — 액상선 온도 계산식 (steeluniversity)"
+  },
+  {
+   "claim": "0.1%C 강 응고구간 약 40℃, 0.7%C급 레일강 약 100℃",
+   "v": "fix",
+   "was": "응고구간이 넓어진다고만 쓰고 수치 없음",
+   "why": "레일강 1746.15 K·1640.15 K, 0.10%C 포정온도 1493℃로 계산해 보강",
+   "calc": "1746.15−1640.15=106 K / (1537−73.1×0.1)−1493≈37℃",
+   "url": "https://www.mdpi.com/2075-4701/7/11/483",
+   "src": "Numerical Study on Solidification Behavior and Structure of Continuously Cast U71Mn Steel (2017, Metals)"
+  },
+  {
+   "claim": "표면 종크랙은 0.09~0.18%C(포정 부근)에서도 민감",
+   "v": "fix",
+   "was": "고탄소일수록 표면크랙에 민감하다고만 서술",
+   "why": "탄소 0.09~0.18% 강이 종크랙에 취약하고 변태 수축이 원인이라고 설명",
+   "url": "https://www.mdpi.com/2075-4701/8/12/982",
+   "src": "Study of the Effect of Carbon on the Contraction of Hypo-Peritectic Steels (2018, Metals)"
+  },
+  {
+   "claim": "주입온도·속도가 낮으면 탕주름 발생",
+   "v": "ok",
+   "why": "너무 낮은 온도, 또는 정상 온도라도 너무 느린 주입의 특징이라고 설명",
+   "url": "https://www.steeldata.info/macro/demo/data/300.html",
+   "src": "Rippled surface — Ingot defects (Steel Data)"
+  },
+  {
+   "claim": "주입온도가 너무 높으면 주형에 들러붙고 산화물 개재물이 는다",
+   "v": "ok",
+   "why": "고온에서는 주형 융착과 산화물, 저온에서는 스캡과 탕도 응고가 문제라고 설명",
+   "url": "https://patents.google.com/patent/US4133036A/en",
+   "src": "US4133036A Method and system for monitoring a physical condition of a medium (특허 전문)"
+  },
+  {
+   "claim": "림드강은 저탄소에서 성립하고 응고 중 CO가 발생",
+   "v": "ok",
+   "why": "탈산을 거의 하지 않아 일산화탄소가 나오고 깨끗한 림층이 생긴다고 설명",
+   "url": "https://www.ispatguru.com/deoxidation-of-steel/",
+   "src": "Deoxidation of Steel (IspatGuru)"
+  },
+  {
+   "claim": "[C] + [O] = CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 C 1, O 1 = 우 C 1, O 1"
+  },
+  {
+   "claim": "탄소가 높을수록 주입속도를 느리게 한다",
+   "v": "open",
+   "why": "고탄소·완속의 직접 기준을 공개 자료에서 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "주입속도가 빠르면 편석이 증가하는 경향",
+   "v": "open",
+   "why": "강괴 크기·주입법에 따라 달라 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

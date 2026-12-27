@@ -3,12 +3,12 @@
  "hook": "스펀지 Ti 분리 = 증기압 차(진공증류, Kroll) vs 용해도 차(침출, Hunter)",
  "core": [
   "Kroll: MgCl2 배출 + 진공증류(약 1000℃ 전후), Mg·Cl2 재생",
-  "Hunter: 파쇄 후 묽은 HCl 침출(NaCl 용해), 수세·건조",
+  "Hunter: 파쇄 후 물·묽은 HCl(약 0.5%) 침출(NaCl 용해), 수세·원심분리·진공건조",
   "침출은 O 혼입·폐액 문제, 진공증류가 주류"
  ],
  "formula": "Kroll: TiCl4 + 2Mg → Ti + 2MgCl2  /  Hunter: TiCl4 + 4Na → Ti + 4NaCl",
  "numbers": [
-  "진공증류 약 1000℃ 전후"
+  "진공증류 약 1000℃ 전후, 10 t 배치 약 90시간"
  ],
  "confuse": "Kroll은 증기압 차(진공증류), Hunter는 용해도 차(침출) — 제품 O 수준은 Hunter가 상대적으로 높음",
  "recall": [
