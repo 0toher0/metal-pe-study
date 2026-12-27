@@ -1,0 +1,66 @@
+{
+ "id": "100-1-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "고로 슬래그 기본계는 CaO–SiO2–Al2O3",
+   "v": "ok",
+   "why": "주성분을 CaO, SiO2, Al2O3로 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-03.pdf",
+   "src": "일본제철 기술보고 109호"
+  },
+  {
+   "claim": "전로 슬래그 기본계는 CaO–SiO2–FeO(–P2O5)",
+   "v": "ok",
+   "why": "전로 슬래그를 CaO–SiO2–FetO–P2O5계로 설명",
+   "url": "https://frontiersin.org/articles/10.3389/fmats.2020.602522/pdf",
+   "src": "Frontiers in Materials (2020)"
+  },
+  {
+   "claim": "고로 슬래그 염기도는 약 1.1~1.3",
+   "v": "ok",
+   "why": "본문에서 약 1.2로 유지, 대표 조성도 1.23",
+   "url": "https://www.ispatguru.com/blast-furnace-slag-and-its-role-in-furnace-operation/",
+   "src": "IspatGuru",
+   "calc": "41.7/33.8 = 1.23"
+  },
+  {
+   "claim": "전로 슬래그 염기도는 통상 약 3~4(범위 약 2~4.5)",
+   "v": "fix",
+   "was": "약 3~4",
+   "why": "대표 조성은 4.2, 문헌 범위는 2.1~3.5(CaO/(SiO2+P2O5))로 폭이 더 넓음",
+   "url": "https://www.mdpi.com/2075-4701/15/5/537",
+   "src": "Metals (2025)",
+   "calc": "45.8/11.0 = 4.16"
+  },
+  {
+   "claim": "고로 슬래그의 FeO는 통상 약 1% 미만",
+   "v": "ok",
+   "why": "대표 조성의 T.Fe 0.4%를 FeO로 환산하면 약 0.5%",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-03.pdf",
+   "src": "일본제철 기술보고 109호",
+   "calc": "0.4 × 71.85/55.85 = 0.51"
+  },
+  {
+   "claim": "전로 슬래그의 FeO는 약 10~25%",
+   "v": "ok",
+   "why": "성분 범위표의 FeO 12~25%와 맞음",
+   "url": "https://www.mdpi.com/2075-4701/15/5/537",
+   "src": "Metals (2025)"
+  },
+  {
+   "claim": "2[P] + 5(FeO) + 3(CaO) = (3CaO·P2O5) + 5[Fe]",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 P2 Fe5 Ca3 O8 = 우 Ca3 P2 O8 + Fe5"
+  },
+  {
+   "claim": "전기로 환원기 슬래그는 FeO가 낮다",
+   "v": "fix",
+   "was": "전기로 슬래그 전체를 FeO가 높다고 기재",
+   "why": "조성표에서 산화 슬래그 T.Fe 29.5%, 환원 슬래그 0.3%로 다름",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-03.pdf",
+   "src": "일본제철 기술보고 109호"
+  }
+ ]
+}

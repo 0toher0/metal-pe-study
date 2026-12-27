@@ -1,0 +1,63 @@
+{
+ "id": "139-1-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "적철광의 확산결합은 고온(약 1250~1300℃ 이상)에서 활발하고, 융액이 적은 고품위·저SiO2 원료에서 우세",
+   "v": "fix",
+   "was": "비교적 저온(약 1100~1200℃ 이하)에서 우세",
+   "why": "맥석이 많으면 확산 온도에 이르기 전에 저융점 융액이 먼저 생긴다고 설명 — 경계는 온도가 아니라 융액 유무",
+   "url": "https://www.ispatguru.com/iron-ore-sinter/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "칼슘페라이트는 약 750~1200℃ 고상 반응으로 생기고 약 1200℃에서 녹아 첫 융액이 된다",
+   "v": "ok",
+   "why": "2CaO·Fe2O3 → CaO·Fe2O3 → CaO·2Fe2O3 순서와 온도를 제시",
+   "url": "https://www.ispatguru.com/theory-and-practice-of-sintering-of-iron-ore/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "파얄라이트 융점은 약 1205℃",
+   "v": "ok",
+   "why": "FeO·SiO2 1180℃, 2FeO·SiO2 1205℃, FeO·SiO2·CaO 1223℃로 표기",
+   "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+   "src": "Dyna (2014)"
+  },
+  {
+   "claim": "확산결합 소결광은 기공이 많아 환원이 잘 되지만 그것만으로 높은 강도를 얻기 어렵다",
+   "v": "ok",
+   "why": "다공질·고피환원성, 느슨한 충전층에서는 고강도 기대 불가로 설명",
+   "url": "https://www.ispatguru.com/iron-ore-sinter/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "층 최고온도 약 1250~1350℃",
+   "v": "fix",
+   "was": "약 1250~1400℃",
+   "why": "소결층 입자가 1250~1350℃로 가열된다고 기술",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "SFCA는 1300℃를 넘으면 분해하기 시작해 적철광·자철광과 융액으로 바뀐다",
+   "v": "ok",
+   "why": "약 1185℃ 이하에서 생성 시작, 1300℃ 초과에서 분해로 기술",
+   "url": "https://www.ispatguru.com/sinter-quality-and-process-of-sintering-iron-ores/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "굵은 입자는 확산결합, 잔 입자는 슬래그(용융)결합에 유리",
+   "v": "ok",
+   "why": "논문 서론에 그대로 정리됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/6/51_6_922/_pdf",
+   "src": "ISIJ International (2011)"
+  },
+  {
+   "claim": "CaO + Fe2O3 → CaO·Fe2O3, 2FeO + SiO2 → 2FeO·SiO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Ca1 Fe2 O4 = Ca1 Fe2 O4 / Fe2 Si1 O4 = Fe2 Si1 O4"
+  }
+ ]
+}

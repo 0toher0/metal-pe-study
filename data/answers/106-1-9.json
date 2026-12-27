@@ -2,8 +2,8 @@
  "id": "106-1-9",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -29,7 +29,7 @@
   },
   {
    "h": "2. 원리",
-   "body": "**(1) 기포 내 분압 저하 효과**\n- 2[H] = H2(g),  [%H] = K_H·√P_H2\n- Ar 기포 안의 H2 분압: P_H2 = P_total × n_H2 / (n_Ar + n_H2) ≈ 0 (초기)\n- → 기포 표면에서 [H]·[N]·CO가 기포 속으로 확산·이동, 기포와 함께 배출\n\n**(2) RH 환류 구동(가스 리프트)**\n```\n  진공조 ─────────────\n   ↓ 하강관       ↑ 상승관  ← Ar 취입\n   용강 하강      기포로 밀도↓ → 용강 상승\n  ───────── 레이들 ─────────\n```\n- 환류량은 Ar 유량·침지관 지름·진공도에 따라 증가(일정 수준 이상에서 포화)"
+   "body": "**(1) 기포 내 분압 저하 효과**\n- 2[H] = H2(g),  [%H] = K_H·√P_H2\n- Ar 기포 안의 H2 분압: P_H2 = P_total × n_H2 / (n_Ar + n_H2) ≈ 0 (초기)\n- → 기포 표면에서 [H]·[N]·CO가 기포 속으로 확산·이동, 기포와 함께 배출\n\n**(2) RH 환류 구동(가스 리프트)**\n```\n  진공조 ─────────────\n   ↓ 하강관       ↑ 상승관  ← Ar 취입\n   용강 하강      기포로 밀도↓ → 용강 상승\n  ───────── 레이들 ─────────\n```\n- Ar 기포는 용강 열과 감압으로 크게 팽창(상온 → 1,600℃만으로 약 6.3배) → 부력·교반력↑\n- 환류량은 Ar 유량·침지관 지름·진공도에 따라 증가(일정 수준 이상에서 포화)"
   },
   {
    "h": "3. Ar을 취입하는 이유",
@@ -37,7 +37,7 @@
   },
   {
    "h": "4. 현장 적용·결론",
-   "body": "- 유량 과다 시 스플래시·지금 부착·온도 저하가 생기므로 진공도·처리 단계별로 Ar 유량을 최적화한다.\n- 기술사 의견: Ar은 '움직이는 힘(환류·교반)'과 '분압 0의 반응 장소'를 동시에 주는 가장 값싼 정련 수단이다."
+   "body": "- 유량 과다 시 스플래시·지금 부착·온도 저하가 생기므로 진공도·처리 단계별로 Ar 유량을 최적화한다.\n- 기술사 의견: Ar은 '움직이는 힘(환류·교반)'과 '분압 0의 반응 장소'를 동시에 주는 진공정련의 핵심 수단이다."
   }
  ],
  "keywords": [
@@ -50,38 +50,75 @@
  ],
  "theories": [
   {
-   "name": "Sieverts 법칙과 분압",
-   "summary": "가스 용해량 ∝ √분압 — Ar 기포 내 분압이 0에 가까워 탈가스가 진행되는 근거.",
+   "name": "Sieverts 법칙",
+   "summary": "수소·질소 같은 이원자 기체는 금속 속에 원자로 나뉘어 녹으므로 용해도가 분압의 제곱근에 비례한다. 압력을 100분의 1로 낮추면 평형 농도는 10분의 1이 된다.",
    "links": [
     {
      "title": "Wikipedia — Sieverts's law",
-     "url": "https://en.wikipedia.org/wiki/Sieverts%27s_law",
+     "url": "https://en.wikipedia.org/wiki/Sieverts%27_law",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "법칙의 정의와 √P가 나오는 유도"
+    },
+    {
+     "title": "Steel Degassing에 사용되는 진공 기술 (2015, 진공 이야기, 무료 PDF)",
+     "url": "https://koreascience.or.kr/article/JAKO201510254116731.pdf",
+     "source": "한국진공학회 · Korea Science",
+     "verified": "2026-12-27",
+     "why": "1,600℃ 압력별 평형 [H] 표(25.8→0.81 ppm)"
     }
    ]
   },
   {
-   "name": "진공 탈가스 설비",
-   "summary": "RH·VD에서 Ar 취입 방식.",
+   "name": "Ar 기포의 역할",
+   "summary": "기포는 열과 감압으로 크게 팽창하며 용강을 젓고, 올라가면서 녹아 있는 가스를 흡수한다. 정압 때문에 진공이 닿지 않는 깊은 용강까지 처리할 수 있게 한다.",
    "links": [
     {
-     "title": "Wikipedia — Vacuum degassing",
-     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Steelmaking Lecture 25: Fluid flow in degassing (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture25/25_6.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "기포 팽창 6.3배, 용존 가스 흡수, 순환량"
+    },
+    {
+     "title": "A Parametric Study of the Effects of Process Conditions on Dehydrogenation, Wall Shear and Slag Entrainment (2018, ISIJ International, 무료 PDF)",
+     "url": "https://strathprints.strath.ac.uk/71801/1/Karouni_etal_ISIJ2018_A_parametric_study_effects_process_conditions_dehydrogenation_wall_shear_slag_entrainment.pdf",
+     "source": "University of Strathclyde",
+     "verified": "2026-12-27",
+     "why": "기포 속 수소 분압과 탈수소 속도 해석"
     }
    ]
   },
   {
-   "name": "물질이동계수",
-   "summary": "교반이 물질이동계수를 키워 반응 속도를 높이는 원리.",
+   "name": "RH 리프트 가스",
+   "summary": "상승관에 넣은 Ar이 부력을 만들어 용강을 끌어올린다. 순환량은 리프트 가스양과 진공도가 정한다.",
    "links": [
     {
-     "title": "Wikipedia — Mass transfer coefficient",
-     "url": "https://en.wikipedia.org/wiki/Mass_transfer_coefficient",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Steelmaking Lecture 26: Recirculation degassing(RH) (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture26/26_5.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "RH 구조와 운전 순서"
+    },
+    {
+     "title": "Study on Decarburization and Mechanical Properties of Ultra-Low Carbon Steel by Enlarged Vacuum Chamber Volume (2025, Materials)",
+     "url": "https://www.mdpi.com/1996-1944/18/21/4891",
+     "source": "MDPI Materials",
+     "verified": "2026-12-27",
+     "why": "환류 가스 유량과 순환량·탈탄속도의 관계"
+    }
+   ]
+  },
+  {
+   "name": "N2 대신 Ar을 쓰는 이유",
+   "summary": "질소는 용강에 녹고 다시 빼기 어렵다. 따라서 녹지 않고 반응하지 않는 Ar이 알맞다.",
+   "links": [
+    {
+     "title": "Hydrogen and Nitrogen Control in Ladle and Casting Operations (미국 에너지부 보고서, 무료 PDF)",
+     "url": "https://www.energy.gov/sites/prod/files/2013/11/f4/casting_ops.pdf",
+     "source": "U.S. DOE",
+     "verified": "2026-12-27",
+     "why": "질소 흡수와 진공 탈질의 한계"
     }
    ]
   }

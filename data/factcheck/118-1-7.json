@@ -1,0 +1,61 @@
+{
+ "id": "118-1-7",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "경동각은 출강통식 약 45°, EBT 약 15° 안팎(자료별 12~20°)",
+   "v": "fix",
+   "was": "출강통식 약 40~45°, EBT 약 10~15°",
+   "why": "출강통식은 45°, 노저출강은 최대 15~20°로 설명. 제조사 자료는 42~45°에서 12~15°로 감소",
+   "url": "https://www.ispatguru.com/design-features-of-an-ac-electric-arc-furnace/",
+   "src": "Design Features of an AC Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "출강구는 샌드로 채워 두고, 개폐장치를 열면 샌드가 떨어지고 용강 정압으로 개공된다",
+   "v": "ok",
+   "why": "MgO·SiO2계 샌드 충전과 철정압 개공, 미개공 시 산소 개공이 본문에 나옴",
+   "url": "https://patents.google.com/patent/KR20020041059A/ko",
+   "src": "전기로의 경사형 출강구 구조 KR20020041059A (특허 전문)"
+  },
+  {
+   "claim": "EBT 절차: 약 5° 기울임 → 개공 → 출강 → 약 95%에서 빠른 복귀",
+   "v": "fix",
+   "was": "먼저 개공하고 나중에 기울이는 순서로 서술",
+   "why": "약 5° 기울인 뒤 개공하고 95%쯤에서 급히 되돌린다고 설명",
+   "url": "https://www.srfurnace.com/advantages-of-the-electric-bottom-tapping-ebt-electric-arc-furnace.html",
+   "src": "Advantages of the EBT Electric Arc Furnace (Sanrui)"
+  },
+  {
+   "claim": "출강방식 개선은 LF 부하를 줄이고 합금 수율을 높인다",
+   "v": "fix",
+   "was": "LF 정련 부하와 합금 수율을 줄이는",
+   "why": "수율은 높아져야 이득. 슬래그 없는 출강이 합금 실수율을 높인다고 설명",
+   "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+   "src": "Development of the Technology of Electric Arc Furnace Steelmaking (IspatGuru)"
+  },
+  {
+   "claim": "노저 중앙이면 CBT, 바깥쪽이면 EBT이며 EBT가 일반적",
+   "v": "ok",
+   "why": "두 방식의 정의가 그대로 나옴",
+   "url": "https://patents.google.com/patent/KR20020041059A/ko",
+   "src": "전기로의 경사형 출강구 구조 KR20020041059A (특허 전문)"
+  },
+  {
+   "claim": "EBT도 말기 와류로 슬래그가 일부 들어갈 수 있다",
+   "v": "ok",
+   "why": "EBT 부근 와류가 슬래그 유입의 원인이라고 설명",
+   "url": "https://library.e.abb.com/public/f51152175d504c6aa0fb1f75e69d4079/Electromagnetic%20Stirring%20and%20EAF%20-%20(ArcSave)%20Steel%20Times%20International%20November%20December%202020.pdf",
+   "src": "Electromagnetic Stirring and EAF (2020, Steel Times International)"
+  },
+  {
+   "claim": "CBT는 거의 기울이지 않아 말기 슬래그 차단과 잔탕 유지가 어렵고 출강구 보수가 불리하다",
+   "v": "open",
+   "why": "CBT의 정의는 확인했으나 단점은 공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "시험에서 요구하는 3가지가 Tea Spout·CBT·EBT이다",
+   "v": "open",
+   "why": "세 방식의 존재는 확인. 교재가 이 셋으로 분류하는지는 교재 대조 필요"
+  }
+ ]
+}

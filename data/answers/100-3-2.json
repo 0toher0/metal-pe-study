@@ -2,8 +2,8 @@
  "id": "100-3-2",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -33,15 +33,15 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "전로 수명 연장은 **① 손상된 부위를 열간 상태에서 메우는 보수기술**과 **② 내화물이 받는 열·슬래그 부하 자체를 줄이는 조업기술**로 접근한다.\n- 열간 분사 보수(hot gunning): 조업 중(열간) 노체의 얇아진 부위에 MgO계 보수재를 분사·부착시켜 두께를 회복\n- 무도로 출강(QDT, Quick Direct Tapping): 취련 종료 후 성분 분석 결과를 기다리지 않고 곧바로 출강하여 노내 대기 시간·재취련을 줄이는 기술"
+   "body": "전로 수명 연장은 **① 손상된 부위를 열간 상태에서 메우는 보수기술**과 **② 내화물이 받는 열·슬래그 부하 자체를 줄이는 조업기술**로 접근한다.\n- 열간 분사 보수(hot gunning): 조업 중(열간) 노체의 얇아진 부위에 MgO계 보수재를 분사·부착시켜 두께를 회복\n- 무도로 출강(QDT, Quick Direct Tapping): 취련 종료 후 측온·시료 채취를 위해 노를 눕히지 않고, 분석 결과도 기다리지 않고 곧바로 출강하여 노내 대기 시간·재취련을 줄이는 기술"
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 분사 보수의 원리**\n- 보수재(MgO·돌로마이트 골재 + 결합제)가 고온 노벽에 부딪혀 부착 → 노벽 열로 결합제 경화·소결 → 보호층 형성\n- 부착률 = (부착된 양 / 분사한 양) — 노벽 온도·분사 거리·수분량·입도에 좌우\n- 수분 증발 시 노벽 급랭 → 스폴링 위험 → 수분 최소화가 관건\n\n**(2) 대기 시간과 손상**\n- 취련 종료 후 분석 대기 중: 노가 기울어진 상태에서 슬래그가 특정 부위(트러니언·출강측)와 장시간 접촉 → 침식\n- 대기 중 온도 강하를 보상하기 위해 종점 온도를 높게 잡아야 함 → 고온 침식·내부 반응 증가\n- 종점 미적중 → 재취련: 과산화(FeO↑)·고온화 → C + (FeO) = Fe + CO 로 연와 탄소 산화 가속"
+   "body": "**(1) 분사 보수의 원리**\n- 보수재(MgO·돌로마이트 골재 + 결합제)가 고온 노벽에 부딪혀 부착 → 노벽 열로 결합제 경화·소결 → 보호층 형성\n- 부착률 = (부착된 양 / 분사한 양) — 노벽 온도·분사 거리·수분량·입도에 좌우\n- 수분이 급히 증발·팽창하면 부착력이 떨어져 박리하고 노벽도 급랭(스폴링 위험) → 수분 최소화가 관건\n\n**(2) 대기 시간과 손상**\n- 취련 종료 후 분석 대기 중: 노가 기울어진 상태에서 슬래그가 특정 부위(트러니언·출강측)와 장시간 접촉 → 침식\n- 대기 중 온도 강하를 보상하기 위해 종점 온도를 높게 잡아야 함 → 고온 침식·내부 반응 증가\n- 종점 미적중 → 재취련: 과산화(FeO↑)·고온화 → C + (FeO) = Fe + CO 로 연와 탄소 산화 가속"
   },
   {
    "h": "3. 본론 ① 열간 분사 보수기술",
-   "body": "```\n   분사재 호퍼 --> 분사기(gun) --> 호스 --> 분사 랜스\n                                             \\\n                                              \\  분사 노즐 -> 노벽 얇은 부위\n   (물 또는 화염: 습식/반건식은 노즐에서 가수, 화염용사는 O2+연료로 반용융)\n```\n\n| 방식 | 원리 | 장점 | 단점 |\n|---|---|---|---|\n| 습식(wet) 분사 | 보수재를 물과 슬러리로 혼합해 분사 | 설비 단순, 작업 쉬움 | 수분 多 → 부착률·내구성 낮음, 스폴링 위험 |\n| 반건식(semi-dry) 분사 | 건조 분체를 노즐 끝에서 가수 | 부착률·밀도 향상, 가장 일반적 | 숙련도에 따른 편차 |\n| 화염 용사(flame gunning) | MgO계 분말을 O2–연료 화염으로 반용융 분사 | 수분 없음, 치밀·고내구 | 설비·연료비, 작업 시간 |\n| 슬래그 코팅·스플래싱(보완) | 출강 후 잔류 슬래그를 노벽에 코팅(N2 비산 또는 노 경동) | 저비용, 전면 보호 | 국부 깊은 손상에는 분사 병행 필요 |\n\n**조업 포인트**\n- 레이저 두께 측정으로 얇은 부위(트러니언·장입측·출강구 주변)를 특정해 국부 집중 분사\n- 출강 직후 노벽이 고온일 때 분사(소결 촉진), 분사 후 장입 충격을 고려한 장입 순서\n- 보수재 원단위·보수 시간(가동률 손실)과 연장 수명을 비교해 보수량 결정"
+   "body": "```\n   분사재 호퍼 --> 분사기(gun) --> 호스 --> 분사 랜스\n                                             \\\n                                              \\  분사 노즐 -> 노벽 얇은 부위\n   (건식·반건식: 노즐에서 가수 / 습식: 미리 혼련 후 펌프 압송 / 화염용사: O2+프로판으로 용융)\n```\n\n| 방식 | 원리 | 장점 | 단점 |\n|---|---|---|---|\n| 건식·반건식(dry/semi-dry) 분사 | 분체를 공기로 보내 노즐 끝에서 물과 혼합 | 설비 단순, 열간 보수에 널리 사용 | 혼합 부족·수분 과다 시 기공↑ → 내구성 낮음 |\n| 습식(wet) 분사 | 미리 혼련한 재료를 펌프로 보내고 노즐에서 급결제 첨가 | 저수분·치밀 → 내구성 우수 | 혼련·압송·세척 부담, 잔재 손실 |\n| 화염 용사(flame gunning) | MgO계 분말을 O2–프로판 화염으로 (반)용융 분사 | 수분 없음, 치밀·고내구 | 설비·연료비, 작업 시간 |\n| 슬래그 코팅·스플래싱(보완) | 출강 후 잔류 슬래그를 노벽에 코팅(N2 비산 또는 노 경동) | 저비용, 전면 보호 | 국부 깊은 손상에는 분사 병행 필요 |\n\n**조업 포인트**\n- 레이저 두께 측정으로 얇은 부위(트러니언·장입측·출강구 주변)를 특정해 국부 집중 분사\n- 출강 직후 노벽이 고온일 때 분사(소결 촉진), 분사 후 장입 충격을 고려한 장입 순서\n- 보수재 원단위·보수 시간(가동률 손실)과 연장 수명을 비교해 보수량 결정"
   },
   {
    "h": "3. 본론 ② 무도로 출강(QDT)",
@@ -49,7 +49,7 @@
   },
   {
    "h": "4. 문제점 및 대책 / 최신 동향",
-   "body": "| 구분 | 문제점 | 대책 |\n|---|---|---|\n| 분사 보수 | 부착률 저하·조기 탈락 | 반건식·화염용사 적용, 수분·입도 관리, 고온 시점 분사 |\n| 분사 보수 | 보수재 원단위·보수 시간 증가 | 레이저 측정 기반 국부 분사, 스플래싱 병행 |\n| QDT | 성분 미적중 출강(규격 이탈) | 서브랜스·배가스 동적 제어 고도화, 2차정련에서 성분 보정 |\n| QDT | [P] 미확인 출강 위험 | 용선 탈인 예비처리, 종점 [P] 예측 모델 |\n\n- 동향: 레이저 스캐너 + 자동 분사 로봇, 데이터 기반 종점 예측으로 QDT 비율 확대"
+   "body": "| 구분 | 문제점 | 대책 |\n|---|---|---|\n| 분사 보수 | 부착률 저하·조기 탈락 | 습식·화염용사 적용, 수분·입도 관리, 고온 시점 분사 |\n| 분사 보수 | 보수재 원단위·보수 시간 증가 | 레이저 측정 기반 국부 분사, 스플래싱 병행 |\n| QDT | 성분 미적중 출강(규격 이탈) | 서브랜스·배가스 동적 제어 고도화, 2차정련에서 성분 보정 |\n| QDT | [P] 미확인 출강 위험 | 용선 탈인 예비처리, 종점 [P] 예측 모델 |\n\n- 동향: 레이저 스캐너 + 자동 분사 로봇, 데이터 기반 종점 예측으로 QDT 비율 확대"
   },
   {
    "h": "5. 결론(기술사 의견)",
@@ -67,49 +67,101 @@
  ],
  "theories": [
   {
-   "name": "내화물과 MgO 보수재",
-   "summary": "MgO계 염기성 내화물·보수재의 특성.",
+   "name": "열간 보수 공법",
+   "summary": "건식 분사는 노즐에서 물을 섞어 간편하지만 기공이 많아지기 쉽다. 습식은 미리 혼련해 저수분·치밀한 보수체를 만들고, 화염 용사는 산소와 프로판 화염으로 재료를 녹여 붙인다.",
    "links": [
     {
-     "title": "Wikipedia — Refractory",
-     "url": "https://en.wikipedia.org/wiki/Refractory",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Refractory repair techniques (2020, Nippon Steel Technical Report No.125)",
+     "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-16.pdf",
+     "source": "Nippon Steel 기술 보고서",
+     "verified": "2026-12-27",
+     "why": "건식·습식·화염 용사의 원리 비교"
     },
     {
-     "title": "Wikipedia — Magnesium oxide",
-     "url": "https://en.wikipedia.org/wiki/Magnesium_oxide",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Gunning repair by Mist Injection Shot (2020, Nippon Steel Technical Report No.125)",
+     "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-18.pdf",
+     "source": "Nippon Steel 기술 보고서",
+     "verified": "2026-12-27",
+     "why": "건식·습식의 기공·내구성 비교"
+    },
+    {
+     "title": "US4390166A Hot-gunning method for repairing converters (1983, 특허 전문)",
+     "url": "https://patents.google.com/patent/US4390166A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "수분 과다 시 보수재 박리"
     }
    ]
   },
   {
-   "name": "전로 조업 흐름",
-   "summary": "취련 → 측정 → 출강 흐름과 종점 제어.",
+   "name": "종점 제어와 직접 출강",
+   "summary": "서브랜스로 노를 눕히지 않고 온도와 성분을 재고, 모델로 종점을 맞추면 분석을 기다리지 않고 출강할 수 있다. 대기와 재취련이 줄어 내화물 부하가 작아진다.",
    "links": [
     {
-     "title": "Wikipedia — Basic oxygen steelmaking",
-     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "BOF Sublance Technology (Total Materia)",
+     "url": "https://www.totalmateria.com/articles/bof-sublance-technology",
+     "source": "Total Materia 기술 해설",
+     "verified": "2026-12-27",
+     "why": "서브랜스와 모델의 사이클 단축·내화물비 절감"
+    },
+    {
+     "title": "Dynamic end-point control in BOF: safe direct tapping (2006, Metallurgical Research & Technology)",
+     "url": "https://cambridge.org/core/journals/metallurgical-research-and-technology/article/abs/dynamic-endpoint-control-in-bof-through-a-fast-and-simultaneous-determination-of-the-steelslag-composition/053C0B29B03C86E2EBB46B6C6615DF9E",
+     "source": "Cambridge Core 초록",
+     "verified": "2026-12-27",
+     "why": "안전한 직접 출강을 위한 신속 분석"
     }
    ]
   },
   {
-   "name": "열충격",
-   "summary": "수분 증발·급랭에 의한 분사층·노벽 스폴링 위험.",
+   "name": "보수와 노체 수명",
+   "summary": "출강 뒤 남은 슬래그를 질소로 노벽에 뿌려 붙이고, 얇아진 곳은 내화재를 분사해 메운다. 트러니언부는 회전축 위라 슬래그 코팅이 닿기 어려워 분사 보수에 의존한다.",
    "links": [
     {
-     "title": "Wikipedia — Thermal shock",
-     "url": "https://en.wikipedia.org/wiki/Thermal_shock",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Refractory lining of a Basic Oxygen Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "스플래싱·코팅·분사 보수와 트러니언부 설명"
+    },
+    {
+     "title": "Oxygen Lance Copper Tip Position and Corrosion of MgO–C Lining in BOF (2025, Applied Sciences)",
+     "url": "https://www.mdpi.com/2076-3417/15/9/5109/html",
+     "source": "MDPI Applied Sciences",
+     "verified": "2026-12-27",
+     "why": "17,669회 조업의 두께 측정과 보수 사례"
+    },
+    {
+     "title": "US6197086B1 Minimizing slag carryover during the production of steel (특허 전문)",
+     "url": "https://patents.google.com/patent/US6197086B1/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "스플래싱 시 최대 약 3만 회 조업 언급"
+    }
+   ]
+  },
+  {
+   "name": "MgO–C 연와의 손상기구",
+   "summary": "MgO–C 연와는 슬래그 침식, 탄소 산화, MgO–C 반응, 스폴링, 마모로 닳는다. 탄소는 슬래그 침투를 막지만 스스로 산화되는 약점이 있다.",
+   "links": [
+    {
+     "title": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)",
+     "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+     "source": "Nippon Steel 기술 보고서",
+     "verified": "2026-12-27",
+     "why": "다섯 가지 손상기구와 부위별 주된 원인 표"
+    },
+    {
+     "title": "Evaluation of Factors Affecting the MgO–C Refractory Lining Degradation in a BOF (2023, Applied Sciences)",
+     "url": "https://mdpi.com/2076-3417/13/22/12473",
+     "source": "MDPI Applied Sciences",
+     "verified": "2026-12-27",
+     "why": "직접·간접 산화, MgO 용해, 재산화 치밀층"
     }
    ]
   }
  ],
  "pitfalls": "두 기술을 각각 '원리·방법·효과'로 나눠 쓰고, 둘 다 '전로 수명 연장'과 어떻게 연결되는지(보강 vs 부하 저감)를 명시해야 한다. → 동일 주제 121-4-2, 115-4-4 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "'무도로 출강'의 교재 표기(무대기·직접 출강)와 QDT 정의, 분사 보수 방식 분류(습식·반건식·화염용사)를 교재와 대조할 것."
+ "review_notes": "'무도로 출강'의 교재 정의(노를 눕히지 않음·분석 대기 생략)와 분사 보수 방식 분류(건식·반건식·습식) 명칭을 교재와 대조할 것."
 }

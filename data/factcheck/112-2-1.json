@@ -1,0 +1,81 @@
+{
+ "id": "112-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "O2 25% 부화 시 같은 보시가스량에서 연소 탄소 약 15%↑",
+   "v": "ok",
+   "why": "계산 검산",
+   "calc": "공기 2+79/21=5.76, 부화 2+75/25=5.0, 5.76/5.0=1.152; CO 2/5.76=34.7%, 2/5=40%"
+  },
+  {
+   "claim": "조업 경험치로 부화 1%p당 출선량 약 2~4% 증가",
+   "v": "fix",
+   "was": "증산 경험치가 없었음",
+   "why": "초과 산소 1%당 생산 2~4% 증가로 나옴(다른 자료는 2~2.5%)",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "산소부화는 가스량을 줄여 노정온도를 낮추고 RAFT를 높인다",
+   "v": "ok",
+   "why": "비가스량 감소로 노정온도 저하·RAFT 상승이라고 서술",
+   "url": "https://www.ispatguru.com/factors-affecting-coke-rate-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "RAFT 적정 범위 약 2000~2300℃ 전후",
+   "v": "ok",
+   "why": "목표 1950~2250℃로 제시됨. 계산 방식과 노마다 값이 달라 \"전후\"로 표기",
+   "url": "https://home.iitm.ac.in/shukla/pci-raft-digital-twin_disp.html",
+   "src": "IIT Madras"
+  },
+  {
+   "claim": "산소부화율은 통상 수 %, 12% 초과 사례도 있음",
+   "v": "fix",
+   "was": "통상 수 %~10% 안팎",
+   "why": "12%를 넘는 조업이 있다고 명시",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "산소부화의 노정온도 저하·RAFT 상승을 연료취입이 상쇄한다",
+   "v": "ok",
+   "why": "두 효과가 COG 취입으로 보상된다고 서술",
+   "url": "https://www.ispatguru.com/coke-oven-gas-injection-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "RAFT 저하는 송풍온도↑·산소부화↑·송풍습분↓로 보상한다",
+   "v": "ok",
+   "why": "세 보상 수단이 본문에 명시됨",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "연료의 RAFT 저하와 산소의 노정온도 저하가 취입 한계를 만든다",
+   "v": "ok",
+   "why": "두 저하 요인이 최대 취입량을 제한한다고 서술",
+   "url": "https://www.mdpi.com/2227-9717/8/7/771",
+   "src": "MDPI Processes (오픈액세스)"
+  },
+  {
+   "claim": "TGR-BF는 열풍 대신 산소를 불고 CO2를 뗀 노정가스를 재사용한다",
+   "v": "ok",
+   "why": "공정 정의와 일치",
+   "url": "https://www.ispatguru.com/top-gas-recycling-blast-furnace-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "H2O + C = H2 + CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 H2 O1 C1 = 우 H2 C1 O1"
+  },
+  {
+   "claim": "산소는 송풍기 흡입측 또는 냉풍관에 섞는다",
+   "v": "open",
+   "why": "공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

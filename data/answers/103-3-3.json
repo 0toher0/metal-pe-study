@@ -2,8 +2,8 @@
  "id": "103-3-3",
  "type": "calc",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -19,7 +19,7 @@
   },
   {
    "h": "4. (3) 탈인 촉진 조건 4가지",
-   "guide": "고염기도·고FeO·저온·슬래그량/교반 — 각 근거 + 그림"
+   "guide": "고염기도·적정 고FeO·저온·슬래그량/교반 — 각 근거 + 그림"
   },
   {
    "h": "5. 문제점 및 대책 / 최신 동향",
@@ -37,7 +37,7 @@
   },
   {
    "h": "2. (1) 염기도 계산",
-   "body": "**주어진 값**: (%SiO2) = 15%, (%CaO) = 45%\n\n**정의식(2원 염기도)**: B = (%CaO) / (%SiO2)\n\n**대입**: B = 45 / 15 = **3.0**\n\n**해석**\n- 전로 종점 슬래그 염기도는 통상 약 3~4 수준으로, 3.0은 탈인·탈황이 가능한 염기성 슬래그 범위의 하단~중간에 해당한다.\n- 염기도가 2 이하로 낮으면 탈인이 부진하고 MgO 연와 침식이 증가하며, 과도하게 높으면 미재화 CaO가 남아 유동성이 떨어진다.\n- 참고: P2O5·MgO를 고려한 확장 염기도(예: CaO/(SiO2+P2O5), (CaO+MgO)/SiO2)도 쓰이나, 주어진 자료로는 2원 염기도만 계산 가능하다."
+   "body": "**주어진 값**: (%SiO2) = 15%, (%CaO) = 45%\n\n**정의식(2원 염기도)**: B = (%CaO) / (%SiO2)\n\n**대입**: B = 45 / 15 = **3.0**\n\n**해석**\n- 전로 종점 슬래그 염기도는 보통 약 3~3.5 수준으로, 3.0은 탈인이 가능한 염기성 슬래그 범위의 하단에 해당한다.\n- 염기도가 2 이하로 낮으면 탈인이 부진하고, 특히 1~1.5에서 고FeO이면 MgO 연와 침식이 가장 크며, 과도하게 높으면 미재화 CaO가 남아 유동성이 떨어진다.\n- 참고: P2O5·MgO를 고려한 확장 염기도(예: CaO/(SiO2+P2O5), (CaO+MgO)/SiO2)도 쓰이나, 주어진 자료로는 2원 염기도만 계산 가능하다."
   },
   {
    "h": "3. (2) 전로 내 탈인 화학반응",
@@ -45,7 +45,7 @@
   },
   {
    "h": "4. (3) 탈인 촉진 조건 4가지",
-   "body": "| 조건 | 근거 | 조업 수단 |\n|---|---|---|\n| ① 고염기도(약 3~4) | a(CaO)↑, O²⁻ 공급으로 인산염 안정화 | 생석회 충분·조기 재화 |\n| ② 고FeO(고산화도) | 산화제 공급 + CaO 용해 촉진 | 초기 소프트 블로우, 산화철 투입 |\n| ③ 저온 | 발열 반응 → 저온에서 평형상수↑ | 초기 저온 구간 활용, 용선 예비처리 탈인 |\n| ④ 슬래그량 증가·저P 슬래그 + 교반 | 슬래그 중 인산염 활동도↓, 계면 물질이동↑ | 더블 슬래그(중간 배재), 복합취련 교반 |\n\n```\n  인 분배비 L_P = (%P)/[%P]\n   ^\n   |            . (T.Fe 높음)\n   |         .\n   |      .        . (T.Fe 낮음)\n   |   .        .\n   | .       .\n   |      .\n   +--------------------------> 염기도 (CaO/SiO2)\n       2        3        4\n   (개념도: 염기도·T.Fe↑일수록 L_P↑, 온도↑이면 전체 하향)\n```\n- 보충: 출강 시 슬래그 유입·탈산에 의한 복인 방지도 실무상 필수 조건이다."
+   "body": "| 조건 | 근거 | 조업 수단 |\n|---|---|---|\n| ① 고염기도(약 3 이상, 2.5를 넘으면 효과는 둔화) | a(CaO)↑, O²⁻ 공급으로 인산염 안정화 | 생석회 충분·조기 재화 |\n| ② 적정 고FeO(약 15~20%) | 산화제 공급 + CaO 용해 촉진(과다하면 CaO가 희석되어 오히려 불리) | 초기 소프트 블로우, 산화철 투입 |\n| ③ 저온 | 발열 반응 → 저온에서 평형상수↑ | 초기 저온 구간 활용, 용선 예비처리 탈인 |\n| ④ 슬래그량 증가·저P 슬래그 + 교반 | 슬래그 중 인산염 활동도↓, 계면 물질이동↑ | 더블 슬래그(중간 배재), 복합취련 교반 |\n\n```\n  인 분배비 L_P = (%P)/[%P]\n   ^\n   |            . (T.Fe 높음)\n   |         .\n   |      .        . (T.Fe 낮음)\n   |   .        .\n   | .       .\n   |      .\n   +--------------------------> 염기도 (CaO/SiO2)\n       2        3        4\n   (개념도: 염기도·T.Fe↑일수록 L_P↑, 온도↑이면 전체 하향)\n```\n- 보충: 출강 시 슬래그 유입·탈산에 의한 복인 방지도 실무상 필수 조건이다."
   },
   {
    "h": "5. 문제점 및 대책 / 최신 동향",
@@ -66,56 +66,83 @@
  ],
  "theories": [
   {
-   "name": "슬래그와 염기도",
-   "summary": "슬래그 구성 산화물과 염기성 슬래그의 역할.",
+   "name": "탈인 반응의 열역학",
+   "summary": "P2O5는 제강 온도에서 단독으로는 불안정해 CaO와 결합시켜 활동도를 낮춰야 한다. 발열 반응이라 저온이 유리하다.",
    "links": [
     {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "NPTEL 제강 강의 8강 — Dephosphorization: 평형",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture8/8_2.htm",
+     "source": "NPTEL (인도 공과대학 공개강의)",
+     "verified": "2026-12-27",
+     "why": "P2O5 생성 자유에너지와 활동도를 낮춰야 하는 이유"
     },
     {
-     "title": "Wikipedia — Calcium oxide",
-     "url": "https://en.wikipedia.org/wiki/Calcium_oxide",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "고염기도 슬래그 탈인 연구",
-   "summary": "MgO 포화 고염기도 CaO–FeOx–SiO2 슬래그에서 Na2O·Al2O3가 탈인에 미치는 영향.",
-   "links": [
-    {
-     "title": "The Effect of Na2O and Al2O3 on Dephosphorization of Molten Steel by High Basicity MgO Saturated CaO-FeOx-SiO2 Slag (2005, ISIJ International, 무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/45/1/45_1_12/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "산화물 안정성",
-   "summary": "P2O5가 불안정해 CaO로 고정해야 하는 이유(엘링감 도표).",
-   "links": [
+     "title": "A Review of Multi-phase Slag Refining for Dephosphorization in the Steelmaking Process (2020, Frontiers in Materials)",
+     "url": "https://www.frontiersin.org/articles/10.3389/fmats.2020.602522/full",
+     "source": "Frontiers in Materials (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "탈인 반응식과 염기도·FetO·온도 영향을 정리한 리뷰"
+    },
     {
      "title": "Wikipedia — Ellingham diagram",
      "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "산화물 안정성 비교의 원리"
     }
    ]
   },
   {
-   "name": "전로 제강",
-   "summary": "취련 단계별 슬래그 형성과 탈인 위치.",
+   "name": "탈인 촉진 조건",
+   "summary": "고염기도·산화성·저온이 기본 조건이다. FeO는 산화제이자 CaO 용해제이지만 너무 많으면 CaO를 희석하므로 최적값이 있다.",
    "links": [
+    {
+     "title": "NPTEL 제강 강의 8강 — FeO·CaO가 탈인에 미치는 영향",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture8/8_4.htm",
+     "source": "NPTEL (인도 공과대학 공개강의)",
+     "verified": "2026-12-27",
+     "why": "FeO 15~16%에서 탈인지수가 최대이고 그 이상은 감소"
+    },
+    {
+     "title": "Study on Efficient Dephosphorization in Converter Based on Thermodynamic Calculation (2023, Crystals)",
+     "url": "https://mdpi.com/2073-4352/13/7/1132",
+     "source": "MDPI Crystals (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "염기도·FetO·온도의 최적 범위 계산(FetO 약 20%)"
+    },
+    {
+     "title": "Dephosphorization of Steels (IspatGuru 기술 해설)",
+     "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "취련 시기별 P 거동, 복인, 더블슬래그"
+    }
+   ]
+  },
+  {
+   "name": "전로 슬래그의 염기도와 내화물",
+   "summary": "전로는 염기성 내화물을 쓰므로 염기성 슬래그가 필요하고 보통 염기도 3~3.5로 조업한다. MgO 포화로 라이닝을 보호한다.",
+   "links": [
+    {
+     "title": "Role of MgO in prevention of lining corrosion in basic oxygen furnaces (IspatGuru 기술 해설)",
+     "url": "https://www.ispatguru.com/89-2/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "통상 염기도 범위와 염기도·FeO에 따른 라이닝 침식"
+    },
+    {
+     "title": "The Effect of Na2O and Al2O3 on Dephosphorization of Molten Steel by High Basicity MgO Saturated CaO-FeOx-SiO2 Slag (2005, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/45/1/45_1_12/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "고염기도 MgO 포화 슬래그의 탈인에 미치는 Na2O·Al2O3 영향"
+    },
     {
      "title": "Wikipedia — Basic oxygen steelmaking",
      "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "전로 취련 공정과 슬래그 형성 개요"
     }
    ]
   }

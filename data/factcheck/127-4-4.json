@@ -1,0 +1,83 @@
+{
+ "id": "127-4-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "CO2 + C = 2CO는 ΔH 약 +172 kJ/mol의 흡열 반응",
+   "v": "ok",
+   "why": "본문에 172.4 kJ로 나옴",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "ΔG° = 0인 온도는 약 980 K(약 700℃)",
+   "v": "ok",
+   "why": "본문도 700℃ 아래는 CO2, 위는 CO가 안정하다고 설명",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+   "calc": "170,700/174.5 = 978 K = 705℃"
+  },
+  {
+   "claim": "K = x²P/(1−x)",
+   "v": "ok",
+   "why": "기체가 CO·CO2뿐일 때 분압 pCO = xP, pCO2 = (1−x)P를 대입",
+   "calc": "(xP)²/((1−x)P) = x²P/(1−x)"
+  },
+  {
+   "claim": "압력이 높을수록 평형 CO%는 낮아진다",
+   "v": "ok",
+   "why": "압력별 곡선 설명과 일치",
+   "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/illustr/sa_2_1f.html",
+   "src": "Smelting Science — Boudouard Equilibrium & Baur-Glaessner Diagram (킬 대학 강의)"
+  },
+  {
+   "claim": "1,000℃ 이상은 거의 CO, 400℃ 이하는 CO가 적다",
+   "v": "ok",
+   "why": "본문의 평형 그림 설명과 일치",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "탄소 석출은 400~600℃에서 활발하고 통기를 막는다",
+   "v": "ok",
+   "why": "400·500·600℃에서만 압력이 올랐고 500℃가 가장 심함. 700℃ 이상은 변화 없음",
+   "url": "https://www.jstage.jst.go.jp/article/isijintoverseas/4/1/4_26/_pdf",
+   "src": "Studies on Hanging in a Blast Furnace (1964, Tetsu-to-Hagané Overseas)"
+  },
+  {
+   "claim": "레이스웨이 온도 약 2,000℃ 이상, 빠져나온 가스는 CO",
+   "v": "ok",
+   "why": "최고 2,200℃까지, CO2는 과잉 탄소와 반응해 CO가 됨",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)"
+  },
+  {
+   "claim": "상부 행잉 원인은 탄소 석출과 알칼리 증기 응축",
+   "v": "fix",
+   "was": "탄소 석출과 분 발생만 적음",
+   "why": "본문은 상부 행잉의 주원인을 두 가지로 설명",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "노정 온도 약 100~350℃",
+   "v": "fix",
+   "was": "약 100~300℃",
+   "why": "노정 가스 온도는 약 120~370℃로 폭이 더 넓음",
+   "url": "https://www.ispatguru.com/blast-furnace-gas-generation-and-usage/",
+   "src": "Blast Furnace Gas Generation and Usage (IspatGuru)"
+  },
+  {
+   "claim": "행잉 조치는 송풍 온도·압력을 낮추고, 심하면 급감압해 슬립시킨다",
+   "v": "ok",
+   "why": "본문의 조치 설명과 일치",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "하부 행잉을 솔루션 로스에 의한 코크스 세립화로 설명한 부분",
+   "v": "open",
+   "why": "공개 자료는 보시·벨리의 통기 불량과 분·고염기 슬래그를 들고 있어 비중은 교재 대조 필요"
+  }
+ ]
+}

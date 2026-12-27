@@ -1,0 +1,67 @@
+{
+ "id": "124-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "벽돌 속 산화철이 촉매가 되어 약 400~700℃에서 CO가 탄소로 석출",
+   "v": "ok",
+   "why": "본문의 온도 범위·기구와 일치",
+   "url": "https://patents.google.com/patent/US2733913",
+   "src": "US2733913"
+  },
+  {
+   "claim": "2CO = C + CO2",
+   "v": "ok",
+   "why": "원자 수 검산, 온도가 내려가면 이 방향이 유리",
+   "url": "https://en.wikipedia.org/wiki/Boudouard_reaction",
+   "src": "Wikipedia — Boudouard reaction",
+   "calc": "좌 C2 O2 = 우 C1 + C1 O2"
+  },
+  {
+   "claim": "알칼리 침식 생성물은 칼실라이트(K2O·Al2O3·2SiO2)",
+   "v": "fix",
+   "was": "생성물 이름 없이 '부피 팽창 → 박리'로만 서술",
+   "why": "해체 조사에서 칼실라이트와 균열·팽창이 주요 손상 원인으로 확인됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/21/12/21_12_839/_pdf",
+   "src": "Trans. ISIJ (1981)"
+  },
+  {
+   "claim": "고로 노 수명은 통상 15년 이상",
+   "v": "ok",
+   "why": "본문 수치와 일치",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "하중연화점과 크리프 저항이 필요",
+   "v": "ok",
+   "why": "노상 내화물 요구 성질로 높은 강도, 낮은 크리프, 높은 하중연화점을 제시",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "보시·샤프트 하부 SiC계, 노상 미세기공 카본",
+   "v": "ok",
+   "why": "부위별 재질 추세와 일치",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "열전도율이 높고 열팽창이 작을수록 내열충격성이 좋음",
+   "v": "ok",
+   "why": "열충격 방지 방법으로 제시됨",
+   "url": "https://en.wikipedia.org/wiki/Thermal_shock",
+   "src": "Wikipedia — Thermal shock"
+  },
+  {
+   "claim": "노정 저온부 약 200℃, 노상 용선부 약 1,500℃",
+   "v": "open",
+   "why": "공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "요구 품질조건을 강도·화학·열충격의 3가지로 묶는 방식",
+   "v": "open",
+   "why": "출제 의도의 3가지가 교재 표현과 같은지 대조 필요"
+  }
+ ]
+}

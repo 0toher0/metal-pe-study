@@ -1,0 +1,71 @@
+{
+ "id": "106-4-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "샤프트 최대 77, 핑거 샤프트 최대 110, 버너 35~40, 교반 12~24, 후연소·EBT 각 12~15 kWh/t",
+   "v": "ok",
+   "why": "본문에 정리된 절감량(답안에 추가)",
+   "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+   "src": "Development of the Technology of Electric Arc Furnace Steelmaking (IspatGuru)"
+  },
+  {
+   "claim": "버킷 예열은 약 40~60 kWh/t",
+   "v": "ok",
+   "why": "본문 수치와 일치(답안에 추가)",
+   "url": "https://www.ispatguru.com/consteel-electric-arc-furnace-process/",
+   "src": "Consteel Electric Arc Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "포밍으로 10~30 kWh/t 절감",
+   "v": "ok",
+   "why": "초록의 절감 범위. 다른 자료의 6~8과 합쳐 6~30으로 표기",
+   "url": "http://journals.pan.pl/Content/85171/PDF/10172%20Volume55%20Issue1-11%20paper.pdf",
+   "src": "Energy Saving Effect of Slag Foaming by Carbonate Additions in EAF Process (2010, Archives of Metallurgy and Materials, 무료 PDF)"
+  },
+  {
+   "claim": "고철 예열 100℃당 약 14~19 kWh/t",
+   "v": "ok",
+   "why": "철의 비열 0.5~0.7 kJ/kg·K로 계산",
+   "calc": "0.5×100/3.6=13.9, 0.7×100/3.6=19.4"
+  },
+  {
+   "claim": "CO 후연소의 발열이 C → CO보다 큼",
+   "v": "ok",
+   "why": "생성열로 비교",
+   "calc": "−283 / −110.5 kJ/mol = 2.56배"
+  },
+  {
+   "claim": "CH4 + 2O2 → CO2 + 2H2O",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "C 1=1, H 4=4, O 4=2+2"
+  },
+  {
+   "claim": "DC 전기로는 플리커와 전극 소모를 줄임",
+   "v": "ok",
+   "why": "플리커가 교류의 약 절반이라고 설명",
+   "url": "https://www.ispatguru.com/dc-electric-arc-furnace/",
+   "src": "DC Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "수냉 패널은 열손실과 누수 위험이 있음",
+   "v": "ok",
+   "why": "장점과 함께 단점으로 나옴",
+   "url": "https://www.ispatguru.com/electric-arc-furnace-cooling-system/",
+   "src": "Electric Arc Furnace Cooling System (IspatGuru)"
+  },
+  {
+   "claim": "열간 DRI 장입으로 에너지 절감",
+   "v": "ok",
+   "why": "600℃ 이상 장입 시 16~20% 감소로 나옴",
+   "url": "https://www.ispatguru.com/use-of-direct-reduced-iron-in-electric-arc-furnace/",
+   "src": "Use of Direct Reduced Iron in Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "전력원단위 통상 약 350~450 kWh/t",
+   "v": "open",
+   "why": "위키의 약 440, 고철 100% 조업 350 사례는 확인했으나 범위로 명시한 자료는 없음"
+  }
+ ]
+}

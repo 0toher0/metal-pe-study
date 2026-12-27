@@ -1,0 +1,68 @@
+{
+ "id": "133-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "연연주 수는 로트 크기, SEN 수명, 노즐 막힘 등으로 제한된다",
+   "v": "ok",
+   "why": "4.4절 설명과 일치",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-04.pdf",
+   "src": "일본제철 연속주조 기술의 역사와 현황 (2013, Nippon Steel Technical Report No.104)"
+  },
+  {
+   "claim": "SEN 수명이 한계일 때 턴디시와 함께 주조를 멈추지 않고 교환했다",
+   "v": "ok",
+   "why": "플라잉 교환 사례와 일치",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-04.pdf",
+   "src": "일본제철 연속주조 기술의 역사와 현황 (2013, Nippon Steel Technical Report No.104)"
+  },
+  {
+   "claim": "턴디시 교환 없이 주조 중 SEN만 교환하는 방법이 실용화됐다",
+   "v": "ok",
+   "why": "나고야제철소 사례와 일치",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-04.pdf",
+   "src": "일본제철 연속주조 기술의 역사와 현황 (2013, Nippon Steel Technical Report No.104)"
+  },
+  {
+   "claim": "양산강은 10~15차지 대로트로 연속 주조한 예가 있다",
+   "v": "ok",
+   "why": "본문 수치 확인(답안에 추가)",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-04.pdf",
+   "src": "일본제철 연속주조 기술의 역사와 현황 (2013, Nippon Steel Technical Report No.104)"
+  },
+  {
+   "claim": "턴디시는 레이들 교환 중 저장조로 용강을 공급해 연연주를 가능하게 한다",
+   "v": "ok",
+   "why": "본문 설명과 일치",
+   "url": "https://www.ispatguru.com/tundish-metallurgy-2/",
+   "src": "Tundish Metallurgy (IspatGuru)"
+  },
+  {
+   "claim": "레이들 교환·개시·말기에 용강 재산화와 슬래그 혼입이 심하다",
+   "v": "ok",
+   "why": "비정상 구간의 오염 설명과 일치",
+   "url": "https://www.ispatguru.com/tundish-metallurgy-2/",
+   "src": "Tundish Metallurgy (IspatGuru)"
+  },
+  {
+   "claim": "노즐 막힘 대책으로 Ca 처리, 무산화 주조를 쓴다",
+   "v": "ok",
+   "why": "리뷰 본문과 일치. 단 Ca는 적정량 제어가 필요",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-376/_pdf",
+   "src": "Formation and Prevention of Nozzle Clogging during the Continuous Casting of Steels: A Review (2023, ISIJ International)"
+  },
+  {
+   "claim": "주조 중 폭 변경으로 폭이 다른 슬래브를 이어 주조하고 실수율을 높인다",
+   "v": "ok",
+   "why": "특허 본문과 일치",
+   "url": "https://patents.google.com/patent/JPH07214267A/en",
+   "src": "JPH07214267A — 연속주조 폭 변경 제어 방법 (특허)"
+  },
+  {
+   "claim": "레이들 1개당 개시·종료 손실은 W_loss/N",
+   "v": "ok",
+   "why": "1회 고정 손실을 N으로 나눔",
+   "calc": "N=2→W/2, N=10→W/10 (5분의 1)"
+  }
+ ]
+}

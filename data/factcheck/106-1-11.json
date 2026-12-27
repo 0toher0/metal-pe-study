@@ -1,0 +1,74 @@
+{
+ "id": "106-1-11",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "금속화율은 가스계 약 92~96%, 석탄계 88~90%",
+   "v": "fix",
+   "was": "통상 약 90~95%",
+   "why": "제품별 표의 값과 범위가 달라 공정을 나눠 표기",
+   "url": "https://www.ispatguru.com/direct-reduced-iron/",
+   "src": "Direct Reduced Iron (IspatGuru)"
+  },
+  {
+   "claim": "HBI 밀도는 약 5 g/cm³ 이상",
+   "v": "ok",
+   "why": "최소 5 g/cc로 나옴",
+   "url": "https://www.ispatguru.com/direct-reduced-iron/",
+   "src": "Direct Reduced Iron (IspatGuru)"
+  },
+  {
+   "claim": "가스계 DRI의 C는 약 1~4%, 겉보기 밀도 3.4~3.6",
+   "v": "ok",
+   "why": "규격 표의 값과 일치",
+   "url": "https://www.ispatguru.com/use-of-direct-reduced-iron-in-electric-arc-furnace/",
+   "src": "Use of Direct Reduced Iron in Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "맥석은 약 3~8%",
+   "v": "fix",
+   "was": "수 %",
+   "why": "규격 표 3.9~8.4%, Midrex 자료 3~5%를 함께 반영",
+   "url": "https://www.ispatguru.com/use-of-direct-reduced-iron-in-electric-arc-furnace/",
+   "src": "Use of Direct Reduced Iron in Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "DRI는 잔류원소가 거의 없고 질소도 낮춤",
+   "v": "ok",
+   "why": "장점 목록과 질소 감소 설명에 나옴",
+   "url": "https://www.ispatguru.com/use-of-direct-reduced-iron-in-electric-arc-furnace/",
+   "src": "Use of Direct Reduced Iron in Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "DRI 장입은 전력 수요가 크고 수율이 87~92%로 낮음",
+   "v": "ok",
+   "why": "고철 장입(90~94%)과 비교한 설명(답안에 추가)",
+   "url": "https://www.mdpi.com/2227-9717/9/2/402",
+   "src": "Process Improvements for Direct Reduced Iron Melting in the Electric Arc Furnace with Emphasis on Slag Operation (2021, Processes)"
+  },
+  {
+   "claim": "HBI는 재산화가 느려 해상 운송에 적합",
+   "v": "ok",
+   "why": "밀도가 높아 재산화 속도와 미분이 줄어든다고 설명",
+   "url": "https://www.midrex.com/tech-article/the-versatile-obm-ore-based-metallic-part-1-everything-you-ever-wanted-to-know-about-direct-reduced-iron-but-were-afraid-to-ask/",
+   "src": "The Versatile OBM Part 1 — 직접환원철 해설 (Midrex)"
+  },
+  {
+   "claim": "Fe2O3 + 3CO = 2Fe + 3CO2, Fe2O3 + 3H2 = 2Fe + 3H2O",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "O 3+3=6=3×2 / O 3=3, H 6=6"
+  },
+  {
+   "claim": "잔존 FeO의 탄소 환원은 흡열",
+   "v": "ok",
+   "why": "생성열로 계산하면 양의 값",
+   "calc": "FeO+C→Fe+CO: −110.5+272=+161 kJ/mol"
+  },
+  {
+   "claim": "고철 대비 가격·공급 불안정, HBI 성형비 추가",
+   "v": "open",
+   "why": "시점에 따라 달라지며 근거 자료를 확인하지 않음"
+  }
+ ]
+}

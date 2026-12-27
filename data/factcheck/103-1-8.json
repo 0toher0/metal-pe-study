@@ -1,0 +1,72 @@
+{
+ "id": "103-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "버킷 예열(350~450℃)로 약 40~60 kWh/t, 샤프트식은 최대 77~110 kWh/t 절감",
+   "v": "fix",
+   "was": "통상 수십 kWh/t 안팎",
+   "why": "근거 수치로 구체화함. 샤프트식은 100을 넘는 보고도 있음",
+   "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+   "src": "Development of the Technology of Electric Arc Furnace Steelmaking (IspatGuru)"
+  },
+  {
+   "claim": "350~450℃ 예열로 전력 40~60 kWh/t 감소",
+   "v": "ok",
+   "why": "본문 수치와 일치",
+   "url": "https://www.ispatguru.com/consteel-electric-arc-furnace-process/",
+   "src": "Consteel Electric Arc Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "전극 0.3~0.36 kg/t, 내화물 0.9~1.4 kg/t, 시간 5~8분 감소",
+   "v": "ok",
+   "why": "강의 자료의 예열 이점 항목과 일치(답안에 추가)",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture16/16_5.htm",
+   "src": "NPTEL 제강 강의 16 — 고철 예열과 전기로 에너지 수지"
+  },
+  {
+   "claim": "배가스 손실은 전체 에너지의 약 20%",
+   "v": "ok",
+   "why": "강의 자료의 에너지 수지 설명(답안에 추가)",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture16/16_5.htm",
+   "src": "NPTEL 제강 강의 16 — 고철 예열과 전기로 에너지 수지"
+  },
+  {
+   "claim": "예열하면 수분과 기름이 제거됨",
+   "v": "ok",
+   "why": "예열실에서 열을 가해 수분·기름을 없앤다고 설명",
+   "url": "https://www.osti.gov/servlets/purl/10107741",
+   "src": "Ferrous Scrap Preheating System, Phase 2 Final Report (미국 에너지부 보고서, 무료 PDF)"
+  },
+  {
+   "claim": "고철의 수분은 용강 수소의 공급원",
+   "v": "ok",
+   "why": "젖은 고철의 물이 용강에서 분해되어 수소로 흡수된다고 설명",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)"
+  },
+  {
+   "claim": "CO + ½O2 = CO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "C 1=1, O 1+1=2"
+  },
+  {
+   "claim": "예열 시 고철 산화와 부착이 문제",
+   "v": "ok",
+   "why": "예열 온도와 함께 산화율이 오르는 것을 실험으로 다룸",
+   "url": "https://j-kirr.or.kr/articles/pdf/7R0J/kirr-2023-032-04-4.pdf",
+   "src": "배가스 예열형 전기로(ECOARC)의 고철 예열 온도·산화 연구 (2023, 자원리싸이클링, 무료 PDF)"
+  },
+  {
+   "claim": "다이옥신 대책으로 배가스 급랭과 활성탄 흡착",
+   "v": "open",
+   "why": "본문을 열어 확인한 무료 자료가 없음 — 교재 대조"
+  },
+  {
+   "claim": "냉고철 장입 시의 플리커가 줄어듦",
+   "v": "open",
+   "why": "정량 근거를 찾지 못함 — 교재 대조"
+  }
+ ]
+}

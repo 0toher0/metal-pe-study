@@ -1,0 +1,53 @@
+{
+ "id": "124-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "탈산은 탈산제 용해·균일화 → 핵생성 → 성장 → 제거 순으로 진행",
+   "v": "ok",
+   "why": "강의 자료의 단계 순서와 일치",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_5.htm",
+   "src": "NPTEL 제강 강의 24강 — Kinetics of Deoxidation"
+  },
+  {
+   "claim": "용존 산소가 낮아도 탈산생성물을 제거해야 총산소가 낮아진다",
+   "v": "ok",
+   "why": "총산소는 용존 산소와 생성물 속 산소의 합으로 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_5.htm",
+   "src": "NPTEL 제강 강의 24강 — Kinetics of Deoxidation"
+  },
+  {
+   "claim": "용해·균일화는 교반에 좌우되며 수 초로 볼 수 없다",
+   "v": "fix",
+   "was": "①~③은 수 초 단위로 빠르다",
+   "why": "가스 교반 레이들에서 Al·O 혼합시간이 약 130초로 계산됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/7/48_7_891/_pdf",
+   "src": "A CFD-based Nucleation-growth-removal Model for Inclusion Behavior in a Gas-agitated Ladle during Molten Steel Deoxidation (2008, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "부상속도는 생성물 크기의 제곱에 비례한다",
+   "v": "ok",
+   "why": "Stokes 식 설명에 크기 제곱 비례로 명시됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_6.htm",
+   "src": "NPTEL 제강 강의 24강 — 탈산생성물의 부상과 슬래그 흡수"
+  },
+  {
+   "claim": "액상 생성물은 고상보다 합체가 쉽다",
+   "v": "ok",
+   "why": "생성물 상태가 성장을 좌우한다고 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_5.htm",
+   "src": "NPTEL 제강 강의 24강 — Kinetics of Deoxidation"
+  },
+  {
+   "claim": "2[Al] + 3[O] = Al2O3",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Al2 O3 = 우 Al2 O3"
+  },
+  {
+   "claim": "교재가 말하는 탈산 5단계의 명칭",
+   "v": "open",
+   "why": "공개 강의 자료는 반응을 따로 세지 않고 네 묶음으로 설명함 — 교재 대조 필요"
+  }
+ ]
+}

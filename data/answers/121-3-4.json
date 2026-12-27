@@ -2,8 +2,8 @@
  "id": "121-3-4",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 슬래그 탈황 반응**\n- 분자식: (CaO) + [S] = (CaS) + [O]\n- Al 탈산 동시 진행: 3(CaO) + 3[S] + 2[Al] = 3(CaS) + (Al2O3)\n- 이온식: (O²⁻) + [S] = (S²⁻) + [O]\n\n**(2) 황 분배비**\n- Ls = (%S) / [%S] — 슬래그 염기도↑(CaO 활동도↑), 산소 포텐셜↓(슬래그 FeO+MnO↓, 용존 [O]↓), 온도↑일수록 커진다.\n- 따라서 LF 슬래그는 **고염기도 CaO-Al2O3계, (FeO+MnO) 통상 약 1% 이하**를 목표로 '환원성'으로 만든다.\n\n**(3) 승온**\n- 아크 열 → 슬래그·용강 상부 → 교반으로 전체 전달. 슬래그로 아크를 감싸(서브머지드 아크) 내화물 손상과 열손실을 줄인다."
+   "body": "**(1) 슬래그 탈황 반응**\n- 분자식: (CaO) + [S] = (CaS) + [O]\n- Al 탈산 동시 진행: 3(CaO) + 3[S] + 2[Al] = 3(CaS) + (Al2O3)\n- 이온식: (O²⁻) + [S] = (S²⁻) + [O]\n\n**(2) 황 분배비**\n- Ls = (%S) / [%S] — 슬래그 염기도↑(CaO 활동도↑), 산소 포텐셜↓(슬래그 FeO+MnO↓, 용존 [O]↓)일수록 커진다. Al과 함께 일어나는 탈황은 발열이라 평형은 고온이 유리하지 않으며, 고온의 이점은 슬래그 유동성·CaO 용해·반응속도이다.\n- 따라서 LF 슬래그는 **고염기도 CaO-Al2O3계, (FeO+MnO) 약 1% 이하**를 목표로 '환원성'으로 만든다(예: CaO 45~55, Al2O3 25~30, SiO2 10 미만, MgO 6~8%).\n\n**(3) 승온**\n- 아크 열 → 슬래그·용강 상부 → 교반으로 전체 전달. 슬래그로 아크를 감싸(서브머지드 아크) 내화물 손상과 열손실을 줄인다."
   },
   {
    "h": "3. 본론 — 목적과 조업방법",
-   "body": "**(1) 목적**\n- ① 승온·온도 조정(연주 목표 온도 적중, 출강 온도 저감 가능)\n- ② 탈황(극저S강)\n- ③ 탈산·개재물 제어(Al 탈산, Ca 처리)\n- ④ 성분 미세조정(합금 트리밍)\n- ⑤ 균질화(온도·성분)\n- ⑥ 생산 완충(1차 노·연주 간 시간 조정)\n\n**(2) 설비 개략**\n```\n        전극(3상) ║║║     ← 합금·플럭스 투입\n     ┌─────── 노개(수냉) ───────┐\n     │  ~~~ 환원 슬래그 ~~~      │ ← 아크를 슬래그로 감쌈\n     │       용강               │\n     │            ↑↑ Ar 기포    │\n     └────────[다공 플러그]─────┘  레이들(대차)\n```\n\n**(3) 조업 단계**\n\n| 단계 | 작업 | 관리 포인트 |\n|---|---|---|\n| ① 도착·측정 | 온도·성분·슬래그 상태 측정, Ar 교반 시작 | 출강 슬래그 유출량(FeO·P 유입) |\n| ② 조재(슬래그 형성) | 생석회·형석 또는 Al2O3계 플럭스 투입 | 염기도·유동성 확보 |\n| ③ 슬래그 탈산 | Al·CaC2·FeSi 등을 슬래그 위에 투입 | (FeO+MnO) 저감 → 환원성 슬래그 |\n| ④ 승온 | 아크 가열(통상 약 3~5 ℃/min 수준), 탭 전압·전류 선택 | 서브머지드 아크, 전극 승강 제어 |\n| ⑤ 탈황 | 강교반으로 슬래그-메탈 반응 촉진 | Ar 유량↑, 시간 |\n| ⑥ 성분 조정 | 합금철 트리밍, 분석 후 보정 | 실수율, 목표 범위 적중 |\n| ⑦ Ca 처리 | CaSi 등 코어드 와이어 투입 | Al2O3 → 저융점 칼슘알루미네이트(노즐 막힘 방지) |\n| ⑧ 약교반(soft bubbling) | 저유량 Ar로 개재물 부상 | 탕면 노출(재산화) 방지 |\n| ⑨ 출발 | 최종 온도·성분 확인 후 연주 이송 | 연주 일정 연동 |"
+   "body": "**(1) 목적**\n- ① 승온·온도 조정(연주 목표 온도 적중, 출강 온도 저감 가능)\n- ② 탈황(극저S강)\n- ③ 탈산·개재물 제어(Al 탈산, Ca 처리)\n- ④ 성분 미세조정(합금 트리밍)\n- ⑤ 균질화(온도·성분)\n- ⑥ 생산 완충(1차 노·연주 간 시간 조정)\n\n**(2) 설비 개략**\n```\n        전극(3상) ║║║     ← 합금·플럭스 투입\n     ┌─────── 노개(수냉) ───────┐\n     │  ~~~ 환원 슬래그 ~~~      │ ← 아크를 슬래그로 감쌈\n     │       용강               │\n     │            ↑↑ Ar 기포    │\n     └────────[다공 플러그]─────┘  레이들(대차)\n```\n\n**(3) 조업 단계**\n\n| 단계 | 작업 | 관리 포인트 |\n|---|---|---|\n| ① 도착·측정 | 온도·성분·슬래그 상태 측정, Ar 교반 시작 | 출강 슬래그 유출량(FeO·P 유입) |\n| ② 조재(슬래그 형성) | 생석회·형석 또는 Al2O3계 플럭스 투입 | 염기도·유동성 확보 |\n| ③ 슬래그 탈산 | Al·CaC2·FeSi 등을 슬래그 위에 투입 | (FeO+MnO) 저감 → 환원성 슬래그 |\n| ④ 승온 | 아크 가열(보통 약 3~4 ℃/min), 탭 전압·전류 선택 | 서브머지드 아크, 전극 승강 제어 |\n| ⑤ 탈황 | 강교반으로 슬래그-메탈 반응 촉진 | Ar 유량↑, 시간 |\n| ⑥ 성분 조정 | 합금철 트리밍, 분석 후 보정 | 실수율, 목표 범위 적중 |\n| ⑦ Ca 처리 | CaSi 등 코어드 와이어 투입 | Al2O3 → 저융점 칼슘알루미네이트(노즐 막힘 방지) |\n| ⑧ 약교반(soft bubbling) | 저유량 Ar로 개재물 부상 | 탕면 노출(재산화) 방지 |\n| ⑨ 출발 | 최종 온도·성분 확인 후 연주 이송 | 연주 일정 연동 |"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,49 +67,87 @@
  ],
  "theories": [
   {
-   "name": "황 분배비·탈황",
-   "summary": "슬래그-메탈 탈황 반응과 Ls를 키우는 조건.",
+   "name": "LF 정련 공정 체계",
+   "summary": "아크로 온도를 맞추며 슬래그 정련과 아르곤 교반을 함께 한다. 목적은 승온, 탈황, 탈산, 성분 조정, 균질화, 시간 완충이다.",
    "links": [
     {
-     "title": "Wikipedia — Desulfurization",
-     "url": "https://en.wikipedia.org/wiki/Desulfurization",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "LF 정련 공정 체계",
-   "summary": "LF에서 일어나는 정련 과정(가열·탈황·탈산·합금)을 체계적으로 기술.",
-   "links": [
+     "title": "Ladle Metallurgy (IspatGuru)",
+     "url": "https://www.ispatguru.com/ladle-metallurgy/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "LF의 목적과 기능 정리"
+    },
     {
      "title": "SYSTEMATIC APPROACH TO DESCRIBING STEEL REFINING PROCESSES IN A LADLE FURNACE (2026, Journal of Chemical Technology and Metallurgy)",
      "url": "https://j.uctm.edu/index.php/JCTM/article/download/899/523",
      "source": "J. Chem. Technol. Metall. (오픈액세스)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "정련 과정(가열·탈황·합금)을 식으로 정리한 논문"
     },
     {
      "title": "Effects of Steel – Applied for Large-Dimension Castings for the Power Engineering – Refining in The Ladle-Furnace (2013, Archives of Metallurgy and Materials)",
      "url": "http://journals.pan.pl/Content/87660/PDF/10172%20Volume%2058%20Issue%203-20%20paper.pdf.pdf",
      "source": "Archives of Metallurgy and Materials (무료 PDF)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "LF 전후 황·산소 변화 실측값"
     }
    ]
   },
   {
-   "name": "슬래그",
-   "summary": "환원 정련 슬래그의 역할.",
+   "name": "황 분배비·탈황",
+   "summary": "황 분배비는 염기도가 높고 산소가 낮을수록 커진다. 탈황 속도는 교반이 좌우한다.",
    "links": [
+    {
+     "title": "Ladle Slag and its Role in Secondary Steelmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/ladle-slag-and-its-role-in-secondary-steelmaking/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "LF 슬래그 목표 조성과 FeO+MnO 1% 미만"
+    },
+    {
+     "title": "Desulphurization of Liquid Steel (IspatGuru)",
+     "url": "https://www.ispatguru.com/desulphurization-of-liquid-steel/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "저산소와 강교반이 탈황에 필요한 이유"
+    },
+    {
+     "title": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)",
+     "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "탈황 평형상수 온도식, Al 와이어 첨가 효과"
+    },
+    {
+     "title": "Wikipedia — Desulfurization",
+     "url": "https://en.wikipedia.org/wiki/Desulfurization",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "탈황 일반 개념"
+    }
+   ]
+  },
+  {
+   "name": "부작용 관리",
+   "summary": "아크가 드러나면 질소가 들어오고, 넘어온 산화 슬래그는 복인을 부른다. 슬래그를 두껍고 환원성으로 유지하는 것이 대책이다.",
+   "links": [
+    {
+     "title": "US4650517A — LF 아크 가열 중 질소 픽업 방지 (특허)",
+     "url": "https://patents.google.com/patent/US4650517A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "아크 가열 중 질소 픽업과 아르곤 보호"
+    },
     {
      "title": "Wikipedia — Slag",
      "url": "https://en.wikipedia.org/wiki/Slag",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "정련 슬래그의 성분과 역할"
     }
    ]
   }
  ],
  "pitfalls": "'목적'과 '조업방법'을 별도 대제목으로 나누고, 조업방법은 도착~출발 단계표로 써야 점수가 난다. 같은 LF 문항(원리·효과 중심) → 100-4-2, 레이들 정련 일반 → 103-4-4 답안 참고.",
- "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "LF 승온 속도(약 3~5 ℃/min)와 슬래그 (FeO+MnO) 목표치는 교재·현장 기준으로 대조할 것."
+ "books": "제강기능장 / 제철제강공학(양훈영)"
 }

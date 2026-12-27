@@ -1,0 +1,76 @@
+{
+ "id": "136-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "고로 수명은 통상 15년 이상",
+   "v": "fix",
+   "was": "통상 15~20년 이상",
+   "why": "해설 자료가 기대 노 수명을 약 15년 이상으로 제시",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탄소 침적은 약 400~700℃에서 일어남",
+   "v": "fix",
+   "was": "약 400~600℃",
+   "why": "벽돌 속 산화철로 CO가 탄소로 바뀌는 범위가 400~700℃로 제시됨",
+   "url": "https://patents.google.com/patent/US2733913",
+   "src": "US2733913"
+  },
+  {
+   "claim": "벽돌 속 산화철이 CO에서 탄소를 석출시켜 벽돌을 붕괴시킴",
+   "v": "ok",
+   "why": "본문이 자유 탄소의 성장으로 설명하고 저산화철 벽돌을 제안",
+   "url": "https://patents.google.com/patent/US2733913",
+   "src": "US2733913"
+  },
+  {
+   "claim": "알칼리가 점토질 벽돌에서 칼실라이트를 만들고 팽창·균열을 일으킴",
+   "v": "ok",
+   "why": "해체 조사에서 칼실라이트 생성과 약 6% 부피 팽창 계산을 제시",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/21/12/21_12_839/_pdf",
+   "src": "Trans. ISIJ (1981)"
+  },
+  {
+   "claim": "노상 카본에는 약 800℃ 부근 알칼리 응축으로 취화층이 생김",
+   "v": "ok",
+   "why": "본문에 800℃ 등온선 부근 취화층으로 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "보시·노복·풍구대·샤프트 하부에 SiC, SiC-Si3N4, 코런덤을 사용",
+   "v": "ok",
+   "why": "중요 부위에서 카본·뮬라이트질을 대체했다고 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "노상은 초미세기공 카본 블록과 세라믹컵",
+   "v": "ok",
+   "why": "노상 재질 추세와 세라믹컵 설명이 본문에 있음",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "노상 가장자리의 빠른 용선 흐름이 코끼리발 침식을 만듦",
+   "v": "ok",
+   "why": "무코크스 환상 영역의 고속 흐름이 원인으로 서술됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/42/5/42_5_504/_pdf",
+   "src": "ISIJ International (2002)"
+  },
+  {
+   "claim": "TiO2 장입으로 TiC·TiN 보호층 형성",
+   "v": "ok",
+   "why": "탄소·질소와 반응한 고체 입자가 침식부에 쌓인다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Titanium-rich_scaffold_formation",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "출선구 머드재·풍구대 재질의 세부 특징",
+   "v": "open",
+   "why": "공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

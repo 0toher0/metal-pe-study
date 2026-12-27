@@ -1,0 +1,63 @@
+{
+ "id": "121-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "[Si]+2[O]=(SiO2), 2[Al]+3[O]=(Al2O3), [C]+[O]=CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Si1 O2=Si1 O2 / Al2 O3=Al2 O3 / C1 O1=C1 O1"
+  },
+  {
+   "claim": "강괴는 탈산 정도에 따라 림드·캡드·세미킬드·킬드로 나뉜다",
+   "v": "ok",
+   "why": "산화 상태가 다른 네 종류로 분류함",
+   "url": "https://www.911metallurgist.com/solidification-steel-ingots",
+   "src": "Steel Ingot Solidification"
+  },
+  {
+   "claim": "킬드강은 상광형+압탕, 림드강은 하광형 주형을 쓴다",
+   "v": "ok",
+   "why": "주형 종류별 용도가 같은 내용으로 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_3.htm",
+   "src": "Lecture 32: Ingot casting — Ingot mould types"
+  },
+  {
+   "claim": "림드강은 수축공이 없고 킬드강은 수축공을 잘라내 수율이 낮다",
+   "v": "ok",
+   "why": "CO 기포의 수축 상쇄와 킬드강의 파이프 절단이 비교됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113105023/Lecture38.pdf",
+   "src": "Lecture 38: Structural steel I — Killed, semi-killed & rimming steel"
+  },
+  {
+   "claim": "수율은 킬드 약 80%, 세미킬드 약 90%, 림드는 그보다 약간 높다",
+   "v": "fix",
+   "was": "높음·낮음으로만 표시",
+   "why": "강종별 수율 값이 제시됨",
+   "url": "https://en.wikipedia.org/wiki/Deoxidized_steel",
+   "src": "Deoxidized steel (killed·semi-killed·rimmed·capped)"
+  },
+  {
+   "claim": "1차(관상) 기포는 하반부 표면 쪽, 2차(구상) 기포는 전 높이에 분포한다",
+   "v": "fix",
+   "was": "그림에서 2차 기포를 상부에, 1차 기포를 전 높이에 표시",
+   "why": "1차는 하반부 표면 근처, 2차는 전 길이의 깊은 곳이라고 서술됨",
+   "url": "https://www.911metallurgist.com/solidification-steel-ingots",
+   "src": "Steel Ingot Solidification"
+  },
+  {
+   "claim": "림드강은 표면이 우수하지만 편석이 가장 크다",
+   "v": "ok",
+   "why": "깨끗한 철 테두리와 심한 성분 편석이 함께 서술됨",
+   "url": "https://en.wikipedia.org/wiki/Deoxidized_steel",
+   "src": "Deoxidized steel (killed·semi-killed·rimmed·capped)"
+  },
+  {
+   "claim": "연속주조용 용강은 완전히 탈산(킬드)해야 한다",
+   "v": "ok",
+   "why": "결함 없는 연주를 위해 완전 탈산이 필요하다고 서술됨",
+   "url": "https://www.ispatguru.com/deoxidation-of-steel/",
+   "src": "Deoxidation of Steel"
+  }
+ ]
+}

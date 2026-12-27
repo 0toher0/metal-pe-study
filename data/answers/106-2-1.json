@@ -2,8 +2,8 @@
  "id": "106-2-1",
  "type": "compare",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -45,11 +45,11 @@
   },
   {
    "h": "3. 본론 ② 특징 비교",
-   "body": "| 항목 | RH법 | VD법 |\n|---|---|---|\n| 처리 방식 | 순환식(용강 일부씩 진공조 통과) | 레이들 전체를 감압(정치식) |\n| 교반 수단 | 환류 Ar + 순환류 | 저취 Ar 버블링 |\n| 탈수소 | 우수 | 우수 |\n| 탈탄(극저탄) | 매우 우수, KTB로 강제탈탄 | 상대적으로 불리(대량 극저탄 부적합) |\n| 탈황 | 슬래그 반응 적어 제한적(분체 투입 시 가능) | 슬래그-메탈 반응으로 탈황 유리 |\n| 탈질 | 제한적 | 제한적(강교반·저S 시 일부 가능) |\n| 승열 | KTB+Al 화학승열 가능 | 불가 → LF와 조합 |\n| 처리시간·생산성 | 짧고 대량, 전로 사이클에 맞음 | 감압·복압 시간 포함 상대적으로 김 |\n| 설비 | 진공조·침지관 등 복잡, 설비비 큼 | 단순, 설비비 작음 |\n| 내화물 부담 | 침지관·진공조 손상, 지금 부착 | 레이들 프리보드 필요, 슬래그 포밍 |\n| 주 적용 | 자동차 강판(IF강), 극저탄·대량 강종 | 특수강·봉강·후판, 전기로-LF-VD 라인 |"
+   "body": "| 항목 | RH법 | VD법 |\n|---|---|---|\n| 처리 방식 | 순환식(용강 일부씩 진공조 통과) | 레이들 전체를 감압(정치식) |\n| 교반 수단 | 환류 Ar + 순환류 | 저취 Ar 버블링 |\n| 탈수소 | 우수 | 우수(통상 4~6 ppm → 2 ppm 이하) |\n| 탈탄(극저탄) | 매우 우수, KTB로 강제탈탄 | 상대적으로 불리(대량 극저탄 부적합) |\n| 탈황 | 슬래그 반응이 적어 거의 기대하기 어려움(분체 취입 시 일부 가능) | 슬래그-메탈 반응으로 탈황 유리 |\n| 탈질 | 매우 제한적 | 제한적이나 상대적으로 유리(탈산·저S·강교반 전제) |\n| 승열 | 가능: KTB(CO 2차연소열), RH-OB(Al 산화열) | 불가 → LF와 조합 |\n| 처리시간·생산성 | 짧고 대량, 전로 사이클에 맞음 | 감압·복압 시간 포함 상대적으로 김 |\n| 설비 | 진공조·침지관 등 복잡, 설비비 큼 | 단순, 설비비 작음 |\n| 내화물 부담 | 침지관·진공조 손상, 지금 부착 | 레이들 프리보드 필요, 슬래그 포밍 |\n| 주 적용 | 자동차 강판(IF강), 극저탄·대량 강종 | 특수강·봉강·후판, 전기로-LF-VD 라인 |"
   },
   {
    "h": "4. 문제점 및 대책",
-   "body": "| 설비 | 문제점 | 대책 |\n|---|---|---|\n| RH | 침지관 내화물 손상 | 처리 간 건닝 보수, 고내식재 |\n| RH | 진공조 지금 부착 | 진공조 가열, 감압 속도 제어 |\n| RH | 침지관 틈 공기 누입 → N 흡수 | Ar 실링, 균열 관리 |\n| VD | 감압 시 슬래그 포밍·끓어넘침 | 충분한 프리보드, 단계적 감압, 슬래그량·염기도 관리 |\n| VD | 온도강하(가열 불가) | LF에서 승열 후 처리, 레이들 예열 |\n| VD | 처리 후 재산화·수소 흡수 | 커버·Ar 실드, 건조 합금 사용 |"
+   "body": "| 설비 | 문제점 | 대책 |\n|---|---|---|\n| RH | 침지관 내화물 손상 | 처리 간 건닝 보수, 고내식재 |\n| RH | 진공조 지금 부착 | 진공조 가열, 감압 속도 제어 |\n| RH | 침지관 틈 공기 누입 → N 흡수 | Ar 실링, 균열 관리 |\n| VD | 감압 시 슬래그 포밍·끓어넘침 | 충분한 프리보드, 단계적 감압(약 100~20 mbar 구간 주의), 슬래그량·염기도 관리 |\n| VD | 온도강하(가열 불가) | LF에서 승열 후 처리, 레이들 예열 |\n| VD | 처리 후 재산화·수소 흡수 | 커버·Ar 실드, 건조 합금 사용 |"
   },
   {
    "h": "5. 최신 기술·동향 / 6. 결론(기술사 의견)",
@@ -66,38 +66,82 @@
  ],
  "theories": [
   {
-   "name": "진공탈가스 설비",
-   "summary": "RH(순환식)·VD(탱크식) 등 진공탈가스 설비 분류.",
+   "name": "RH(순환식) 탈가스",
+   "summary": "침지관 두 개를 용강에 담그고 진공조를 감압한 뒤 상승관에 Ar을 넣어 순환시킨다. 순환량이 처리 속도를 정하며 극저탄소강 대량 생산에 알맞다.",
    "links": [
     {
-     "title": "Wikipedia — Vacuum degassing",
-     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Steelmaking Lecture 26: Recirculation degassing(RH) (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture26/26_5.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "RH 구조·운전 순서·장점"
+    },
+    {
+     "title": "Study on Decarburization and Mechanical Properties of Ultra-Low Carbon Steel by Enlarged Vacuum Chamber Volume (2025, Materials)",
+     "url": "https://www.mdpi.com/1996-1944/18/21/4891",
+     "source": "MDPI Materials",
+     "verified": "2026-12-27",
+     "why": "RH 순환량과 탈탄 시간"
     }
    ]
   },
   {
-   "name": "Sieverts 법칙",
-   "summary": "감압 시 [H]·[N] 평형값 감소 — 두 설비 공통 원리.",
+   "name": "VD(탱크·레이들) 탈가스",
+   "summary": "레이들을 진공조에 통째로 넣고 바닥 Ar으로 교반한다. 슬래그가 함께 섞여 탈황에 유리하지만 튀어 오름에 대비한 여유 높이가 필요하다.",
    "links": [
     {
-     "title": "Wikipedia — Sieverts' law",
-     "url": "https://en.wikipedia.org/wiki/Sieverts%27_law",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Steelmaking Lecture 26: Ladle degassing (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture26/26_3.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "레이들 탈가스 설비와 [H] 저감"
+    },
+    {
+     "title": "Steel Degassing에 사용되는 진공 기술 (2015, 진공 이야기, 무료 PDF)",
+     "url": "https://koreascience.or.kr/article/JAKO201510254116731.pdf",
+     "source": "한국진공학회 · Korea Science",
+     "verified": "2026-12-27",
+     "why": "VD 압력·배기 시간·슬래그 관리"
     }
    ]
   },
   {
-   "name": "전기로 제강",
-   "summary": "전기로-LF-VD 라인의 출발점인 전기로 공정 확인.",
+   "name": "RH와 VD의 비교",
+   "summary": "탈탄은 RH, 탈황과 탈질은 VD가 상대적으로 유리하다. VD는 설비비가 낮지만 탈탄이 느리다.",
    "links": [
     {
-     "title": "Wikipedia — Electric arc furnace",
-     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "US12168808B2 Degassing method for ultra-low carbon, nitrogen, sulfur steel (특허 전문)",
+     "url": "https://patents.google.com/patent/US12168808B2/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "RH와 탱크 탈가스의 C·N·S 제거 능력 비교"
+    },
+    {
+     "title": "Refining Quality with Secondary Metallurgy (Primetals Technologies)",
+     "url": "https://www.primetals.com/en/metals-magazine/refining-quality-with-secondary-metallurgy/",
+     "source": "Primetals Technologies",
+     "verified": "2026-12-27",
+     "why": "강종별 VD·RH 선택과 황 수준"
+    },
+    {
+     "title": "US6461404B1 Ladle for enhanced steel vacuum decarburization (특허 전문)",
+     "url": "https://patents.google.com/patent/US6461404B1/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "탱크 탈가스의 낮은 투자비와 느린 탈탄"
+    }
+   ]
+  },
+  {
+   "name": "진공 중 승열",
+   "summary": "CO를 진공조에서 다시 태우거나 Al을 산화시켜 온도 강하를 보상한다.",
+   "links": [
+    {
+     "title": "US4979983A Vacuum degassing with temperature drop compensating feature (특허 전문)",
+     "url": "https://patents.google.com/patent/US4979983A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "상취 산소로 CO를 태워 승온하는 방법과 RH-OB 비교"
     }
    ]
   }

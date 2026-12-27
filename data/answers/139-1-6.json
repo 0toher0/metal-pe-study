@@ -2,31 +2,136 @@
  "id": "139-1-6",
  "type": "factor",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
-  {"h": "1. 개요(정의)", "guide": "리밍액션 = 주형 내 응고 중 C-O 반응 CO 발생·비등. 목적(청정 림층·수축공 보상)"},
-  {"h": "2. 원리(반응식·평형식)", "guide": "[C]+[O]=CO, K=pCO/(aC·aO), 응고 계면 농화로 과포화 → 기포. 그림 1개"},
-  {"h": "3. 활성화 조건(인자 표)", "guide": "C·O 농도, 탈산 원소(Si·Al·Mn), 주입온도, 압력(정압), 주형 냉각, Al 조정 — ↑/↓ 효과 표"},
-  {"h": "4. 현장 적용·결론", "guide": "과다(boiling over)·부족(표피 기포) 모두 결함 → 적정 리밍 관리, 캡드 처리"}
+  {
+   "h": "1. 개요(정의)",
+   "guide": "리밍액션 = 주형 내 응고 중 C-O 반응 CO 발생·비등. 목적(청정 림층·수축공 보상)"
+  },
+  {
+   "h": "2. 원리(반응식·평형식)",
+   "guide": "[C]+[O]=CO, K=pCO/(aC·aO), 응고 계면 농화로 과포화 → 기포. 그림 1개"
+  },
+  {
+   "h": "3. 활성화 조건(인자 표)",
+   "guide": "C·O 농도, 탈산 원소(Si·Al·Mn), 주입온도, 압력(정압), 주형 냉각, Al 조정 — ↑/↓ 효과 표"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "과다(boiling over)·부족(표피 기포) 모두 결함 → 적정 리밍 관리, 캡드 처리"
+  }
  ],
  "answer": [
-  {"h": "1. 개요", "body": "**리밍액션(rimming action)** 은 탈산을 약하게 한 림드강을 주형에 주입했을 때, 응고가 진행되면서 [C]와 [O]가 반응하여 CO 가스가 발생하고 탕면이 끓어오르듯 순환하는 현상이다.\n- 이 작용으로 표층에 C·S·P가 낮은 **청정한 림(rim)층** 이 생기고, 내부 기포가 응고 수축을 보상해 **수축공이 거의 없어 수율이 높다**.\n- 따라서 '활성화 조건'이란 리밍이 **적정 강도로** 일어나도록 하는 성분·온도·압력·주형 조건이다."},
-  {"h": "2. 원리(반응식)", "body": "- 리밍 반응: [C] + [O] = CO(g)   (또는 (FeO) + [C] = Fe + CO(g))\n- 평형: K = pCO / (a_C · a_O) ≈ pCO / ([%C][%O])\n- 1600℃, pCO = 1 atm 근처에서 [%C]·[%O] ≈ 약 0.002 수준(C-O 평형곡선)\n- 응고 계면에서 C·O가 모두 잔액에 농화(k < 1) → [%C][%O] 곱이 평형값을 넘는 **과포화** → 계면에서 CO 기포 핵생성·성장\n```\n  [%O]\n   │ ＼  ● 응고 계면 잔액(농화로 곡선 위 → CO 발생)\n   │  ＼  ↗\n   │   ＼ ○ 주입 용강\n   │    ＼___  [%C][%O] = K'·pCO (평형곡선)\n   └─────────────→ [%C]\n```"},
-  {"h": "3. 활성화 조건", "body": "| 인자 | 리밍을 활발하게 하는 방향 | 이유 |\n|---|---|---|\n| [C]·[O] 수준 | 저C(통상 약 0.15% 이하)·적정 [O] 유지 | [C][O] 곱이 클수록 과포화 → CO 발생↑ |\n| 탈산 원소 | Si·Al 극소, Mn 약하게만 | 강탈산하면 [O]가 없어 리밍 정지(킬드화) |\n| 주형 내 Al 투입 | 소량 → 리밍 억제 조정 수단 | 과다하면 리밍 소실, 부족하면 과격 |\n| 주입 온도 | 과열 적정(지나친 고온·저온 회피) | 저온은 조기 응고로 기포가 표면에 갇힘 |\n| 압력(정압) | 탕면 근처·낮은 정압 | pCO가 낮아도 기포 생성 → 상부일수록 활발 |\n| 주형 냉각 | 적정 응고 속도 | 빠른 응고 → 농화·과포화 형성, 너무 빠르면 기포 포착 |\n| 주형 형상 | 하광형, 상주 | 기포 배출·탈형 용이(림드강 표준) |\n| 산화제 | 필요 시 주형 내 산화철·산화제 소량 | [O] 보충으로 리밍 촉진 |"},
-  {"h": "4. 현장 적용·결론", "body": "- 리밍이 **약하면** 기포가 표면 가까이 생겨 압연 후 **표면 기포 결함(블로홀 노출)**, **과하면** 용강이 넘치는 boiling over와 상부 공동이 생긴다.\n- 적정 시간 리밍 후 뚜껑(cap)을 씌우거나 Al로 탕면을 진정시키는 **캡드(capped) 처리** 로 종료를 관리한다. 현재는 연주화로 림드강 대부분이 Al 킬드강으로 대체되었다."}
+  {
+   "h": "1. 개요",
+   "body": "**리밍액션(rimming action)** 은 탈산을 약하게 한 림드강을 주형에 주입했을 때, 응고가 진행되면서 [C]와 [O]가 반응하여 CO 가스가 발생하고 탕면이 끓어오르듯 순환하는 현상이다.\n- 이 작용으로 표층에 C·S·P가 낮은 **청정한 림(rim)층** 이 생기고, 내부 기포가 응고 수축을 보상해 **수축공이 거의 없어 수율이 높다**.\n- 따라서 '활성화 조건'이란 리밍이 **적정 강도로** 일어나도록 하는 성분·온도·압력·주형 조건이다."
+  },
+  {
+   "h": "2. 원리(반응식)",
+   "body": "- 리밍 반응: [C] + [O] = CO(g)   (또는 (FeO) + [C] = Fe + CO(g))\n- 평형: K = pCO / (a_C · a_O) ≈ pCO / ([%C][%O])\n- 1600℃, pCO = 1 atm 근처에서 [%C]·[%O] ≈ 약 0.002 수준(C-O 평형곡선)\n- 응고 계면에서 C·O가 모두 잔액에 농화(k < 1) → [%C][%O] 곱이 평형값을 넘는 **과포화** → 계면에서 CO 기포 핵생성·성장\n```\n  [%O]\n   │ ＼  ● 응고 계면 잔액(농화로 곡선 위 → CO 발생)\n   │  ＼  ↗\n   │   ＼ ○ 주입 용강\n   │    ＼___  [%C][%O] = K'·pCO (평형곡선)\n   └─────────────→ [%C]\n```"
+  },
+  {
+   "h": "3. 활성화 조건",
+   "body": "| 인자 | 리밍을 활발하게 하는 방향 | 이유 |\n|---|---|---|\n| [C]·[O] 수준 | 저C(통상 약 0.15% 이하, 대표 0.08% 전후)·충분한 용존 [O] 유지 | C가 낮을수록 평형 [O]가 높아 CO를 낼 산소가 충분, [C][O] 곱이 평형값을 넘으면 CO 발생 |\n| 탈산 원소 | Si·Al 극소, Mn 약하게만 | 강탈산하면 [O]가 없어 리밍 정지(킬드화) |\n| 주형 내 Al 투입 | 소량 → 리밍 억제 조정 수단 | 과다하면 리밍 소실, 부족하면 과격 |\n| 주입 온도 | 과열 적정(지나친 고온·저온 회피) | 저온은 조기 응고로 기포가 표면에 갇힘 |\n| 압력(정압) | 낮은 정압(강괴 높이 제한) | 기포 내 CO압이 대기압+정압을 이겨야 함 → 상부일수록 활발, 높은 강괴(약 1.8 m 초과)는 하부 리밍 약화 |\n| 주형 냉각 | 적정 응고 속도 | 빠른 응고 → 농화·과포화 형성, 너무 빠르면 기포 포착 |\n| 주형 형상 | 하광형(big-end-down), 압탕 없음 | CO가 빠져나가기 쉬움(림드강 표준) |\n| 리밍 촉진제 | 필요 시 주형 내 산화철계 촉진제 소량 | [O] 보충으로 리밍 촉진 |"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 리밍이 **약하면** 기포가 표면 가까이 생겨 압연 후 **표면 기포 결함(블로홀 노출)**, **과하면** 용강이 넘치는 boiling over와 상부 공동이 생긴다.\n- 적정 시간(예: 1분~10여 분) 리밍 후 뚜껑(cap)을 씌우거나 Al로 탕면을 진정시키는 **캡드(capped) 처리** 로 종료를 관리한다. 현재는 연주화로 림드강 대부분이 Al 킬드강으로 대체되었다."
+  }
  ],
- "keywords": ["리밍액션", "C-O 반응", "과포화", "림(rim)층", "탈산 원소", "정압(압력)", "캡드강"],
+ "keywords": [
+  "리밍액션",
+  "C-O 반응",
+  "과포화",
+  "림(rim)층",
+  "탈산 원소",
+  "정압(압력)",
+  "캡드강"
+ ],
  "theories": [
-  {"name": "림드강", "summary": "탈산을 약하게 하여 주형 내 CO 발생으로 청정 표층을 얻는 강 — 리밍액션의 정의.", "links": [
-   {"title": "Wikipedia — Rimmed steel", "url": "https://en.wikipedia.org/wiki/Rimmed_steel", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
-   {"title": "Wikipedia — Ingot", "url": "https://en.wikipedia.org/wiki/Ingot", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
-  ]},
-  {"name": "기포 핵생성", "summary": "과포화 액상에서 기포가 생기는 핵생성 원리 — 응고 계면에서 CO 기포가 생기는 이유.", "links": [
-   {"title": "Wikipedia — Nucleation", "url": "https://en.wikipedia.org/wiki/Nucleation", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
-  ]}
+  {
+   "name": "림드강과 리밍액션",
+   "summary": "산소를 남긴 저탄소강이 주형에서 굳을 때 CO가 나오며 끓는 현상이다. 산소량, 탈산제, 주입온도로 세기를 조절한다.",
+   "links": [
+    {
+     "title": "Steel Ingot Solidification",
+     "url": "https://www.911metallurgist.com/solidification-steel-ingots",
+     "source": "911Metallurgist",
+     "verified": "2026-12-27",
+     "why": "림드강 성분(0.08%C), 하광형 주형, Al 조절"
+    },
+    {
+     "title": "Deoxidation of Steel",
+     "url": "https://www.ispatguru.com/deoxidation-of-steel/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "림드강의 탄소 범위와 CO 발생"
+    },
+    {
+     "title": "US2854329A Rimming agents and method of producing rimmed steel",
+     "url": "https://patents.google.com/patent/US2854329",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "리밍을 좌우하는 인자와 산화철계 촉진제"
+    }
+   ]
+  },
+  {
+   "name": "C-O 평형",
+   "summary": "온도가 정해지면 [%C][%O] 곱은 CO 압력에 비례한다. 탄소가 낮을수록 함께 있을 수 있는 산소가 많다.",
+   "links": [
+    {
+     "title": "Lecture 7: Oxidation of Manganese and Carbon — C·O 평형 계산",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_5.htm",
+     "source": "NPTEL (인도 IIT 공개강의)",
+     "verified": "2026-12-27",
+     "why": "1873 K, 1·1.2·1.5기압의 C-O 평형 표"
+    }
+   ]
+  },
+  {
+   "name": "정압과 기포의 성장",
+   "summary": "CO 기포는 고액 계면에 붙어 자라다가 부력이 커지면 떠오른다. 강괴 하부는 정압이 커서 리밍이 약하다.",
+   "links": [
+    {
+     "title": "US3436209A Production of rimmed steels",
+     "url": "https://patents.google.com/patent/US3436209",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "강괴 높이 약 70인치 초과 시 하부 리밍 억제"
+    },
+    {
+     "title": "US3754591A Method of making rim-stabilized steel ingots",
+     "url": "https://patents.google.com/patent/US3754591A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "계면에서 CO 기포가 자라 떠오르는 과정"
+    }
+   ]
+  },
+  {
+   "name": "리밍 종료(캡드 처리)",
+   "summary": "일정 시간 뒤 뚜껑이나 탈산제로 리밍을 멈춰 코어 편석을 줄인다.",
+   "links": [
+    {
+     "title": "US2819503A Method of producing rimmed and capped steel",
+     "url": "https://patents.google.com/patent/US2819503",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "1~12분 리밍 후 캡·탈산제로 정지"
+    },
+    {
+     "title": "Lecture 32: Ingot casting — Ingot mould types",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_3.htm",
+     "source": "NPTEL (인도 IIT 공개강의)",
+     "verified": "2026-12-27",
+     "why": "하광형 주형이 CO 배출에 유리하다는 설명"
+    }
+   ]
+  }
  ],
  "pitfalls": "반응식만 쓰고 '조건'을 인자별로 정리하지 않으면 점수가 낮다 — 성분·탈산·온도·압력·냉각을 표로. 리밍의 영향은 → 103-2-3, 림드·킬드 비교는 → 121-1-10 답안 참고.",
  "books": "제강기능장(연속주조·조괴) / 제철제강공학(양훈영)",
- "review_notes": "림드강 C 범위(약 0.15% 이하)·[%C][%O]≈0.002(1600℃) 값과 주형 내 산화제 투입 관행을 교재와 대조할 것."
+ "review_notes": "주입온도·냉각속도가 리밍에 주는 방향과 리밍 과다 시 넘침(boiling over) 기준은 교재로 대조할 것."
 }

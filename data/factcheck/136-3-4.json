@@ -1,0 +1,67 @@
+{
+ "id": "136-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "탈산 방법은 금속(강제)·확산·진공탈산으로 나뉜다",
+   "v": "ok",
+   "why": "세 방법으로 구분해 설명됨",
+   "url": "https://www.ispatguru.com/deoxidation-of-steel/",
+   "src": "Deoxidation of Steel (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "강제탈산은 침전탈산이라고도 하며 진공탈산은 탄소가 탈산제",
+   "v": "ok",
+   "why": "precipitation deoxidation과 vacuum deoxidation의 정의가 같음",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_3.htm",
+   "src": "NPTEL 제강 강의 24강 — Principles of Deoxidation: Deoxidation of steel"
+  },
+  {
+   "claim": "슬래그 FeO를 낮추면 용강 산소가 내려간다",
+   "v": "ok",
+   "why": "슬래그 FeO가 떨어지면 용존 산소도 떨어진다고 명시됨",
+   "url": "https://patents.google.com/patent/US8828117B2/en",
+   "src": "US8828117B2 — 제강 효율 개선 조성물과 방법: 백색 슬래그 해설 (특허 명세서)"
+  },
+  {
+   "claim": "복합탈산은 평형 [O]를 더 낮추고 액상 생성물을 만든다",
+   "v": "ok",
+   "why": "복합탈산의 이점 두 가지로 제시됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_4.htm",
+   "src": "NPTEL 제강 강의 24강 — 복합탈산의 이점과 탈산력 비교"
+  },
+  {
+   "claim": "탈산 정도로 림드·캡드·세미킬드·킬드강을 나눈다",
+   "v": "ok",
+   "why": "네 강종의 정의와 응고 특징이 설명됨",
+   "url": "https://www.ispatguru.com/deoxidation-of-steel/",
+   "src": "Deoxidation of Steel (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "엘링감 도표에서 선이 아래쪽일수록 산화물이 안정하다",
+   "v": "ok",
+   "why": "도표 해석법과 일치",
+   "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+   "src": "Wikipedia — Ellingham diagram"
+  },
+  {
+   "claim": "감압하면 탄소의 탈산력이 커진다",
+   "v": "ok",
+   "why": "[%C][%O] = P_CO/K에서 P_CO에 비례",
+   "calc": "P_CO 1 atm → 0.01 atm이면 평형 농도곱도 1/100"
+  },
+  {
+   "claim": "확산탈산은 강 중 개재물 생성이 거의 없다",
+   "v": "fix",
+   "was": "개재물 생성 없음",
+   "why": "환원기에도 괴상 Al·FeSi 침전탈산을 먼저 병용하므로 단정 표현을 완화함",
+   "url": "https://jsee.uctm.edu/index.php/see/article/download/153/164/454",
+   "src": "전기로 환원기 물질수지 계산 — 카바이드 슬래그 하 침전·확산탈산 (P. Petrov, 불가리아 화공야금대 학술지, 무료 PDF)"
+  },
+  {
+   "claim": "탈산력 순서에서 Ti가 Al과 Si 사이",
+   "v": "open",
+   "why": "Ca > Al > Si와 Mn이 약함은 확인, Ti의 위치를 적은 원문은 열지 못함 — 교재 대조 필요"
+  }
+ ]
+}

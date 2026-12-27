@@ -1,0 +1,79 @@
+{
+ "id": "130-2-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "맥큐어 타입은 중앙 연소실 + 이중 환형 체커의 3패스, 상부 배기",
+   "v": "fix",
+   "why": "책 본문이 3-pass와 가스 경로, 상부 굴뚝 밸브를 설명",
+   "url": "https://chestofbooks.com/home-improvement/construction/Blast-Furnace/The-McClure-Stove.html",
+   "src": "The McClure Stove (Johnson, Blast Furnace Construction in America)",
+   "was": "중앙 연소실 둘레를 환형 체커로 둘러싼 구조(패스 언급 없음)"
+  },
+  {
+   "claim": "중앙 연소실은 열팽창이 대칭이고 바깥 패스가 방열을 줄임",
+   "v": "ok",
+   "why": "중앙 연소실형의 장점으로 설명됨",
+   "url": "https://chestofbooks.com/home-improvement/construction/Blast-Furnace/Firebrick-Stoves.html",
+   "src": "Firebrick Stoves — Three-Pass Central Combustion Chamber (Johnson, Blast Furnace Construction in America)"
+  },
+  {
+   "claim": "중앙 연소실은 청소·보수가 어렵고 측면식은 쉬움",
+   "v": "fix",
+   "why": "측면식은 청소구에 바로 붙어 있고 중앙식은 거리가 멀다고 나옴",
+   "url": "https://chestofbooks.com/home-improvement/construction/Blast-Furnace/Two-Pass-Stoves.html",
+   "src": "Two-Pass Stoves (Johnson, Blast Furnace Construction in America)",
+   "was": "맥큐어는 격벽 보수가 어려움"
+  },
+  {
+   "claim": "맥큐어식 환형부에서도 편류가 지적됨",
+   "v": "fix",
+   "why": "환형 통로에서 가스가 한쪽으로 쏠린다는 주장이 소개됨",
+   "url": "https://chestofbooks.com/home-improvement/construction/Blast-Furnace/The-McClure-Stove.html",
+   "src": "The McClure Stove (Johnson, Blast Furnace Construction in America)",
+   "was": "대칭이라 균일"
+  },
+  {
+   "claim": "쿠퍼의 축열식 열풍로 특허는 1857년",
+   "v": "ok",
+   "why": "본문에 1857년 특허로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Cowper_stove",
+   "src": "위키백과: Regenerative heat exchanger (Cowper stove)"
+  },
+  {
+   "claim": "내연식은 장기 송풍온도가 약 1,200℃로 제한",
+   "v": "fix",
+   "why": "연소실 결함 때문에 1,200℃ 수준으로 제한된다고 나옴",
+   "url": "https://www.ispatguru.com/hot-blast-stoves/",
+   "src": "Hot Blast Stoves (IspatGuru 기술 해설)",
+   "was": "약 1,250℃ 이상에 한계"
+  },
+  {
+   "claim": "돔 온도 재래식 약 1,400℃, 고온형 약 1,550℃",
+   "v": "fix",
+   "why": "내화물 해설의 돔 온도 값",
+   "url": "https://www.ispatguru.com/hot-blast-stove-refractories/",
+   "src": "Hot Blast Stove Refractories (IspatGuru 기술 해설)",
+   "was": "통상 약 1,350~1,450℃"
+  },
+  {
+   "claim": "격벽 균열로 가스 단락이 생기고 송풍온도도 떨어짐",
+   "v": "ok",
+   "why": "단락으로 CO 배출이 늘고 송풍온도가 때로 100℃ 낮아진다고 나옴",
+   "url": "https://www.ispatguru.com/hot-blast-stoves/",
+   "src": "Hot Blast Stoves (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "격벽은 다층으로 쌓고 하부 단열을 보강",
+   "v": "ok",
+   "why": "3겹 벽돌과 수직 미끄럼 이음, 하부 단열벽을 설명",
+   "url": "https://www.ispatguru.com/hot-blast-stoves/",
+   "src": "Hot Blast Stoves (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "교재의 '쿠퍼 타입'이 측면 연소실 2패스형을 가리킴",
+   "v": "open",
+   "why": "측면 2패스 구조는 확인했으나 그 이름을 쿠퍼형이라 부르는 분류는 교재 대조 필요"
+  }
+ ]
+}

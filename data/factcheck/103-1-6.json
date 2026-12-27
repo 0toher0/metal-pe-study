@@ -1,0 +1,61 @@
+{
+ "id": "103-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "코크스 회분의 주성분은 SiO2, Al2O3이고 다음으로 Fe·Ca·Mg 산화물이 있다",
+   "v": "ok",
+   "why": "SiO2와 Al2O3가 주성분, Fe 등은 소량으로 설명됨. Fe2O3를 셋째로 드는 것은 관행적 답",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "석탄 회분 9.0%, 수율 75%이면 코크스 회분은 12.0%",
+   "v": "ok",
+   "why": "회분 전량이 코크스에 남는다는 물질수지 검산",
+   "calc": "100 t × 9% = 9 t; 9 t ÷ 75 t × 100 = 12.0%"
+  },
+  {
+   "claim": "전 코크스 수율 75%는 현실적인 예다",
+   "v": "ok",
+   "why": "건류 실험의 코크스 수율이 약 75%로 나옴",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/63/9/63_ISIJINT-2022-510/_pdf",
+   "src": "Production of High-Strength Coke from Formed Coal Containing Low-Quality Coal by Pressurized Carbonization (2023, ISIJ International)"
+  },
+  {
+   "claim": "코크스 회분 1%p 증가 시 슬래그가 약 10~12 kg/t 늘어난다",
+   "v": "fix",
+   "was": "슬래그량 증가를 수치 없이 기술",
+   "why": "수치를 확인해 보탬",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)"
+  },
+  {
+   "claim": "회분 1%p당 코크스비는 약 1~1.5% 변한다",
+   "v": "fix",
+   "was": "코크스비 증가를 수치 없이 기술",
+   "why": "경험칙으로 제시된 값을 보탬",
+   "url": "https://www.ispatguru.com/factors-affecting-coke-rate-in-a-blast-furnace/",
+   "src": "Factors affecting Coke Rate in a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "회분은 탄소 함량을 낮추고 용제·용융열을 더 들게 한다",
+   "v": "ok",
+   "why": "고로 열수지에 미치는 두 가지 영향으로 설명됨",
+   "url": "https://www.ispatguru.com/metallurgical-coke/",
+   "src": "Metallurgical Coke (IspatGuru)"
+  },
+  {
+   "claim": "회분 중 Fe·Ca·K·Na는 코크스의 CO2 반응을 촉진한다",
+   "v": "ok",
+   "why": "촉매 작용을 하는 광물로 제시됨",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "출제 의도의 '전(全) 코크스' 정의(괴코크스와 분코크스의 합)",
+   "v": "open",
+   "why": "공개 자료에서 정의를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

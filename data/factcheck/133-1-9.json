@@ -1,0 +1,80 @@
+{
+ "id": "133-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "외부 연료·전기 없이 발열 반응만으로 온도를 유지하면 자열이라 한다",
+   "v": "ok",
+   "why": "자열(autogenous)의 정의가 그대로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Pyrometallurgy",
+   "src": "Pyrometallurgy · Wikipedia (영문)"
+  },
+  {
+   "claim": "황이 연료가 되어 외부 연료 없이 배소가 계속된다",
+   "v": "ok",
+   "why": "광석의 황이 연료가 되는 온도까지 올리면 계속된다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Roasting_(metallurgy)",
+   "src": "Roasting (metallurgy) · Wikipedia (영문)"
+  },
+  {
+   "claim": "ZnS + 3/2 O2 = ZnO + SO2, ΔH°298 ≈ −440 kJ/mol",
+   "v": "ok",
+   "why": "표준 생성열로 계산",
+   "calc": "ΔfH: ZnO −350.5, SO2 −296.8, ZnS −204.6 kJ/mol → −350.5−296.8+204.6=−442.7"
+  },
+  {
+   "claim": "4FeS2+11O2=2Fe2O3+8SO2, 2Cu2S+3O2=2Cu2O+2SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "O: 22=6+16, 6=2+4 / S: 8=8, 2=2"
+  },
+  {
+   "claim": "유동배소로는 점화 후 추가 연료가 필요 없다",
+   "v": "ok",
+   "why": "점화 뒤 연료가 필요 없다고 명시",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Zinc smelting · Wikipedia (영문)"
+  },
+  {
+   "claim": "원료 황 함량 예: 아연 정광 약 32%, 황철광 약 48%",
+   "v": "ok",
+   "why": "대표 원료 성분표의 값",
+   "url": "https://metso.com/globalassets/pdfs-and-other-downloads/fluid-bed-roasting-process-solutions_4805_en.pdf",
+   "src": "Fluid bed roasting process solutions (기술 자료 PDF) · Metso"
+  },
+  {
+   "claim": "발열이 남는 정광은 수분·물 분사를 냉각 수단으로 쓴다",
+   "v": "fix",
+   "was": "수분은 적을수록 유리",
+   "why": "과잉 열 제거에 물 분사가 일반적이라고 나옴. 원료 수분 6~12% 조업도 있음",
+   "url": "https://eprints.nmlindia.org/3907/1/49-53.PDF",
+   "src": "First fluo-solid roaster in India — design and operation (PDF) · 인도 국립야금연구소(NML)"
+  },
+  {
+   "claim": "구리 정광은 황을 다 없애지 않을 때 다단로에서 자열이 되고 사배소에는 열이 더 필요하다",
+   "v": "ok",
+   "why": "자열 가능 조건과 추가 열 필요가 명시됨",
+   "url": "https://911metallurgist.com/wp-content/uploads/2015/12/Thermodynamics-of-roasting.pdf",
+   "src": "Thermodynamics of Roasting (강의 노트 PDF) · 911Metallurgist"
+  },
+  {
+   "claim": "아연 유동배소로 온도는 평균 약 1,000℃",
+   "v": "ok",
+   "why": "본문의 평균 운전 온도와 일치(설비사 자료는 900~950℃)",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Zinc smelting · Wikipedia (영문)"
+  },
+  {
+   "claim": "황철광 사배소의 가스 온도는 보통 800~900℃",
+   "v": "ok",
+   "why": "설비 설명의 온도 범위와 일치",
+   "url": "https://metso.com/globalassets/pdfs-and-other-downloads/fluid-bed-roasting-process-solutions_4805_en.pdf",
+   "src": "Fluid bed roasting process solutions (기술 자료 PDF) · Metso"
+  },
+  {
+   "claim": "자열배소가 성립하는 정광의 최소 황 함량 기준값",
+   "v": "open",
+   "why": "노형·수분·품위에 따라 달라지며 일반 기준값을 찾지 못함"
+  }
+ ]
+}

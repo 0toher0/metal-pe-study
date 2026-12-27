@@ -1,0 +1,66 @@
+{
+ "id": "133-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "탄화실의 장입·건류·압출은 약 15~18시간 주기로 반복된다",
+   "v": "fix",
+   "was": "하루 수 회 반복",
+   "why": "고로용 코크스 건류 시간이 15~18시간이므로 한 탄화실에서 하루 수 회는 불가능",
+   "url": "https://www.ispatguru.com/understanding-coke-making-in-byproduct-coke-oven-battery/",
+   "src": "Understanding Coke Making in Byproduct Coke Oven Battery (IspatGuru)"
+  },
+  {
+   "claim": "균열로 건류 가스가 연소실로 새면 연료 손실과 굴뚝 매연이 생긴다",
+   "v": "ok",
+   "why": "약한 양압의 탄화실에서 연소실로 누설되는 과정이 설명됨",
+   "url": "https://patents.google.com/patent/US4065059A/en",
+   "src": "US4065059A Repair gun for coke ovens (특허 전문)"
+  },
+  {
+   "claim": "규석 연와는 약 600~650℃ 아래에서 부피가 급변하므로 보수 중 고온을 유지한다",
+   "v": "fix",
+   "was": "저온에서 큰 부피 변화(수치 없음)",
+   "why": "600℃ 이하로 식으면 급수축해 균열이 생김",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/112-08.pdf",
+   "src": "코크스로 탄화실 벽 진단·용사 보수 장치 DOC (2016, Nippon Steel & Sumitomo Metal Technical Report No.112)"
+  },
+  {
+   "claim": "규석 연와 팽창은 대부분 650℃ 아래에서 끝나고, 보수 중 벽은 750~850℃로 유지한다",
+   "v": "ok",
+   "why": "열간 재축로 조건으로 제시됨",
+   "url": "https://www.ispatguru.com/coke-oven-refractory-repairs/",
+   "src": "Coke Oven Refractory Repairs (IspatGuru)"
+  },
+  {
+   "claim": "모르타르 분사 보수는 효과가 일시적이라 반복이 필요하다",
+   "v": "fix",
+   "was": "분사를 정기 예방 보수의 주된 수단으로만 설명",
+   "why": "분사 보수는 일시적이며 자주 되풀이해야 한다고 나옴",
+   "url": "https://patents.google.com/patent/US4452749A/en",
+   "src": "US4452749A Method of repairing hot refractory brick walls (1984, 특허 전문)"
+  },
+  {
+   "claim": "분사에는 건식·습식·스프레이 방식이 있고 반발·분진 관리가 중요하다",
+   "v": "ok",
+   "why": "혼합비와 균일한 재료 흐름이 중요하다고 설명됨",
+   "url": "https://www.ispatguru.com/coke-oven-refractory-repairs/",
+   "src": "Coke Oven Refractory Repairs (IspatGuru)"
+  },
+  {
+   "claim": "세라믹 웰딩은 2200℃ 이상의 발열반응으로 융착되며 평균 수명은 약 10년",
+   "v": "fix",
+   "was": "화염용사(ceramic welding)를 같은 것으로 표기",
+   "why": "화염으로 녹여 붙이는 용사와 발열 분말을 쓰는 웰딩을 구분해 표기",
+   "url": "https://www.ispatguru.com/coke-oven-refractory-repairs/",
+   "src": "Coke Oven Refractory Repairs (IspatGuru)"
+  },
+  {
+   "claim": "탄화실 벽을 카메라와 레이저로 진단하고 용사로 메우는 자동 장치가 쓰인다",
+   "v": "ok",
+   "why": "DOC 장치의 구성과 실기 적용 확인",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/112-08.pdf",
+   "src": "코크스로 탄화실 벽 진단·용사 보수 장치 DOC (2016, Nippon Steel & Sumitomo Metal Technical Report No.112)"
+  }
+ ]
+}

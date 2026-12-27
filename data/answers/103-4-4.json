@@ -2,8 +2,8 @@
  "id": "103-4-4",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -33,15 +33,15 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "스테인리스강을 전기로에서 용해한 뒤 **VOD(Vacuum Oxygen Decarburization)** 및 MVOD 등 VOD 계열 레이들 정련을 적용하면, 전기로는 '용해'만 담당하고 탈탄·탈가스·성분조정을 레이들 진공 정련에서 수행하는 **분업 공정**이 된다.\n- 핵심: 감압으로 P_CO를 낮춰 Cr 산화 없이 탈탄, 동시에 진공 탈가스·청정화\n- (MVOD 등 변형 공정은 설비·송산 방식을 개량한 것으로 원리는 VOD와 같다 — 세부 사양은 교재 확인)"
+   "body": "스테인리스강을 전기로에서 용해한 뒤 **VOD(Vacuum Oxygen Decarburization)** 및 MVOD 등 VOD 계열 레이들 정련을 적용하면, 전기로는 '용해·예비탈탄([C] 약 0.3~1%)'까지만 담당하고 저C 탈탄·탈가스·성분조정을 레이들 진공 정련에서 수행하는 **분업 공정**이 된다.\n- 핵심: 감압으로 P_CO를 낮춰 Cr 산화 없이 탈탄, 동시에 진공 탈가스·청정화\n- VOD 개량형의 예: **SS-VOD(강교반 VOD)** — 레이들 바닥의 다공질 플러그를 여러 개로 늘려 교반을 강화, 극저 C·N 달성. MVOD도 VOD 개량형으로 원리는 같다(세부 사양은 교재 확인)"
   },
   {
    "h": "2. 관련 이론",
-   "body": "- 탈탄: 2[C] + O2 = 2CO(g),  Cr 환원: (Cr3O4) + 4[C] = 3[Cr] + 4CO(g)\n- 선택산화 평형(대표형, Hilty식): log([%Cr]·P_CO/[%C]) ≈ −13,800/T + 8.76  (Cr3O4 평형, T[K], P_CO[atm]; 교재별 상수 차이 있음)\n- 해석: 같은 [%Cr]에서 [%C]를 낮추려면 **P_CO↓(진공·Ar 희석)** 또는 **T↑**가 필요하다.\n- 탈가스(Sieverts 법칙): [%H] = K_H·√P_H2,  [%N] = K_N·√P_N2 → 감압할수록 용해도↓\n- 진공 하 C–O 반응: [C] + [O] = CO(g), [%C][%O] ∝ P_CO → 감압 시 C 탈산 능력↑"
+   "body": "- 탈탄: 2[C] + O2 = 2CO(g),  Cr 환원: (Cr3O4) + 4[C] = 3[Cr] + 4CO(g)\n- 선택산화 평형(Hilty식): log([%Cr]·P_CO/[%C]) = −13,800/T + 8.76  (T[K], P_CO[atm]; Cr 3~30%·약 1,700~1,815℃에서 쓰는 근사식)\n- 계산 예: 1,700℃·Cr 18% → 평형 [C]는 P_CO 1 atm에서 약 0.31%, 0.1 atm에서 약 0.03%\n- 해석: 같은 [%Cr]에서 [%C]를 낮추려면 **P_CO↓(진공·Ar 희석)** 또는 **T↑**가 필요하다.\n- 탈가스(Sieverts 법칙): [%H] = K_H·√P_H2,  [%N] = K_N·√P_N2 → 감압할수록 용해도↓\n- 진공 하 C–O 반응: [C] + [O] = CO(g), [%C][%O] ∝ P_CO → 감압 시 C 탈산 능력↑"
   },
   {
    "h": "3. 본론 — 주요 효과 3가지",
-   "body": "**효과 ① Cr 손실을 억제한 극저탄소화 (Cr 회수율 향상)**\n- 감압으로 P_CO를 낮춰 C를 우선 산화 → 극저C(예: 고순도 페라이트계 극저 C+N 수준) 달성\n- 전기로에서 무리하게 탈탄하지 않으므로 전기로 슬래그로의 Cr 산화 손실 감소\n- 저가 고C FeCr 사용 가능 → 원료비 절감\n\n**효과 ② 탈가스·청정화 (H·N·O 저감, 개재물 감소)**\n- 진공(Sieverts 법칙)과 CO 기포 발생에 의한 H·N 제거\n- 진공 하 C에 의한 탈산(생성물 CO는 기체 → 산화물 개재물 미생성)으로 탈산제 사용량·개재물 감소\n- Ar 교반으로 개재물 부상 분리 촉진\n\n**효과 ③ 탈황·성분·온도의 정밀 조정 + 전기로 생산성 향상**\n- 환원기: FeSi·Al + CaO 슬래그로 Cr 회수와 동시에 탈황\n- 진공 탱크 내 합금 투입으로 산화 손실 적은 성분 미세조정, 레이들 내 온도 균일화\n- 전기로는 용해 전용 → tap-to-tap 단축, 전력·전극 원단위 개선\n\n```\n [전기로] 용해·예비탈탄 ──▶ [VOD 레이들]\n   (고C, Cr 산화 최소)       ├ O2 blowing → 극저C   (효과①)\n                             ├ 고진공·Ar → 탈가스·청정 (효과②)\n                             └ 환원·탈황·합금 → 성분·온도 (효과③)\n```\n\n| 효과 | 원리 | 결과 |\n|---|---|---|\n| 극저C·Cr 회수 | P_CO↓ 선택산화 | Cr 손실↓, 저가 FeCr 사용 |\n| 탈가스·청정 | Sieverts·C 탈산·Ar 교반 | H·N·O·개재물↓ |\n| 정밀 조정·생산성 | 레이들 환원·합금 투입, 전기로 분업 | 성분 적중률↑, 전기로 생산성↑ |"
+   "body": "**효과 ① Cr 손실을 억제한 극저탄소화 (Cr 회수율 향상)**\n- 감압으로 P_CO를 낮춰 C를 우선 산화 → 극저C(고순도 페라이트계 C+N 150 ppm 이하 수준) 달성\n- 전기로에서 무리하게 탈탄하지 않으므로 전기로 슬래그로의 Cr 산화 손실 감소\n- 전기로 단독 정련보다 고가의 저C FeCr 의존↓ → 원료비 절감(단, 원료 유연성은 AOD보다 작음)\n\n**효과 ② 탈가스·청정화 (H·N·O 저감, 개재물 감소)**\n- 진공(Sieverts 법칙)과 CO 기포 발생에 의한 H·N 제거\n- 진공 하 C에 의한 탈산(생성물 CO는 기체 → 산화물 개재물 미생성)으로 탈산제 사용량·개재물 감소\n- Ar 교반으로 개재물 부상 분리 촉진\n\n**효과 ③ 탈황·성분·온도의 정밀 조정 + 전기로 생산성 향상**\n- 환원기: FeSi·Al + CaO 슬래그(염기도 2.5 이상)로 Cr 회수와 동시에 탈황(S 0.005% 이하 가능)\n- 진공 탱크 내 합금 투입으로 산화 손실 적은 성분 미세조정, 레이들 내 온도 균일화\n- 전기로에서 저C 탈탄·환원 부담 제거 → 전기로 처리시간 단축(약 25% 보고), 전력·전극 원단위 개선\n\n```\n [전기로] 용해·예비탈탄 ──▶ [VOD 레이들]\n   (Cr 산화 최소)          ├ O2 blowing → 극저C   (효과①)\n                             ├ 고진공·Ar → 탈가스·청정 (효과②)\n                             └ 환원·탈황·합금 → 성분·온도 (효과③)\n```\n\n| 효과 | 원리 | 결과 |\n|---|---|---|\n| 극저C·Cr 회수 | P_CO↓ 선택산화 | Cr 손실↓, 저C FeCr 의존↓ |\n| 탈가스·청정 | Sieverts·C 탈산·Ar 교반 | H·N·O·개재물↓ |\n| 정밀 조정·생산성 | 레이들 환원·합금 투입, 전기로 분업 | 성분 적중률↑, 전기로 생산성↑ |"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,32 +67,68 @@
  "theories": [
   {
    "name": "Cr–C 선택산화",
-   "summary": "감압 하 C 우선 산화 — Ellingham 도표의 CO선 이동.",
+   "summary": "압력을 낮추면 CO가 빠져나가기 쉬워져 C가 Cr보다 먼저 산화된다. 그래서 크롬을 거의 잃지 않고 극저탄소까지 내려갈 수 있다.",
    "links": [
     {
-     "title": "Wikipedia — Ellingham diagram",
-     "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Production of Stainless Steel: Part One (2007, Total Materia)",
+     "url": "https://www.totalmateria.com/articles/production-of-stainless-steel-1/",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "Hilty식 −13,800/T + 8.76과 적용 범위, P_CO를 낮추는 이유"
     },
     {
-     "title": "Wikipedia — Vacuum degassing",
-     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Simulating Vacuum Oxygen Decarburization Kinetics (Thermo-Calc, 무료 PDF)",
+     "url": "https://thermocalc.com/content/uploads/Application_Examples/VOD_Vacuum_Oxygen_Decarburization/simulating-vacuum-oxygen-decarburization-kinetics-using-the-process-metallurgy-module-1.pdf",
+     "source": "Thermo-Calc Software",
+     "verified": "2026-12-27",
+     "why": "송산 → 진공 탈가스 → 환원 3단계와 Cr 회수 반응"
     }
    ]
   },
   {
-   "name": "레이들 정련 일반·청정도",
-   "summary": "레이들 정련 방식별 특징과 개재물 저감 조업 변수.",
+   "name": "VOD와 강교반 VOD",
+   "summary": "VOD는 감압 송산 뒤 고진공에서 용존 산소와 슬래그로 추가 탈탄한다. 플러그를 늘린 SS-VOD는 교반을 강화해 C·N·H를 더 낮춘다.",
    "links": [
     {
-     "title": "Modernization of ladle refining area ... Methods of ladle refining of steel (무료 PDF)",
-     "url": "https://lim.bntu.by/jour/article/download/3602/3503",
-     "source": "Litiyo i Metallurgiya (BNTU)",
-     "verified": "2026-10-03"
+     "title": "Production of Stainless Steels: Part Three — VOD (2008, Total Materia)",
+     "url": "https://www.totalmateria.com/articles/production-of-stainless-steels-3",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "VOD 장입 C·송산 압력·종점·승온 폭·장단점·SS-VOD"
     },
+    {
+     "title": "Stainless Steel Production Processes (IspatGuru)",
+     "url": "https://www.ispatguru.com/stainless-steel-manufacturing-processes/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "AOD·VOD·3단 공정의 처리시간·장입 C·장단점 비교"
+    }
+   ]
+  },
+  {
+   "name": "진공 탈가스",
+   "summary": "진공에서는 수소·질소의 용해도가 낮아지고, CO 기포가 질소를 싣고 나간다. 탈산 생성물이 기체라 개재물도 남지 않는다.",
+   "links": [
+    {
+     "title": "Vacuum Degassing Processes for Liquid Steel — VOD 항목 (IspatGuru)",
+     "url": "https://www.ispatguru.com/vacuum-degassing-processes-for-liquid-steel/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "freeboard에 따른 초기 C 제한, 송산 압력, 0.08% C에서의 송산 정지"
+    },
+    {
+     "title": "Mathematical Model for Nitrogen Desorption and Decarburization Reaction in Vacuum Degasser (1996, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/4/36_4_395/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "실제 VOD 해석 — 탈탄은 주로 탕면, 탈질은 CO 기포가 절반가량 담당"
+    }
+   ]
+  },
+  {
+   "name": "레이들 정련과 청정도",
+   "summary": "스테인리스강 레이들 정련에서 조업 변수가 비금속 개재물에 주는 영향을 다룬다.",
+   "links": [
     {
      "title": "Influence of Technological Parameters of Stainless Steel Ladle Refining on Non-Metallic Inclusions (2015, 무료 PDF)",
      "url": "http://journals.pan.pl/Content/88625/PDF/01_paper.pdf",
@@ -100,21 +136,9 @@
      "verified": "2026-10-03"
     }
    ]
-  },
-  {
-   "name": "AOD와의 관계",
-   "summary": "AOD 전/후 조합 공정 이해.",
-   "links": [
-    {
-     "title": "Wikipedia — Argon oxygen decarburization",
-     "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
   }
  ],
  "pitfalls": "효과 '3가지'를 번호로 분명히 나눠 써야 한다. MVOD의 세부 설비 사양은 교재마다 설명이 다르므로 교재로 확인한 내용만 쓴다.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "MVOD 세부 설비 사양은 확인하지 못해 원리 수준으로만 적음 — 교재 확인 필요."
+ "review_notes": "MVOD 세부 설비 사양은 공개 자료에서 확인하지 못함(확인된 개량형은 SS-VOD) — 교재 확인 필요."
 }

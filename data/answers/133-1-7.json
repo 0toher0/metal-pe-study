@@ -2,8 +2,8 @@
  "id": "133-1-7",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,7 +29,7 @@
   },
   {
    "h": "2. 원리",
-   "body": "**(1) 예열 효과(열수지)**\n- Q = m·cp·ΔT, 고철 cp 약 0.5~0.7 kJ/kg·K → **예열 100℃당 이론상 약 14~19 kWh/t** 의 용해열을 대체(실제는 열효율·산화손실로 이보다 작음)\n- 배가스 온도가 통상 1,000℃ 이상으로 높아 버리는 열이 큼 → 이를 고철에 회수\n\n**(2) 보조연소 반응**\n- 산소-연료 버너: CH4 + 2O2 → CO2 + 2H2O (LNG·경유 사용)\n- 산소 랜스: Fe + ½O2 → FeO, [C] + ½O2 → CO (산화열 + 고철 절단)\n- 후연소(post-combustion): CO + ½O2 → CO2 (발열량이 C→CO의 약 2.5배)"
+   "body": "**(1) 예열 효과(열수지)**\n- Q = m·cp·ΔT, 고철 cp 약 0.5~0.7 kJ/kg·K → **예열 100℃당 이론상 약 14~19 kWh/t** 의 용해열을 대체(실제는 열효율·산화손실로 이보다 작음)\n- 실적: 일반 예열 약 40~60 kWh/t, 핑거 샤프트형은 최대 약 100~110 kWh/t 절감 보고\n- 배가스 온도가 통상 1,000℃ 이상으로 높아 버리는 열이 큼 → 이를 고철에 회수\n\n**(2) 보조연소 반응**\n- 산소-연료 버너: CH4 + 2O2 → CO2 + 2H2O (LNG·경유 사용)\n- 산소 랜스: Fe + ½O2 → FeO, [C] + ½O2 → CO (산화열 + 고철 절단)\n- 후연소(post-combustion): CO + ½O2 → CO2 (발열량이 C→CO의 약 2.5배)"
   },
   {
    "h": "3. 방법 분류",
@@ -37,7 +37,7 @@
   },
   {
    "h": "4. 현장 적용·결론",
-   "body": "- 주의: 예열 고철의 유분·도료가 저온(약 200~500℃ 구간)에서 다이옥신·악취를 만들 수 있어 **배가스 고온 연소 후 급랭** 설비가 필요하며, 젖은 고철은 수증기 폭발 위험이 있다.\n- 결론: 배가스 현열 회수(예열)와 화학에너지(버너·후연소)를 함께 써서 전력 의존도를 낮추는 것이 고능률·저원가 전기로 조업의 기본이다."
+   "body": "- 주의: 예열 고철의 유분·도료가 불완전 연소되면 다이옥신·악취가 생기고, 배가스가 식는 구간(약 600→200℃)에서 다이옥신이 재합성될 수 있어 **배가스 고온 연소 후 급랭** 설비가 필요하며, 젖은 고철은 수증기 폭발 위험이 있다.\n- 결론: 배가스 현열 회수(예열)와 화학에너지(버너·후연소)를 함께 써서 전력 의존도를 낮추는 것이 고능률·저원가 전기로 조업의 기본이다."
   }
  ],
  "keywords": [
@@ -51,43 +51,67 @@
  ],
  "theories": [
   {
-   "name": "전기로 에너지 투입",
-   "summary": "아크 전력 + 화학 에너지(산소·버너·탄재) 구성과 예열·샤프트로·Consteel 등 설비 개념.",
+   "name": "고철 예열",
+   "summary": "전기로에 넣은 에너지의 약 15~20%가 뜨거운 배가스로 나간다. 이 열을 버킷·샤프트·연속장입 방식으로 고철에 되돌리면 전력과 용해시간이 준다.",
    "links": [
     {
-     "title": "Wikipedia — Electric arc furnace",
-     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Scrap preheating for iron and steel (Climate Technology Centre & Network)",
+     "url": "https://www.ctc-n.org/node/26203",
+     "source": "CTCN (UN 기후기술센터)",
+     "verified": "2026-12-27",
+     "why": "버킷·Consteel·Fuchs 샤프트 비교, 절감량과 유해물질 문제"
+    },
+    {
+     "title": "Module: Electric Arc Furnace Steelmaking, Lecture 16 (NPTEL, 인도공대 공개 강의)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture16/16_5.htm",
+     "source": "NPTEL",
+     "verified": "2026-12-27",
+     "why": "고철 예열 절감량과 탄소 취입 원단위"
     }
    ]
   },
   {
-   "name": "산소-연료 연소",
-   "summary": "연료를 공기 대신 순산소로 태워 화염 온도·열전달을 높이는 원리 — 버너 보조연소의 근거.",
+   "name": "전기로 보조연소",
+   "summary": "산소-연료 버너는 전극에서 먼 냉점을 집중 가열하고, 후연소는 노내 CO를 태워 남은 열을 꺼낸다. 순산소를 쓰면 질소를 데우지 않아 화염 온도가 높다.",
    "links": [
+    {
+     "title": "Development of the Technology of Electric Arc Furnace Steelmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+     "source": "IspatGuru (제철·제강 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "샤프트 예열·산소-연료 버너·후연소·탄소 취입의 절감 효과"
+    },
     {
      "title": "Wikipedia — Oxy-fuel combustion process",
      "url": "https://en.wikipedia.org/wiki/Oxy-fuel_combustion_process",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "순산소 연소의 화염 온도가 높은 이유"
+    },
+    {
+     "title": "Wikipedia — Electric arc furnace",
+     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "냉점, 노벽 버너, 예열 설비의 위치"
     }
    ]
   },
   {
-   "name": "고철 예열 온도와 산화",
-   "summary": "예열 온도가 높을수록 고철 표면 산화(철 수율 손실)가 커지는 관계 — 예열 상한의 근거.",
+   "name": "다이옥신 재합성",
+   "summary": "염소와 유기물이 있는 배가스는 식는 동안 다이옥신이 다시 만들어질 수 있다. 고온에서 완전히 태우고 재합성 구간을 급랭으로 빨리 지나는 것이 대책이다.",
    "links": [
     {
-     "title": "A Study on Preheating Temperature and Oxidation Characteristics of Steel Scrap in EAF Operation (2023, Resources Recycling, 무료 PDF)",
-     "url": "https://j-kirr.or.kr/articles/pdf/7R0J/kirr-2023-032-04-4.pdf",
-     "source": "한국자원리싸이클링학회지",
-     "verified": "2026-10-03"
+     "title": "Wikipedia — Polychlorinated dibenzodioxins",
+     "url": "https://en.wikipedia.org/wiki/Polychlorinated_dibenzodioxins",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "600~200℃ 냉각 구간의 재합성과 급랭 대책"
     }
    ]
   }
  ],
  "pitfalls": "'예열'과 '보조연소'를 각각 방법으로 나눠 써야 한다 — 산소부화 목적 위주로만 쓰면 115-1-8과 겹친다. 샤프트 상세는 → 124-3-3(FSF) 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "예열 효과(100℃당 kWh/t)는 cp 범위로 계산한 이론값이므로 교재의 예열 온도별 절감량과 다이옥신 생성 온도 구간을 대조할 것."
+ "review_notes": "예열 온도별 절감량의 교재 수치와 버킷 예열 온도 수준(수백℃)을 대조할 것."
 }

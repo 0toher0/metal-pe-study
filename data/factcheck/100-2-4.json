@@ -1,0 +1,77 @@
+{
+ "id": "100-2-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "슬로핑은 고점도·저표면장력 슬래그와 빠른 탈탄이 겹칠 때 생긴다",
+   "v": "ok",
+   "why": "슬로핑 자료가 저염기도·고점도·저표면장력과 탈탄 촉진을 요인으로 든다.",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "포밍 지수는 점도에 비례하고 표면장력·밀도 곱의 제곱근에 반비례한다",
+   "v": "ok",
+   "why": "포밍 물리모델 논문이 같은 꼴의 관계식을 다룬다.",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/45/6/45_6_835/_pdf",
+   "src": "ISIJ International (무료 PDF)"
+  },
+  {
+   "claim": "폼 높이는 취련 약 35% 시점에 최대이고 최대 탈탄기와 겹친다",
+   "v": "fix",
+   "why": "슬로핑 자료의 수치를 이론에 보탰다.",
+   "was": "시점 수치 없음",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "이미 슬로핑이 나면 산소를 줄이고 랜스를 올린다",
+   "v": "fix",
+   "why": "랜스 낮춤은 예방책이다. 발생 후 완화책은 산소 감소와 랜스 상승으로 구분했다.",
+   "was": "중기 대책으로 랜스 낮춤과 산소 감소만 제시",
+   "url": "https://patents.google.com/patent/US8808421B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "용선 Si가 낮아도 초기 슬로핑이 날 수 있다",
+   "v": "fix",
+   "why": "Si가 낮으면 탈탄이 일찍 시작되어 초기에 급격히 슬로핑한다고 쓴다.",
+   "was": "용선 Si 과다만 원인으로 제시",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "초기 랜스가 지나치게 높으면 FeO가 쌓여 슬로핑이 난다",
+   "v": "ok",
+   "why": "소프트 블로우가 지나치면 슬래그가 과산화되어 슬로핑한다고 쓴다.",
+   "url": "https://www.ispatguru.com/blowing-of-oxygen-in-converter-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "코크스를 뿌리면 거품이 합쳐져 터진다",
+   "v": "ok",
+   "why": "코크스가 기포를 합체시켜 폼을 깨뜨린다고 설명한다.",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "석회석도 진정제로 쓸 수 있다",
+   "v": "ok",
+   "why": "특허가 슬로핑 완화책으로 석회석 냉각재 투입을 든다.",
+   "url": "https://patents.google.com/patent/US8808421B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "음향계·랜스 진동·배가스·영상으로 징후를 잡는다",
+   "v": "ok",
+   "why": "같은 감지 방법들을 소개한다.",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "초기와 중기를 나누는 교재의 기준이 답안과 같다",
+   "v": "open",
+   "why": "자료는 취련 진행률로 설명한다. 교재의 초기·중기 구분은 확인하지 못했다."
+  }
+ ]
+}

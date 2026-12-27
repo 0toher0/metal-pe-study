@@ -1,0 +1,78 @@
+{
+ "id": "124-3-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "핑거 샤프트 전기로는 샤프트 하부의 차단 부재가 고철을 붙잡아 배가스로 예열한다",
+   "v": "ok",
+   "why": "Fuchs 특허가 정련 중에도 샤프트에 고철을 보유해 예열하는 구조를 설명한다.",
+   "url": "https://patents.google.com/patent/CA2028108A1/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "핑거 샤프트 전기로는 Fuchs가 개발한 방식이다",
+   "v": "ok",
+   "why": "발표 자료가 Fuchs의 Finger Shaft EAF로 소개하고 2015년 Inteco의 인수도 적는다.",
+   "url": "https://www.eases.rwth-aachen.de/dl/EASES-2021/Manazzone_ISMELT – Inteco Scrap MELting Technology evolution.pdf",
+   "src": "RWTH Aachen EASES"
+  },
+  {
+   "claim": "단일 샤프트는 노에 바로 떨어진 장입분이 아니라 샤프트에 남은 장입분을 예열한다",
+   "v": "fix",
+   "why": "고철을 샤프트에 붙잡아 두어야 배가스로 예열된다는 원리에 맞게 표현을 바로잡았다.",
+   "was": "단일 샤프트로는 첫 장입 고철만 일부 예열된다",
+   "url": "https://patents.google.com/patent/CA2028108A1/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "전력 절감은 단일 샤프트 최대 약 77, 핑거 샤프트 최대 약 110 kWh/t이다",
+   "v": "fix",
+   "why": "전기로 기술 발전 자료가 두 값을 제시하며 핑거식은 전력의 약 25%라고 쓴다.",
+   "was": "전력원단위 저감(수치 없음)",
+   "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "Consteel은 고철 상층 위주로 예열되고 하층은 차갑다",
+   "v": "fix",
+   "why": "발표 자료가 Consteel은 위층만 예열되고 아래는 차갑다고 지적한다.",
+   "was": "컨베이어 고철 전량 예열, 예열 온도 중간",
+   "url": "https://www.eases.rwth-aachen.de/dl/EASES-2021/Manazzone_ISMELT – Inteco Scrap MELting Technology evolution.pdf",
+   "src": "RWTH Aachen EASES"
+  },
+  {
+   "claim": "버킷 예열 온도는 약 350~450℃이다",
+   "v": "fix",
+   "why": "Consteel 자료가 종래 버킷 예열의 일반 범위로 제시한다.",
+   "was": "버킷 예열 온도: 낮음(수치 없음)",
+   "url": "https://www.ispatguru.com/consteel-electric-arc-furnace-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "고철을 100℃ 예열하면 약 14~19 kWh/t을 대신한다",
+   "v": "ok",
+   "why": "비열 0.5~0.7 kJ/kg·K를 넣은 계산과 맞는다.",
+   "calc": "0.5~0.7 kJ/kgK × 100K × 1000kg = 50,000~70,000 kJ/t ÷ 3600 = 13.9~19.4 kWh/t"
+  },
+  {
+   "claim": "예열 온도가 높을수록 고철 산화가 늘어난다",
+   "v": "ok",
+   "why": "예열 온도에 따른 산화 실험에서 온도가 오를수록 산화율이 커진다.",
+   "url": "https://j-kirr.or.kr/articles/pdf/7R0J/kirr-2023-032-04-4.pdf",
+   "src": "한국자원리싸이클링학회지"
+  },
+  {
+   "claim": "배가스가 식으면 다이옥신·악취가 생기고 900℃ 이상이면 거의 막는다",
+   "v": "fix",
+   "why": "특허가 샤프트 출구 900℃ 이상이면 다이옥신·백연·악취를 거의 방지한다고 쓴다.",
+   "was": "출구 배가스는 저온(통상 수백℃)",
+   "url": "https://patents.google.com/patent/US6597722B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "샤프트를 편심 배치하고 핑거를 유압으로 여닫는다",
+   "v": "open",
+   "why": "노 측방 배치는 특허에서 보이나, 모든 설비의 배치와 구동 방식은 확인하지 못했다."
+  }
+ ]
+}

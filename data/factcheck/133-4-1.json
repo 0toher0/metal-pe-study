@@ -1,0 +1,81 @@
+{
+ "id": "133-4-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "라이닝은 소결층·반소결층·분체층 3층이어야 한다",
+   "v": "ok",
+   "why": "작업면은 소결, 그다음 반소결, 코일 쪽은 분체 상태여야 한다고 설명",
+   "url": "https://ie2.eepcindia.org/article-details/134",
+   "src": "EEPC India"
+  },
+  {
+   "claim": "α→β 석영 전이는 약 573℃, 선팽창 약 0.45%",
+   "v": "ok",
+   "why": "가역 전이와 팽창률을 제시",
+   "url": "https://en.wikipedia.org/wiki/Quartz_inversion",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "붕산은 소결 촉진제이며 온도·조성에 따라 첨가량을 정한다",
+   "v": "ok",
+   "why": "붕산이 유리질을 만들고 욕 온도별 첨가량이 달라진다고 설명",
+   "url": "https://www.ispatguru.com/induction-furnace-refractory-lining-with-silica-ramming-mass/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "규석질은 열충격에 강하나 제강 슬래그에 약하고 1,600℃까지 쓴다",
+   "v": "ok",
+   "why": "사용 온도와 슬래그 저항성의 한계를 제시",
+   "url": "https://www.ispatguru.com/induction-furnace-refractory-lining-with-silica-ramming-mass/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "승온은 800℃까지 50~100℃/h, 이후 약 150℃/h, 조업온도보다 30~50℃ 높게 유지",
+   "v": "ok",
+   "why": "용량별 승온 속도와 소결 유지 조건을 제시",
+   "url": "https://www.ispatguru.com/induction-furnace-refractory-lining-with-silica-ramming-mass/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "SiO2 + 2[C] = [Si] + 2CO 반응으로 산성 라이닝이 깎인다",
+   "v": "ok",
+   "why": "큐폴라-유도로 공정의 도가니 반응으로 제시",
+   "url": "https://journals.uran.ua/tarp/article/download/345473/333261",
+   "src": "Technology audit and production reserves",
+   "calc": "좌 Si1 O2 C2 = 우 Si1 C2 O2"
+  },
+  {
+   "claim": "스피넬 생성 라이닝은 용탕·슬래그 침투를 줄인다",
+   "v": "ok",
+   "why": "생성 팽창으로 라이닝이 조여져 침투가 준다고 설명",
+   "url": "https://scholarsmine.mst.edu/matsci_eng_facwork/561",
+   "src": "Missouri S&T"
+  },
+  {
+   "claim": "MgO계 노재는 수화에 주의해야 한다",
+   "v": "ok",
+   "why": "MgO가 쉽게 수화·팽창한다고 경고",
+   "url": "https://alliedmineral.com/?p=2151",
+   "src": "Allied Mineral Products"
+  },
+  {
+   "claim": "무심로는 비교적 얇은 내화 도가니를 수냉 코일이 감싼 구조이다",
+   "v": "ok",
+   "why": "구조 설명과 일치",
+   "url": "https://www.ispatguru.com/steelmaking-in-induction-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "2FeO + SiO2 = 2FeO·SiO2",
+   "v": "ok",
+   "why": "원자 수 일치",
+   "calc": "좌 Fe2 Si1 O(2+2)=4, 우 Fe2 Si1 O4"
+  },
+  {
+   "claim": "고Mn강 용해에는 염기성 라이닝을 쓴다",
+   "v": "open",
+   "why": "원리(MnO가 실리카를 침식)는 타당하나 이번 자료에서 직접 문장을 찾지 못함"
+  }
+ ]
+}

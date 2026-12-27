@@ -2,8 +2,8 @@
  "id": "127-3-6",
  "type": "factor",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 수소 용해도 (Sieverts 법칙)**\n- ½H2(g) = [H],  [H] = K·√P_H2\n- 온도 의존(용철, 근사식): log[%H] = −1900/T − 1.58 + ½·log P_H2  → 1,600℃·1 atm에서 약 25 ppm 내외, **고온일수록 용해도↑**\n\n**(2) 수증기 평형 — 실제 흡수원**\n- H2O(g) = 2[H] + [O]  →  [H] = √(K·P_H2O / [O])\n- **P_H2O↓, [O]↑** 일수록 평형 [H]↓\n\n**(3) 탈수소 속도**\n- −d[H]/dt = k·(A/V)·([H] − [H]eq)\n- A(기포 계면적: 탈탄 CO·Ar 기포), k(교반), [H]eq(기포 내·분위기 P_H2, 진공) → 유리 조건은 이 세 항을 키우거나 낮추는 것"
+   "body": "**(1) 수소 용해도 (Sieverts 법칙)**\n- ½H2(g) = [H],  [H] = K·√P_H2\n- 온도 의존(용철, 근사식): log[%H] = −1900/T − 1.58 + ½·log P_H2  → 1,600℃·1 atm에서 약 25 ppm, **고온일수록 용해도↑** ([H] 2 ppm의 평형 P_H2는 약 0.006 atm)\n\n**(2) 수증기 평형 — 실제 흡수원**\n- H2O(g) = 2[H] + [O]  →  [H] = √(K·P_H2O / [O])\n- **P_H2O↓, [O]↑** 일수록 평형 [H]↓\n\n**(3) 탈수소 속도**\n- −d[H]/dt = k·(A/V)·([H] − [H]eq)\n- A(기포 계면적: 탈탄 CO·Ar 기포), k(교반), [H]eq(기포 내·분위기 P_H2, 진공) → 유리 조건은 이 세 항을 키우거나 낮추는 것"
   },
   {
    "h": "3. 본론 — 탈수소에 유리한 조건",
-   "body": "**(1) 수소 공급원**\n| 공급원 | 내용 |\n|---|---|\n| 고철 | 녹(수산화철)·수분·유분·눈비 |\n| 조재제 | 석회 수화(Ca(OH)2), 형석 수분 |\n| 합금철·탄재 | 흡습 수분, 휘발분 |\n| 내화물·레이들 | 축로 후 미건조, 보수재 수분 |\n| 분위기·설비 | 대기 습도, 수냉 패널·랜스 누수, 버너 연소 생성 H2O |\n\n**(2) 인자별 효과**\n| 인자 | 변화 | 효과 | 근거 |\n|---|---|---|---|\n| 탈탄량·탈탄 속도 | ↑ | 탈H 촉진 | CO 기포 계면적 A↑ |\n| 강욕 [O] | ↑ | 평형 [H]↓ | H2O 평형 |\n| 원료·분위기 수분 | ↓ | 흡수 억제 | P_H2O↓ |\n| 교반(산소·Ar 저취) | ↑ | 속도↑ | k↑ |\n| 강욕 온도 | 적정 | 확산↑ / 과열 시 용해도↑ | 양면 효과 |\n| 감압(진공) | ↑ | 극저 H | P_H2↓, [H]eq↓ |\n| 슬래그 두께·수분 | ↓ | 배출 저항·공급원↓ | 기체 통과 |\n\n**(3) 조업 단계별 유리한 조건**\n```\n 장입·용해 ──→ 산화기 ──→ 환원기(LF) ──→ 출강 ──→ (VD/RH)\n [건조 원료]   [CO 보일]   [재흡수 차단]  [레이들 건조] [진공 탈가스]\n   흡수 억제     제거 촉진      ← 재흡수 방지 →          극저 H\n```\n① 장입·용해기: 건조 고철(지붕 야드), 신선 소성 석회, 합금·탄재 건조, 버너 과다 사용 지양\n② 산화기: **충분한 탈탄량(배합 C 여유)과 활발한 보일**, 산화성 강욕 유지, 얇고 유동성 좋은 슬래그 — 대기압에서 가장 효과적인 탈수소 구간\n③ 환원기(LF): 강욕 [O]가 낮아 **흡수가 쉬운 구간** → 투입 석회·형석·합금 건조·예열, 처리 시간 단축, 전극 아크로 인한 분위기 수분 유입 관리\n④ 출강: 충분히 건조·예열한 레이들, 출강 시간 단축, 출강류 대기 노출 최소화\n⑤ 2차정련: VD·RH 진공 탈가스 + Ar 교반으로 극저 [H] 확보"
+   "body": "**(1) 수소 공급원**\n| 공급원 | 내용 |\n|---|---|\n| 고철 | 녹(수산화철)·수분·유분·눈비 |\n| 조재제 | 석회 수화(Ca(OH)2), 형석 수분 |\n| 합금철·탄재 | 흡습 수분, 휘발분 |\n| 내화물·레이들 | 축로 후 미건조, 보수재 수분 |\n| 분위기·설비 | 대기 습도, 수냉 패널·랜스 누수, 버너 연소 생성 H2O |\n\n**(2) 인자별 효과**\n| 인자 | 변화 | 효과 | 근거 |\n|---|---|---|---|\n| 탈탄량·탈탄 속도 | ↑ | 탈H 촉진 | CO 기포 계면적 A↑ |\n| 강욕 [O] | ↑ | 평형 [H]↓ | H2O 평형 |\n| 원료·분위기 수분 | ↓ | 흡수 억제 | P_H2O↓ |\n| 교반(산소·Ar 저취) | ↑ | 속도↑ | k↑ |\n| 강욕 온도 | 적정 | 확산↑ / 과열 시 용해도↑ | 양면 효과 |\n| 감압(진공) | ↑ | 극저 H | P_H2↓, [H]eq↓ |\n| 슬래그 두께·수분 | ↓ | 배출 저항·공급원↓ | 기체 통과(단, 탈가스 후에는 슬래그로 덮어 대기 수분 차단) |\n\n**(3) 조업 단계별 유리한 조건**\n```\n 장입·용해 ──→ 산화기 ──→ 환원기(LF) ──→ 출강 ──→ (VD/RH)\n [건조 원료]   [CO 보일]   [재흡수 차단]  [레이들 건조] [진공 탈가스]\n   흡수 억제     제거 촉진      ← 재흡수 방지 →          극저 H\n```\n① 장입·용해기: 건조 고철(지붕 야드), 신선 소성 석회, 합금·탄재 건조, 버너 과다 사용 지양\n② 산화기: **충분한 탈탄량(배합 C 여유)과 활발한 보일**, 산화성 강욕 유지, 얇고 유동성 좋은 슬래그 — 대기압에서 가장 효과적인 탈수소 구간(탈탄 1%/h이면 약 10분에 8 → 2 ppm 보고)\n③ 환원기(LF): 강욕 [O]가 낮아 **흡수가 쉬운 구간** → 투입 석회·형석·합금 건조·예열, 처리 시간 단축, 전극 아크로 인한 분위기 수분 유입 관리\n④ 출강: 충분히 건조·예열한 레이들, 출강 시간 단축, 출강류 대기 노출 최소화\n⑤ 2차정련: VD·RH 진공 탈가스 + Ar 교반으로 극저 [H] 확보"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,43 +67,107 @@
  ],
  "theories": [
   {
-   "name": "Sieverts 법칙",
-   "summary": "[H] = K·√P_H2 — 분압·온도와 수소 용해도의 관계.",
+   "name": "수소의 용해와 Sieverts 법칙",
+   "summary": "수소는 원자로 쪼개져 녹으므로 용해도가 수소 분압의 제곱근에 비례한다. 온도가 높을수록 많이 녹고, 굳을 때 급격히 줄어 결함을 만든다.",
    "links": [
     {
-     "title": "Wikipedia — Sieverts' law",
+     "title": "Hydrogen in Steels (IspatGuru)",
+     "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "용해도 온도식(액상 −1900/T + 2.423, ppm), 수소의 공급원과 백점"
+    },
+    {
+     "title": "위키백과: Sieverts's law",
      "url": "https://en.wikipedia.org/wiki/Sieverts%27_law",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "제곱근 법칙의 정의와 유도"
+    }
+   ]
+  },
+  {
+   "name": "CO 보일에 의한 탈수소",
+   "summary": "탈탄으로 생긴 기포 안에는 수소가 거의 없어 용강의 수소가 기포로 옮겨 간다. 탈탄 속도가 빠를수록 기포가 많아 잘 빠진다.",
+   "links": [
+    {
+     "title": "Understanding Electric Arc Furnace Steel Making Operations (IspatGuru)",
+     "url": "https://www.ispatguru.com/understanding-electric-arc-furnace-steel-making-operations/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "탈탄 속도 시간당 1%로 10분에 8 → 2 ppm, 강욕 내 CO의 가스 제거"
+    },
+    {
+     "title": "Study on Decarburization and Dehydrogenation of Molten Steel under CO2/Ar Mixed Blowing (2026, Archives of Foundry Engineering, 초록)",
+     "url": "https://wydawnictwo.pan.pl/index.php/afe/article/view/3639",
+     "source": "폴란드 과학아카데미",
+     "verified": "2026-12-27",
+     "why": "CO 기포 부상이 탈수소를 촉진한다는 실험"
+    }
+   ]
+  },
+  {
+   "name": "탈수소 속도",
+   "summary": "용강 쪽 물질이동이 속도를 정하므로 기포 계면적과 교반이 중요하다. 구동력은 현재 수소와 평형 수소의 차이다.",
+   "links": [
+    {
+     "title": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)",
+     "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "탈가스 속도가 용강 측 물질이동에 지배됨, H2O = 2[H] + [O] 반응"
+    },
+    {
+     "title": "진공 아크 탈가스에서 조업 조건이 탈수소에 미치는 영향 (2018, ISIJ International, 저자 공개본 PDF)",
+     "url": "https://strathprints.strath.ac.uk/71801/1/Karouni_etal_ISIJ2018_A_parametric_study_effects_process_conditions_dehydrogenation_wall_shear_slag_entrainment.pdf",
+     "source": "University of Strathclyde",
+     "verified": "2026-12-27",
+     "why": "계면적·물질이동계수·농도차로 쓴 수소 이동 모델"
     }
    ]
   },
   {
    "name": "진공 탈가스",
-   "summary": "감압으로 P_H2를 낮춰 극저 [H]를 얻는 VD·RH 공정.",
+   "summary": "기상의 압력을 낮춰 평형 수소를 떨어뜨리는 2차정련이다. 대기압 전기로의 한계를 마무리한다.",
    "links": [
     {
-     "title": "Wikipedia — Vacuum degassing",
-     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Vacuum Degassing Processes for Liquid Steel (IspatGuru)",
+     "url": "https://www.ispatguru.com/vacuum-degassing-processes-for-liquid-steel/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "VD에서 수소 2 ppm 미만, 1.5 ppm 수준 달성"
+    },
+    {
+     "title": "RH Vacuum Degassing Technology (IspatGuru)",
+     "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "RH로 1 ppm 미만 도달"
+    },
+    {
+     "title": "Hydrogen Control of Large Bottom-Poured Forging Ingots at Ellwood Quality Steels (2020, Iron & Steel Technology, 무료 PDF)",
+     "url": "https://library.e.abb.com/public/8374eb181aba4555a95811a82c6a568a/Hydrogen%20Control%20of%20Large%20Bottom-Poured%20Forging%20Ingots%20at%20Ellwood%20Quality%20Steels%20with%20LF-EMS.pdf",
+     "source": "ABB · AIST",
+     "verified": "2026-12-27",
+     "why": "제거 인자(분압·계면적·교반)와 처리 후 재흡수 관리"
     }
    ]
   },
   {
-   "name": "수소취성·백점",
-   "summary": "강 중 수소가 응고·냉각 후 결함을 만드는 기구 — 관리 목표의 근거.",
+   "name": "수소의 유해성",
+   "summary": "강 중 수소가 지연 파괴와 백점을 일으키는 현상으로, 관리 목표의 근거가 된다.",
    "links": [
     {
-     "title": "Wikipedia — Hydrogen embrittlement",
+     "title": "위키백과: Hydrogen embrittlement",
      "url": "https://en.wikipedia.org/wiki/Hydrogen_embrittlement",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "수소에 의한 지연 파괴"
     }
    ]
   }
  ],
  "pitfalls": "'산화기 보일'만 쓰면 조업 전체를 묻는 질문의 절반을 놓친다 — 공급원 차단과 환원기·출강 재흡수 방지를 단계별로 써야 한다. 기구 상세는 → 130-4-3, 진공 탈가스는 → 136-4-3 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "수소 용해도 온도식의 상수(−1900/T − 1.58)와 1,600℃ 용해도 값을 교재 수치와 대조할 것."
+ "review_notes": "강욕 온도의 최적 범위와 계절별 관리 기준은 교재와 대조할 것."
 }

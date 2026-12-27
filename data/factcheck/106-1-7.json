@@ -1,0 +1,53 @@
+{
+ "id": "106-1-7",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "현행 주류 순서는 탈S→제재→전로형 탈P, Si→P→S는 종래 방식",
+   "v": "fix",
+   "was": "탈Si→탈P→탈S 순서만 제시",
+   "why": "조건이 상반되는 탈S를 탈P 앞으로 분리하고 탈P를 전로형으로 바꾼 경과를 서술",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "인젝션 탈P 전 [Si] 약 0.15% 이하",
+   "v": "ok",
+   "why": "효과적인 탈P의 전제 조건으로 제시된 값",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탈P는 저온·산화·염기성, 탈S는 저산소·고온·염기성이 유리",
+   "v": "ok",
+   "why": "강의 본문에서 두 반응의 유리 조건을 대비",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture11/11_3.html",
+   "src": "NPTEL (인도 공과대학 공개강의)"
+  },
+  {
+   "claim": "CaC2+[S]=CaS+2[C], Mg+[S]=MgS로 탈황",
+   "v": "ok",
+   "why": "석회·카바이드·마그네슘의 탈황 반응을 정리",
+   "url": "https://www.ispatguru.com/reagents-for-desulphurization-of-hot-metal",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탈Si 반응 [Si]+2(FeO)=(SiO2)+2Fe",
+   "v": "ok",
+   "why": "양변 원자수가 일치",
+   "calc": "Si 1=1, Fe 2=2, O 2=2"
+  },
+  {
+   "claim": "소량 슬래그·철 수율·종점 제어·Mn 광석 사용이 예비처리의 효과",
+   "v": "ok",
+   "why": "최소 슬래그 취련의 이점으로 같은 항목을 제시",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탈P 후 [P] 0.02% 이하",
+   "v": "open",
+   "why": "대표값 근거를 찾지 못해 숫자를 빼고 강종별 목표로 바꿈"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "124-4-3",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -41,7 +41,7 @@
   },
   {
    "h": "3. 본론 — 원리와 특징",
-   "body": "**(1) 공정 단계(원리)**\n- ① 용해: 슬래그 저항열로 전극 선단 용융\n- ② 정련: 용적이 슬래그층을 낙하하며 탈황·개재물 흡수\n- ③ 응고: 수냉 몰드에서 얕은 메탈 풀이 하부→상부로 순차 응고(전극을 서서히 하강·몰드 내 강괴 상승)\n\n**(2) 특징 — 장점**\n- **청정도**: 산화물·황화물 개재물 감소, 잔존 개재물도 미세·균일 분산\n- **응고 조직**: 얕은 메탈 풀 + 방향성 응고 → 거시편석·중심 다공성·수축공(파이프) 감소, 치밀한 조직\n- **표면 품질**: 몰드 벽 슬래그 스킨 → 매끈한 표면, 표면 손질 최소화\n- **수율·가공성**: 압탕(hot top) 손실 적음, 열간 가공성·등방성(횡방향 인성) 향상\n- **설비**: 대기압 조업(진공 불필요), 비교적 단순, 대형·비원형 단면 강괴도 가능\n\n**(3) 특징 — 단점**\n- 전력 원단위·슬래그 비용 높고 용해 속도 느림 → 원가↑\n- 대기 노출 시 수소 픽업·[Al]·[Ti] 등 산화 손실 가능\n- 슬래그 중 CaF2 휘발 → 불소 배출, 조성 변화\n- 가스(수소·질소) 제거 능력은 VAR보다 낮음\n\n**(4) VAR과 비교**\n| 항목 | ESR | VAR(진공 아크 재용해) |\n|---|---|---|\n| 열원 | 슬래그 저항열 | 진공 중 아크 |\n| 분위기 | 대기압(슬래그 보호) | 진공 |\n| 탈황 | 우수(슬래그 정련) | 거의 없음 |\n| 탈가스(H, N) | 약함 | 우수 |\n| 산화물 개재물 | 슬래그 흡수로 감소 | 부상·분해로 감소 |\n| 표면 | 슬래그 스킨으로 양호 | 상대적으로 거침 |\n| 주 적용 | 공구강·대형 단조강·베어링강 | 초합금·Ti 합금·항공용 |"
+   "body": "**(1) 공정 단계(원리)**\n- ① 용해: 슬래그 저항열로 전극 선단 용융\n- ② 정련: 용적이 슬래그층을 낙하하며 탈황·개재물 흡수\n- ③ 응고: 수냉 몰드에서 얕은 메탈 풀이 하부→상부로 순차 응고(전극을 서서히 하강·몰드 내 강괴 상승)\n\n**(2) 특징 — 장점**\n- **청정도**: 산화물·황화물 개재물 감소, 잔존 개재물도 미세·균일 분산, 강한 탈황\n- **응고 조직**: 얕은 메탈 풀 + 방향성 응고 → 거시편석·중심 다공성·수축공(파이프) 감소, 치밀한 조직\n- **표면 품질**: 몰드 벽 슬래그 스킨 → 매끈한 표면, 표면 손질 최소화\n- **수율·가공성**: 압탕(hot top) 손실 적음, 열간 가공성·등방성(횡방향 인성) 향상\n- **설비**: 대기압 조업(진공 불필요), 비교적 단순, 대형·비원형 단면 강괴도 가능\n\n**(3) 특징 — 단점**\n- 전력 원단위·슬래그 비용 높고 용해 속도 느림 → 원가↑\n- 대기 노출 시 수소 픽업·[Al]·[Ti] 등 산화 손실 가능\n- 슬래그 중 CaF2 휘발 → 불소 배출, 조성 변화\n- 가스(수소·질소) 제거 능력은 VAR보다 낮음\n\n**(4) VAR과 비교**\n| 항목 | ESR | VAR(진공 아크 재용해) |\n|---|---|---|\n| 열원 | 슬래그 저항열 | 진공 중 아크 |\n| 분위기 | 대기압(슬래그 보호) | 진공 |\n| 탈황 | 우수(슬래그 정련) | 제한적(정련 슬래그 없음) |\n| 탈가스(H, N) | 약함 | 우수 |\n| 산화물 개재물 | 슬래그에 용해·흡수 | 풀 표면으로 떠올라 강괴 가장자리로 밀려남(일부 잔류) |\n| 표면 | 슬래그 스킨으로 양호 | 상대적으로 거침 |\n| 주 적용 | 공구강·대형 단조강·베어링강 | 초합금·Ti 합금·항공용 |"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -49,7 +49,7 @@
   },
   {
    "h": "5. 최신 기술·동향",
-   "body": "- **보호분위기 ESR·가압 ESR(P-ESR)**: 재산화 억제, 가압 질소로 고질소 스테인리스강 제조\n- **저불소 슬래그**: 환경 규제 대응(Li2O 등 첨가 검토)\n- 수치해석(전자기·열·유동)으로 메탈 풀 형상·슬래그 두께 최적화, 자동 용해속도 제어"
+   "body": "- **보호분위기 ESR·가압 ESR(P-ESR)**: 재산화 억제, 수십 bar 가압으로 고질소강 제조(질소는 주로 고체 첨가제로 넣고, 압력은 응고 중 질소 이탈을 막음)\n- **저불소 슬래그**: 환경 규제 대응(Li2O 등 첨가 검토), CaF2↓ → 전기저항↑ → 전력 절감 효과도 보고\n- 수치해석(전자기·열·유동)으로 메탈 풀 형상·슬래그 두께 최적화, 자동 용해속도 제어"
   },
   {
    "h": "6. 결론(기술사 의견)",
@@ -68,66 +68,106 @@
  "theories": [
   {
    "name": "ESR 공정 원리",
-   "summary": "소모전극이 용융 슬래그 저항열로 녹아 용적이 슬래그를 통과하며 정련되고 수냉 몰드에서 상향 응고하는 2차 재용해법.",
+   "summary": "전류가 소모전극에서 용융 슬래그를 지나며 줄열을 내고, 전극 끝이 녹아 용적이 슬래그를 통과하며 정련된다. 아래에서는 수냉 몰드 안에서 강괴가 위쪽으로 방향성 응고한다.",
    "links": [
     {
      "title": "Wikipedia — Electroslag remelting",
      "url": "https://en.wikipedia.org/wiki/Electroslag_remelting",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "ESR 공정 개요, 용적의 슬래그 통과와 방향성 응고"
     },
     {
-     "title": "A Future for Vacuum Arc Remelting and Electroslag Remelting—A Critical Perspective (2023, Metals, 무료 PDF)",
-     "url": "https://pure-oai.bham.ac.uk/ws/files/208687321/metals-13-01634.pdf",
-     "source": "Metals (오픈액세스)",
-     "verified": "2026-10-03"
+     "title": "Influencing the ESR Process by varying Fluorine Content of the Slag (2015, EMC, 무료 PDF)",
+     "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/08/raedwitz_influe_id_7729.pdf",
+     "source": "RWTH Aachen IME · ALD",
+     "verified": "2026-12-27",
+     "why": "슬래그 저항 발열, 강한 탈황, CaF2 감소 시 전력 절감·매끈한 표면"
     }
    ]
   },
   {
-   "name": "ESR 슬래그 조성·열역학",
-   "summary": "CaF2-CaO-Al2O3계 슬래그의 평형 조성 설계, 불화물 휘발 문제와 저불소 슬래그 개발.",
+   "name": "ESR 슬래그의 기능과 조성",
+   "summary": "슬래그는 발열체, 개재물 용매, 정련제, 대기 차단막 노릇을 한다. CaF2에 Al2O3를 넣어 전기저항과 점도를 높이고 CaO를 넣어 탈황능을 준다.",
    "links": [
     {
-     "title": "A Thermodynamic Model to Design the Equilibrium Slag Compositions during Electroslag Remelting Process (2017, ISIJ International, 무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/57/4/57_ISIJINT-2016-655/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "title": "Role and Effects of Slag Components in ESR Processes (RWTH Aachen IME, 무료 PDF)",
+     "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/role_aend_effec_id_2343.pdf",
+     "source": "RWTH Aachen IME",
+     "verified": "2026-12-27",
+     "why": "슬래그의 기능(발열·개재물 용해·정련·보호)과 성분별 역할"
     },
     {
-     "title": "Investigation of fluoride evaporation from CaF2–CaO–Al2O3–MgO–TiO2–(Li2O) slag for electroslag remelting (2020, Scientific Reports, 무료 PDF)",
-     "url": "https://www.nature.com/articles/s41598-020-69283-6.pdf",
-     "source": "Scientific Reports (오픈액세스)",
-     "verified": "2026-10-03"
+     "title": "ESR 회전 전극 실험 — CaF2 70%·Al2O3 30% 슬래그 (2018, 무료 PDF)",
+     "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/icrf_2018_full_id_3843.pdf",
+     "source": "RWTH Aachen IME",
+     "verified": "2026-12-27",
+     "why": "CaF2 70%–Al2O3 30% 슬래그를 예열해 쓴 실제 사용 예"
+    },
+    {
+     "title": "A Thermodynamic Model to Design the Equilibrium Slag Compositions during ESR (2017, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/57/4/57_ISIJINT-2016-655/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "슬래그 FeO에 의한 합금원소 산화와 슬래그 조성 설계"
     }
    ]
   },
   {
    "name": "ESR 탈산·재산화",
-   "summary": "슬래그 산소 포텐셜·대기 노출이 ESR 강괴 [O]와 산화물 개재물에 주는 영향.",
+   "summary": "전극 표면의 산화 스케일, 슬래그의 FeO, 대기와 수분이 강 중 산소를 높인다. 보호분위기와 탈산제 첨가로 슬래그의 산소 포텐셜을 낮춘다.",
    "links": [
     {
      "title": "Deoxidation of Electroslag Remelting (ESR) – A Review (2020, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/6/60_ISIJINT-2019-661/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "ESR의 산소 유입 경로, 슬래그 FeO·수분, 보호분위기와 탈산"
     }
    ]
   },
   {
-   "name": "진공 아크 재용해(VAR)",
-   "summary": "진공 중 아크로 재용해 — 탈가스에 강하나 탈황 불가. ESR과 비교표 작성 근거.",
+   "name": "VAR과의 비교",
+   "summary": "VAR은 진공 중 아크로 녹여 탈가스에 강하다. ESR은 슬래그가 개재물을 녹이고 열원이 안정적이며, 서로 보완 관계다.",
    "links": [
+    {
+     "title": "ESR과 VAR의 비교 — 합금 718의 건전성·편석 (1991, Superalloys, 무료 PDF)",
+     "url": "https://tms.org/superalloys/10.7449/1991/Superalloys_1991_29_41.pdf",
+     "source": "TMS",
+     "verified": "2026-12-27",
+     "why": "ESR과 VAR의 개재물 거동·열원 안정성·슬래그 스킨 비교"
+    },
     {
      "title": "Wikipedia — Vacuum arc remelting",
      "url": "https://en.wikipedia.org/wiki/Vacuum_arc_remelting",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "VAR의 탈가스 효과와 Ti·Ni 합금 적용"
+    }
+   ]
+  },
+  {
+   "name": "ESR 변형 공정",
+   "summary": "가압 ESR은 고질소강, 불활성가스 ESR은 수소·산화 억제, 진공 ESR은 탈가스를 노린다.",
+   "links": [
+    {
+     "title": "Electroslag Remelting Process: Part Two (Total Materia)",
+     "url": "https://www.totalmateria.com/articles/electroslag-remelting-process-2/",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "가압·불활성가스·진공 ESR, 수소 픽업 문제와 적용 강종"
+    },
+    {
+     "title": "Pressure Electroslag Remelting Process (Total Materia)",
+     "url": "https://www.totalmateria.com/articles/pressure-electroslag-remelting-process-pesr/",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "가압 ESR 설비 규모와 고질소강 제조"
     }
    ]
   }
  ],
  "pitfalls": "원리를 '아크 용해'로 쓰면 오답 — ESR은 슬래그 저항열이다. 특징은 장점만 나열하지 말고 단점(원가·수소·산화손실)과 VAR 비교표를 넣는다. 슬래그 역할만 묻는 단답은 103-1-9·97-1-11 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "VAR 대비 비교표의 상대 우열(특히 산화물 개재물 제거 기구)과 P-ESR 내용은 교재로 확인 필요."
+ "review_notes": "불소(HF) 휘발의 환경 영향은 해당 논문이 접속되지 않아 이번에 본문 확인 못 함 — 교재 대조 필요."
 }

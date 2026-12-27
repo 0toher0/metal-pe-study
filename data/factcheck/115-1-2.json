@@ -1,0 +1,61 @@
+{
+ "id": "115-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "CaO+[S]=CaS+[O], ΔG°≈110,000−31T",
+   "v": "ok",
+   "why": "109,956−31.045T J/mol로 제시",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "CaC2+[S]=CaS+2C, ΔG°≈−352,800+107T",
+   "v": "ok",
+   "why": "−352,790+106.65T J/mol로 제시",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "1350℃ ΔG°: CaO 약 +60kJ, CaC2 약 −180kJ",
+   "v": "ok",
+   "why": "두 식에 1623K를 대입",
+   "calc": "109956−31.045×1623=59.6kJ, −352790+106.65×1623=−179.7kJ"
+  },
+  {
+   "claim": "생성 [O]를 C·Si·Al이 소비해야 CaO 탈황이 계속된다",
+   "v": "ok",
+   "why": "석회 탈황에서 방출 산소의 지속 제거가 필요하다고 설명",
+   "url": "https://patents.google.com/patent/US4738715A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "CaO 표면에 2CaO·SiO2 층이 생겨 반응이 늦어진다",
+   "v": "ok",
+   "why": "계면의 치밀한 규산이칼슘층을 확인",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/1/52_1_10/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "CaC2는 물과 반응해 아세틸렌을 내고 신설 사용은 드물다",
+   "v": "ok",
+   "why": "안전 이유로 매우 드물게 쓴다고 서술",
+   "url": "https://www.ispatguru.com/desulphurization-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "CaC2는 표면의 CaS·흑연 층 때문에 실제로는 속도 지배",
+   "v": "fix",
+   "was": "흑연 층을 만들 수 있다고만 서술",
+   "why": "CaS와 흑연층이 반응을 늦춘다고 설명",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "3CaO+3[S]+2[Al]=3CaS+Al2O3",
+   "v": "ok",
+   "why": "양변 원자수가 일치",
+   "calc": "Ca 3=3, O 3=3, S 3=3, Al 2=2"
+  }
+ ]
+}

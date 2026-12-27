@@ -1,0 +1,75 @@
+{
+ "id": "97-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "1,600℃·1 atm에서 수소 용해도는 약 25 ppm",
+   "v": "ok",
+   "why": "본문의 액상 철 용해도 식으로 검산",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)",
+   "calc": "10^(−1900/1873+2.423)=25.6 ppm"
+  },
+  {
+   "claim": "[H] = K·√P_H2",
+   "v": "ok",
+   "why": "Sieverts 법칙의 정의와 일치",
+   "url": "https://en.wikipedia.org/wiki/Sieverts%27_law",
+   "src": "위키백과: Sieverts's law"
+  },
+  {
+   "claim": "H2O(g) = 2[H] + [O], 탈산된 강일수록 수소를 더 흡수",
+   "v": "ok",
+   "why": "같은 반응식과 [O]가 낮을 때 흡수가 심하다는 설명이 나옴",
+   "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+   "src": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)"
+  },
+  {
+   "claim": "활발한 탈탄이 수소 제거를 촉진(1%/h, 10분, 8 → 2 ppm)",
+   "v": "ok",
+   "why": "본문에 같은 수치가 나옴(답안에 추가)",
+   "url": "https://www.ispatguru.com/understanding-electric-arc-furnace-steel-making-operations/",
+   "src": "Understanding Electric Arc Furnace Steel Making Operations (IspatGuru)"
+  },
+  {
+   "claim": "원료·부원료·내화물 건조가 필요",
+   "v": "ok",
+   "why": "용해로 투입재와 내화물을 완전히 말려야 한다고 설명",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)"
+  },
+  {
+   "claim": "슬래그의 CaO와 습기도 수소 공급원",
+   "v": "ok",
+   "why": "친수성인 CaO가 수소 유입 원인으로 언급됨",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)"
+  },
+  {
+   "claim": "Ar 교반과 진공은 수소 제거 수단",
+   "v": "ok",
+   "why": "가스 유량·계면적·분압을 제거 인자로 듦",
+   "url": "https://library.e.abb.com/public/8374eb181aba4555a95811a82c6a568a/Hydrogen%20Control%20of%20Large%20Bottom-Poured%20Forging%20Ingots%20at%20Ellwood%20Quality%20Steels%20with%20LF-EMS.pdf",
+   "src": "Hydrogen Control of Large Bottom-Poured Forging Ingots at Ellwood Quality Steels (2020, Iron & Steel Technology, 무료 PDF)"
+  },
+  {
+   "claim": "VD는 2 ppm 미만",
+   "v": "ok",
+   "why": "감압 조건과 함께 목표 수준이 나옴",
+   "url": "https://www.ispatguru.com/vacuum-degassing-processes-for-liquid-steel/",
+   "src": "Vacuum Degassing Processes for Liquid Steel (IspatGuru)"
+  },
+  {
+   "claim": "환원기 전 산화 슬래그를 배재",
+   "v": "ok",
+   "why": "이중 슬래그 조업 설명과 일치",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture15/15_7.htm",
+   "src": "NPTEL 제강 강의 15 — 전기로 단일·이중 슬래그 조업"
+  },
+  {
+   "claim": "\"5가지 조건\"의 항목 구성",
+   "v": "open",
+   "why": "시험 출제 근거 교재의 분류를 확인하지 못함 — 교재 대조"
+  }
+ ]
+}

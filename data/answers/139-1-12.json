@@ -2,8 +2,8 @@
  "id": "139-1-12",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 원리",
-   "body": "**(1) 기본 관계**\n- ΔG° = ΔH° − TΔS° → dΔG°/dT = −ΔS° (엘링감 도표의 기울기 = −ΔS°)\n- 평형온도(ΔG° = 0): T = ΔH° / ΔS°\n- 볼츠만식: S = k·ln W, 이상 혼합 엔트로피 ΔS_mix = −R Σ x_i ln x_i (항상 양수)\n\n**(2) 기체 몰수 변화가 ΔS 부호를 결정**\n- 2M(s) + O2(g) → 2MO(s): 기체 1몰 소멸 → ΔS° < 0 → 기울기 (+), 고온일수록 산화물 불안정\n- 2C(s) + O2(g) → 2CO(g): 기체 1몰 → 2몰 → ΔS° > 0 → 기울기 (−), 고온일수록 CO 안정\n- C(s) + O2(g) → CO2(g): 기체 몰수 불변 → ΔS° ≈ 0 → 거의 수평\n\n```\n ΔG°(kJ/mol O2)\n   0 ┤\n     │ ╲  2C+O2=2CO (기울기 −)\n     │   ╲         ___ 2Fe+O2=2FeO (기울기 +)\n     │ ─────╲─────────── C+O2=CO2 (수평)\n     │  ___ ─ ╳     → 교점 이상 온도에서 C가 금속산화물 환원\n     │ 2M+O2=2MO ╲\n     └────────────────────▶ T\n```"
+   "body": "**(1) 기본 관계**\n- ΔG° = ΔH° − TΔS° → dΔG°/dT = −ΔS° (엘링감 도표의 기울기 = −ΔS°)\n- 평형온도(ΔG° = 0): T = ΔH° / ΔS°\n- 볼츠만식: S = k·ln W, 이상 혼합 엔트로피 ΔS_mix = −R Σ x_i ln x_i (항상 양수)\n\n**(2) 기체 몰수 변화가 ΔS 부호를 결정**\n- 2M(s) + O2(g) → 2MO(s): 기체 1몰 소멸 → ΔS° < 0 → 기울기 (+), 고온일수록 산화물 불안정\n- 2C(s) + O2(g) → 2CO(g): 기체 1몰 → 2몰 → ΔS° > 0 → 기울기 (−), 고온일수록 CO 안정\n- C(s) + O2(g) → CO2(g): 기체 몰수 불변 → ΔS° ≈ 0 → 거의 수평\n\n```\n ΔG°(kJ/mol O2)\n     │╲                      ╱  2Fe+O2=2FeO (기울기 +)\n     │   ╲               ╱\n     │──────╲───────╱────────  C+O2=CO2 (거의 수평)\n     │          ╲╱   ← 교점(약 700℃ 부근)\n     │        ╱    ╲\n     │   ╱             ╲       2C+O2=2CO (기울기 −)\n     └──────────────────────▶ T\n```\n→ 교점보다 높은 온도에서는 C→CO 선이 금속 산화 선 아래로 내려가 C가 그 산화물을 환원"
   },
   {
    "h": "3. 제련 반응에 수반되는 엔트로피",
-   "body": "| 반응·현상 | ΔS 부호 | 제련상 의미 |\n|---|---|---|\n| 금속 산화(기체 소멸) | − | 고온일수록 ΔG°↑ → 산화물 환원이 쉬워짐 |\n| C → CO 생성(기체 증가) | + | 고온일수록 C의 환원력↑ → 고로·전기로 탄소환원의 근거 |\n| 융해·비등(상변화) | + (ΔS = ΔH_tr/T_tr) | 엘링감 선이 꺾임(예: 금속 비등점 이상에서 산화 기울기 급증) |\n| 기체 혼합·희석 | + (ΔS_mix) | 진공·Ar 희석으로 P_CO↓ → 탈탄·탈가스 촉진 |\n| 용액 형성(합금·슬래그) | + (이상 혼합) | 활동도 < 1로 반응 평형 이동 |\n| 분해 반응(CaCO3 → CaO + CO2) | + | 고온에서 자발 → 하소 온도 결정 |\n\n- 경험칙: 금속 융해엔트로피는 대략 R 수준(약 8~10 J/mol·K, Richards 규칙), 증발엔트로피는 약 85~90 J/mol·K(Trouton 규칙)."
+   "body": "| 반응·현상 | ΔS 부호 | 제련상 의미 |\n|---|---|---|\n| 금속 산화(기체 소멸) | − | 고온일수록 ΔG°↑ → 산화물 환원이 쉬워짐 |\n| C → CO 생성(기체 증가) | + | 고온일수록 C의 환원력↑ → 고로·전기로 탄소환원의 근거 |\n| 융해·비등(상변화) | + (ΔS = ΔH_tr/T_tr) | 엘링감 선이 꺾임(예: 금속 비등점 이상에서 산화 기울기 급증) |\n| 기체 혼합·희석 | + (ΔS_mix) | 진공·Ar 희석으로 P_CO↓ → 탈탄·탈가스 촉진 |\n| 용액 형성(합금·슬래그) | + (이상 혼합) | 활동도 < 1로 반응 평형 이동 |\n| 분해 반응(CaCO3 → CaO + CO2) | + | 고온에서 자발 → 하소 온도 결정 |\n\n- 경험칙: 금속 융해엔트로피는 대략 R 수준(약 8~12 J/mol·K, Richards 규칙), 증발엔트로피는 약 85~90 J/mol·K(Trouton 규칙)."
   },
   {
    "h": "4. 현장 적용·결론",
@@ -50,43 +50,86 @@
  ],
  "theories": [
   {
-   "name": "엘링감 도표",
-   "summary": "ΔG°–T 선도의 기울기가 −ΔS°임을 이용한 산화물 안정성·환원 조건 판단.",
+   "name": "엘링감 도표와 엔트로피",
+   "summary": "ΔG°–T 선의 기울기는 −ΔS°이다. 금속 산화는 산소 기체가 없어져 기울기가 양이고, C→CO는 기체가 늘어 기울기가 음이다.",
    "links": [
+    {
+     "title": "Ellingham Diagrams (DoITPoMS)",
+     "url": "https://www.doitpoms.ac.uk/tlplib/ellingham_diagrams/printall.php",
+     "source": "University of Cambridge",
+     "verified": "2026-12-27",
+     "why": "기울기가 −ΔS°인 이유와 상변화에서 선이 꺾이는 이유, 환원제 판단"
+    },
     {
      "title": "Wikipedia — Ellingham diagram",
      "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "금속 산화 선의 양의 기울기, C→CO 선의 음의 기울기, 약 700℃ 부근의 CO·CO2 선 교차"
     }
    ]
   },
   {
-   "name": "깁스 자유에너지",
-   "summary": "G = H − TS 정의와 자발성 판정 기준.",
+   "name": "깁스 자유에너지와 엔트로피",
+   "summary": "일정한 온도·압력에서 ΔG = ΔH − TΔS가 음이면 자발적이다. 온도가 높을수록 TΔS의 비중이 커진다.",
    "links": [
     {
      "title": "Wikipedia — Gibbs free energy",
      "url": "https://en.wikipedia.org/wiki/Gibbs_free_energy",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "엔트로피",
-   "summary": "열역학 제2법칙과 엔트로피의 통계적 의미(S = k ln W).",
-   "links": [
+     "verified": "2026-12-27",
+     "why": "G = H − TS 정의와 자발성 판정"
+    },
     {
      "title": "Wikipedia — Entropy",
      "url": "https://en.wikipedia.org/wiki/Entropy",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "엔트로피의 열역학적·통계적 의미(S = k ln W)"
+    }
+   ]
+  },
+  {
+   "name": "혼합 엔트로피와 희석 탈탄",
+   "summary": "이상 혼합 엔트로피는 항상 양수라서 섞일수록 유리하다. AOD는 Ar으로 CO 분압을 낮춰 크롬 산화를 줄이면서 탈탄한다.",
+   "links": [
+    {
+     "title": "Wikipedia — Entropy of mixing",
+     "url": "https://en.wikipedia.org/wiki/Entropy_of_mixing",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "ΔS_mix = −nR Σ x ln x 와 부호"
+    },
+    {
+     "title": "Wikipedia — Argon oxygen decarburization",
+     "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "Ar·N2로 CO 분압을 낮추는 원리"
+    }
+   ]
+  },
+  {
+   "name": "융해·증발 엔트로피 경험칙",
+   "summary": "융해엔트로피는 단원자 물질에서 R 정도로 거의 일정하고, 증발엔트로피는 약 85~88 J/mol·K로 거의 일정하다.",
+   "links": [
+    {
+     "title": "Wikipedia — Trouton's rule",
+     "url": "https://en.wikipedia.org/wiki/Trouton%27s_rule",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "증발엔트로피 85~88 J/(K·mol)"
+    },
+    {
+     "title": "A Model for Thermodynamic Properties of Monoatomic Liquids (2020, arXiv)",
+     "url": "https://arxiv.org/pdf/2004.08912",
+     "source": "arXiv",
+     "verified": "2026-12-27",
+     "why": "Richard의 융해 규칙과 Trouton 규칙의 물리적 설명"
     }
    ]
   }
  ],
  "pitfalls": "정의만 쓰면 점수가 낮다 — 'ΔG = ΔH − TΔS' 와 '엘링감 기울기 = −ΔS°', 기체 몰수 변화 예(2C+O2=2CO)를 반드시 연결할 것. 엘링감 도표·산소 포텐셜 관련 답안과 함께 복습.",
- "books": "제철제강공학(양훈영) / 비철금속 고온제련 원리(제련 열역학)",
- "review_notes": "Richards 규칙·Trouton 규칙의 수치 범위는 교재(제련 열역학 장)와 대조할 것."
+ "books": "제철제강공학(양훈영) / 비철금속 고온제련 원리(제련 열역학)"
 }

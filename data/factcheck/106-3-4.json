@@ -1,0 +1,84 @@
+{
+ "id": "106-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "벌징·교정·롤 정렬불량의 인장 변형 합이 임계값을 넘으면 내부크랙이 생긴다",
+   "v": "ok",
+   "why": "본문의 판정 기준과 일치",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/41/12/41_12_1473/_pdf",
+   "src": "Prediction and Analysis on Formation of Internal Cracks in Continuously Cast Slabs by Mathematical Models (2001, ISIJ International)"
+  },
+  {
+   "claim": "ε_B=1600·s·δ/l², ε_U=100·(D/2−s)·|1/R_(n−1)−1/R_n|, ε_M=300·s·δ_M/l² (모두 %)",
+   "v": "fix",
+   "was": "ε_B ∝ s·δ/l², ε_U ≈ (D/2 − s)·|1/R_n − 1/R_(n+1)|",
+   "why": "논문의 경험식 계수와 % 단위로 맞춤",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/41/12/41_12_1473/_pdf",
+   "src": "Prediction and Analysis on Formation of Internal Cracks in Continuously Cast Slabs by Mathematical Models (2001, ISIJ International)"
+  },
+  {
+   "claim": "임계 변형률은 해석에 약 0.4~0.5%를 쓴 예가 있고 강종·변형속도에 따라 다르다",
+   "v": "fix",
+   "was": "통상 약 0.2~0.4% 수준",
+   "why": "슬래브 해석에서 0.5%, 65Mn-Cr강에서 0.4% 사용. 0.2%는 근거를 못 찾음",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/41/12/41_12_1473/_pdf",
+   "src": "Prediction and Analysis on Formation of Internal Cracks in Continuously Cast Slabs by Mathematical Models (2001, ISIJ International)"
+  },
+  {
+   "claim": "65Mn-Cr강 응고 계면의 임계 변형률은 약 0.004(0.4%)",
+   "v": "ok",
+   "why": "탄소당량과 Mn/S로 구한 값",
+   "url": "https://www.mdpi.com/1996-1944/18/4/872",
+   "src": "65Mn-Cr 슬래브 응고 해석과 중간크랙 분석 (2025, Materials)"
+  },
+  {
+   "claim": "C가 높고 Mn/S가 낮을수록, 변형속도가 클수록 임계 변형률이 작다",
+   "v": "ok",
+   "why": "본문 설명과 일치",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/41/12/41_12_1473/_pdf",
+   "src": "Prediction and Analysis on Formation of Internal Cracks in Continuously Cast Slabs by Mathematical Models (2001, ISIJ International)"
+  },
+  {
+   "claim": "[S] 0.005% 미만이면 균열 없음, 0.015% 초과면 심한 균열",
+   "v": "ok",
+   "why": "현장 통계와 일치(답안에 추가)",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/41/12/41_12_1473/_pdf",
+   "src": "Prediction and Analysis on Formation of Internal Cracks in Continuously Cast Slabs by Mathematical Models (2001, ISIJ International)"
+  },
+  {
+   "claim": "고C강의 넓은 고액공존역이 내부크랙에 취약",
+   "v": "fix",
+   "was": "포정강·고C강의 넓은 고액공존역",
+   "why": "포정강의 문제는 δ→γ 수축. 액상선·고상선 차가 큰 강이 취약",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/26/6/26_6_540/_pdf",
+   "src": "An evaluation of critical strain for internal crack formation in continuously cast slabs (1986, Trans. ISIJ)"
+  },
+  {
+   "claim": "균열에는 농화 용강이 빨려 들어가 편석으로 남는다",
+   "v": "ok",
+   "why": "본문 설명과 일치",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/41/12/41_12_1473/_pdf",
+   "src": "Prediction and Analysis on Formation of Internal Cracks in Continuously Cast Slabs by Mathematical Models (2001, ISIJ International)"
+  },
+  {
+   "claim": "대책은 다점 교정, 작은 롤 피치, 롤 정렬 관리, 압축주조",
+   "v": "ok",
+   "why": "본문 대책과 일치(압축주조를 추가)",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/27/2/27_2_81/_pdf",
+   "src": "NKK 연주-직송압연과 주편 결함 대책 해설 (1987, Trans. ISIJ)"
+  },
+  {
+   "claim": "경압하는 중심편석·수축을 줄이나 조건이 나쁘면 내부크랙을 만든다",
+   "v": "ok",
+   "why": "경압하 조건별 실험 내용과 일치",
+   "url": "https://www.scielo.br/j/mr/a/qSrrvdFQKbxLTjqvSL43MVP/?lang=en",
+   "src": "Investigation on Internal Crack Defects in Medium Carbon Steel by Soft Reduction (2021, Materials Research)"
+  },
+  {
+   "claim": "삼각부 크랙의 주원인은 좁은면 벌징과 지지롤 부족",
+   "v": "open",
+   "why": "공개 본문에서 직접 근거를 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "133-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "통기 골격 역할은 코크스만 할 수 있다",
+   "v": "ok",
+   "why": "고로 장입물의 통기성 지지체로 코크스를 대신할 재료가 없다고 명시",
+   "url": "https://www.ispatguru.com/factors-affecting-coke-rate-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "미분탄 코크스 치환율은 약 0.8~1.0(탄종·조업에 따라 다름)",
+   "v": "fix",
+   "was": "통상 약 0.8~0.9",
+   "why": "해설 자료는 0.9~1.0, 실제 고로 보고는 약 0.87. 하한 0.8은 교재 대조 필요",
+   "url": "https://www.ispatguru.com/factors-affecting-coke-rate-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "장입물이 노하부까지 내려오는 데 약 6~8시간",
+   "v": "fix",
+   "was": "수 시간",
+   "why": "구체 수치로 보완",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "PCI의 목적은 원료비 절감·오염 저감·노후 코크스로 수명 연장",
+   "v": "ok",
+   "why": "세 목적이 본문에 명시됨",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "PCI는 비싼 원료탄 소비를 줄이고 노황 안정·생산성에 기여",
+   "v": "ok",
+   "why": "효과 목록과 일치",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "미분탄 100 kg/t당 RAFT는 저휘발탄 약 80~120℃, 고휘발탄 약 150~220℃ 낮아진다",
+   "v": "ok",
+   "why": "본문 수치와 일치",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "RAFT 저하는 송풍온도↑·산소부화↑·송풍습분↓로 보상한다",
+   "v": "ok",
+   "why": "세 보상 수단이 본문에 명시됨",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "H2는 CO보다 확산이 빨라 환원에 유리",
+   "v": "ok",
+   "why": "H2의 확산 계수가 훨씬 크다고 서술",
+   "url": "https://www.mdpi.com/2075-4701/12/11/1864",
+   "src": "MDPI Metals (오픈액세스)"
+  },
+  {
+   "claim": "고PCI의 한계는 미연 char 축적과 통기",
+   "v": "ok",
+   "why": "미연 char 축적·배출이 한계 인자라고 봄",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/32/6/32_6_716/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "PCI로 코크스로의 에너지 소비·CO2 배출도 줄어든다",
+   "v": "fix",
+   "was": "분진·VOC·악취 감소만 적음",
+   "why": "코크스로의 에너지·CO2 감소가 주된 이유로 설명됨",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "IspatGuru"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "127-4-6",
  "type": "factor",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 반응식**\n- 분자식: 2[P] + 5(FeO) + 4(CaO) = (4CaO·P2O5) + 5[Fe]  (발열)\n- 또는: 2[P] + 5[O] + 3(CaO) = (3CaO·P2O5)\n- 이온식: 2[P] + 5[O] + 3(O²⁻) = 2(PO4³⁻)\n\n**(2) 평형에서 조건 도출**\n- K = a(4CaO·P2O5) / ( [a_P]²·a(FeO)⁵·a(CaO)⁴ )\n- a(CaO)↑(고염기도), a(FeO)↑(산화성), a(인산염)↓(슬래그량↑·저P 슬래그), K↑(저온, 발열반응)일 때 [P]↓\n\n**(3) 인 분배비**\n- L_P = (%P)/[%P] — 탈인능 지표. 경험식 예(Healy): log L_P = 22350/T + 0.08(%CaO) + 2.5 log(%T.Fe) − 16.0\n- 식의 각 항 → 온도↓, CaO↑, T.Fe↑일수록 L_P↑\n- 인산 용량 C_PO4는 슬래그 염기도(광학 염기도)↑일수록 증가"
+   "body": "**(1) 반응식**\n- 분자식: 2[P] + 5(FeO) + 4(CaO) = (4CaO·P2O5) + 5[Fe]  (발열)\n- 또는: 2[P] + 5[O] + 3(CaO) = (3CaO·P2O5)\n- 이온식: 2[P] + 5[O] + 3(O²⁻) = 2(PO4³⁻)\n- P2O5 단독은 제강 온도에서 불안정(생성 ΔG°가 약 1,110℃ 위에서 양)하므로 **CaO와 결합시켜 활동도를 낮춰야** 슬래그에 고정된다.\n\n**(2) 평형에서 조건 도출**\n- K = a(4CaO·P2O5) / ( [a_P]²·a(FeO)⁵·a(CaO)⁴ )\n- a(CaO)↑(고염기도), a(FeO)↑(산화성), a(인산염)↓(슬래그량↑·저P 슬래그), K↑(저온, 발열반응)일 때 [P]↓\n\n**(3) 인 분배비**\n- L_P = (%P)/[%P] — 탈인능 지표. 경험식 예(Healy): log L_P = 22350/T + 0.08(%CaO) + 2.5 log(%T.Fe) − 16.0\n- 식의 각 항 → 온도↓, CaO↑, T.Fe↑일수록 L_P↑ (적용 온도 약 1,580~1,670℃)\n- 온도 항만 보면 1,600 → 1,650℃로 50℃ 오를 때 L_P가 **약 절반**으로 감소\n- 인산 용량 C_PO4는 슬래그 염기도(광학 염기도)↑일수록 증가"
   },
   {
    "h": "3. 본론 — 탈인 촉진조건",
-   "body": "| 조건 | 근거(기구) | 조업 수단 |\n|---|---|---|\n| ① 고염기도(통상 약 3~4) | a(CaO)↑, O²⁻ 공급 → 인산염 안정화 | 생석회 충분 투입, 조기 재화 |\n| ② 고FeO(T.Fe) | 산화제 공급 + CaO 용해 촉진 | 초기 소프트 블로우, 산화철·소결광 투입 |\n| ③ 저온 | 발열 반응 → 저온에서 K↑ | 취련 초기 탈인, 용선 단계 탈인, 냉각재 |\n| ④ 슬래그량 多·저P 슬래그 | 슬래그 중 인산염 활동도↓ | 더블 슬래그(중간 배재 후 새 슬래그) |\n| ⑤ 슬래그 유동성 | 물질이동↑ | 적정 매용제(형석 대체재), 적정 온도 |\n| ⑥ 강교반 | 메탈–슬래그 계면 물질이동↑ | 복합취련 저취 가스, 에멀전 활용 |\n| ⑦ 복인 방지 | 고온·탈산 시 (P2O5) 환원 | 출강 시 슬래그 유출 억제, 레이들 슬래그 개질 |\n\n```\n 탈인능 log L_P\n   ^\n   |  \\                      (L_P = (%P)/[%P])\n   |    \\     염기도↑·(T.Fe)↑ 이면 곡선이 위로 이동\n   |      \\\n   |        \\\n   |          \\\n   |            \\\n   +-------------------------> 온도(℃)\n     1,350(용선 예비처리)     1,650(전로 종점)\n   (개념도: 저온일수록 탈인 유리)\n```\n\n**공정별 적용**\n- 용선 예비처리 탈인(약 1,300~1,400℃): 저온이라 열역학적으로 유리 → 선행 탈규로 SiO2를 줄여 염기도 확보\n- 전로 탈인: 고온이라 불리 → 초기 저온·고FeO 구간 활용, 종점 과도한 고온 회피\n- 고C 출강 강종: 탈탄은 덜 하고 탈인은 끝내야 하므로 소프트 블로우·더블 슬래그 활용"
+   "body": "| 조건 | 근거(기구) | 조업 수단 |\n|---|---|---|\n| ① 고염기도(통상 약 3~4) | a(CaO)↑, O²⁻ 공급 → 인산염 안정화. 단, 약 2.5를 넘으면 증가 폭 둔화 | 생석회 충분 투입, 조기 재화 |\n| ② 고FeO(T.Fe) | 산화제 공급 + CaO 용해 촉진. 단, 과다하면 CaO가 희석되어 효과 포화·감소(약 15~25% 부근) | 초기 소프트 블로우, 산화철·소결광 투입 |\n| ③ 저온 | 발열 반응 → 저온에서 K↑ | 취련 초기 탈인, 용선 단계 탈인, 냉각재 |\n| ④ 슬래그량 多·저P 슬래그 | 슬래그 중 인산염 활동도↓ | 더블 슬래그(중간 배재 후 새 슬래그) |\n| ⑤ 슬래그 유동성 | 물질이동↑ | 적정 매용제(형석 대체재), 적정 온도 |\n| ⑥ 강교반 | 메탈–슬래그 계면 물질이동↑ | 복합취련 저취 가스, 에멀전 활용 |\n| ⑦ 복인 방지 | 고온·탈산 시 (P2O5) 환원 | 출강 시 슬래그 유출 억제, 레이들 슬래그 개질 |\n\n```\n 탈인능 log L_P\n   ^\n   |  \\                      (L_P = (%P)/[%P])\n   |    \\     염기도↑·(T.Fe)↑ 이면 곡선이 위로 이동\n   |      \\\n   |        \\\n   |          \\\n   |            \\\n   +-------------------------> 온도(℃)\n     1,350(용선 예비처리)     1,650(전로 종점)\n   (개념도: 저온일수록 탈인 유리)\n```\n\n**공정별 적용**\n- 용선 예비처리 탈인(약 1,300~1,400℃): 저온이라 열역학적으로 유리 → 선행 탈규(Si 약 0.15% 미만)로 SiO2를 줄여 염기도 확보\n- 전로 탈인: 고온이라 불리 → 초기 저온·고FeO 구간 활용, 종점 과도한 고온 회피\n- 고C 출강 강종: 탈탄은 덜 하고 탈인은 끝내야 하므로 소프트 블로우·더블 슬래그 활용"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,61 +67,100 @@
  ],
  "theories": [
   {
-   "name": "염기성 슬래그 탈인의 기원",
-   "summary": "염기성 내장·석회 슬래그로 인을 제거한 Thomas 염기성법 — 탈인이 염기성 슬래그를 요구하는 이유.",
+   "name": "탈인 반응과 인 분배비",
+   "summary": "인은 산화되어 인산 이온으로 염기성 슬래그에 고정된다. 분배비는 온도가 낮고 CaO와 산화철이 많을수록 커진다.",
    "links": [
     {
-     "title": "Wikipedia — Bessemer process (염기성 Thomas법 탈인 역사)",
-     "url": "https://en.wikipedia.org/wiki/Bessemer_process",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "슬래그 조성과 탈인",
-   "summary": "염기도·FeO가 슬래그의 인 흡수 능력을 좌우.",
-   "links": [
-    {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Dephosphorization of Steels (IspatGuru)",
+     "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "발열 반응, FeO·염기도·온도의 영향과 한계, P2O5의 불안정성"
     },
     {
-     "title": "Wikipedia — Calcium oxide",
-     "url": "https://en.wikipedia.org/wiki/Calcium_oxide",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "용선 탈인용 합성 슬래그의 인 분배비·인산 용량 평가 (REM: International Engineering Journal, SciELO)",
+     "url": "https://scielo.br/j/remi/a/p6mMMXn6dBnqJB4nTLTqD9M/?lang=en",
+     "source": "SciELO",
+     "verified": "2026-12-27",
+     "why": "Healy 식 원문 형태와 인산 용량 식"
+    },
+    {
+     "title": "탈인 슬래그의 인 분배 연구 총설 (2020, Frontiers in Materials, 무료 PDF)",
+     "url": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2020.602522/pdf",
+     "source": "Frontiers in Materials",
+     "verified": "2026-12-27",
+     "why": "여러 인 분배식의 비교와 적용 온도"
     }
    ]
   },
   {
-   "name": "용선 예비처리 탈인 슬래그 상평형",
-   "summary": "CaO–SiO2–FeO–P2O5계 상평형 — 저온 용선 탈인 슬래그 설계의 근거.",
+   "name": "전로 탈인 조업",
+   "summary": "초기의 낮은 온도와 높은 산화철을 살리고, 슬래그를 빨리 녹여 염기도를 확보하는 것이 요점이다.",
    "links": [
     {
-     "title": "Phase Equilibrium for the CaO–SiO2–FeO–5mass%P2O5–5mass%Al2O3 System for Dephosphorization of Hot Metal Pretreatment (ISIJ International, 2013, 무료 PDF)",
+     "title": "Dephosphorisation in BOF — 전로 탈인 강의 자료 (IIT Madras)",
+     "url": "https://home.iitm.ac.in/shukla/Presentation_Dephosph.pdf",
+     "source": "IIT Madras",
+     "verified": "2026-12-27",
+     "why": "전로 탈인에 영향을 주는 조업 인자와 저인강 요구 수준"
+    }
+   ]
+  },
+  {
+   "name": "용선 예비처리 탈인",
+   "summary": "온도가 낮은 용선 단계에서 탈규 뒤에 탈인한다. 탈황과 조건이 반대라 공정을 나누고, 탈탄로 슬래그를 재활용한다.",
+   "links": [
+    {
+     "title": "제강 정련 플럭스 효율 향상과 슬래그 저감 기술 (Nippon Steel & Sumitomo Metal Technical Report No.109, 무료 PDF)",
+     "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+     "source": "Nippon Steel & Sumitomo Metal",
+     "verified": "2026-12-27",
+     "why": "탈인·탈황의 반대 조건, 탈인·탈탄 분리, 슬래그 재활용, 불소 배제"
+    },
+    {
+     "title": "Pre-treatment of Hot Metal (IspatGuru)",
+     "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "단계별 조건 표와 용선 Si 0.15% 미만 조건"
+    },
+    {
+     "title": "Phase Equilibrium for the CaO–SiO2–FeO–5mass%P2O5–5mass%Al2O3 System for Dephosphorization of Hot Metal Pretreatment (2013, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/8/53_1381/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "용선 온도에서의 탈인 슬래그 상평형과 형석 사용 제한"
     }
    ]
   },
   {
-   "name": "활동도",
-   "summary": "평형식에서 a(CaO)·a(FeO)가 조건이 되는 열역학적 의미.",
+   "name": "복인",
+   "summary": "출강 때 섞인 슬래그의 인산이 탈산된 용강에서 환원되어 돌아온다. 염기도와 산화철이 낮은 슬래그일수록 심하다.",
    "links": [
     {
-     "title": "Wikipedia — Activity coefficient",
-     "url": "https://en.wikipedia.org/wiki/Activity_coefficient",
+     "title": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)",
+     "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "복인이 잘 일어나는 슬래그 조건과 복인량 식"
+    }
+   ]
+  },
+  {
+   "name": "염기성 슬래그 탈인의 기원",
+   "summary": "산성 내장 전로로는 인을 뺄 수 없어 염기성 내장과 석회를 쓰는 토마스법이 나왔다.",
+   "links": [
+    {
+     "title": "위키백과: Bessemer process (염기성 Thomas법)",
+     "url": "https://en.wikipedia.org/wiki/Bessemer_process",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "고인 선철과 염기성 베서머(토마스)법의 역사"
     }
    ]
   }
  ],
  "pitfalls": "'고염기도·고FeO·저온'만 쓰면 기본점 — 반응식의 평형상수에서 각 조건을 끌어내고, 슬래그량·교반·복인 방지까지 쓰면 25점 분량이 된다. → 동일 주제 103-3-3 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "Healy 인 분배 경험식의 계수(22350/T, 0.08, 2.5, −16.0)와 탈인 적정 염기도 범위는 교재와 대조할 것."
+ "review_notes": "탈인 적정 염기도 범위(약 3~4)와 강종별 [P] 관리값은 교재와 대조할 것."
 }

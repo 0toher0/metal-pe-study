@@ -1,0 +1,84 @@
+{
+ "id": "136-2-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "피존법 반응식은 2(MgO·CaO) + Si = 2Mg + 2CaO·SiO2",
+   "v": "fix",
+   "was": "2MgO + Si = 2Mg + SiO2",
+   "why": "실제로는 하소 돌로마이트를 써서 CaO가 SiO2를 Ca2SiO4로 묶음",
+   "url": "https://en.wikipedia.org/wiki/Pidgeon_process",
+   "src": "Wikipedia — Pidgeon process",
+   "calc": "좌 Mg2 Ca2 Si1 O4 = 우 Mg2 + Ca2 Si1 O4"
+  },
+  {
+   "claim": "환원제 선이 산화물 선보다 아래에 있으면 환원 진행",
+   "v": "ok",
+   "why": "본문에 같은 판정 기준이 있음",
+   "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+   "src": "Wikipedia — Ellingham diagram"
+  },
+  {
+   "claim": "C→CO 선은 기체 몰수가 늘어 기울기가 음",
+   "v": "ok",
+   "why": "ΔS가 양이라 기울기가 음이라고 설명",
+   "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+   "src": "Wikipedia — Ellingham diagram"
+  },
+  {
+   "claim": "Ti·Cr 산화물을 탄소로 환원하면 탄화물이 생김",
+   "v": "ok",
+   "why": "본문이 두 예를 직접 언급",
+   "url": "https://en.wikipedia.org/wiki/Carbothermic_reaction",
+   "src": "Wikipedia — Carbothermic reaction"
+  },
+  {
+   "claim": "TiCl4 + 2Mg = Ti + 2MgCl2 (Kroll법), Zr도 같은 원리",
+   "v": "ok",
+   "why": "반응식과 온도 800~850℃ 확인",
+   "url": "https://en.wikipedia.org/wiki/Kroll_process",
+   "src": "Wikipedia — Kroll process"
+  },
+  {
+   "claim": "Al은 알루미나를 빙정석에 녹여 용융염 전해",
+   "v": "ok",
+   "why": "940~980℃ 조업으로 설명",
+   "url": "https://en.wikipedia.org/wiki/Hall%E2%80%93H%C3%A9roult_process",
+   "src": "Wikipedia — Hall–Héroult process"
+  },
+  {
+   "claim": "Cu²⁺ + Fe = Cu + Fe²⁺, 금은 아연으로 치환(Merrill-Crowe)",
+   "v": "ok",
+   "why": "반응식과 용도 일치",
+   "url": "https://en.wikipedia.org/wiki/Cementation_(metallurgy)",
+   "src": "Wikipedia — Cementation"
+  },
+  {
+   "claim": "Ni(CO)4 → Ni + 4CO (Mond법)",
+   "v": "ok",
+   "why": "220~250℃에서 분해된다고 나옴",
+   "url": "https://en.wikipedia.org/wiki/Mond_process",
+   "src": "Wikipedia — Mond process"
+  },
+  {
+   "claim": "HgS + O2 = Hg + SO2",
+   "v": "ok",
+   "why": "같은 반응식이 본문에 있음",
+   "url": "https://en.wikipedia.org/wiki/Mercury_(element)",
+   "src": "Wikipedia — Mercury"
+  },
+  {
+   "claim": "Cu2S + 2Cu2O = 6Cu + SO2, WO3 + 3H2 = W + 3H2O",
+   "v": "ok",
+   "why": "원자 수 검산",
+   "calc": "좌 Cu6 S1 O2 = 우 Cu6 + S1 O2; 좌 W1 O3 H6 = 우 W1 + H6 O3"
+  },
+  {
+   "claim": "ISP는 용융 납 분무로 아연 증기를 급랭 응축",
+   "v": "ok",
+   "why": "납 액적 분무로 급히 식혀 흡수한다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Wikipedia — Zinc smelting"
+  }
+ ]
+}

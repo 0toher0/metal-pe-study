@@ -1,0 +1,64 @@
+{
+ "id": "109-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "순서는 노구–노흉(샤프트)–노복–조안(보시)–풍구부–노상–노저",
+   "v": "ok",
+   "why": "throat, stack, belly, bosh, tuyere breast, hearth walls, hearth bottom 순으로 구분됨",
+   "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+   "src": "Important Aspects of Design of Blast Furnace and Associated Ancillary Equipments (IspatGuru)"
+  },
+  {
+   "claim": "노복은 샤프트 아래의 원통부로 보시 상단과 샤프트 하단을 잇는다",
+   "v": "ok",
+   "why": "용어집의 belly 정의와 일치",
+   "url": "https://www.ispatguru.com/glossary-of-terms-used-for-a-blast-furnace/",
+   "src": "Glossary of Terms used for a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "노흉은 아래로 넓어지고 각도는 약 85°",
+   "v": "ok",
+   "why": "샤프트 하단 지름이 상단보다 크고 각도는 수평 기준 약 85°",
+   "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+   "src": "Important Aspects of Design of Blast Furnace and Associated Ancillary Equipments (IspatGuru)"
+  },
+  {
+   "claim": "조안은 아래로 좁아지고 각도는 약 80°",
+   "v": "ok",
+   "why": "보시 지름은 아래에서 위로 커지며 각도는 수평 기준 약 80°",
+   "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+   "src": "Important Aspects of Design of Blast Furnace and Associated Ancillary Equipments (IspatGuru)"
+  },
+  {
+   "claim": "노상에는 용선·슬래그가 고이고 출선구로 배출한다",
+   "v": "ok",
+   "why": "노상은 노의 도가니로 설명됨",
+   "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+   "src": "Important Aspects of Design of Blast Furnace and Associated Ancillary Equipments (IspatGuru)"
+  },
+  {
+   "claim": "보시·노복은 SiC질, 노상은 탄소질과 세라믹 패드를 쓴다",
+   "v": "ok",
+   "why": "부위별 내화물 구성에서 확인",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "Technologies for Improving Blast Furnace Operating Performance (IspatGuru)"
+  },
+  {
+   "claim": "FeO + C = Fe + CO, CO2 + C = 2CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Fe1 O1 C1 = 우 Fe1 + C1 O1; 좌 C2 O2 = 우 C2 O2"
+  },
+  {
+   "claim": "출제자가 의도한 빈칸의 국문 명칭과 개수",
+   "v": "open",
+   "why": "풍구부를 따로 세는지 등은 교재의 부위 구분표로 확인 필요"
+  },
+  {
+   "claim": "노흉은 장입물 팽창, 조안은 용융·수축 때문에 각각 넓어지고 좁아진다는 설명",
+   "v": "open",
+   "why": "출처는 '공정상 이유'와 보시의 가스 상승만 언급함. 팽창·수축 설명은 교재 대조 필요"
+  }
+ ]
+}

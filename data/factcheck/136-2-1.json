@@ -1,0 +1,69 @@
+{
+ "id": "136-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "외부 탈황은 교반 투입, Mg 함침 코크스 침지, 분체 취입으로 나뉜다",
+   "v": "ok",
+   "why": "세 가지 외부 탈황 방법을 열거",
+   "url": "https://patents.google.com/patent/US4014684A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "토페도카 처리는 혼합·제재가 불리해 레이들로 옮겨 갔다",
+   "v": "fix",
+   "was": "토페도카에서 처리 가능한 점을 인젝션의 장점으로만 서술",
+   "why": "얕은 욕·혼합 불량·제재 곤란·복황으로 레이들로 대체되었다고 설명",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "Mg 비등점 약 1090~1105℃",
+   "v": "fix",
+   "was": "약 1090℃",
+   "why": "1105℃로 제시, IspatGuru는 1090℃라 범위로 표기",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "KR은 아시아, Mg–CaO 공동취입은 구미에서 표준",
+   "v": "fix",
+   "was": "KR만 주류화로 서술",
+   "why": "지역별로 보편 공법이 다르다고 설명",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "KR은 철손·온도 강하가 크고 저황 도달에 안정적",
+   "v": "ok",
+   "why": "철손 2~3%, 온도 손실 약 3배, 저황에 최적으로 비교",
+   "url": "https://www.ispatguru.com/desulphurization-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "MgS+CaO=CaS+MgO로 황을 안정화",
+   "v": "ok",
+   "why": "MgS 재산화 복황을 CaO가 막는 원리",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "Na2CO3+[S]+2[C]=Na2S+3CO",
+   "v": "ok",
+   "why": "양변 원자수가 일치",
+   "calc": "Na 2=2, C 1+2=3, O 3=3, S 1=1"
+  },
+  {
+   "claim": "CaO 표면의 2CaO·SiO2·CaS 층이 반응을 늦춘다",
+   "v": "ok",
+   "why": "계면의 치밀한 규산이칼슘층이 반응을 늦춘다고 보고",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/1/52_1_10/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "가스교반법·쉐이킹 레이들의 장단점",
+   "v": "open",
+   "why": "방법의 존재 외에 장단점을 직접 다룬 본문을 찾지 못함"
+  }
+ ]
+}

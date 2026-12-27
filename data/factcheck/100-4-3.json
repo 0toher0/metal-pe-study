@@ -1,0 +1,85 @@
+{
+ "id": "100-4-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "선철 탄소는 약 3.8~4.7%",
+   "v": "fix",
+   "was": "약 4~5%",
+   "why": "통상 범위가 3.8~4.7%로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Pig_iron",
+   "src": "위키백과: Pig iron"
+  },
+  {
+   "claim": "연소 가스 온도는 2,000℃ 이상",
+   "v": "ok",
+   "why": "연소 구역이 2000℃를 넘고 최고 2200℃까지로 설명",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)"
+  },
+  {
+   "claim": "연소대에서 C + O2 = CO2 뒤 CO2 + C = 2CO, 종합 2C + O2 = 2CO",
+   "v": "ok",
+   "why": "본문의 반응 순서와 일치",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+   "calc": "C + O2 + CO2 + C = CO2 + 2CO → 2C + O2 = 2CO"
+  },
+  {
+   "claim": "레이스웨이 깊이는 보통 1~2 m",
+   "v": "ok",
+   "why": "본문 범위와 일치",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)"
+  },
+  {
+   "claim": "FeO + C = Fe + CO는 강한 흡열",
+   "v": "ok",
+   "why": "ΔH 약 +156.5 kJ/mol. 간접환원과 솔루션 로스의 합",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+   "calc": "−16.1 + 172.6 = +156.5 kJ/mol"
+  },
+  {
+   "claim": "가스나 액체 유량이 커지면 범람이 생기고 굵은 코크스가 막아 준다",
+   "v": "ok",
+   "why": "플러딩 정의와 대책이 본문과 일치",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "회분 SiO2가 SiO 가스가 되고, 이것이 용철에 Si로 들어간다",
+   "v": "ok",
+   "why": "SiO2 + C = SiO + CO, SiO + C = Si + CO로 설명",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "인은 거의 전부 용선으로 간다",
+   "v": "ok",
+   "why": "고로 조건에서 인 산화물이 거의 모두 환원된다고 설명",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "슬래그는 FeO가 줄고 코크스 회분을 흡수하며 최종 슬래그가 된다",
+   "v": "fix",
+   "was": "회분·플럭스 흡수만 적음",
+   "why": "내려오면서 회분 흡수와 산화철 환원으로 조성이 변한다고 설명",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "노심은 중심부의 거의 정체된 코크스층이며 조업에 큰 영향을 준다",
+   "v": "ok",
+   "why": "본문 정의·역할과 일치",
+   "url": "https://www.ispatguru.com/importance-of-hearth-dead-man-and-tapping-in-blast-furnace-operation/",
+   "src": "Importance of Hearth, Dead man and Tapping in Blast Furnace Operation (IspatGuru)"
+  },
+  {
+   "claim": "레이스웨이가 깊으면 중심류, 얕으면 주변류가 강해진다",
+   "v": "open",
+   "why": "방향은 통설이나 이번에 연 공개 본문에서 직접 문장을 찾지 못함"
+  }
+ ]
+}

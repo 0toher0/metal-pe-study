@@ -1,0 +1,66 @@
+{
+ "id": "121-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "L_M은 메니스커스에서 완전 응고 지점까지의 거리로, 최대 속도의 액심 길이다",
+   "v": "ok",
+   "why": "연주기의 metallurgical length를 최대 속도의 액심 길이로 정의함",
+   "url": "https://pin.qq.com/read/1033688847/17",
+   "src": "GB 50580-2010 연주 설계규범(영문판) 5.4 Metallurgical Length"
+  },
+  {
+   "claim": "L_M = V_c·D²/(4k²)",
+   "v": "ok",
+   "why": "d=k√t에 d=D/2를 넣고 이동거리 L=V_c·t로 유도",
+   "calc": "t=(D/2k)²=D²/(4k²), L=V_c·t=V_c·D²/(4k²)"
+  },
+  {
+   "claim": "D=250 mm, k=27, V_c=1.5 m/min이면 L_M≈32 m",
+   "v": "ok",
+   "why": "예시 계산 검산",
+   "calc": "(125/27)²=21.43 min, ×1.5=32.2 m"
+  },
+  {
+   "claim": "두께 10% 증가 시 L_M 약 21% 증가",
+   "v": "ok",
+   "why": "L_M∝D²",
+   "calc": "1.1²=1.21"
+  },
+  {
+   "claim": "응고 계수 k는 통상 약 24~32 mm/min^0.5",
+   "v": "ok",
+   "why": "강종·냉각 조건에 따라 이 범위가 바람직하다고 규정함",
+   "url": "https://pin.qq.com/read/1033688847/17",
+   "src": "GB 50580-2010 연주 설계규범(영문판) 5.4 Metallurgical Length"
+  },
+  {
+   "claim": "2차냉각이 강하면 L_M이 짧아진다",
+   "v": "ok",
+   "why": "블룸 해석에서 강냉 17.23 m, 약냉 19.56 m로 계산됨",
+   "url": "https://www.mdpi.com/2075-4701/7/11/483",
+   "src": "Numerical Study on Solidification Behavior and Structure of Continuously Cast U71Mn Steel (2017, Metals)"
+  },
+  {
+   "claim": "과열도가 오르면 L_M이 소폭 늘어난다",
+   "v": "fix",
+   "was": "영향 크기 없이 '증가'라고만 서술",
+   "why": "블룸 해석에서 과열도 5 K마다 액심 길이가 약 0.19 m(약 1%) 늘어나는 데 그침",
+   "url": "https://www.mdpi.com/2075-4701/7/11/483",
+   "src": "Numerical Study on Solidification Behavior and Structure of Continuously Cast U71Mn Steel (2017, Metals)"
+  },
+  {
+   "claim": "경압하 구간은 중심 고상률 약 0.3~0.8에서 강종별로 정한다",
+   "v": "fix",
+   "was": "고상률 약 0.3~0.7 구간에 경압하·F-EMS를 함께 둔다고 서술",
+   "why": "연구자별로 0.3~0.8, 0.6~0.8, 0.6~1 등 제안 범위가 다름",
+   "url": "https://www.mdpi.com/2075-4701/12/11/1873",
+   "src": "Optimization of Heavy Reduction Process on Continuous-Casting Bloom (2022, Metals)"
+  },
+  {
+   "claim": "고합금·고탄소강은 대체로 L_M이 길어진다",
+   "v": "open",
+   "why": "응고 구간이 넓다는 논리는 맞으나 직접 비교한 공개 자료를 찾지 못함"
+  }
+ ]
+}

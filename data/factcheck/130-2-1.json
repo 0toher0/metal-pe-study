@@ -1,0 +1,76 @@
+{
+ "id": "130-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "수명 악화 인자는 T.Fe·종점온도(영향 큼), 용선 Si·저염기도(중간)이다",
+   "v": "ok",
+   "why": "수명 영향 인자 표와 일치",
+   "url": "https://www.ispatguru.com/89-2/",
+   "src": "Role of MgO in prevention of lining corrosion in BOF (IspatGuru)"
+  },
+  {
+   "claim": "(%MgO)sat은 염기도↓·온도↑일수록 커지고, 염기도 2 이상에서는 FeO↑일 때도 커진다",
+   "v": "fix",
+   "was": "FeO↑·염기도↓·온도↑일수록 커진다(조건 없음)",
+   "why": "FeO의 영향은 염기도 2 이상에서만 증가 방향이고, 1.5에서는 변화가 작음",
+   "url": "https://www.scielo.br/j/mr/a/mMcNkJs4fMBmV3c4xYDdRrk/?lang=en",
+   "src": "MgO Saturation Analysis of CaO-SiO2-FeO-MgO-Al2O3 Slag System (Materials Research)"
+  },
+  {
+   "claim": "C + (FeO) = Fe + CO: 슬래그 산화철이 연와 탄소를 산화해 조직을 약하게 한다",
+   "v": "ok",
+   "why": "액상 산화로 설명, 산화철 농도가 마모속도에 큰 영향",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)",
+   "calc": "C1 Fe1 O1 = Fe1 + C1 O1"
+  },
+  {
+   "claim": "MgO + C = Mg(g) + CO(g)는 고온·저분압에서 진행한다",
+   "v": "ok",
+   "why": "각 분압 1 atm이면 1,850℃에서 시작, 분압이 낮으면 더 낮은 온도에서 진행",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "슬래그를 MgO로 포화시키면 연와 용해가 준다",
+   "v": "ok",
+   "why": "용해 구동력을 줄이는 간단한 방법으로 제시",
+   "url": "https://mdpi.com/2076-3417/13/22/12473",
+   "src": "Evaluation of Factors Affecting the MgO–C Refractory Lining Degradation in a BOF (2023, Applied Sciences)"
+  },
+  {
+   "claim": "MgO 포화는 약 8% 부근이며 고온 출강에서는 10% 이상이 권장된다",
+   "v": "ok",
+   "why": "두 수치가 본문에 있음. 답안의 8~12% 범위와 부합",
+   "url": "https://www.ispatguru.com/89-2/",
+   "src": "Role of MgO in prevention of lining corrosion in BOF (IspatGuru)"
+  },
+  {
+   "claim": "염기도 1~1.5, 고산화도의 초기 슬래그가 라이닝을 가장 심하게 침식한다",
+   "v": "ok",
+   "why": "취련 단계별 파괴 강도 설명과 일치",
+   "url": "https://www.ispatguru.com/89-2/",
+   "src": "Role of MgO in prevention of lining corrosion in BOF (IspatGuru)"
+  },
+  {
+   "claim": "염기도가 낮으면 MgO가 잘 녹고 2를 넘으면 변화가 작다",
+   "v": "ok",
+   "why": "CaO/SiO2 비와 페리클레이스 용해도 설명",
+   "url": "https://mdpi.com/2076-3417/13/22/12473",
+   "src": "Evaluation of Factors Affecting the MgO–C Refractory Lining Degradation in a BOF (2023, Applied Sciences)"
+  },
+  {
+   "claim": "슬래그 스플래싱은 출강 후 질소로 잔류 슬래그를 노벽에 붙이는 것이다",
+   "v": "ok",
+   "why": "산소 랜스로 질소를 2~3분 불어 코팅한다고 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+   "src": "Refractory lining of a Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "교재가 꼽는 주요 인자 3가지가 FeO·염기도(MgO)·온도이다",
+   "v": "open",
+   "why": "수명 영향 표의 상위 인자와 맞지만 시험 교재의 분류는 확인 못 함"
+  }
+ ]
+}

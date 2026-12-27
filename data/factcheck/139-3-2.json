@@ -1,0 +1,76 @@
+{
+ "id": "139-3-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "ηCO = CO2/(CO+CO2)×100",
+   "v": "ok",
+   "why": "가스 이용률 정의가 같은 식으로 제시됨",
+   "url": "https://patents.google.com/patent/GB2077298A/en",
+   "src": "GB2077298A — Control of blast furnace charging (장입 패턴별 조업 실적표 포함)"
+  },
+  {
+   "claim": "걸림은 통기 저하로 하강이 멈춘 상태, 무너지면 슬립",
+   "v": "ok",
+   "why": "같은 정의와 분·알칼리·연화융착 원인이 설명됨",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "걸림 대책: 감풍과 함께 풍온 일시 하향",
+   "v": "fix",
+   "was": "감풍만 기술",
+   "why": "풍온과 풍압을 낮추는 것을 조치로 제시함",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "편류 원인: 세립, 분포 불균일, 노상 용액 과다",
+   "v": "fix",
+   "was": "세립·분포 불균일만 기술",
+   "why": "노상의 용선·슬래그 레벨 상승도 원인으로 듦",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "냉입 원인: 연료 부족, 과다 습분, 풍구 누수, 큰 슬립",
+   "v": "ok",
+   "why": "같은 원인이 열거됨",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "부착물은 알칼리·Zn 증기가 상부 벽에서 굳어 생긴다",
+   "v": "ok",
+   "why": "순환·재산화 과정이 설명됨",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "노상 용액이 많으면 풍압이 오르고 강하가 흐트러진다",
+   "v": "ok",
+   "why": "슬래그 레벨 상승 시 송풍압 상승과 강하 교란이 나옴",
+   "url": "https://www.ispatguru.com/blast-furnace-slag-and-its-role-in-furnace-operation/",
+   "src": "Blast Furnace Slag and its Role in Furnace Operation (IspatGuru)"
+  },
+  {
+   "claim": "노벽 쪽 코크스 비율을 높이면 부착물을 막는다",
+   "v": "ok",
+   "why": "벽 쪽 코크스가 많은 분포가 부착물 형성을 막는다고 제시됨",
+   "url": "https://www.cmms.agh.edu.pl/public_repo/2013_1_0417.pdf",
+   "src": "Evolution of charging programs for optimal burden distribution in the blast furnace (2013, Computer Methods in Materials Science)"
+  },
+  {
+   "claim": "존데·레벨계·프로파일미터·노벽 압력이 감시 수단",
+   "v": "ok",
+   "why": "장입물 분포 측정 기술 목록과 일치",
+   "url": "https://www.ispatguru.com/blast-furnace-process-automation-measurement-and-control-system/",
+   "src": "Blast Furnace Process Automation, Measurement, and Control System (IspatGuru)"
+  },
+  {
+   "claim": "노황 이상은 대부분 원료 → 분포 → 노열·통기 순서로 진행한다",
+   "v": "open",
+   "why": "경험적 서술로 비율을 뒷받침하는 자료는 찾지 못함"
+  }
+ ]
+}

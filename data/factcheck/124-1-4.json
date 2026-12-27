@@ -1,0 +1,77 @@
+{
+ "id": "124-1-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "보시는 용융에 따른 장입물 체적 감소 때문에 필요하다",
+   "v": "ok",
+   "why": "보시가 필요한 첫째 이유로 명시",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/43/7/43_7_1003/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "보시각의 이유에 보시가스의 중심부 확산과 고온 가스로부터 하부 노벽 보호를 포함",
+   "v": "fix",
+   "was": "체적 수축 대응 위주로 서술",
+   "why": "체적 감소·가스 중심 확산·노벽 보호 세 가지로 설명됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/43/7/43_7_1003/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "샤프트 형상은 장입물의 원활한 강하를 막지 않도록 정한다",
+   "v": "ok",
+   "why": "프로필 설계의 기본 입장으로 서술",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/43/7/43_7_1003/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "샤프트각은 수평 기준 약 80~85°",
+   "v": "ok",
+   "why": "대표값 약 85°, 해석 연구는 80° 이상 권장(최소 78°)",
+   "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "보시각은 수평 기준 약 75~83°",
+   "v": "ok",
+   "why": "대표값 약 80°, 1991년 모형 81°07′, 2003년 해석 74~78° 예",
+   "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "각도는 수평선 기준 예각이다",
+   "v": "ok",
+   "why": "보시각을 수평선과 보시 경사가 이루는 예각으로 정의",
+   "url": "https://www.ispatguru.com/glossary-of-terms-used-for-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "샤프트각 과소 → 노벽이 하중을 떠받쳐 주변부 수직응력↓ → 채널링(주변류)↑",
+   "v": "fix",
+   "was": "노벽부 공극 → 주변류↑",
+   "why": "공극이 아니라 주변부 수직응력 감소가 기구로 제시됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/43/7/43_7_1003/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "보시각 과대 → 노벽 유사정체층 부족 → 융착대 뿌리 불안정, 과소 → 정체층 과대·강하 불안정",
+   "v": "fix",
+   "was": "과대: 노벽 공극·편류",
+   "why": "절단 모형 실험 결과와 맞게 고침",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/123-19.pdf",
+   "src": "Nippon Steel"
+  },
+  {
+   "claim": "보시각을 가파르게 하면 강하 불량·슬립이 생긴 사례가 있다",
+   "v": "ok",
+   "why": "1920년대 고로에서 강하 불량과 슬립을 겪음",
+   "url": "https://www.ispatguru.com/evolution-of-blast-furnace-iron-making/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "샤프트각의 이유 중 장입물의 열팽창 흡수와 벽마찰 감소",
+   "v": "open",
+   "why": "공개 원문에서 직접 확인하지 못함(교과서적 설명) — 교재 대조 필요"
+  }
+ ]
+}

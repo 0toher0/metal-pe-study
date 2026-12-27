@@ -1,0 +1,77 @@
+{
+ "id": "97-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "소결광 배합비는 고로마다 달라 약 40~90%",
+   "v": "fix",
+   "was": "국내 고로 철원료의 통상 약 60~80%",
+   "why": "고로 비교표에 43~87.6%로 나옴. 국내 비율은 공개 근거를 찾지 못해 범위로 바꿈",
+   "url": "https://www.nipponsteel.com/tech/report/nsc/pdf/38402.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "제품 입도 약 5~30mm, 5mm 이하는 반광",
+   "v": "fix",
+   "was": "평균입도 대략 15~25mm",
+   "why": "체질 후 제품 5~30mm로 제시. 평균은 공장마다 달라 제품 범위를 먼저 씀",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "회전강도 TI는 텀블러 시험 후 +6.3mm 잔류율",
+   "v": "ok",
+   "why": "유럽 소결 공장 표에 Tumbler(>6.3mm) 63~79%로 표기",
+   "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+   "src": "Dyna (2014)"
+  },
+  {
+   "claim": "RDI 시험은 약 550℃ 환원 후 텀블링한 분율",
+   "v": "fix",
+   "was": "저온 환원 후 텀블링(온도 없음)",
+   "why": "RDI 정적 시험이 550℃에서 이뤄짐을 확인해 온도를 넣음",
+   "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+   "src": "Dyna (2014)"
+  },
+  {
+   "claim": "RDI 악화의 주범은 골격상 2차 헤마타이트",
+   "v": "ok",
+   "why": "헤마타이트가 마그네타이트로 바뀔 때 부피 변화로 균열이 생긴다고 설명",
+   "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+   "src": "Dyna (2014)"
+  },
+  {
+   "claim": "MgO는 마그네타이트를 안정시켜 RDI를 개선, FeO 증가는 RDI를 낮추나 피환원성을 해침",
+   "v": "ok",
+   "why": "FeO 2% 증가 시 RDI 8포인트 개선, 피환원성은 저하로 기술",
+   "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+   "src": "Dyna (2014)"
+  },
+  {
+   "claim": "CaCl2 살포로 RDI를 개선한다",
+   "v": "ok",
+   "why": "일본 제철소의 CaCl2 코팅 소결광 적용 사례(2008 기미쓰)",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/123-02.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "기공률이 크면 피환원성은 오르나 과하면 강도(TI)가 떨어진다",
+   "v": "ok",
+   "why": "열린 기공이 많은 소결광은 잘 부서지고 TI가 낮다고 기술",
+   "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+   "src": "Dyna (2014)"
+  },
+  {
+   "claim": "에르군 식: 압력손실은 입경·공극률이 작을수록 증가",
+   "v": "ok",
+   "why": "150·1.75 계수와 두 항의 형태 일치",
+   "url": "https://en.wikipedia.org/wiki/Ergun_equation",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "SI 시험의 낙하 높이·횟수·판정 입도",
+   "v": "open",
+   "why": "규격(KS·JIS) 본문을 무료로 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

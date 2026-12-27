@@ -1,0 +1,98 @@
+{
+ "id": "124-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "노정 가스 온도는 약 100~350℃로 조업에 따라 다르다",
+   "v": "fix",
+   "was": "약 100~250℃",
+   "why": "노정 가스 온도는 약 120~370℃로 폭이 더 넓음",
+   "url": "https://www.ispatguru.com/blast-furnace-gas-generation-and-usage/",
+   "src": "Blast Furnace Gas Generation and Usage (IspatGuru)"
+  },
+  {
+   "claim": "융착대 온도는 약 1100~1450℃",
+   "v": "fix",
+   "was": "약 1100~1400℃",
+   "why": "용융 적하 온도가 1400~1450℃로 설명됨",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)"
+  },
+  {
+   "claim": "광석층과 코크스층은 융착대에 닿을 때까지 층상 구조를 유지한다",
+   "v": "ok",
+   "why": "해체조사에서 확인된 내용으로 설명",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "융착층은 가스 불통, 코크스 슬릿이 유일한 가스 통로",
+   "v": "ok",
+   "why": "본문이 같은 내용을 명시",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795097",
+   "src": "Calculation of Coke Layers Situation in the Cohesive Zone of Blast Furnace (2021, Materials)"
+  },
+  {
+   "claim": "환원분화는 약 400~600℃에서 최대",
+   "v": "ok",
+   "why": "소결광 분화가 이 온도에서 최대라고 설명",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "융착대 형상은 조업에 따라 역V형·W형으로 달라진다",
+   "v": "ok",
+   "why": "해체된 고로에서 역V형과 W형이 각각 관찰됨",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "에르군 식의 150 점성항과 1.75 관성항",
+   "v": "ok",
+   "why": "답안의 식과 항·지수가 같음",
+   "url": "https://en.wikipedia.org/wiki/Ergun_equation",
+   "src": "위키백과: Ergun equation"
+  },
+  {
+   "claim": "간접환원 3단계 반응식",
+   "v": "ok",
+   "why": "본문과 같고 양변 원자 수도 일치",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+   "calc": "3Fe2O3+CO: Fe6 C1 O10 = 2Fe3O4+CO2: Fe6 C1 O10"
+  },
+  {
+   "claim": "중심부의 하강 속도는 벨리 상단부터 느려진다",
+   "v": "ok",
+   "why": "모형 실험에서 중심 감속과 노심 형성을 관찰",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/31/5/31_5_515/_pdf",
+   "src": "Influence of Inner Wall Profile on Descending and Melting Behavior (1991, ISIJ International)"
+  },
+  {
+   "claim": "굵은 입자는 경사 아래로 굴러가 입도 편석이 생긴다",
+   "v": "ok",
+   "why": "장입 더미에서 굵은 입자가 굴러가 통기가 달라진다고 설명",
+   "url": "https://www.ispatguru.com/blast-furnace-top-charging-systems/",
+   "src": "Blast Furnace Top Charging Systems (IspatGuru)"
+  },
+  {
+   "claim": "미리 많이 환원된 원료일수록 FeO 슬래그가 적어 융착대 통기에 유리",
+   "v": "ok",
+   "why": "환원이 끝난 채 도달하면 FeO 슬래그가 줄고 저항이 작다고 설명",
+   "url": "https://www.ispatguru.com/operation-practices-and-campaign-life-of-a-blast-furnace/",
+   "src": "Operation practices and Campaign Life of a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "너트 코크스 혼합 장입은 융착대 통기를 개선한다",
+   "v": "ok",
+   "why": "본문의 연구 결과와 일치",
+   "url": "https://www.ispatguru.com/use-of-nut-coke-in-a-blast-furnace/",
+   "src": "Use of Nut Coke in a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "V형 융착대가 주변류가 강할 때 생긴다는 부분",
+   "v": "open",
+   "why": "역V형·W형은 확인했으나 V형을 설명한 공개 본문은 찾지 못함"
+  }
+ ]
+}

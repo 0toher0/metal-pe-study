@@ -1,0 +1,77 @@
+{
+ "id": "130-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "노상 작업층은 MgO계 건식 다짐재로 두께 약 300~600 mm",
+   "v": "ok",
+   "why": "MgO 60~95% 다짐재를 300~600 mm로 시공한다고 제시",
+   "url": "https://www.ispatguru.com/refractory-lining-of-the-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "노상 영구층은 마그네시아 연와이다",
+   "v": "ok",
+   "why": "안전 라이닝으로 약 230 mm 마그네시아 연와를 제시",
+   "url": "https://www.ispatguru.com/refractory-lining-of-the-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "슬래그라인은 MgO–C 연와, 흑연 약 10~20%, 산화방지제 첨가",
+   "v": "ok",
+   "why": "탄소 10~20%, Al·Si·Mg 첨가로 제시",
+   "url": "https://www.ispatguru.com/refractory-lining-of-the-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "핫스폿에는 전융 마그네시아를 쓴 고급재를 쓴다",
+   "v": "ok",
+   "why": "핫스폿용 연와에 전융 마그네시아 입자 사용을 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-the-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "천정 델타부는 고알루미나 프리캐스트",
+   "v": "ok",
+   "why": "Al2O3 70~90%급 프리캐스트 델타를 제시",
+   "url": "https://www.ispatguru.com/refractory-lining-of-the-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "델타부를 내화물로 두는 것은 전극–수냉 패널 간 아크를 막기 위함",
+   "v": "fix",
+   "was": "전극 간 전자기 유도 발열을 피하려",
+   "why": "설계 자료는 전극과 수냉 패널 사이 아크 발생 최소화를 이유로 든다",
+   "url": "https://www.ispatguru.com/design-features-of-an-ac-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "과거 실리카 연와 천정이 고알루미나·염기성 연와로 바뀌었다",
+   "v": "ok",
+   "why": "고출력화로 실리카 연와 내구성이 부족해져 교체했다고 설명",
+   "url": "https://patents.google.com/patent/US4077614A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "전기로 슬래그의 MgO 포화도는 약 6~14%",
+   "v": "ok",
+   "why": "조성에 따라 이 범위로 제시됨",
+   "url": "https://www.ispatguru.com/refractory-lining-of-the-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "C + (FeO) = Fe + CO, MgO + C = Mg + CO로 MgO–C가 손상된다",
+   "v": "ok",
+   "why": "액상 산화와 MgO-C 반응을 손상 기구로 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "흑연이 많을수록 내스폴링성이 좋다",
+   "v": "ok",
+   "why": "열전도가 커져 온도 구배가 작아지기 때문이라고 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Nippon Steel Technical Report"
+  }
+ ]
+}

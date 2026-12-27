@@ -1,0 +1,75 @@
+{
+ "id": "130-2-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "염기 = O²⁻ 주개, 산 = O²⁻ 받개(Lux-Flood)",
+   "v": "ok",
+   "why": "SiO2 1몰이 이온 2몰을 받아 사면체가 독립된다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture5/5_4.htm",
+   "src": "NPTEL 강의"
+  },
+  {
+   "claim": "염기성 순서에서 MgO·MnO·FeO는 지표에 따라 바뀜",
+   "v": "fix",
+   "was": "MnO ≈ FeO > MgO로 단정",
+   "why": "광학적 염기도 표는 MgO 0.78 > MnO 0.59 > FeO 0.51로 반대",
+   "url": "https://en.wikipedia.org/wiki/Slag",
+   "src": "Wikipedia — Slag"
+  },
+  {
+   "claim": "산성 슬래그에서 Al은 AlO6⁹⁻ 팔면체로 망목을 끊음",
+   "v": "fix",
+   "was": "Al³⁺ 양이온으로만 서술",
+   "why": "리뷰 논문이 망목 형성 AlO4⁵⁻, 망목 수식 AlO6⁹⁻로 구분",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/12/60_ISIJINT-2019-522/_pdf",
+   "src": "ISIJ International (2020)"
+  },
+  {
+   "claim": "알루미나는 산성 슬래그에서 망목 절단, 염기성 슬래그에서 망목 형성",
+   "v": "ok",
+   "why": "강의 본문과 일치",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture5/5_3.htm",
+   "src": "NPTEL 강의"
+  },
+  {
+   "claim": "Al이 망목에 들어갈 때 전하는 Ca²⁺가 보상",
+   "v": "ok",
+   "why": "Al³⁺가 Si⁴⁺를 대신하려면 ½Ca²⁺가 필요하다고 설명",
+   "url": "https://www.ispatguru.com/slag-and-its-role-in-blast-furnace-ironmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "CaO·MgO는 망목 수식, SiO2는 망목 형성, 망목이 많으면 점도가 높음",
+   "v": "ok",
+   "why": "본문과 일치",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft 학위논문"
+  },
+  {
+   "claim": "2CaO + SiO2 → 2Ca²⁺ + SiO4⁴⁻, Al2O3 + O²⁻ → 2AlO2⁻",
+   "v": "ok",
+   "why": "원자·전하 검산",
+   "calc": "Ca2 Si1 O4, 전하 +4−4=0; Al2 O4, 전하 −2=−2"
+  },
+  {
+   "claim": "슬래그 구조를 라만 분광으로 분석",
+   "v": "ok",
+   "why": "CaO–SiO2–MnO–CaF2 슬래그의 중합도를 라만으로 측정",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/6/53_958/_pdf",
+   "src": "ISIJ International (2013)"
+  },
+  {
+   "claim": "광학적 염기도로 황 용량을 예측",
+   "v": "ok",
+   "why": "여러 예측 모델이 Λ를 사용한다고 정리됨",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft 학위논문"
+  },
+  {
+   "claim": "P2O5가 SiO2보다 더 산성이라는 순서",
+   "v": "open",
+   "why": "공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

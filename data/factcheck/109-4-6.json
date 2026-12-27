@@ -1,0 +1,83 @@
+{
+ "id": "109-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "v = 2g·r²·Δρ/(9μ), 부상속도는 크기의 제곱에 비례",
+   "v": "ok",
+   "why": "용강 중 Al2O3 계산에 같은 식을 사용",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/3/60_ISIJINT-2019-107/_html/-char/en",
+   "src": "Agglomeration and Removal of Alumina Inclusions in Molten Steel (2020, ISIJ International)"
+  },
+  {
+   "claim": "용강 밀도 약 7,000 kg/m³, 점도 약 0.005~0.006 Pa·s",
+   "v": "ok",
+   "why": "논문 계산에 7000 kg/m³과 0.005 Pa·s를 사용",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/3/60_ISIJINT-2019-107/_html/-char/en",
+   "src": "Agglomeration and Removal of Alumina Inclusions in Molten Steel (2020, ISIJ International)"
+  },
+  {
+   "claim": "r=20 μm Al2O3: v ≈ 4.9×10⁻⁴ m/s, 3 m 부상에 약 1.7시간",
+   "v": "ok",
+   "why": "직접 검산",
+   "calc": "2×9.81×(2e-5)²×3100/(9×0.0055)=4.91e-4 m/s; 3/4.91e-4=6,104 s=1.70 h"
+  },
+  {
+   "claim": "r=5 μm이면 약 27시간",
+   "v": "ok",
+   "why": "직접 검산",
+   "calc": "v=3.07e-5 m/s; 3/3.07e-5=97,660 s=27.1 h"
+  },
+  {
+   "claim": "수 μm급 개재물은 사실상 뜨지 못한다",
+   "v": "ok",
+   "why": "3 μm 단독 입자는 10분에 2 mm도 못 떠 거의 부상하지 못한다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/3/60_ISIJINT-2019-107/_html/-char/en",
+   "src": "Agglomeration and Removal of Alumina Inclusions in Molten Steel (2020, ISIJ International)"
+  },
+  {
+   "claim": "기포에 붙이면 자연 부상보다 훨씬 빨리 제거된다",
+   "v": "ok",
+   "why": "μm급은 자연 부상에 수 시간~수일이 걸려 기포 취입이 중요하다고 설명",
+   "url": "https://repository.tudelft.nl/file/File_545ffc5b-5369-4344-8f49-94e0fd152015",
+   "src": "Bubble plume effects on the flotation kinetics of nonmetallic inclusions (2025, TU Delft, 무료 PDF)"
+  },
+  {
+   "claim": "최적 기포 지름은 약 0.5~2 mm",
+   "v": "fix",
+   "was": "미세하고 분산된 기포일수록 포집 효율↑",
+   "why": "50 μm 미만 알루미나 제거에 0.5~2 mm가 최적으로 계산됨. 작을수록 좋은 것은 아님",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/1/36_1_7/_pdf",
+   "src": "Prediction of the Optimum Bubble Size for Inclusion Removal from Molten Steel by Flotation (1996, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "고상 Al2O3가 액상보다 제거되기 쉽다는 보고도 있다",
+   "v": "fix",
+   "was": "액상·구형일 것(무조건 유리한 것으로 서술)",
+   "why": "고상 개재물은 잘 뭉쳐 액상보다 제거가 쉽다는 보고를 소개. 액상화만 정답처럼 쓰지 않게 보완",
+   "url": "https://documents.thermofisher.com/TFS-Assets/MSD/Reference-Materials/Steel-Cleanliness-Paper.pdf",
+   "src": "Steel Cleanliness Paper (Thermo Fisher Scientific, 무료 PDF)"
+  },
+  {
+   "claim": "강교반으로 응집시킨 뒤 약교반으로 부상시킨다",
+   "v": "ok",
+   "why": "강하게 저은 뒤 느린 마무리 교반을 하는 조업을 소개",
+   "url": "https://www.ispatguru.com/steel-cleanliness-and-clean-steel-technologies/",
+   "src": "Steel Cleanliness and Clean Steel Technologies (IspatGuru)"
+  },
+  {
+   "claim": "과교반은 탕면을 노출시켜 재산화를 일으킨다",
+   "v": "ok",
+   "why": "탕면 eye 노출로 재산화가 생긴다고 설명",
+   "url": "https://www.ispatguru.com/steel-cleanliness-and-clean-steel-technologies/",
+   "src": "Steel Cleanliness and Clean Steel Technologies (IspatGuru)"
+  },
+  {
+   "claim": "턴디시는 댐·위어로 체류시간을 늘리고 단락류를 막는다",
+   "v": "ok",
+   "why": "턴디시 유동제어 항목과 일치",
+   "url": "https://www.ispatguru.com/steel-cleanliness-and-clean-steel-technologies/",
+   "src": "Steel Cleanliness and Clean Steel Technologies (IspatGuru)"
+  }
+ ]
+}

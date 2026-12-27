@@ -1,0 +1,77 @@
+{
+ "id": "121-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "아포정강 C 약 0.09~0.18%에서 세로크랙에 민감",
+   "v": "fix",
+   "was": "C 약 0.1% 부근",
+   "why": "한 점이 아니라 범위로 보고됨",
+   "url": "https://www.mdpi.com/2075-4701/8/12/982",
+   "src": "Effect of Carbon on the Contraction of Hypo-Peritectic Steels during Initial Solidification (2018, Metals)"
+  },
+  {
+   "claim": "δ→γ 변태 수축이 크면 셸이 몰드에서 떨어지고 두께가 고르지 않게 된다",
+   "v": "ok",
+   "why": "포정강의 불균일 셸 설명과 일치",
+   "url": "https://www.ispatguru.com/defects-in-continuous-cast-steels/",
+   "src": "Defects in Continuous Cast Steels (IspatGuru)"
+  },
+  {
+   "claim": "고상선 부근의 저연성 구간은 내부크랙·세로크랙, 700~900℃ 구간은 가로크랙과 관련",
+   "v": "ok",
+   "why": "두 구간의 설명과 일치",
+   "url": "https://orbi.uliege.be/bitstream/2268/16027/1/Finite%20element%20study%20of%20the%20effect%20of%20some%20local%20defects%20on%20the%20risk%20of%20transverse%20cracking%20in%20continuous%20casting%20of%20steel%20slabs%20%282007%29%20%28OCR%29.pdf",
+   "src": "Finite element study of the effect of some local defects on the risk of transverse cracking (2007, Univ. Liège)"
+  },
+  {
+   "claim": "연성 곡선의 가로축은 냉각 방향(온도 고 → 저)",
+   "v": "fix",
+   "was": "가로축 ▶ 온도",
+   "why": "고온 취성역을 왼쪽, 700~900℃를 오른쪽에 그려 축 방향이 반대였음",
+   "url": "https://orbi.uliege.be/bitstream/2268/16027/1/Finite%20element%20study%20of%20the%20effect%20of%20some%20local%20defects%20on%20the%20risk%20of%20transverse%20cracking%20in%20continuous%20casting%20of%20steel%20slabs%20%282007%29%20%28OCR%29.pdf",
+   "src": "Finite element study of the effect of some local defects on the risk of transverse cracking (2007, Univ. Liège)"
+  },
+  {
+   "claim": "세로크랙 원인: 불균일 1차 냉각, 탕면 변동, 높은 과열도·고속, 부적절한 파우더",
+   "v": "ok",
+   "why": "원인 목록과 일치",
+   "url": "https://www.ispatguru.com/defects-in-continuous-cast-steels/",
+   "src": "Defects in Continuous Cast Steels (IspatGuru)"
+  },
+  {
+   "claim": "스타크랙은 입계에 있는 Cu와 국부 급랭에서 생긴다",
+   "v": "ok",
+   "why": "본문 설명과 일치",
+   "url": "https://www.ispatguru.com/defects-in-continuous-cast-steels/",
+   "src": "Defects in Continuous Cast Steels (IspatGuru)"
+  },
+  {
+   "claim": "Fe만 산화되어 표면에 Cu가 농화되고 입계로 침투",
+   "v": "fix",
+   "was": "잔류 Cu·Sn 높은 강의 선택 산화",
+   "why": "Cu가 산화되는 것으로 읽힐 수 있어 고침. Cu는 Fe보다 산화되기 어려움",
+   "url": "https://openaccess.city.ac.uk/30175/1/metals-12-01671-v2.pdf",
+   "src": "Influence of Cu and Ni on the Hot Ductility of Low C Steels (2022, Metals)"
+  },
+  {
+   "claim": "Ni 첨가(흔히 Ni:Cu=1:2)로 γ의 Cu 고용도를 높여 표면 취성을 막는다",
+   "v": "ok",
+   "why": "본문 비율과 일치",
+   "url": "https://openaccess.city.ac.uk/30175/1/metals-12-01671-v2.pdf",
+   "src": "Influence of Cu and Ni on the Hot Ductility of Low C Steels (2022, Metals)"
+  },
+  {
+   "claim": "몰드 직하에서 급랭해 변태시킨 뒤 복열하면 횡크랙을 막는다(SSC)",
+   "v": "ok",
+   "why": "일본제철 적용 기술 설명과 일치",
+   "url": "https://www.nipponsteel.com/tech/report/pdf/414-13.pdf",
+   "src": "鋳型直下急冷復熱法 SSC 등 주편 품질 기술 (일본제철 기보 414호)"
+  },
+  {
+   "claim": "탕면 레벨 변동 허용치 ±수 mm",
+   "v": "open",
+   "why": "관리 기준값을 공개 본문에서 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

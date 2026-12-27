@@ -1,0 +1,78 @@
+{
+ "id": "118-3-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "적철광의 확산결합은 고온(약 1250~1300℃ 이상)에서 활발하고, 융액이 적은 고품위·저SiO2 원료에서 우세",
+   "v": "fix",
+   "was": "비교적 저온(약 1100~1200℃ 이하)에서 우세",
+   "why": "맥석이 많으면 확산 온도에 이르기 전에 저융점 융액이 먼저 생긴다고 설명 — 경계는 온도가 아니라 융액 유무",
+   "url": "https://www.ispatguru.com/iron-ore-sinter/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "칼슘페라이트는 약 750~1200℃ 고상 반응으로 생기고 약 1200℃에서 녹아 첫 융액이 된다",
+   "v": "ok",
+   "why": "2CaO·Fe2O3 → CaO·Fe2O3 → CaO·2Fe2O3 순서와 온도를 제시",
+   "url": "https://www.ispatguru.com/theory-and-practice-of-sintering-of-iron-ore/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "파얄라이트 융점은 약 1205℃",
+   "v": "ok",
+   "why": "FeO·SiO2 1180℃, 2FeO·SiO2 1205℃, FeO·SiO2·CaO 1223℃로 표기",
+   "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+   "src": "Dyna (2014)"
+  },
+  {
+   "claim": "확산결합 소결광은 기공이 많아 환원이 잘 되지만 그것만으로 높은 강도를 얻기 어렵다",
+   "v": "ok",
+   "why": "다공질·고피환원성, 느슨한 충전층에서는 고강도 기대 불가로 설명",
+   "url": "https://www.ispatguru.com/iron-ore-sinter/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "SFCA는 약 1250℃에서 가장 많고, 약 1300℃에서는 2차 적철광이 5→20%로 늘며 RDI가 나빠진다",
+   "v": "ok",
+   "why": "최고온도별 표: SFCA 35/38/30%, RDI 30/32/36%, RI 72/70/64%",
+   "url": "https://www.ispatguru.com/theory-and-practice-of-sintering-of-iron-ore/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "최적 조직은 1차 적철광 핵을 침상 SFCA가 둘러싼 형태",
+   "v": "fix",
+   "was": "SFCA 용융결합 + 기공을 남기는 확산결합이 최적",
+   "why": "피환원성 최적 구조를 1차 적철광 핵과 침상 페라이트 격자로 설명",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "2CaO·SiO2 분화는 Al2O3 등으로 억제",
+   "v": "fix",
+   "was": "안정화 성분(B2O3 등) 검토",
+   "why": "Al2O3 7%까지 첨가 시 분화 방지 확인. B2O3는 근거를 찾지 못해 바꿈",
+   "url": "https://rudmet.net/media/articles/Article_CIS_2023_25_pp.10-16.pdf",
+   "src": "CIS Iron and Steel Review (2023)"
+  },
+  {
+   "claim": "2CaO·SiO2는 β→γ 변태 때 밀도가 약 10~12% 줄어 부피가 는다",
+   "v": "ok",
+   "why": "유전율 측정 단락에 밀도 감소 폭으로 제시",
+   "url": "https://rudmet.net/media/articles/Article_CIS_2023_25_pp.10-16.pdf",
+   "src": "CIS Iron and Steel Review (2023)"
+  },
+  {
+   "claim": "파얄라이트는 연료가 많을수록 잘 생기며 피환원성을 해친다",
+   "v": "ok",
+   "why": "연료 과다가 파얄라이트 생성을 촉진하고 피환원성에 불리하다고 기술",
+   "url": "https://www.ispatguru.com/iron-ore-sinter/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "CaO + Fe2O3 = CaO·Fe2O3, 2FeO + SiO2 = 2FeO·SiO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Ca1 Fe2 O4 = Ca1 Fe2 O4 / Fe2 Si1 O4 = Fe2 Si1 O4"
+  }
+ ]
+}

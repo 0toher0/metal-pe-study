@@ -1,0 +1,48 @@
+{
+ "id": "109-1-7",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "포밍이 있어야 노벽 손상 없이 장아크(고전압·저전류)를 쓴다",
+   "v": "ok",
+   "why": "포밍이 전류를 낮추는 장아크 운전을 가능하게 하고 전극 소모를 줄인다고 설명",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies"
+  },
+  {
+   "claim": "역률은 장아크 약 0.8 안팎, 단아크 약 0.6대",
+   "v": "fix",
+   "was": "포밍 없음 약 0.7 내외, 있음 약 0.8 이상",
+   "why": "장아크 이론 0.87·실제 0.76~0.81, 단아크 0.63~0.65로 나옴",
+   "url": "https://hrcak.srce.hr/file/226431",
+   "src": "Iron Loss in High-Power Arc Steelmaking Furnaces"
+  },
+  {
+   "claim": "아크가 길수록 역률이 높다",
+   "v": "ok",
+   "why": "아크 길이가 길수록 역률이 커져 역률을 아크 길이의 척도로 쓴다고 설명",
+   "url": "https://patents.google.com/patent/US4514218A/en",
+   "src": "US4514218A — Reduced iron melting method using electric arc furnace"
+  },
+  {
+   "claim": "cosφ = (R+R_arc)/√((R+R_arc)²+X²)",
+   "v": "ok",
+   "why": "직렬 회로의 저항/임피던스로 유도",
+   "calc": "R=0, X=1: R_arc 0.8 → 0.8/√1.64=0.62, R_arc 1.4 → 1.4/√2.96=0.81"
+  },
+  {
+   "claim": "포밍은 아크를 안정시킨다",
+   "v": "ok",
+   "why": "포밍슬래그가 아크 연소를 안정시켜 불규칙한 거동을 줄인다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/3/52_3_413/_pdf",
+   "src": "Modeling and Validation of an Electric Arc Furnace: Part 2, Thermo-chemistry"
+  },
+  {
+   "claim": "포밍이 꺼지면 전압을 낮춰 단아크로 돌아간다",
+   "v": "ok",
+   "why": "노체 손상을 피하려고 2차 전압과 아크 길이를 줄이는 것이 낫다고 명시",
+   "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+   "src": "Foaming of Slag in Electric Arc Furnace"
+  }
+ ]
+}

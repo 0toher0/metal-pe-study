@@ -1,0 +1,54 @@
+{
+ "id": "106-1-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "EMS는 이동·회전 자장과 유도전류의 상호작용으로 용강을 비접촉 교반한다",
+   "v": "ok",
+   "why": "코일을 고정자, 액심을 회전자로 보는 비동기 전동기 원리로 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture34/34_2.htm",
+   "src": "Lecture 34: Advances in Continuous Casting — Electromagnetic Stirring"
+  },
+  {
+   "claim": "교반은 수지상정을 부러뜨리고 과열도를 빨리 낮춰 등축정을 늘린다",
+   "v": "ok",
+   "why": "M-EMS가 응고 선단의 수지상을 파괴하고 과열도를 급속히 낮춘다고 서술됨",
+   "url": "http://journals.pan.pl/Content/103505/PDF/AMM-2018-1-55-Kumar.pdf",
+   "src": "Study of fluid flow and solidification in billet caster continuous casting mold with electromagnetic stirring (2018, AMM)"
+  },
+  {
+   "claim": "M-EMS로 개재물·중심 수축공·중심편석이 줄고 등축정 비율이 늘어난다",
+   "v": "ok",
+   "why": "서론에 같은 효과가 나열됨",
+   "url": "http://journals.pan.pl/Content/103505/PDF/AMM-2018-1-55-Kumar.pdf",
+   "src": "Study of fluid flow and solidification in billet caster continuous casting mold with electromagnetic stirring (2018, AMM)"
+  },
+  {
+   "claim": "몰드 내 과교반은 파우더 혼입을 일으킨다",
+   "v": "ok",
+   "why": "전류 280 A를 넘기면 파우더 혼입과 침지노즐 침식 증가가 보고됨",
+   "url": "http://journals.pan.pl/Content/103505/PDF/AMM-2018-1-55-Kumar.pdf",
+   "src": "Study of fluid flow and solidification in billet caster continuous casting mold with electromagnetic stirring (2018, AMM)"
+  },
+  {
+   "claim": "백색대(부편석대)는 S-EMS가 대표적이지만 M·F-EMS에서도 생긴다",
+   "v": "fix",
+   "was": "과도한 교반이 백색대를 만든다고만 쓰고, 다른 답안에서 S-EMS만의 문제로 봄",
+   "why": "M-EMS가 응고 선단을 씻어 몰드 내에 부편석대를 만든다는 해석 결과가 있음",
+   "url": "https://www.mdpi.com/1996-1944/17/2/530",
+   "src": "Numerical Simulation of Fluid Flow, Solidification, and Solute Distribution in Billets under Combined M-EMS and F-EMS (2024, Materials)"
+  },
+  {
+   "claim": "몰드 EMS는 개재물이 응고셸에 잡히는 것을 막는다",
+   "v": "ok",
+   "why": "몰드 내 교반의 목적을 개재물 포착 방지로 설명함",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/124-03.pdf",
+   "src": "Nippon Steel Technical Report 124 — 제강 기술 동향"
+  },
+  {
+   "claim": "EMS가 셸 두께를 균일하게 하여 표면 크랙·브레이크아웃을 줄인다",
+   "v": "open",
+   "why": "셸 균일화 효과를 직접 적은 공개 본문을 찾지 못함. 과교반 시 셸이 오히려 얇아진다는 해석도 있어 교재 대조 필요"
+  }
+ ]
+}

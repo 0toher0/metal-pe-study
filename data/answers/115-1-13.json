@@ -2,8 +2,8 @@
  "id": "115-1-13",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -33,7 +33,7 @@
   },
   {
    "h": "3. 효과",
-   "body": "| 효과 | 내용 | 근거 |\n|---|---|---|\n| ① 열효율 향상 | 전력원단위↓, 승온·용해시간 단축 | 아크 방사열이 슬래그·용강에 흡수 |\n| ② 노체 보호 | 노벽·천정(수냉 패널) 열부하↓, 내화물 수명↑, 냉각수 열손실↓ | 아크 차폐 |\n| ③ 장아크 운전 가능 | 고전압·저전류 → 역률↑, 전극 원단위↓ | 아크가 길어도 슬래그 속에 있음 |\n| ④ 아크 안정 | 전류 변동·플리커·소음 감소 | 아크 주위 분위기 안정 |\n| ⑤ 질소 흡수 억제 | 아크부 용강의 [N] 픽업↓ | 대기와 아크·탕면 차단 |\n| ⑥ 정련 반응 촉진 | 탈P 등 슬래그-메탈 반응 계면↑ | 기포·액적 분산으로 계면적 증가 |"
+   "body": "| 효과 | 내용 | 근거 |\n|---|---|---|\n| ① 열효율 향상 | 전력원단위↓(약 10~30 kWh/t 절감 보고), 승온·용해시간 단축 | 아크 방사열이 슬래그·용강에 흡수 |\n| ② 노체 보호 | 노벽·천정(수냉 패널) 열부하↓, 내화물 수명↑, 냉각수 열손실↓ | 아크 차폐 |\n| ③ 장아크 운전 가능 | 고전압·저전류 → 역률↑, 전극 원단위↓ | 아크가 길어도 슬래그 속에 있음 |\n| ④ 아크 안정 | 전류 변동·플리커·소음 감소 | 아크 주위 분위기 안정 |\n| ⑤ 질소 흡수 억제 | 아크부 용강의 [N] 픽업↓ | 대기와 아크·탕면 차단 |\n| ⑥ 정련 반응 촉진 | 탈P 등 슬래그-메탈 반응 계면↑ | 기포·액적 분산으로 계면적 증가 |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -51,50 +51,76 @@
  ],
  "theories": [
   {
-   "name": "전기로 조업과 슬래그",
-   "summary": "전기로 산화기 조업과 슬래그의 역할.",
+   "name": "포밍 조업의 효과",
+   "summary": "거품 슬래그가 아크를 덮으면 노벽으로 새던 복사열이 용강과 슬래그로 가고 노벽·수냉 패널이 보호된다. 아크가 안정되고 소음과 질소 흡수도 줄어든다.",
    "links": [
     {
-     "title": "Wikipedia — Electric arc furnace",
-     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Foaming of Slag in Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "포밍의 네 가지 이점, 장아크 운전, 임계 FeO, 고상 입자의 역할"
     },
     {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "포밍의 에너지 절감 효과",
-   "summary": "탄산염 첨가 포밍으로 전력 절감 효과를 정량화한 연구.",
-   "links": [
-    {
-     "title": "Energy Saving Effect of Slag Foaming by Carbonate Additions in EAF Process (2010, Archives of Metallurgy and Materials, 무료 PDF)",
+     "title": "Energy Saving Effect of Slag Foaming by Carbonate Additions in EAF Process (2010, 무료 PDF)",
      "url": "http://journals.pan.pl/Content/85171/PDF/10172%20Volume55%20Issue1-11%20paper.pdf",
      "source": "Archives of Metallurgy and Materials",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "아크가 슬래그에 잠긴 정도와 에너지 이용률, 절감 전력량"
+    },
+    {
+     "title": "Slag Foaming in an Electric Arc Furnace (2009, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/10/49_10_1530/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "CO 발생 속도와 포밍 높이, 노 내 슬래그양의 한계"
     }
    ]
   },
   {
-   "name": "포밍 슬래그 물성",
-   "summary": "포밍 슬래그 점도·유변학 측정 — 점도가 포밍 안정성을 좌우함을 확인.",
+   "name": "포밍 지수와 슬래그 물성",
+   "summary": "포밍 지수는 포밍 높이를 가스 속도로 나눈 값으로, 가스가 슬래그 안에 머무는 시간이다. 점도가 높고 표면장력·밀도가 낮으며 기포가 작을수록 크다.",
    "links": [
     {
-     "title": "Viscosity Measurement of CaO–SiO2–FexO Foaming Slag at 1673 K (2024, ISIJ International) (무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/64/15/64_ISIJINT-2024-222/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "title": "Slag Foaming Fundamentals — A Critical Assessment (2017, Materials Research)",
+     "url": "https://scielo.br/j/mr/a/BsbxKzfwjJb9VqcNvzXjHSG/?lang=en",
+     "source": "SciELO",
+     "verified": "2026-12-27",
+     "why": "포밍 지수 식들, 염기도·FeO·고상 입자의 영향"
     },
     {
-     "title": "Rheological Behavior and Empirical Model of Simulated Foaming Slag (2014, ISIJ International) (무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/54/9/54_2064/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "title": "A compilation of slag foaming phenomenon research — VTT Technology 63 (2012, 무료 PDF)",
+     "url": "https://sarjaweb.vtt.fi/pdf/technology/2012/T63.pdf",
+     "source": "VTT (핀란드 기술연구센터)",
+     "verified": "2026-12-27",
+     "why": "Ito·Fruehan 실험 — 염기도, CaF2, P2O5, 온도의 영향"
+    }
+   ]
+  },
+  {
+   "name": "장아크 운전과 역률",
+   "summary": "아크가 길면 아크저항이 커져 역률이 높아진다. 포밍슬래그가 아크를 덮어 주어야 노벽 손상 없이 높은 전압·작은 전류의 장아크를 쓸 수 있다.",
+   "links": [
+    {
+     "title": "Iron Loss in High-Power Arc Steelmaking Furnaces (2016, Metalurgija, 무료 PDF)",
+     "url": "https://hrcak.srce.hr/file/226431",
+     "source": "Metalurgija (Hrčak)",
+     "verified": "2026-12-27",
+     "why": "장아크 역률 이론 0.87·실제 0.76~0.81, 단아크 0.63~0.65"
+    },
+    {
+     "title": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies (TERI, 무료 PDF)",
+     "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+     "source": "TERI (에너지자원연구소)",
+     "verified": "2026-12-27",
+     "why": "포밍으로 장아크·저전류 전환, 전극 소모 감소"
+    },
+    {
+     "title": "US4514218A — Reduced iron melting method using electric arc furnace (특허)",
+     "url": "https://patents.google.com/patent/US4514218A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "아크가 길수록 역률이 높다는 관계"
     }
    ]
   }

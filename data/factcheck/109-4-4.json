@@ -1,0 +1,83 @@
+{
+ "id": "109-4-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "상부 흑연전극 1개가 음극, 노저 전극이 양극이다",
+   "v": "ok",
+   "why": "DC로 기본 구성 설명과 일치",
+   "url": "https://www.ispatguru.com/dc-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "전류는 노저 양극 → 강욕 → 상부 음극으로 흐른다(전자는 반대)",
+   "v": "fix",
+   "was": "전극 → 강욕 → 노저 전극으로 전류가 흐름",
+   "why": "상부가 음극, 노저가 양극이므로 관용 전류 방향은 양극에서 음극 쪽이다",
+   "url": "https://www.ispatguru.com/dc-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "전극 원단위는 재래식 AC 대비 최대 약 50%, 고전압 AC 대비 약 20~25% 저감",
+   "v": "fix",
+   "was": "AC 대비 약 40~50% 수준까지 저감",
+   "why": "비교 기준이 빠져 뜻이 모호했음. 자료는 재래식 AC와 고전압 AC를 나누어 제시",
+   "url": "https://www.ispatguru.com/dc-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "플리커는 AC의 약 절반 수준",
+   "v": "ok",
+   "why": "플리커가 재래식 AC의 50~60% 수준으로 준다고 제시됨",
+   "url": "https://www.ispatguru.com/dc-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "AC로에는 전극 근접부 핫스폿이 있고 DC로는 노벽 열부하가 균일",
+   "v": "ok",
+   "why": "전기로 내화물 자료에서 DC로는 핫스폿이 없다고 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-the-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "DC로는 강욕 교반이 강하고 약한 계통에도 연결이 쉽다",
+   "v": "ok",
+   "why": "전기로 기술 발전 자료에서 DC로의 특징으로 제시",
+   "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "DC로는 소음이 작다",
+   "v": "ok",
+   "why": "105 dB에서 85 dB로 낮아졌다는 비교가 실림",
+   "url": "https://www.ispatguru.com/dc-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "아크 편향은 2차 도체 배치와 노저 급전 분할로 보상한다",
+   "v": "ok",
+   "why": "자계 비대칭으로 아크가 전원 반대쪽으로 휘며 급전 분할로 대응",
+   "url": "https://www.ispatguru.com/dc-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "직류는 표피효과가 없어 전극 단면을 고르게 쓴다",
+   "v": "ok",
+   "why": "직류는 도체 단면에 고르게 분포한다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Skin_effect",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "노저 전극 형식: 도전성 내화물형, 핀형, 빌릿형(수냉), 판(fin)형",
+   "v": "ok",
+   "why": "노저 전극 네 형식을 소개",
+   "url": "https://www.ispatguru.com/dc-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "전압 변동 ΔV/V ≈ ΔQ/S_sc",
+   "v": "open",
+   "why": "전력공학의 근사식이나 이번에 연 자료 본문에서는 식 형태를 확인하지 못함"
+  }
+ ]
+}

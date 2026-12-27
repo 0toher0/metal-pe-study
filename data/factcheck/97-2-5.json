@@ -1,0 +1,83 @@
+{
+ "id": "97-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "C + ½O2 = CO의 반응열은 약 −110 kJ/mol",
+   "v": "ok",
+   "why": "CO 표준생성열 −110.5 kJ/mol",
+   "url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "CO + ½O2 = CO2의 반응열은 약 −283 kJ/mol, C→CO의 약 2.5배",
+   "v": "ok",
+   "why": "CO 연소열 −283.0 kJ/mol",
+   "url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+   "src": "Wikipedia",
+   "calc": "283.0/110.5 = 2.56"
+  },
+  {
+   "claim": "(FeO) + C = Fe + CO가 포밍 가스의 원천이다",
+   "v": "ok",
+   "why": "취입 탄소가 슬래그 FeO를 환원해 CO를 낸다고 설명",
+   "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "포밍 지수는 점도에 비례하고 표면장력·밀도의 제곱근에 반비례",
+   "v": "ok",
+   "why": "염기성 슬래그 식 Σ = 115 μ/√(ργ) 형태로 제시",
+   "url": "https://scielo.br/j/mr/a/BsbxKzfwjJb9VqcNvzXjHSG/?lang=en",
+   "src": "SciELO"
+  },
+  {
+   "claim": "FeO가 과하면 포밍이 불안정해진다",
+   "v": "ok",
+   "why": "FeO 15%에서 6~8초이던 포밍 지수가 45%에서 2~4초로 감소",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/10/49_10_1530/_pdf",
+   "src": "ISIJ International"
+  },
+  {
+   "claim": "산소 원단위는 약 20~30 Nm³/t대 이상으로 설비별 차이가 크다",
+   "v": "fix",
+   "was": "통상 약 30~50 Nm³/t",
+   "why": "확인된 실적이 18.8~21.3 Nm³/t로 기존 하한보다 낮아 범위를 고침",
+   "url": "https://www.mdpi.com/2227-9717/8/10/1202",
+   "src": "MDPI Processes"
+  },
+  {
+   "claim": "산소 증대로 전력을 줄일 수 있다(산소 1 Nm³당 약 2.5~4.4 kWh)",
+   "v": "ok",
+   "why": "측벽 인젝터 개선 사례의 절감 효과",
+   "url": "https://www.mdpi.com/2227-9717/8/10/1202",
+   "src": "MDPI Processes"
+  },
+  {
+   "claim": "취입 산소는 FeO를 만들고 취입 탄소가 이를 환원한다",
+   "v": "ok",
+   "why": "전기로 모델의 기본 반응 경로",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/39/1/39_1_23/_pdf",
+   "src": "ISIJ International"
+  },
+  {
+   "claim": "탄소 취입에는 산소 취입이 함께 필요하다",
+   "v": "ok",
+   "why": "탄소 산화가 시작되려면 산소가 있어야 한다고 설명",
+   "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "포밍은 노벽 복사열과 용강의 질소 흡수를 줄인다",
+   "v": "ok",
+   "why": "포밍의 이점으로 패널 보호와 질소 흡수 감소를 제시",
+   "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "Fe + ½O2 = FeO의 반응열 약 −270 kJ/mol",
+   "v": "open",
+   "why": "연 자료 본문에서 수치를 직접 확인하지 못함 — 교재 열역학 표 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "118-3-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "탈산은 용해·균일화, 핵생성, 성장, 제거로 이어진다",
+   "v": "ok",
+   "why": "강의 자료가 같은 순서의 단계로 설명함",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_5.htm",
+   "src": "NPTEL 제강 강의 24강 — Kinetics of Deoxidation"
+  },
+  {
+   "claim": "임계반경 r* = −2σ/ΔGv, ΔGv = −(RT/Vm) ln S",
+   "v": "ok",
+   "why": "r = 2γV/(RT ln S)로 같은 식이 쓰임(부호 정의만 다름)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7435484/",
+   "src": "Effect of Mg Treatment on the Nucleation and Ostwald Growth of Inclusions in Fe-O-Al-Mg Melt (2020, Materials)"
+  },
+  {
+   "claim": "ΔG* = 16πσ³/(3ΔGv²)",
+   "v": "ok",
+   "why": "r*를 ΔG(r)에 대입해 검산",
+   "calc": "(4/3)π(−8σ³/ΔGv³)ΔGv + 4π(4σ²/ΔGv²)σ = (−32/3 + 16)πσ³/ΔGv² = 16πσ³/(3ΔGv²)"
+  },
+  {
+   "claim": "f(θ) = (2+cosθ)(1−cosθ)²/4",
+   "v": "ok",
+   "why": "(2−3cosθ+cos³θ)/4와 같은 식이며 불균일 핵생성 장벽에 곱함",
+   "url": "https://en.wikipedia.org/wiki/Classical_nucleation_theory",
+   "src": "Wikipedia — Classical nucleation theory"
+  },
+  {
+   "claim": "용해·균일화는 교반에 좌우되고 혼합시간 예는 약 130초",
+   "v": "fix",
+   "was": "①~③은 수 초 이내로 빠르다",
+   "why": "가스 교반 레이들 해석에서 Al·O 혼합시간이 약 130초로 계산됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/7/48_7_891/_pdf",
+   "src": "A CFD-based Nucleation-growth-removal Model for Inclusion Behavior in a Gas-agitated Ladle during Molten Steel Deoxidation (2008, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "성장은 오스트발트→브라운→난류·Stokes 충돌 순으로 주도권이 바뀐다",
+   "v": "fix",
+   "was": "확산 성장 다음에 바로 충돌 응집",
+   "why": "핵생성 직후 오스트발트, 이어 브라운, 교반 시 난류 응집이 지배한다고 계산됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/7/48_7_891/_pdf",
+   "src": "A CFD-based Nucleation-growth-removal Model for Inclusion Behavior in a Gas-agitated Ladle during Molten Steel Deoxidation (2008, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "Al 탈산 생성물은 고상, Si-Mn 복합탈산은 액상이라 합체가 쉽다",
+   "v": "ok",
+   "why": "생성물 상태에 따른 성장 차이가 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_5.htm",
+   "src": "NPTEL 제강 강의 24강 — Kinetics of Deoxidation"
+  },
+  {
+   "claim": "2[Al] + 3[O] = Al2O3",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Al2 O3 = 우 Al2 O3"
+  },
+  {
+   "claim": "교재가 말하는 탈산 5단계의 명칭",
+   "v": "open",
+   "why": "공개 자료의 단계 구분과 내용은 맞으나 5단계 명칭은 교재 대조 필요"
+  }
+ ]
+}

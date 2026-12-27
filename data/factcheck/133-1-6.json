@@ -1,0 +1,59 @@
+{
+ "id": "133-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "침지는 진공조를 내리거나 레이들을 올려서 한다",
+   "v": "ok",
+   "why": "RH 설계 기준표에 진공조 하강과 레이들 상승이 나란히 제시됨",
+   "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+   "src": "RH Vacuum Degassing Technology (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "진공조를 내리는 방법에 윈치·로커·유압 방식이 있다",
+   "v": "ok",
+   "why": "설계 기준표에 winch, rocker, hydraulic system으로 명시됨",
+   "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+   "src": "RH Vacuum Degassing Technology (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "세 번째 방식은 로커(요동 암) 지지식",
+   "v": "fix",
+   "was": "선회·교환식을 지지 방식 ③으로 분류",
+   "why": "턴테이블·대차 교환은 정비 중 가동률을 위한 배치라 지지·침지 방식과 구분됨",
+   "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+   "src": "RH Vacuum Degassing Technology (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "진공조를 대차에 매달아 승강하고 예비조와 교체하는 설비가 있다",
+   "v": "ok",
+   "why": "모터·도르래 현수 장치와 대차 이동, 턴테이블 선행기술이 설명됨",
+   "url": "https://patents.google.com/patent/US4389042",
+   "src": "US4389042A — Vacuum degassing apparatus: 진공조 지지·승강·교체 장치 (특허 명세서)"
+  },
+  {
+   "claim": "상승관 Ar의 팽창·부력으로 용강 상승 속도가 커져 순환한다",
+   "v": "ok",
+   "why": "리프트 가스가 팽창해 부력을 만든다고 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture26/26_5.htm",
+   "src": "NPTEL 제강 강의 26강 — Recirculation degassing(RH)"
+  },
+  {
+   "claim": "침지관은 수시 보수·교체가 필요하다",
+   "v": "ok",
+   "why": "약 6회 처리마다 중간 보수, 60~300회 처리 후 교체로 제시됨",
+   "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+   "src": "RH Vacuum Degassing Technology (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "시험에서 요구하는 지지 방식 3가지의 정확한 명칭",
+   "v": "open",
+   "why": "공개 자료의 설비 분류로 재구성한 것이며 국내 교재 명칭은 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "로커식의 세부 구조와 방식별 장단점",
+   "v": "open",
+   "why": "로커 방식의 존재는 확인했으나 구조·장단점을 설명한 원문은 열지 못해 기구에서 추론함"
+  }
+ ]
+}

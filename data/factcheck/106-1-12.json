@@ -1,0 +1,62 @@
+{
+ "id": "106-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "코크스는 열원·환원제·침탄제·골격 역할",
+   "v": "ok",
+   "why": "본문이 네 역할을 모두 들고 골격은 대체 불가라고 함",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "침탄은 용철에 탄소가 녹는 것으로 공정 약 1,147℃까지 융점 강하",
+   "v": "fix",
+   "why": "노 하부는 용해 탄소가 주이므로 표현을 바꾸고 온도를 확인",
+   "url": "https://www.dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "Thermodynamics of Steels: The Iron-Carbon Phase Diagram (Dierk Raabe)",
+   "was": "3Fe + C = Fe3C"
+  },
+  {
+   "claim": "용선 탄소는 약 4~4.7%",
+   "v": "ok",
+   "why": "선철 탄소 3.8~4.7%로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Pig_iron",
+   "src": "위키백과: Pig iron"
+  },
+  {
+   "claim": "드럼지수 약 84~85, 회분 약 12% 이하, 휘발분 약 1% 이하",
+   "v": "ok",
+   "why": "실제 예: DI 83.5~85, 회분 11.4%, 휘발분 0.4~0.5%",
+   "url": "https://www.ispatguru.com/technologies-for-improvement-in-coking-process-in-byproduct-coke-ovens/",
+   "src": "Technologies for Improvement in Coking Process (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "입도는 평균 약 45~60 mm, 40~80 mm 위주",
+   "v": "fix",
+   "why": "40~80 mm 선호, 평균 55~65 mm 예가 있어 범위를 넓힘",
+   "url": "https://wiredspace.wits.ac.za/bitstreams/37a4da28-ea8f-4e0d-80ae-dbedb9a38983/download",
+   "src": "Borate quenching to improve coke CSR/CRI (2018, Univ. of the Witwatersrand 석사 보고서)",
+   "was": "평균 약 45~55 mm"
+  },
+  {
+   "claim": "CSR 약 60% 이상, CRI 약 30% 이하",
+   "v": "ok",
+   "why": "관리 예 CSR 65~68%, CRI 20~23%가 범위 안에 있음",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "Technologies for Improving Blast Furnace Operating Performance (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "융착대에서는 코크스 슬릿만 가스 통로",
+   "v": "ok",
+   "why": "광석층은 가스가 통하지 않는다고 나옴",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795097",
+   "src": "Calculation of Coke Layers Situation in the Cohesive Zone of Blast Furnace (PMC)"
+  },
+  {
+   "claim": "황 약 0.6~0.7% 이하",
+   "v": "open",
+   "why": "본문을 열어 확인할 수 있는 규격 자료를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

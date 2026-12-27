@@ -1,0 +1,63 @@
+{
+ "id": "100-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "미분탄 입도는 75μm 이하가 약 70~80%",
+   "v": "ok",
+   "why": "PC는 75μm 이하 70~80%로 정의됨",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "미분탄 100 kg/t당 RAFT는 저휘발탄 약 80~120℃, 고휘발탄 약 150~220℃ 낮아진다",
+   "v": "ok",
+   "why": "본문 수치와 일치",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "RAFT 저하는 송풍온도↑·산소부화↑·송풍습분↓로 보상한다",
+   "v": "ok",
+   "why": "세 보상 수단이 본문에 명시됨",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "미분탄 코크스 치환율은 약 0.8~1.0(탄종·조업에 따라 다름)",
+   "v": "fix",
+   "was": "통상 약 0.8~0.9",
+   "why": "해설 자료는 0.9~1.0, 실제 고로 보고는 약 0.87. 하한 0.8은 교재 대조 필요",
+   "url": "https://www.ispatguru.com/factors-affecting-coke-rate-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "기송 가스는 N2 또는 N2+공기 혼합",
+   "v": "fix",
+   "was": "기송 가스는 불활성(N2) 사용",
+   "why": "희박상은 N2+공기, 농후상은 N2 또는 혼합가스를 씀",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "현대 고로 미분탄비는 약 150~200 kg/t",
+   "v": "ok",
+   "why": "1980년대 초 50~60에서 150~200 kg/t로 늘었다고 서술",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/7/51_7_1033/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "미연 char가 늘면 노내 통기가 나빠진다",
+   "v": "ok",
+   "why": "미연 입자가 통기성 저하·가스 분포 악화를 일으킴",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "CnHm + n/2 O2 = nCO + m/2 H2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 C n, H m, O n = 우 C n, O n, H m"
+  }
+ ]
+}

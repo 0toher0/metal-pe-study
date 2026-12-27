@@ -1,0 +1,83 @@
+{
+ "id": "136-4-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "처리 사이클은 통상 20~30분 수준",
+   "v": "fix",
+   "was": "15~30분 수준",
+   "why": "RH 사이클 시간이 보통 20~30분이라고 제시됨",
+   "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+   "src": "RH Vacuum Degassing Technology (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "1 torr에서 평형 [H]는 약 1/28",
+   "v": "fix",
+   "was": "약 1/27",
+   "why": "√760 = 27.57이므로 반올림하면 1/28",
+   "calc": "√(1/760) = 1/27.57 ≈ 1/28"
+  },
+  {
+   "claim": "용강은 대기압에 의해 침지관 속으로 약 1.45 m 상승",
+   "v": "ok",
+   "why": "고진공에서 약 1.45 m의 기압 높이까지 오른다고 제시됨",
+   "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+   "src": "RH Vacuum Degassing Technology (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "순환량은 Ar 유량의 1/3승과 압력비의 로그에 따라 증가",
+   "v": "ok",
+   "why": "환류량 식에 Q^(1/3)과 ln(P1/P2)가 포함됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture25/25_6.htm",
+   "src": "NPTEL 제강 강의 25강 — Fluid Flow in Degassing(환류량 식)"
+  },
+  {
+   "claim": "순환량 식에서 침지관 내경 D의 지수 4/3",
+   "v": "open",
+   "why": "강의 자료에는 1/3로 적혀 있는 등 문헌이 서로 달라 확정하지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "진공조 내화물은 상부 알루미나·점토질, 하부 마그네시아계 등",
+   "v": "fix",
+   "was": "MgO-C/MgO-Cr2O3계로 단정",
+   "why": "자료에는 상부 점토·알루미나, 하부 알루미나·마그네사이트 벽돌로 나옴",
+   "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+   "src": "RH Vacuum Degassing Technology (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "상취 랜스는 강제탈탄·화학승열·2차 연소·지금 용해를 맡는다",
+   "v": "ok",
+   "why": "KTB·MFB 계열의 목적으로 같은 기능이 열거됨",
+   "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+   "src": "RH Vacuum Degassing Technology (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "진공도 약 1 torr 전후 이하",
+   "v": "ok",
+   "why": "RH·VD 공정 압력으로 0.5 torr가 제시됨",
+   "url": "https://www.edwardsvacuum.com/ko/vacuum-pumps/knowledge/applications/ruhrstahl-heraeus-process-with-mechanical-vacuum-pumps",
+   "src": "Are mechanical vacuum pumps adequate for Ruhrstahl-Heraeus process? (Edwards Vacuum 기술 자료)"
+  },
+  {
+   "claim": "스팀 이젝터를 건식 기계식 펌프로 바꾸는 흐름",
+   "v": "ok",
+   "why": "RH용 건식 기계식 펌프 시장이 커지고 있다고 설명됨",
+   "url": "https://www.edwardsvacuum.com/ko/vacuum-pumps/knowledge/applications/ruhrstahl-heraeus-process-with-mechanical-vacuum-pumps",
+   "src": "Are mechanical vacuum pumps adequate for Ruhrstahl-Heraeus process? (Edwards Vacuum 기술 자료)"
+  },
+  {
+   "claim": "진공 중 합금 투입은 실수율이 높다",
+   "v": "ok",
+   "why": "공기가 없고 슬래그 반응을 피해 합금 실수율이 높다고 설명됨",
+   "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+   "src": "RH Vacuum Degassing Technology (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "침지관은 60~300회 처리 후 교체, 중간에 건닝 보수",
+   "v": "ok",
+   "why": "약 6회 처리마다 지금 제거와 건닝, 60~300회 후 교체로 제시됨",
+   "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+   "src": "RH Vacuum Degassing Technology (IspatGuru 기술 해설)"
+  }
+ ]
+}

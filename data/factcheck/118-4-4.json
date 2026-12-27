@@ -1,0 +1,70 @@
+{
+ "id": "118-4-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "단공은 송산량을 늘리면 슬로핑·실수율 저하가 심했다",
+   "v": "ok",
+   "why": "대형로에서 산소량을 늘릴 때 격렬한 조업이 문제였다고 설명",
+   "url": "https://downloads.unido.org/ot/46/84/4684109/00001-10000_01324.pdf",
+   "src": "산소 제강법 비교 보고서 ID/WG.14/59 — LD·LD-AC(OLP)·칼도·로터 (UNIDO, 무료 PDF)"
+  },
+  {
+   "claim": "다공 노즐은 대량 송산과 스피팅·더스트 억제를 함께 이룬다",
+   "v": "ok",
+   "why": "제트 분산 효과로 명시",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-07.pdf",
+   "src": "Behavior of Top-blowing Lance Jets in BOF (2013, Nippon Steel Technical Report No.104, 무료 PDF)"
+  },
+  {
+   "claim": "통상 3~6공이다",
+   "v": "ok",
+   "why": "노즐 수는 용량에 따라 대체로 3~6개",
+   "url": "https://www.ispatguru.com/blowing-of-oxygen-in-converter-steelmaking/",
+   "src": "Blowing of Oxygen in Converter Steelmaking (IspatGuru)"
+  },
+  {
+   "claim": "출구 마하수는 약 2.0~2.4",
+   "v": "fix",
+   "why": "출처 범위로 구체화",
+   "url": "https://www.ispatguru.com/blowing-of-oxygen-in-converter-steelmaking/",
+   "src": "Blowing of Oxygen in Converter Steelmaking (IspatGuru)",
+   "was": "약 2 내외"
+  },
+  {
+   "claim": "경사각은 3공 약 10~12°, 5~6공 약 15~16°",
+   "v": "fix",
+   "why": "공수에 따른 통상 경사각을 확인해 보강",
+   "url": "https://www.ispatguru.com/blowing-of-oxygen-in-converter-steelmaking/",
+   "src": "Blowing of Oxygen in Converter Steelmaking (IspatGuru)",
+   "was": "수치가 없었음"
+  },
+  {
+   "claim": "공수가 늘면 충돌 면적이 커진다(3공 1.41 → 5공 1.61 m²)",
+   "v": "ok",
+   "why": "같은 유량·높이 계산 예를 확인",
+   "url": "https://www.ispatguru.com/oxygen-blowing-lance-and-its-role-in-basic-oxygen-furnace/",
+   "src": "Oxygen Blowing Lance and its Role in Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "경사각을 그대로 두고 공수만 늘리면 제트가 합체한다",
+   "v": "fix",
+   "why": "공수를 늘려도 간섭·합체로 속도가 유지되는 실험 결과를 반영",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-07.pdf",
+   "src": "Behavior of Top-blowing Lance Jets in BOF (2013, Nippon Steel Technical Report No.104, 무료 PDF)",
+   "was": "좁은 간격·작은 경사각만 원인으로 제시"
+  },
+  {
+   "claim": "이중 흐름 랜스는 2차 연소로 고철 사용을 늘린다",
+   "v": "ok",
+   "why": "보조 산소로 CO를 태워 열을 얻는다고 설명",
+   "url": "https://www.ispatguru.com/oxygen-blowing-lance-and-its-role-in-basic-oxygen-furnace/",
+   "src": "Oxygen Blowing Lance and its Role in Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "랜스 누수 시 수증기 폭발 위험과 즉시 정지 기준",
+   "v": "open",
+   "why": "일반 안전 상식이나 이번에 본문으로 확인한 자료가 없음 — 교재 대조 필요"
+  }
+ ]
+}

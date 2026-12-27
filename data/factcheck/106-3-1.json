@@ -1,0 +1,82 @@
+{
+ "id": "106-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Σ = ΔH/V_g, 가스가 슬래그를 통과하는 시간(초)",
+   "v": "ok",
+   "why": "포밍 높이 = 포밍 지수 × 공탑 가스 속도, 단위는 초라고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/10/49_10_1530/_pdf",
+   "src": "Slag Foaming in an Electric Arc Furnace"
+  },
+  {
+   "claim": "Σ ∝ μ/√(σρ), Jiang·Fruehan 계수 115",
+   "v": "ok",
+   "why": "염기성 슬래그 식으로 115μ/√(ργ)를 제시",
+   "url": "https://scielo.br/j/mr/a/BsbxKzfwjJb9VqcNvzXjHSG/?lang=en",
+   "src": "Slag Foaming Fundamentals — A Critical Assessment"
+  },
+  {
+   "claim": "염기도 약 1.2 이하에서는 염기도↑ → 포밍 지수↓",
+   "v": "ok",
+   "why": "CaO/(SiO2+Al2O3) 0~1.2 범위에서 지수와 거품 수명이 모두 감소",
+   "url": "https://sarjaweb.vtt.fi/pdf/technology/2012/T63.pdf",
+   "src": "A compilation of slag foaming phenomenon research — VTT Technology 63"
+  },
+  {
+   "claim": "염기도가 더 높아지면 고상 석출로 포밍이 다시 커진다",
+   "v": "ok",
+   "why": "임계값을 넘으면 고상이 석출해 겉보기 점도가 다시 커진다고 설명",
+   "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+   "src": "Foaming of Slag in Electric Arc Furnace"
+  },
+  {
+   "claim": "FeO는 임계값(약 20~40%)까지 포밍을 늘리고 넘으면 줄인다",
+   "v": "fix",
+   "was": "FeO 과다 → 감소만 표시",
+   "why": "임계 FeO가 조건에 따라 약 20~40%라고 나옴",
+   "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+   "src": "Foaming of Slag in Electric Arc Furnace"
+  },
+  {
+   "claim": "P2O5 첨가는 포밍 지수를 소폭 늘린다",
+   "v": "fix",
+   "was": "증가",
+   "why": "실험에서 증가 폭이 작다고 나옴",
+   "url": "https://sarjaweb.vtt.fi/pdf/technology/2012/T63.pdf",
+   "src": "A compilation of slag foaming phenomenon research — VTT Technology 63"
+  },
+  {
+   "claim": "CaF2는 점도를 낮춰 포밍을 줄인다",
+   "v": "ok",
+   "why": "CaF2가 점도를 낮추고 CaO 용해도를 높여 지수를 줄인다고 설명",
+   "url": "https://sarjaweb.vtt.fi/pdf/technology/2012/T63.pdf",
+   "src": "A compilation of slag foaming phenomenon research — VTT Technology 63"
+  },
+  {
+   "claim": "기포가 작을수록 포밍이 안정하다",
+   "v": "ok",
+   "why": "기포가 커질수록 포밍 지수가 감소한다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/10/49_10_1530/_pdf",
+   "src": "Slag Foaming in an Electric Arc Furnace"
+  },
+  {
+   "claim": "포밍은 노벽·천정을 보호하고 [N] 흡수와 소음을 줄인다",
+   "v": "ok",
+   "why": "열효율, 수냉 패널·천정 보호, 소음 감소, 질소 혼입 감소를 이점으로 듦",
+   "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+   "src": "Foaming of Slag in Electric Arc Furnace"
+  },
+  {
+   "claim": "(FeO) + C = Fe + CO, [C] + ½O2 = CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Fe1 O1 C1 = Fe1 + C1 O1; C1 + O1 = C1 O1"
+  },
+  {
+   "claim": "포밍 지수의 최소점이 염기도 약 1.2이다",
+   "v": "open",
+   "why": "감소 경향은 확인되나 최소점 위치는 온도·조성마다 달라 1.2라는 값은 교재 대조 필요"
+  }
+ ]
+}

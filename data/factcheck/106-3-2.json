@@ -1,0 +1,76 @@
+{
+ "id": "106-3-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "입경·공극률이 큰 중심으로 가스가 몰린다",
+   "v": "ok",
+   "why": "압력손실이 dp·ε가 작을수록 커지는 식으로 확인",
+   "url": "https://en.wikipedia.org/wiki/Ergun_equation",
+   "src": "Wikipedia — Ergun equation"
+  },
+  {
+   "claim": "ηCO = CO2/(CO+CO2)×100",
+   "v": "ok",
+   "why": "같은 정의식이 제시됨",
+   "url": "https://patents.google.com/patent/GB2077298A/en",
+   "src": "GB2077298A — Control of blast furnace charging (장입 패턴별 조업 실적표 포함)"
+  },
+  {
+   "claim": "중심류형 ηCO 46.2%·연료비 472 kg/t, 균일화 53.5%·436 kg/t",
+   "v": "fix",
+   "was": "ηCO 저하·연료비 증가만 정성 서술",
+   "why": "조업 실적표의 사례 I과 III 값을 보탬",
+   "url": "https://patents.google.com/patent/GB2077298A/en",
+   "src": "GB2077298A — Control of blast furnace charging (장입 패턴별 조업 실적표 포함)"
+  },
+  {
+   "claim": "중심은 ηCO가 낮고 중간·주변은 높다",
+   "v": "ok",
+   "why": "중심부 CO 농도가 높고 중간·주변부 ηCO가 높다고 측정됨",
+   "url": "https://patents.google.com/patent/GB2077298A/en",
+   "src": "GB2077298A — Control of blast furnace charging (장입 패턴별 조업 실적표 포함)"
+  },
+  {
+   "claim": "중심이 큰 입도 편석은 정상 조업에도 있고 적정 중심류에 도움",
+   "v": "fix",
+   "was": "편석 자체를 이상으로만 서술",
+   "why": "입도가 중심으로 갈수록 커져 중심류가 적정 범위로 유지됐다고 설명됨",
+   "url": "https://patents.google.com/patent/GB2077298A/en",
+   "src": "GB2077298A — Control of blast furnace charging (장입 패턴별 조업 실적표 포함)"
+  },
+  {
+   "claim": "벽 쪽 세립·약한 가스 흐름·저온이 부착물을 만든다",
+   "v": "ok",
+   "why": "분의 벽 쪽 편석과 약한 가스 흐름이 형성 조건으로 나옴",
+   "url": "https://www.ispatguru.com/formation-of-scaffold-in-blast-furnace-shaft/",
+   "src": "Formation of Scaffold in Blast Furnace Shaft (IspatGuru)"
+  },
+  {
+   "claim": "주변류를 줄이면 노벽 온도·열부하가 낮아진다",
+   "v": "ok",
+   "why": "중심류형 조업에서 벽 근처 가스 온도가 가장 낮았음",
+   "url": "https://patents.google.com/patent/GB2077298A/en",
+   "src": "GB2077298A — Control of blast furnace charging (장입 패턴별 조업 실적표 포함)"
+  },
+  {
+   "claim": "중심류가 강하면 생산성엔 유리, 연료비엔 불리",
+   "v": "ok",
+   "why": "최대 생산은 강한 중심류, 연료비 최소는 약한 중심류라고 정리됨",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection Studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "소결광의 5 mm 이하 분을 체로 제거한다",
+   "v": "ok",
+   "why": "5 mm 미만은 반광으로 되돌리고 그 이상을 고로로 보낸다고 나옴",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "Factors influencing Sinter and Sintering Process (IspatGuru)"
+  },
+  {
+   "claim": "중심 유속 과대 시 유동화·관통류 발생 한계",
+   "v": "open",
+   "why": "한계 유속의 정량 근거는 확인하지 못함"
+  }
+ ]
+}

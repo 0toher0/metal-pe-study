@@ -1,0 +1,72 @@
+{
+ "id": "109-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "고로 1기당 열풍로 3~4기를 교대 운전",
+   "v": "ok",
+   "why": "본문에 통상 3~4기로 나옴",
+   "url": "https://www.ispatguru.com/hot-blast-stoves/",
+   "src": "Hot Blast Stoves (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "연소실 위치에 따라 내연·외연·정상연소식으로 구분",
+   "v": "ok",
+   "why": "논문 서론의 분류와 일치",
+   "url": "https://www.mdpi.com/2227-9717/11/3/707",
+   "src": "Temperature and Thermal Stress Analysis of a Hot Blast Stove with an Internal Combustion Chamber (2023, Processes)"
+  },
+  {
+   "claim": "송풍온도 ≈ 돔 온도 − 약 100~150℃",
+   "v": "fix",
+   "why": "제어 송풍온도와 돔 온도 차가 통상 100~150℃로 나옴",
+   "url": "https://www.ispatguru.com/hot-blast-stoves/",
+   "src": "Hot Blast Stoves (IspatGuru 기술 해설)",
+   "was": "− 약 100~200℃"
+  },
+  {
+   "claim": "송풍온도 100℃ 상승 시 코크스비 약 2%(약 10 kg/t 안팎) 감소",
+   "v": "fix",
+   "why": "약 2% 감소로 나옴. 별도 모델 연구도 100℃당 9.01 kg/t",
+   "url": "https://www.ispatguru.com/factors-affecting-coke-rate-in-a-blast-furnace/",
+   "src": "Factors affecting Coke rate in a Blast Furnace (IspatGuru 기술 해설)",
+   "was": "십수 kg/t 수준 감소"
+  },
+  {
+   "claim": "장기 송풍온도: 내연식 약 1,200℃ 한계, 외연식 약 1,250℃",
+   "v": "fix",
+   "why": "본문이 내연식 1,200℃ 제한, 외연식 1,250℃ 장기 유지로 설명",
+   "url": "https://www.ispatguru.com/hot-blast-stoves/",
+   "src": "Hot Blast Stoves (IspatGuru 기술 해설)",
+   "was": "내연식 1,100~1,200℃, 외연식 1,250℃ 이상"
+  },
+  {
+   "claim": "정상연소식은 약 1,300℃급 송풍 가능",
+   "v": "ok",
+   "why": "설비사 자료에 상시 1,300℃ 초과로 나옴(제조사 주장)",
+   "url": "https://www.primetals.com/en/portfolio/solutions/ironmaking/blast-furnace/hot-blast-stoves/",
+   "src": "Hot Blast Stoves (Primetals Technologies 제품 자료)"
+  },
+  {
+   "claim": "실리카 벽돌은 변태점 약 575℃ 때문에 통상 약 600℃ 이상 유지",
+   "v": "fix",
+   "why": "575℃에서 체적 급변·균열, 관행상 600℃ 이상 보온으로 나옴",
+   "url": "https://patents.google.com/patent/JPS59193208A/en",
+   "src": "JPS59193208A Heat insulating method of hot blast stove (특허 전문)",
+   "was": "약 600~700℃ 이하로 내리지 않게"
+  },
+  {
+   "claim": "돔 온도 약 1,300℃ 초과 시 NOx 급증으로 셸 응력부식 균열",
+   "v": "ok",
+   "why": "1,300℃ 이상에서 NO 생성이 지수적으로 늘고 응축액이 셸을 부식",
+   "url": "https://www.ispatguru.com/hot-blast-stoves/",
+   "src": "Hot Blast Stoves (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "CO + ½O2 = CO2, H2 + ½O2 = H2O",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "C1 O2 = C1 O2 / H2 O1 = H2 O1"
+  }
+ ]
+}

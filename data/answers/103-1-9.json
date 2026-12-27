@@ -2,8 +2,8 @@
  "id": "103-1-9",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -33,11 +33,11 @@
   },
   {
    "h": "3. 슬래그의 역할 3가지",
-   "body": "| 역할 | 내용 | 관련 슬래그 성질 |\n|---|---|---|\n| ① 열원(저항 발열체) | 통전 시 줄열로 전극 선단을 녹이고 메탈 풀을 유지 | 적정 전기전도도(너무 높으면 발열 부족), 융점이 강보다 낮음 |\n| ② 정련제 | 용적이 슬래그층을 낙하하며 넓은 계면으로 반응 → 탈황, 산화물·황화물 개재물 흡수 제거 | 높은 염기도(CaO)·개재물 용해능, 낮은 산소 포텐셜(FeO 낮게) |\n| ③ 보호·응고 제어 | 메탈 풀을 덮어 대기 차단(재산화·흡질·흡수소 방지), 몰드 벽에 얇은 **슬래그 스킨** 형성 → 매끈한 표면·단열·방향성 응고 유도 | 적정 융점·점도, 몰드 벽에서 고체 피막 형성 |\n\n- 결과: 개재물이 적고 미세·균일하며, 편석·수축공이 적은 치밀한 강괴(공구강·베어링강·대형 단조용)"
+   "body": "| 역할 | 내용 | 관련 슬래그 성질 |\n|---|---|---|\n| ① 열원(저항 발열체) | 통전 시 줄열로 전극 선단을 녹이고 메탈 풀을 유지 | 적정 전기전도도(너무 높으면 발열 부족), 융점이 강보다 약간 낮음 |\n| ② 정련제 | 용적이 슬래그층을 낙하하며 넓은 계면으로 반응 → 탈황, 산화물·황화물 개재물 흡수 제거 | 높은 염기도(CaO)·개재물 용해능, 낮은 산소 포텐셜(FeO 낮게) |\n| ③ 보호·응고 제어 | 메탈 풀을 덮어 대기 차단(재산화·흡질·흡수소 방지), 몰드 벽에 얇은 **슬래그 스킨** 형성 → 매끈한 표면·단열·방향성 응고 유도 | 적정 융점·점도, 몰드 벽에서 고체 피막 형성 |\n\n- 결과: 개재물이 적고 미세·균일하며, 편석·수축공이 적은 치밀한 강괴(공구강·베어링강·대형 단조용)"
   },
   {
    "h": "4. 현장 적용·결론",
-   "body": "- 대표 슬래그는 CaF2 주성분에 Al2O3(·CaO·MgO)를 섞은 계(예: CaF2 약 70%–Al2O3 약 30% 조성이 널리 인용)로, 융점·전도도·정련능을 조성으로 맞춘다.\n- 슬래그 수분은 강 중 수소 픽업의 원인이므로 **예열·건조**가 필수이고, 최근 불소(HF) 휘발 환경 문제로 **저불소 슬래그** 개발이 동향이다.\n- 기술사 의견: ESR 슬래그는 '히터 + 필터 + 덮개'의 세 기능을 동시에 하므로, 한 성질(예: 전도도)만 바꾸면 다른 기능이 흔들린다는 점을 조성 설계 시 함께 봐야 한다."
+   "body": "- 대표 슬래그는 CaF2–CaO–Al2O3계(예: CaF2 70%–Al2O3 30%)로, CaF2는 융점을 낮추고 Al2O3는 전기저항·점도를 높이며 CaO는 염기도·탈황능을 준다.\n- 슬래그 수분은 강 중 수소 픽업의 원인이므로 **예열·건조**가 필수이고, 최근 불소(HF) 휘발 환경 문제로 **저불소 슬래그** 개발이 동향이다(전기저항이 커져 전력 절감 효과도 보고).\n- 기술사 의견: ESR 슬래그는 '히터 + 필터 + 덮개'의 세 기능을 동시에 하므로, 한 성질(예: 전도도)만 바꾸면 다른 기능이 흔들린다는 점을 조성 설계 시 함께 봐야 한다."
   }
  ],
  "keywords": [
@@ -51,31 +51,61 @@
  "theories": [
   {
    "name": "ESR 공정 원리",
-   "summary": "소모전극이 용융 슬래그 저항열로 녹아 용적이 슬래그를 통과하며 정련되고 수냉 몰드에서 상향 응고하는 2차 재용해법.",
+   "summary": "전류가 소모전극에서 용융 슬래그를 지나며 줄열을 내고, 전극 끝이 녹아 용적이 슬래그를 통과하며 정련된다. 아래에서는 수냉 몰드 안에서 강괴가 위쪽으로 방향성 응고한다.",
    "links": [
     {
      "title": "Wikipedia — Electroslag remelting",
      "url": "https://en.wikipedia.org/wiki/Electroslag_remelting",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "ESR 공정 개요, 용적의 슬래그 통과와 방향성 응고"
     },
     {
-     "title": "A Future for Vacuum Arc Remelting and Electroslag Remelting—A Critical Perspective (2023, Metals, 무료 PDF)",
-     "url": "https://pure-oai.bham.ac.uk/ws/files/208687321/metals-13-01634.pdf",
-     "source": "Metals (오픈액세스)",
-     "verified": "2026-10-03"
+     "title": "Influencing the ESR Process by varying Fluorine Content of the Slag (2015, EMC, 무료 PDF)",
+     "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/08/raedwitz_influe_id_7729.pdf",
+     "source": "RWTH Aachen IME · ALD",
+     "verified": "2026-12-27",
+     "why": "슬래그 저항 발열, 강한 탈황, CaF2 감소 시 전력 절감·매끈한 표면"
     }
    ]
   },
   {
-   "name": "ESR 슬래그 조성·열역학",
-   "summary": "CaF2-CaO-Al2O3계 슬래그의 평형 조성 설계, 불화물 휘발 문제와 저불소 슬래그 개발.",
+   "name": "ESR 슬래그의 기능과 조성",
+   "summary": "슬래그는 발열체, 개재물 용매, 정련제, 대기 차단막 노릇을 한다. CaF2에 Al2O3를 넣어 전기저항과 점도를 높이고 CaO를 넣어 탈황능을 준다.",
    "links": [
     {
-     "title": "A Thermodynamic Model to Design the Equilibrium Slag Compositions during Electroslag Remelting Process (2017, ISIJ International, 무료 PDF)",
+     "title": "Role and Effects of Slag Components in ESR Processes (RWTH Aachen IME, 무료 PDF)",
+     "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/role_aend_effec_id_2343.pdf",
+     "source": "RWTH Aachen IME",
+     "verified": "2026-12-27",
+     "why": "슬래그의 기능(발열·개재물 용해·정련·보호)과 성분별 역할"
+    },
+    {
+     "title": "ESR 회전 전극 실험 — CaF2 70%·Al2O3 30% 슬래그 (2018, 무료 PDF)",
+     "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/icrf_2018_full_id_3843.pdf",
+     "source": "RWTH Aachen IME",
+     "verified": "2026-12-27",
+     "why": "CaF2 70%–Al2O3 30% 슬래그를 예열해 쓴 실제 사용 예"
+    },
+    {
+     "title": "A Thermodynamic Model to Design the Equilibrium Slag Compositions during ESR (2017, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/57/4/57_ISIJINT-2016-655/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "슬래그 FeO에 의한 합금원소 산화와 슬래그 조성 설계"
+    }
+   ]
+  },
+  {
+   "name": "보호분위기·저불소 슬래그",
+   "summary": "대기 중 ESR은 수소·산소를 흡수할 수 있어 불활성가스 보호가 권장된다. 불화물 휘발을 줄이려는 저불소 슬래그도 연구된다.",
+   "links": [
+    {
+     "title": "Electroslag Remelting Process: Part Two (Total Materia)",
+     "url": "https://www.totalmateria.com/articles/electroslag-remelting-process-2/",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "가압·불활성가스·진공 ESR, 수소 픽업 문제와 적용 강종"
     },
     {
      "title": "Investigation of fluoride evaporation from CaF2–CaO–Al2O3–MgO–TiO2–(Li2O) slag for electroslag remelting (2020, Scientific Reports, 무료 PDF)",
@@ -84,21 +114,9 @@
      "verified": "2026-10-03"
     }
    ]
-  },
-  {
-   "name": "슬래그 일반",
-   "summary": "슬래그의 정련·보호 기능 일반론 — ESR 슬래그 역할을 일반 제강 슬래그와 비교할 때 기준.",
-   "links": [
-    {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
   }
  ],
  "pitfalls": "'역할 3가지'를 정확히 번호 매겨 제시해야 한다(발열·정련·보호/응고). VAR(진공 아크)과 혼동해 '아크 발열'로 쓰면 감점. → 동일 주제 97-1-11 답안 참고, 원리·특징 전체는 124-4-3 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "CaF2-Al2O3(70:30, 일명 ANF-6) 대표 조성 수치는 교재에서 확인 필요."
+ "review_notes": "불소(HF) 휘발의 환경 영향은 해당 논문이 접속되지 않아 이번에 본문 확인 못 함 — 교재 대조 필요."
 }

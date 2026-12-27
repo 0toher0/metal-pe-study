@@ -1,0 +1,70 @@
+{
+ "id": "100-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "LF는 레이들에서 아크 재가열, 교반, 합금 조정, 탈황, 시간 완충을 한다",
+   "v": "ok",
+   "why": "레이들 야금 자료가 같은 기능들을 LF의 역할로 든다.",
+   "url": "https://www.ispatguru.com/ladle-metallurgy/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "고온일수록 탈황 평형이 유리하다는 단정은 틀리다",
+   "v": "fix",
+   "why": "Al 탈황의 평형상수 식은 온도가 오르면 작아진다. 고온 이점은 유동성과 속도로 고쳤다.",
+   "was": "Ls↑ 조건에 '고온'을 조건 없이 포함",
+   "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "Al 탈황 평형상수는 1550℃보다 1650℃에서 작다",
+   "v": "ok",
+   "why": "온도식에 두 온도를 넣으면 약 3분의 1로 줄어든다.",
+   "calc": "log K = 16680/T - 5.813 → 1823K: 3.34(K≈2170), 1923K: 2.86(K≈727). 온도가 오르면 K가 약 1/3로 준다"
+  },
+  {
+   "claim": "환원 슬래그의 FeO+MnO는 약 1% 미만으로 낮춘다",
+   "v": "ok",
+   "why": "레이들 슬래그 자료가 탈황을 위해 1% 미만을 제시한다.",
+   "url": "https://www.ispatguru.com/ladle-slag-and-its-role-in-secondary-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "LF 승온속도는 보통 약 3~4℃/min이다",
+   "v": "fix",
+   "why": "레이들 슬래그 자료가 통상 최대 승온속도로 제시해 수치를 보탰다.",
+   "was": "승온 수치 없음",
+   "url": "https://www.ispatguru.com/ladle-slag-and-its-role-in-secondary-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "교반동력이 클수록 혼합 시간이 짧아진다",
+   "v": "ok",
+   "why": "혼합 시간이 교반동력의 0.3~0.4승에 따라 변한다고 설명한다.",
+   "url": "https://www.ispatguru.com/desulphurization-of-liquid-steel/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "아크가 드러나면 질소가 용강에 흡수된다",
+   "v": "ok",
+   "why": "특허가 아크가 질소를 활성화해 픽업을 일으킨다고 쓰고 아르곤 보호를 제안한다.",
+   "url": "https://patents.google.com/patent/US4650517A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "슬래그로 아크를 덮어야 내화물 손상을 줄인다",
+   "v": "ok",
+   "why": "슬래그가 아크를 덮지 못하면 슬래그 라인이 심하게 상할 수 있다고 쓴다.",
+   "url": "https://www.ispatguru.com/ladle-slag-and-its-role-in-secondary-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "슬래그와 아르곤 교반으로 황이 0.005% 아래까지 내려간다",
+   "v": "ok",
+   "why": "실조업 자료에서 황이 0.0043~0.0046%까지 약 40% 줄었다.",
+   "url": "http://journals.pan.pl/Content/87660/PDF/10172%20Volume%2058%20Issue%203-20%20paper.pdf.pdf",
+   "src": "Archives of Metallurgy and Materials (무료 PDF)"
+  }
+ ]
+}

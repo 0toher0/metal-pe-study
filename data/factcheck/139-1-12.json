@@ -1,0 +1,62 @@
+{
+ "id": "139-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "엘링감 도표의 기울기 = −ΔS°",
+   "v": "ok",
+   "why": "dΔG°/dT = −ΔS°를 반응식으로 설명",
+   "url": "https://www.doitpoms.ac.uk/tlplib/ellingham_diagrams/printall.php",
+   "src": "DoITPoMS (케임브리지)"
+  },
+  {
+   "claim": "저온에서 FeO 선이 CO2 선 아래, 고온에서 위로 올라가며 약 700℃ 부근에서 CO 선과 교차",
+   "v": "fix",
+   "was": "개략도에서 FeO 선이 계속 CO2 선 위에 그려짐",
+   "why": "표준값 근사식(kJ/mol O2)으로 계산해 그림을 다시 그림",
+   "calc": "298K FeO −489, CO2 −394, CO −276; 1000K FeO −399, CO −399, CO2 −395; 1500K FeO −334, CO −486"
+  },
+  {
+   "claim": "2C + O2 = 2CO는 ΔS°>0이라 기울기 음, C + O2 = CO2는 거의 수평",
+   "v": "ok",
+   "why": "본문과 일치, 두 선은 700℃ 부근에서 교차",
+   "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+   "src": "Wikipedia — Ellingham diagram"
+  },
+  {
+   "claim": "상변화에서 엘링감 선이 꺾임",
+   "v": "ok",
+   "why": "성분의 상변화가 엔트로피 변화를 바꾸기 때문이라고 설명",
+   "url": "https://www.doitpoms.ac.uk/tlplib/ellingham_diagrams/printall.php",
+   "src": "DoITPoMS (케임브리지)"
+  },
+  {
+   "claim": "금속 융해엔트로피는 약 8~12 J/mol·K",
+   "v": "fix",
+   "was": "약 8~10 J/mol·K",
+   "why": "융해열/융점으로 계산하면 Al이 11.5로 범위를 넘음",
+   "calc": "Fe 13810/1811=7.6, Pb 7.9, Cu 13260/1358=9.8, Zn 10.6, Al 10710/933=11.5"
+  },
+  {
+   "claim": "증발엔트로피는 약 85~88 J/mol·K(Trouton)",
+   "v": "ok",
+   "why": "본문 값과 일치, 금속은 이보다 조금 큰 것도 있음",
+   "url": "https://en.wikipedia.org/wiki/Trouton%27s_rule",
+   "src": "Wikipedia — Trouton's rule"
+  },
+  {
+   "claim": "혼합 엔트로피 −RΣx ln x는 항상 양수",
+   "v": "ok",
+   "why": "본문 식과 부호 설명 일치",
+   "url": "https://en.wikipedia.org/wiki/Entropy_of_mixing",
+   "src": "Wikipedia — Entropy of mixing"
+  },
+  {
+   "claim": "AOD는 Ar 희석으로 CO 분압을 낮춰 탈탄을 촉진",
+   "v": "ok",
+   "why": "본문과 일치",
+   "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
+   "src": "Wikipedia — AOD"
+  }
+ ]
+}

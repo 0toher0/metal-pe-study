@@ -1,0 +1,64 @@
+{
+ "id": "124-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "경동각은 출강통식 약 45°, EBT 약 15° 안팎(자료별 12~20°)",
+   "v": "fix",
+   "was": "출강통식 약 40~45°, EBT 약 10~15°",
+   "why": "출강통식은 45°, 노저출강은 최대 15~20°로 설명. 제조사 자료는 42~45°에서 12~15°로 감소",
+   "url": "https://www.ispatguru.com/design-features-of-an-ac-electric-arc-furnace/",
+   "src": "Design Features of an AC Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "노저 중앙이면 CBT, 바깥쪽이면 EBT이며 EBT가 일반적",
+   "v": "ok",
+   "why": "두 방식의 정의와 EBT가 많이 쓰인다는 설명",
+   "url": "https://patents.google.com/patent/KR20020041059A/ko",
+   "src": "전기로의 경사형 출강구 구조 KR20020041059A (특허 전문)"
+  },
+  {
+   "claim": "EBT는 출강시간·온도손실·슬래그 유입을 줄인다",
+   "v": "ok",
+   "why": "세 가지 감소와 전력 절감(12~15 kWh/t 추정)이 명시됨",
+   "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+   "src": "Development of the Technology of Electric Arc Furnace Steelmaking (IspatGuru)"
+  },
+  {
+   "claim": "EBT는 출강통식의 후속 기술로 현재 표준이다",
+   "v": "ok",
+   "why": "1980년대 개발, 1990년대 정착한 출강통식의 후계로 소개",
+   "url": "https://www.rhimagnesita.com/wp-content/uploads/2025/11/bulletin-2025-04-xxl-electric-arc-furnace-taphole-solution-251202-mon-gesperrt.pdf",
+   "src": "XXL Electric Arc Furnace Taphole Solution (2025, RHI Magnesita Bulletin)"
+  },
+  {
+   "claim": "출강통식은 노벽에 출강통이 붙고 내화물 측벽이 높아야 한다",
+   "v": "ok",
+   "why": "측면 출강은 45°가량 눕혀 높은 측벽이 필요하다고 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-the-electric-arc-furnace/",
+   "src": "Refractory Lining of the Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "EBT도 말기 와류로 슬래그가 일부 들어갈 수 있다",
+   "v": "ok",
+   "why": "EBT 부근 와류가 슬래그 유입의 원인이라고 설명",
+   "url": "https://library.e.abb.com/public/f51152175d504c6aa0fb1f75e69d4079/Electromagnetic%20Stirring%20and%20EAF%20-%20(ArcSave)%20Steel%20Times%20International%20November%20December%202020.pdf",
+   "src": "Electromagnetic Stirring and EAF (2020, Steel Times International)"
+  },
+  {
+   "claim": "EBT의 변형으로 OBT 등이 있다",
+   "v": "open",
+   "why": "근거를 찾지 못해 답안에서 뺌"
+  },
+  {
+   "claim": "CBT는 거의 기울이지 않아 말기 슬래그 차단과 잔탕 유지가 어렵고 출강구 보수가 불리하다",
+   "v": "open",
+   "why": "CBT의 정의는 확인했으나 단점은 공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "시험에서 요구하는 3가지가 Tea Spout·CBT·EBT이다",
+   "v": "open",
+   "why": "세 방식의 존재는 확인. 교재가 이 셋으로 분류하는지는 교재 대조 필요"
+  }
+ ]
+}

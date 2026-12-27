@@ -2,8 +2,8 @@
  "id": "121-2-5",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,7 +37,7 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) CO 가스 발생 반응**\n- (FeO) + [C] = [Fe] + CO(g)  … 슬래그 중 FeO와 용강 C\n- (FeO) + C(분탄) = Fe + CO(g)  … 취입 탄재와 슬래그 FeO\n- [C] + ½O2 = CO(g)  … 산소 취입 탈탄\n→ 발생한 CO 기포가 점성 있는 슬래그에 갇혀 슬래그 부피가 수 배로 부풀어 오른다.\n\n**(2) 포밍 지수**\n- 포밍 지수(foaming index): **Σ = ΔH / V_g** (ΔH: 포밍 높이, V_g: 공탑 가스 속도) → 같은 가스량에서 Σ가 클수록 잘 부푼다.\n- 액상 슬래그에서 Σ ∝ μ / √(σ·ρ) (μ: 점도, σ: 표면장력, ρ: 밀도) — 점도가 높고 표면장력이 낮을수록 포밍이 안정.\n- 포밍 높이 ΔH = Σ·V_g → **가스 발생 속도(탄재·산소 취입)** 와 **슬래그 물성(점도·표면장력)** 두 축으로 제어\n\n```\n                 ║ 전극\n  ░░░░░░░░░░░░░░░║░░░░░░░░░░░░░░   ← 포밍 슬래그(아크를 감쌈)\n  ░░ ○  ○ ░░░ ○ ┃ ○ ░░ ○  ○ ░░░      CO 기포\n  ░░░ ○ ░░ ○ ░░ ┃ ░░ ○ ░░░ ○ ░░\n  ~~~~~~~~~~~~~~~┃~~~~~~~~~~~~~~~   ← 용강\n       ↗ C 분탄 취입        ↖ O2 취입\n```"
+   "body": "**(1) CO 가스 발생 반응**\n- (FeO) + [C] = [Fe] + CO(g)  … 슬래그 중 FeO와 용강 C\n- (FeO) + C(분탄) = Fe + CO(g)  … 취입 탄재와 슬래그 FeO\n- [C] + ½O2 = CO(g)  … 산소 취입 탈탄\n→ 발생한 CO 기포가 점성 있는 슬래그에 갇혀 슬래그 부피가 수 배로 부풀어 오른다.\n\n**(2) 포밍 지수**\n- 포밍 지수(foaming index): **Σ = ΔH / V_g** (ΔH: 포밍 높이, V_g: 공탑 가스 속도) → 같은 가스량에서 Σ가 클수록 잘 부푼다.\n- 액상 슬래그에서 Σ ∝ μ / √(σ·ρ) (실험식 예: Σ = 115μ/√(σρ), Jiang–Fruehan) (μ: 점도, σ: 표면장력, ρ: 밀도) — 점도가 높고 표면장력이 낮을수록 포밍이 안정.\n- 포밍 높이 ΔH = Σ·V_g → **가스 발생 속도(탄재·산소 취입)** 와 **슬래그 물성(점도·표면장력)** 두 축으로 제어\n\n```\n                 ║ 전극\n  ░░░░░░░░░░░░░░░║░░░░░░░░░░░░░░   ← 포밍 슬래그(아크를 감쌈)\n  ░░ ○  ○ ░░░ ○ ┃ ○ ░░ ○  ○ ░░░      CO 기포\n  ░░░ ○ ░░ ○ ░░ ┃ ░░ ○ ░░░ ○ ░░\n  ~~~~~~~~~~~~~~~┃~~~~~~~~~~~~~~~   ← 용강\n       ↗ C 분탄 취입        ↖ O2 취입\n```"
   },
   {
    "h": "3. 본론 ① 포밍 조업의 목적",
@@ -45,11 +45,11 @@
   },
   {
    "h": "3. 본론 ② 효과와 조업 방법",
-   "body": "| 구분 | 효과 |\n|---|---|\n| 전력 | 전력원단위↓(열손실↓), 투입전력 안정 |\n| 전극 | 저전류 운전 → 전극 원단위↓ |\n| 내화물·노체 | 노벽·천정 열부하↓, 패널 열손실↓, 수명↑ |\n| 생산성 | 승온속도↑, tap-to-tap 단축 |\n| 품질 | [N] 픽업↓, 탈P 촉진 |\n| 전기 품질·환경 | 역률↑·플리커↓, 아크 소음↓ |\n\n**조업 방법**\n- 탄재: 분코크스·무연탄 등을 랜스로 슬래그-메탈 계면에 취입(입도·반응성 관리)\n- 산소: 랜스·버너로 취입해 탈탄 CO 생성, FeO 공급\n- 슬래그 조성: 염기도·FeO를 포밍 적정 범위로(생석회·돌로마이트 투입), MgO 포화로 내화물 보호\n- 감시: 아크 소음·전류 고조파·탄재 취입 응답으로 포밍 상태 판단 → 탭·취입량 조정"
+   "body": "| 구분 | 효과 |\n|---|---|\n| 전력 | 전력원단위↓(열손실↓), 투입전력 안정 |\n| 전극 | 저전류 운전 → 전극 원단위↓ |\n| 내화물·노체 | 노벽·천정 열부하↓, 패널 열손실↓, 수명↑ |\n| 생산성 | 승온속도↑, tap-to-tap 단축 |\n| 품질 | [N] 픽업↓, 탈P 촉진 |\n| 전기 품질·환경 | 아크 안정(전압·전류 변동↓)·고조파↓, 아크 소음↓ |\n\n**조업 방법**\n- 탄재: 분코크스·무연탄 등을 랜스로 슬래그-메탈 계면에 취입(입도·반응성 관리)\n- 산소: 랜스·버너로 취입해 탈탄 CO 생성, FeO 공급\n- 슬래그 조성: 염기도 약 1.5~2.2, FeO 약 15~25%(조업별 차이)로 관리(생석회·돌로마이트 투입), MgO 포화로 내화물 보호·고상 입자 확보\n- 감시: 아크 소음·전류 고조파·탄재 취입 응답으로 포밍 상태 판단 → 탭·취입량 조정"
   },
   {
    "h": "4. 문제점 및 대책",
-   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 포밍 부족(아크 노출) | 가스 발생 부족, 슬래그 점도 너무 낮음(고온·FeO 과다) | 탄재·산소 취입량 증가, 염기도·FeO 조정 |\n| 과포밍·슬래그 넘침 | 가스 과다, 고상 과다로 점도 과대 | 취입량 감소, 노문 배재 관리, 슬래그 조성 조정 |\n| 철손(FeO 과다) | 과산화 | 탄재로 FeO 환원, 산소 원단위 관리 |\n| 노벽 침식 | 저염기도·고FeO 슬래그 | MgO 포화 슬래그(돌로마이트 투입), 패널 슬래그 코팅 |\n| 탄재 원단위·CO2 | 화석 탄재 사용 | 탄재 투입 효율화, 대체 탄재 |\n| 탈탄 말기 포밍 소멸 | [C] 저하로 CO 감소 | 말기 탄재 추가 취입, 탭 하향 |"
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 포밍 부족(아크 노출) | 가스 발생 부족, 슬래그 점도 너무 낮음(고온·FeO 과다) | 탄재·산소 취입량 증가, 염기도·FeO 조정 |\n| 과포밍·슬래그 넘침 | 가스 과다, 고상 과다로 점도 과대 | 취입량 감소, 노문 배재 관리, 슬래그 조성 조정 |\n| 철손(FeO 과다) | 과산화 | 탄재로 FeO 환원, 산소 원단위 관리 |\n| 노벽 침식 | 저염기도·고FeO 슬래그 | MgO 포화 슬래그(돌로마이트 투입), 패널 슬래그 코팅 |\n| 플리커·고조파 | 장아크 자체의 불안정 | 포밍 유지로 아크 매몰, 전력 제어 병행 |\n| 탄재 원단위·CO2 | 화석 탄재 사용 | 탄재 투입 효율화, 대체 탄재 |\n| 탈탄 말기 포밍 소멸 | [C] 저하로 CO 감소 | 말기 탄재 추가 취입, 탭 하향 |"
   },
   {
    "h": "5. 최신 기술·동향 / 6. 결론(기술사 의견)",
@@ -67,55 +67,79 @@
  ],
  "theories": [
   {
-   "name": "전기로 조업과 슬래그",
-   "summary": "전기로 산화기·포밍 조업과 슬래그의 역할.",
+   "name": "전기로 슬래그 포밍의 원리와 지수",
+   "summary": "포밍 지수는 거품 높이를 가스 속도로 나눈 시간 값이다. 점도·표면장력·밀도와의 관계식과 FeO 영향을 확인한다.",
    "links": [
     {
-     "title": "Wikipedia — Electric arc furnace",
-     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    },
-    {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "전기로 슬래그 포밍 연구",
-   "summary": "전기로 포밍 거동과 운전 조건·조성 영향 실험(물리모델 포함).",
-   "links": [
-    {
-     "title": "Slag Foaming in an Electric Arc Furnace (2009, ISIJ International) (무료 PDF)",
+     "title": "Slag Foaming in an Electric Arc Furnace (2009, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/10/49_10_1530/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "포밍 높이와 FeO의 관계, CO 발생 반응"
     },
     {
-     "title": "Physical Modeling of Slag Foaming for Various Operating Conditions and Slag Compositions (2005, ISIJ International) (무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/45/6/45_6_835/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "title": "A compilation of slag foaming phenomenon research (2012, VTT Technology 63, 무료 PDF)",
+     "url": "https://sarjaweb.vtt.fi/pdf/technology/2012/T63.pdf",
+     "source": "VTT (핀란드 기술연구소)",
+     "verified": "2026-12-27",
+     "why": "Σ=115μ/√(ρσ) 등 식 비교, 포밍 효과"
     }
    ]
   },
   {
-   "name": "포밍 슬래그 물성",
-   "summary": "포밍 슬래그 점도 측정 — 포밍 안정성의 물성 근거.",
+   "name": "포밍 조업의 효과",
+   "summary": "아크 차폐, 장아크 운전, 수냉 패널 보호, 질소 흡수 억제 등 효과를 항목별로 정리한다. FeO 적정 범위도 있다.",
    "links": [
     {
-     "title": "Viscosity Measurement of CaO–SiO2–FexO Foaming Slag at 1673 K (2024, ISIJ International) (무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/64/15/64_ISIJINT-2024-222/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "title": "Foaming of Slag in Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "효과와 적정 FeO 15~25%"
+    },
+    {
+     "title": "Energy Efficiency Options in Electric Arc Furnaces (2025, TERI, 무료 PDF)",
+     "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+     "source": "TERI",
+     "verified": "2026-12-27",
+     "why": "염기도·FeO 범위, 전류·전극 소모 감소"
+    }
+   ]
+  },
+  {
+   "name": "포밍 감시와 슬래그 설계",
+   "summary": "고조파와 소음으로 포밍 상태를 읽어 산소·탄재를 조절한다. MgO 포화는 고상 입자와 내화물 보호에 함께 쓰인다.",
+   "links": [
+    {
+     "title": "Analysis of AC EAF Electrical Magnitudes (2008, Archives of Metallurgy and Materials, 무료 PDF)",
+     "url": "https://imim.pl/files/archiwum/Vol2_2008/artykuly/Munoz.pdf",
+     "source": "Archives of Metallurgy and Materials",
+     "verified": "2026-12-27",
+     "why": "전기 신호와 포밍 상태"
+    },
+    {
+     "title": "MgO Saturation Analysis of EAF Slag System (2018, Materials Research)",
+     "url": "https://www.scielo.br/j/mr/a/mMcNkJs4fMBmV3c4xYDdRrk/?lang=en",
+     "source": "SciELO",
+     "verified": "2026-12-27",
+     "why": "MgO 포화의 두 가지 역할"
+    }
+   ]
+  },
+  {
+   "name": "대체 탄재",
+   "summary": "폐타이어와 바이오차를 탄재 대신 쓰는 국내 연구다. 최신 동향 문단의 근거로 쓴다.",
+   "links": [
+    {
+     "title": "폐타이어·바이오차 전기로 포밍 연구 (2025, 한국재료학회지, 무료 PDF)",
+     "url": "https://journal.mrs-k.or.kr/articles/pdf/ew8O/mrsk-2025-035-12-6.pdf",
+     "source": "한국재료학회지",
+     "verified": "2026-12-27",
+     "why": "대체 포밍제의 거동과 염기도 영향"
     }
    ]
   }
  ],
  "pitfalls": "'목적'과 '효과'를 한 덩어리로 쓰면 감점 — 목적(왜 하나)과 효과(결과 지표: 전력·전극·내화물·생산성·품질)를 대제목으로 나눈다. → 동일 주제 115-1-13·109-1-7·106-3-1 답안 참고.",
- "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "포밍 지수 식 Σ ∝ μ/√(σ·ρ)(Fruehan 계열 실험식)의 형태는 교재 표기와 대조할 것."
+ "books": "제강기능장 / 제철제강공학(양훈영)"
 }

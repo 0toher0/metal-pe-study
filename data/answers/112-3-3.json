@@ -2,8 +2,8 @@
  "id": "112-3-3",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) MgO–C 연와의 손상 기구**\n- 탄소 산화(탈탄층 형성): C(연와) + (FeO) = Fe + CO(g),  C + ½O2 = CO\n- 내부 산화환원: MgO(s) + C(s) = Mg(g) + CO(g)  (고온·감압 측에서 진행)\n- 슬래그 침식: MgO 용해 — 저염기도·고FeO 슬래그일수록 MgO 용해도↑\n- 기계적 손상: 장입 충격, 열 스폴링(온도 사이클)\n\n**(2) 수명 결정 원리**\n- 노체 수명 = min(부위별 잔존두께 / 부위별 마모속도)\n- 같은 재질·두께로 축로하면 마모가 빠른 부위에서 수명이 끝나고 나머지 부위의 연와는 낭비 → 부위별 마모속도에 맞춘 재질·두께 배분이 경제적\n\n**(3) 대기 시간과 손상**\n- 분석 대기 중 노가 기운 상태에서 슬래그가 트러니언·출강측과 장시간 접촉, 대기 중 온도 강하를 보상하려 종점 온도를 높게 잡음 → 고온 침식↑"
+   "body": "**(1) MgO–C 연와의 손상 기구**\n- 탄소 산화(탈탄층 형성): C(연와) + (FeO) = Fe + CO(g),  C + ½O2 = CO\n- 내부 산화환원: MgO(s) + C(s) = Mg(g) + CO(g)  (약 1850℃ 부근 이상 고온에서, 감압일수록 진행)\n- 슬래그 침식: MgO 용해 — 저염기도·고FeO 슬래그일수록 MgO 용해도↑\n- 기계적 손상: 장입 충격, 열 스폴링(온도 사이클)\n\n**(2) 수명 결정 원리**\n- 노체 수명 = min(부위별 잔존두께 / 부위별 마모속도)\n- 같은 재질·두께로 축로하면 마모가 빠른 부위에서 수명이 끝나고 나머지 부위의 연와는 낭비 → 부위별 마모속도에 맞춘 재질·두께 배분이 경제적\n\n**(3) 대기 시간과 손상**\n- 측온·시료 채취와 분석 대기 중 노가 기운 상태에서 슬래그가 **장입측(기운 쪽) 라이닝**과 장시간 접촉, 대기 중 온도 강하를 보상하려 종점 온도를 높게 잡음 → 고온 침식↑"
   },
   {
    "h": "3. 본론 ① Zoned lining profile / ② QDT",
-   "body": "**① Zoned lining profile**\n```\n       +-----+   <- 노구·콘부: 지금 부착, 열충격\n      /       +\n     |         |  <- 장입측(A): 장입 충격  / 출강측(B): 출강 흐름 침식\n     |         |  <- 트러니언부: 코팅 어려움, 산화·침식 심함\n     |~~~~~~~~~|  <- 슬래그 라인: 화학 침식\n     |         |\n     +---------+  <- 노저: 제트 충격·교반 마모\n```\n| 부위 | 주 손상 기구 | 배치 예(경향) |\n|---|---|---|\n| 장입측 | 고철·용선 장입 충격, 마모 | 고강도·고밀도 MgO–C, 두께↑ |\n| 트러니언부 | 산화·슬래그 침식(코팅 어려움) | 산화방지제 첨가 고급 MgO–C, 두께↑ |\n| 출강측·출강구 주변 | 용강 흐름 침식 | 고내식 재질, 출강구 슬리브 별도 교체 |\n| 슬래그 라인 | 슬래그 화학 침식 | 고순도 MgO·고탄소 MgO–C |\n| 노저·저취구 주변 | 제트 충격·교반 마모 | 내마모 재질, 노저 레벨 관리 |\n| 노구·콘부 | 지금 부착·열충격 | 내스폴링 재질 |\n\n- 관리 순환: 레이저 프로파일 측정(잔존두께 지도) → 얇은 부위 열간 분사 보수·슬래그 스플래싱 → 다음 재축로 때 zone별 재질·두께 재설계\n\n**② QDT(Quick Direct Tapping)**\n```\n [기존] 취련 종료 -> 경동 -> 측온·시료 -> 분석 대기 -> (미적중 시 재취련) -> 출강\n [QDT]  서브랜스로 취련 중 측정 -> 동적 제어로 종점 적중 -> 종료 즉시 출강\n```\n| 구분 | 내용 |\n|---|---|\n| 전제 조건 | 종점 [C]·온도 적중률이 높을 것(서브랜스·배가스 분석·정적/동적 모델), 용선 예비처리로 [P]·[S]가 안정 |\n| 내화물 효과 | 대기 시간 중 슬래그 접촉·국부 침식↓, 종점 목표 온도 하향 가능 → 고온 침식↓, 재취련(과산화 FeO↑) 감소 |\n| 생산 효과 | tap-to-tap 단축 → 생산성↑, 출강 온도 저하로 산소·냉각재 원단위 개선 |\n| 품질 효과 | 과산화 감소 → 탈산제 원단위·개재물 감소 |"
+   "body": "**① Zoned lining profile**\n```\n       +-----+   <- 노구·콘부: 지금 부착, 열충격\n      /       +\n     |         |  <- 장입측(A): 장입 충격  / 출강측(B): 출강 흐름 침식\n     |         |  <- 트러니언부: 코팅 어려움, 산화·침식 심함\n     |~~~~~~~~~|  <- 슬래그 라인: 화학 침식\n     |         |\n     +---------+  <- 노저: 제트 충격·교반 마모\n```\n| 부위 | 주 손상 기구 | 배치 예(경향) |\n|---|---|---|\n| 장입측 | 고철·용선 장입 충격, 마모, 시료 채취 때 슬래그 접촉 | 고강도·고밀도 MgO–C, 두께↑ |\n| 트러니언부 | 산화·슬래그 침식(코팅 어려움) | 산화방지제 첨가 고급 MgO–C, 두께↑ |\n| 출강측·출강구 주변 | 용강 흐름 침식 | 고내식 재질, 출강구 슬리브 별도 교체 |\n| 슬래그 라인 | 슬래그 화학 침식 | 고순도 MgO·고탄소 MgO–C |\n| 노저·저취구 주변 | 제트 충격·교반 마모 | 내마모 재질, 노저 레벨 관리 |\n| 노구·콘부 | 지금 부착·열충격 | 내스폴링 재질 |\n\n- 관리 순환: 레이저 프로파일 측정(잔존두께 지도) → 얇은 부위 열간 분사 보수·슬래그 스플래싱(N2로 2~3분) → 다음 재축로 때 zone별 재질·두께 재설계\n\n**② QDT(Quick Direct Tapping)**\n```\n [기존] 취련 종료 -> 경동 -> 측온·시료 -> 분석 대기 -> (미적중 시 재취련) -> 출강\n [QDT]  서브랜스로 취련 중 측정 -> 동적 제어로 종점 적중 -> 종료 즉시 출강\n```\n| 구분 | 내용 |\n|---|---|\n| 전제 조건 | 종점 [C]·온도 적중률이 높을 것(서브랜스·배가스 분석·정적/동적 모델), 용선 예비처리로 [P]·[S]가 안정 |\n| 내화물 효과 | 대기 시간 중 슬래그 접촉·국부 침식↓, 종점 목표 온도 하향 가능 → 고온 침식↓, 재취련(과산화 FeO↑) 감소 |\n| 생산 효과 | tap-to-tap 단축 → 생산성↑, 출강 온도 저하로 산소·냉각재 원단위 개선 |\n| 품질 효과 | 과산화 감소 → 탈산제 원단위·개재물 감소 |"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,44 +67,83 @@
  ],
  "theories": [
   {
-   "name": "전로 내화물 수명 관리",
-   "summary": "염기성 전로 라이닝 수명 연장(부위별 손상·보수) 사례 연구.",
+   "name": "구역별 축로와 균일 마모",
+   "summary": "전로는 부위마다 상하는 까닭이 달라 벽돌의 품위와 두께를 달리 쌓는다. 목표는 모든 부위가 같은 때에 한계 두께에 이르는 것이다.",
    "links": [
+    {
+     "title": "Refractory Lining of a Basic Oxygen Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "부위별 손상 원인, 균형·구역 축로, 레이저 측정, 보수"
+    },
+    {
+     "title": "Role of MgO in Prevention of Lining Corrosion in Basic Oxygen Furnaces (IspatGuru)",
+     "url": "https://www.ispatguru.com/89-2/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "MgO-C 벽돌 탄소량과 슬래그 조성·온도가 수명에 주는 영향"
+    },
     {
      "title": "Increasing the service life of basic converter refractory lining at Pobuzhsky ferronickel plant (2026, Theory and Practice of Metallurgy, 무료 PDF)",
      "url": "https://tpm.ust.edu.ua/article/download/369098/353883",
      "source": "Theory and Practice of Metallurgy (오픈액세스)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "전로형 노의 구역별 마모와 보수 사례 연구"
     },
     {
      "title": "Wikipedia — Refractory",
      "url": "https://en.wikipedia.org/wiki/Refractory",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "내화물의 종류와 요구 성질"
     }
    ]
   },
   {
-   "name": "MgO 내화물",
-   "summary": "MgO의 성질 — MgO–C 연와의 주성분과 슬래그 용해 거동.",
+   "name": "MgO-C 벽돌의 손상 기구",
+   "summary": "탄소가 산화철이나 공기에 타면 벽돌 조직이 헐거워지고 슬래그가 스며든다. 재취련은 산화를 키워 수명을 줄인다.",
    "links": [
+    {
+     "title": "Evaluation of Factors Affecting the MgO–C Refractory Lining Degradation in a Basic Oxygen Furnace (2023, Applied Sciences, 공개 논문)",
+     "url": "https://mdpi.com/2076-3417/13/22/12473",
+     "source": "MDPI",
+     "verified": "2026-12-27",
+     "why": "탄소 산화·MgO와 C 반응·재취련의 영향"
+    },
     {
      "title": "Wikipedia — Magnesium oxide",
      "url": "https://en.wikipedia.org/wiki/Magnesium_oxide",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "MgO의 기본 성질"
     }
    ]
   },
   {
-   "name": "전로 조업 흐름",
-   "summary": "취련–측온–출강 흐름 속에서 QDT의 위치 확인.",
+   "name": "직접 출강과 종점 적중",
+   "summary": "서브랜스와 동적 모델로 종점을 맞추면 시료 분석을 기다리지 않고 바로 출강할 수 있다. 시간이 줄고 재취련과 내화물 부담도 줄어든다.",
    "links": [
+    {
+     "title": "Nippon Steel Technical Report 124: 제강 공정 발전과 직접출강 (PDF)",
+     "url": "https://www.nipponsteel.com/en/tech/report/pdf/124-14.pdf",
+     "source": "Nippon Steel",
+     "verified": "2026-12-27",
+     "why": "종점 시료 채취 없이 출강하는 직접 출강의 조건과 효과"
+    },
+    {
+     "title": "BOF Sublance Technology (Total Materia)",
+     "url": "https://www.totalmateria.com/articles/bof-sublance-technology",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "서브랜스와 동적 제어로 재취련을 없애는 방법"
+    },
     {
      "title": "Wikipedia — Basic oxygen steelmaking",
      "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "취련-측온-출강의 기본 흐름"
     }
    ]
   }

@@ -1,0 +1,61 @@
+{
+ "id": "139-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "통상 층수는 약 300~600층이고 그 이상은 효과가 거의 늘지 않는다",
+   "v": "fix",
+   "was": "수십~수백 층",
+   "why": "블렌딩 베드 설계 글에 통상 층수와 한계가 나옴",
+   "url": "https://www.at-minerals.com/en/artikel/at_Design_of_blending_beds-3658023.html",
+   "src": "Design of blending beds · AT Mineral Processing"
+  },
+  {
+   "claim": "층간 변동이 독립이면 σ_out ≈ σ_in/√n",
+   "v": "ok",
+   "why": "독립인 n개 층 평균의 분산으로 유도됨",
+   "calc": "Var(평균)=nσ²/n²=σ²/n → σ_out=σ_in/√n"
+  },
+  {
+   "claim": "실제 균질화 효과는 적치·절취 방식에 따라 달라진다",
+   "v": "fix",
+   "was": "실제 효과는 이론보다 작다",
+   "why": "적치 방식과 층 두께에 따라 상수가 달라진다고만 나와 단정하지 않게 고침",
+   "url": "https://en.wikipedia.org/wiki/Coal_homogenization",
+   "src": "Coal homogenization · Wikipedia (영문)"
+  },
+  {
+   "claim": "셰브론은 가장 흔하지만 굵은 입자가 표면·바닥으로 몰린다",
+   "v": "ok",
+   "why": "중앙에 미분, 표면과 바닥에 조립이 모인다고 설명",
+   "url": "https://www.ispatguru.com/bulk-material-storage-and-storage-yard-machines/",
+   "src": "Bulk Material Storage and Storage Yard Machines · IspatGuru (제철 기술 해설)"
+  },
+  {
+   "claim": "윈드로우는 편석을 줄이고 폭 방향으로 나눠 쌓는다",
+   "v": "ok",
+   "why": "편석을 막고 입도를 고르게 분포시킨다고 설명",
+   "url": "https://www.ispatguru.com/bulk-material-storage-and-storage-yard-machines/",
+   "src": "Bulk Material Storage and Storage Yard Machines · IspatGuru (제철 기술 해설)"
+  },
+  {
+   "claim": "균광 야드는 저장(완충)·배합·균질화 기능을 한다",
+   "v": "ok",
+   "why": "블렌딩 베드의 세 기능으로 저장, 배합, 균질화를 듦",
+   "url": "https://www.at-minerals.com/en/artikel/at_Design_of_blending_beds-3658023.html",
+   "src": "Design of blending beds · AT Mineral Processing"
+  },
+  {
+   "claim": "성분이 고른 소결광은 고로 안정 조업에 필요하다",
+   "v": "ok",
+   "why": "균일한 조성과 품질이 안정 조업을 돕는다고 명시",
+   "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+   "src": "Iron Ore Sintering Part 2. Quality Indices and Productivity (2014, DYN · DYNA (Redalyc 오픈액세스)"
+  },
+  {
+   "claim": "온라인 성분 분석기와 배합 모델을 연계하는 것이 최근 추세다",
+   "v": "open",
+   "why": "배합 모델 논문은 확인했으나 온라인 분석 보급은 확인하지 못함"
+  }
+ ]
+}

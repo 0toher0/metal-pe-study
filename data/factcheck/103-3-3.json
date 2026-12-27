@@ -1,0 +1,68 @@
+{
+ "id": "103-3-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "염기도 B = CaO/SiO2 = 45/15 = 3.0",
+   "v": "ok",
+   "why": "정의식에 문제의 값을 대입",
+   "calc": "45 / 15 = 3.0"
+  },
+  {
+   "claim": "전로 종점 슬래그 염기도는 보통 약 3~3.5",
+   "v": "fix",
+   "was": "통상 약 3~4",
+   "why": "보통 3~3.5라고 제시되어 범위를 좁힘",
+   "url": "https://www.ispatguru.com/89-2/",
+   "src": "Role of MgO in prevention of lining corrosion in basic oxygen furnaces (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "P2O5는 제강 온도에서 단독으로 불안정해 활동도를 낮춰야 한다",
+   "v": "ok",
+   "why": "1382 K 이상에서 생성 자유에너지가 양이 된다고 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture8/8_2.htm",
+   "src": "NPTEL 제강 강의 8강 — Dephosphorization: 평형"
+  },
+  {
+   "claim": "2[P] + 5(FeO) + 4(CaO) = (4CaO·P2O5) + 5[Fe]",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 P2 Fe5 O9 Ca4 = 우 Ca4 P2 O9 Fe5"
+  },
+  {
+   "claim": "2[P] + 5[O] + 3(O²⁻) = 2(PO4³⁻)",
+   "v": "ok",
+   "why": "원자 수와 전하 일치",
+   "calc": "좌 P2 O8, 전하 −6 = 우 P2 O8, 전하 −6"
+  },
+  {
+   "claim": "고염기도·산화성·저온이 탈인을 촉진한다",
+   "v": "ok",
+   "why": "온도 저하와 FeO·염기도 증가가 탈인을 높인다고 정리됨",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "탈인에 알맞은 FeO는 약 15~20%이며 과다하면 불리",
+   "v": "fix",
+   "was": "고FeO(고산화도)로만 쓰고 적정 범위·상한 언급 없음",
+   "why": "FetO 약 20%에서 분배비가 최대이고 너무 높거나 낮으면 불리하다고 계산됨",
+   "url": "https://mdpi.com/2073-4352/13/7/1132",
+   "src": "Study on Efficient Dephosphorization in Converter Based on Thermodynamic Calculation (2023, Crystals)"
+  },
+  {
+   "claim": "FeO가 약 15~16%를 넘으면 탈인지수가 다시 줄어든다",
+   "v": "ok",
+   "why": "모든 염기도에서 15~16% 부근이 최대라고 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture8/8_4.htm",
+   "src": "NPTEL 제강 강의 8강 — FeO·CaO가 탈인에 미치는 영향"
+  },
+  {
+   "claim": "취련 중기에 복인이 일어날 수 있다",
+   "v": "ok",
+   "why": "취련 중 P 거동 유형에 복인 구간이 포함됨",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels (IspatGuru 기술 해설)"
+  }
+ ]
+}

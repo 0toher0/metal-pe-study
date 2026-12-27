@@ -2,8 +2,8 @@
  "id": "130-3-3",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -33,7 +33,7 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "**초고전력(UHP, Ultra High Power) 조업**은 노 용량에 비해 매우 큰 변압기 용량으로 단시간에 스크랩을 용해하는 아크로 조업이다.\n- 통상 변압기 용량으로 RP(보통전력, 약 400 kVA/t 미만), HP(고전력, 약 400~700 kVA/t), **UHP(약 700 kVA/t 이상)** 로 구분한다.\n- 큰 전력을 넣되 **전압이 아니라 전류를 키워(저전압/대전류)** 투입하는 것이 UHP의 기본 개념이며, 목적은 용해시간 단축·생산성 향상·전력원단위 저감이다."
+   "body": "**초고전력(UHP, Ultra High Power) 조업**은 노 용량에 비해 매우 큰 변압기 용량으로 단시간에 스크랩을 용해하는 아크로 조업이다.\n- 통상 변압기 용량으로 RP(보통전력, 약 400 kVA/t 미만), HP(고전력, 약 400~700 kVA/t), **UHP(약 700 kVA/t 이상)** 로 구분한다. (1960년대 초기 UHP 약 520~600, 현대 약 900~1000 kVA/t)\n- 큰 전력을 넣되 **전압이 아니라 전류를 키워(저전압/대전류)** 투입하는 것이 UHP의 기본 개념이며, 목적은 용해시간 단축·생산성 향상·전력원단위 저감이다."
   },
   {
    "h": "2. 관련 이론",
@@ -41,11 +41,11 @@
   },
   {
    "h": "3. 본론 — 초고전력을 저전압/대전류로 하는 이유",
-   "body": "**① 전압으로 전력을 키우면 한계가 빨리 온다**\n- 전압↑ → 장아크 → 노벽·천정 열점 손상, 2차 측 절연·변압기 설계 부담\n- 따라서 대전력은 **전류를 키워** 확보하는 것이 현실적\n\n**② 노벽·천정 내화물 보호**\n- 단아크는 방사열이 장입물·탕면 쪽으로 집중 → RE 감소, 내화물 수명 유지\n\n**③ 열효율·용해속도 향상**\n- 짧은 아크가 스크랩 속으로 파고들어(bore-down) 열이 직접 장입물에 전달 → 용해시간·전력원단위 감소\n\n**④ 아크 안정·전력 투입률**\n- 대전류 아크는 굵고 안정 → 소호·전류 변동이 줄어 실제 투입 전력(가동률)↑\n\n**⑤ 정련 기능 분리로 노 가동률 극대화**\n- 전기로는 '용해 전용'으로 대전력을 연속 투입, 환원·성분조정은 LF로 이관 → tap-to-tap 단축\n\n| 항목 | RP 조업 | UHP 조업 |\n|---|---|---|\n| 변압기 용량 | 약 400 kVA/t 미만 | 약 700 kVA/t 이상 |\n| 운전 방식 | 비교적 고전압·저전류 | 저전압·대전류(단아크) |\n| 용해시간 | 길다 | 짧다 |\n| 노벽·천정 | 내화물 | 수냉 패널·수냉 천정 |\n| 전극 | 일반 흑연전극 | UHP급 대구경 흑연전극 |\n| 정련 | 노 내 산화·환원 | 노 내 용해·산화, 환원은 LF |\n\n```\n P_arc\n   │            ●  최대 아크전력 (R + R_arc ≈ X, cosφ ≈ 0.7)\n   │        ╱       ╲\n   │     ╱             ╲\n   │   ╱                  ╲\n   │ ╱                       ╲\n   └──────────────────────────── I(전류)\n     장아크 영역        단아크 영역\n     (저전류·cosφ 높음)  (대전류·cosφ 낮음)\n```"
+   "body": "**① 전압으로 전력을 키우면 한계가 빨리 온다**\n- 전압↑ → 장아크 → 노벽·천정 열점 손상, 2차 측 절연·변압기 설계 부담\n- 따라서 대전력은 **전류를 키워** 확보하는 것이 현실적\n\n**② 노벽·천정 내화물 보호**\n- 단아크는 방사열이 장입물·탕면 쪽으로 집중 → RE 감소, 내화물 수명 유지\n\n**③ 열효율·용해속도 향상**\n- 짧은 아크가 스크랩 속으로 파고들어(bore-down) 열이 직접 장입물에 전달 → 용해시간·전력원단위 감소\n\n**④ 아크 안정·전력 투입률**\n- 대전류 아크는 굵고 안정 → 소호·전류 변동이 줄어 실제 투입 전력(가동률)↑\n\n**⑤ 정련 기능 분리로 노 가동률 극대화**\n- 전기로는 '용해 전용'으로 대전력을 연속 투입, 환원·성분조정은 LF로 이관 → tap-to-tap 단축\n\n| 항목 | RP 조업 | UHP 조업 |\n|---|---|---|\n| 변압기 용량 | 약 400 kVA/t 미만 | 약 700 kVA/t 이상 |\n| 운전 방식 | 비교적 고전압·저전류 | 저전압·대전류(단아크) |\n| 용해시간 | 길다 | 짧다 |\n| 노벽·천정 | 내화물 | 수냉 패널·수냉 천정 |\n| 전극 | 일반 흑연전극 | UHP급 대구경 흑연전극 |\n| 정련 | 노 내 산화·환원 | 노 내 용해·산화, 환원은 LF |\n\n```\n P_arc\n   │            ●  최대 아크전력 (회로저항 R 무시 시 R_arc = X, cosφ ≈ 0.71)\n   │        ╱       ╲\n   │     ╱             ╲\n   │   ╱                  ╲\n   │ ╱                       ╲\n   └──────────────────────────── I(전류)\n     장아크 영역        단아크 영역\n     (저전류·cosφ 높음)  (대전류·cosφ 낮음)\n```"
   },
   {
    "h": "4. 문제점 및 대책",
-   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 전극 소모 증가 | 대전류로 선단 소모↑ | UHP급 전극, 전극 수냉 스프레이, 포밍 확보 후 장아크 전환 |\n| 2차 회로 I²R 손실 | 대전류 | 2차 도체 단축·수냉 도체, 전류도전 암 |\n| 역률 저하 | 저전압·대전류 운전 | SVC·진상 콘덴서 |\n| 플리커·고조파 | 대전력 아크의 전류 급변 | SVC/STATCOM, 필터, 전극 자동제어 |\n| 전원계통 부담 | 수전 용량 대형화 | 수전 전압 상향(초고압 수전), 전력 수요 관리 |\n| 노벽 핫스폿 | 평탕기 아크 노출 | 수냉 패널, 포밍슬래그, 산소·탄소 버너 보조 |"
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 전극 소모 증가 | 대전류로 선단 소모↑ | UHP급 전극, 전극 수냉 스프레이, 포밍 확보 후 장아크 전환 |\n| 2차 회로 I²R 손실 | 대전류 | 2차 도체 단축·수냉 도체, 전류도전 암 |\n| 역률 저하 | 저전압·대전류 운전(장아크 약 0.8 안팎 → 단아크 약 0.6대) | SVC·진상 콘덴서 |\n| 플리커·고조파 | 대전력 아크의 전류 급변 | SVC/STATCOM, 필터, 전극 자동제어 |\n| 전원계통 부담 | 수전 용량 대형화 | 수전 전압 상향(초고압 수전), 전력 수요 관리 |\n| 노벽 핫스폿 | 평탕기 아크 노출 | 수냉 패널, 포밍슬래그, 산소·탄소 버너 보조 |"
   },
   {
    "h": "5. 최신 기술·동향",
@@ -67,43 +67,79 @@
  ],
  "theories": [
   {
-   "name": "전기로 아크 조업",
-   "summary": "UHP 개념, 변압기 용량과 전력 투입, 수냉 패널 등 전기로 구성 확인.",
+   "name": "UHP의 정의와 발전",
+   "summary": "노 용량 1톤당 변압기 용량이 약 700 kVA 이상이면 UHP로 부른다. 초기에는 단아크·대전류가 기본이었고, 포밍슬래그가 정착하면서 장아크 운전이 가능해졌다.",
    "links": [
     {
-     "title": "Wikipedia — Electric arc furnace",
-     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies (TERI, 무료 PDF)",
+     "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+     "source": "TERI (에너지자원연구소)",
+     "verified": "2026-12-27",
+     "why": "변압기 출력 구분, 단아크·대전류에서 장아크로 옮겨 간 이유"
+    },
+    {
+     "title": "Development of the Technology of Electric Arc Furnace Steelmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "첫 UHP 전기로와 kVA/t 증가 과정"
+    },
+    {
+     "title": "Steelmaking in Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "현대 전기로 용량, 용해 전용화와 LF 분업"
     }
    ]
   },
   {
-   "name": "역률과 무효전력",
-   "summary": "저전압·대전류 운전이 역률을 낮추는 이유와 보상.",
+   "name": "노벽 손모지수",
+   "summary": "노벽 열점의 부담은 아크전력과 아크전압의 곱을 전극과 노벽 거리의 제곱으로 나눈 값으로 나타낸다. 같은 전력이면 전압을 낮출수록(아크를 짧게 할수록) 노벽이 덜 상한다.",
    "links": [
     {
-     "title": "Wikipedia — Power factor",
-     "url": "https://en.wikipedia.org/wiki/Power_factor",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "US6689182B2 — Method and device for producing molten iron (특허)",
+     "url": "https://patents.google.com/patent/US6689182B2/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "손모지수 P·E/L²의 정의와 단위"
     }
    ]
   },
   {
-   "name": "아크의 특성",
-   "summary": "아크의 방사·전압 특성 — 아크 길이와 노벽 열부하 관계의 바탕.",
+   "name": "전기회로와 역률",
+   "summary": "리액턴스가 일정할 때 회로저항을 무시하면 아크저항이 리액턴스와 같은 점에서 아크전력이 최대이고 역률은 약 0.71이다. 아크를 짧게 하면 아크저항이 작아져 역률이 더 내려간다.",
    "links": [
     {
-     "title": "Wikipedia — Electric arc",
-     "url": "https://en.wikipedia.org/wiki/Electric_arc",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "US6274851B1 — Electric arc furnace controller (특허)",
+     "url": "https://patents.google.com/patent/US6274851B1/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "아크저항 = 리액턴스일 때 최대 전력, 역률 0.7"
+    },
+    {
+     "title": "Iron Loss in High-Power Arc Steelmaking Furnaces (2016, Metalurgija, 무료 PDF)",
+     "url": "https://hrcak.srce.hr/file/226431",
+     "source": "Metalurgija (Hrčak)",
+     "verified": "2026-12-27",
+     "why": "장아크·단아크의 역률 수치와 전극 손실"
+    }
+   ]
+  },
+  {
+   "name": "플리커·역률 보상",
+   "summary": "아크 전류의 급변은 플리커와 고조파를 일으킨다. SVC 같은 무효전력 보상장치로 전압과 역률을 안정시킨다.",
+   "links": [
+    {
+     "title": "Power Quality Enhancement in Electric Arc Furnace Using Matrix Converter and Static VAR Compensator (2021, Electronics)",
+     "url": "https://www.mdpi.com/2079-9292/10/9/1125",
+     "source": "MDPI",
+     "verified": "2026-12-27",
+     "why": "전기로의 고조파·플리커와 SVC 보상"
     }
    ]
   }
  ],
  "pitfalls": "UHP를 '고전압'으로 설명하면 오답 — 대전력을 전류로 확보하는 개념이다. kVA/t 구분과 RP 대비표를 넣어 '초고전력'이라는 문구에 답하고, 이유는 노벽 보호·열효율·아크 안정·용해 전용화로 정리한다. → 동일 주제 139-4-3·100-2-3·118-2-4 답안 참고.",
- "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "RP·HP·UHP의 kVA/t 경계값(약 400·700)과 RE 식은 출처마다 다르므로 교재 수치와 대조할 것."
+ "books": "제강기능장 / 제철제강공학(양훈영)"
 }

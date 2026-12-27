@@ -1,0 +1,63 @@
+{
+ "id": "109-1-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Al의 최대 고용도는 437℃에서 약 12.7 wt%, 상온 약 2%",
+   "v": "fix",
+   "was": "약 12%",
+   "why": "437℃·12.7 wt%로 제시(다른 문헌은 12.6~12.9 wt%)",
+   "url": "https://eureka.patsnap.com/materials/magnesium-aluminium-alloy",
+   "src": "PatSnap Eureka 기술 자료"
+  },
+  {
+   "claim": "Mg-Al계 석출상은 Mg17Al12, 대표 합금은 AZ91·AZ80",
+   "v": "fix",
+   "was": "대표 합금 AZ91·AM60",
+   "why": "석출상은 일치. AM60은 석출경화 예시 근거를 찾지 못해 본문에 있는 AZ80으로 바꿈",
+   "url": "https://www.mdpi.com/1996-1944/12/16/2507",
+   "src": "Materials (2019)"
+  },
+  {
+   "claim": "Mg-Zn계 석출상은 MgZn2·Mg4Zn7형",
+   "v": "ok",
+   "why": "두 상을 시효 석출물의 구조로 다룸. Zn 고용도는 340℃ 최대 후 급감",
+   "url": "https://par.nsf.gov/servlets/purl/10391488",
+   "src": "NSF Public Access Repository"
+  },
+  {
+   "claim": "Ag는 Mg-Nd계 시효 응답을 높여 QE22로 상용화됐다",
+   "v": "ok",
+   "why": "QE22 = Mg-2.5Ag-2Nd-0.7Zr로 설명",
+   "url": "https://www.mdpi.com/2075-4701/10/12/1632/htm",
+   "src": "Metals (2020)"
+  },
+  {
+   "claim": "Ag 고용도는 472℃ 약 15 wt%에서 200℃ 거의 0으로 준다",
+   "v": "fix",
+   "was": "고온 강도(고용도 설명 없음)",
+   "why": "석출경화 원소인 이유를 고용도 수치로 보강",
+   "url": "https://www.mdpi.com/2075-4701/10/12/1632/htm",
+   "src": "Metals (2020)"
+  },
+  {
+   "claim": "합금 기호 A=Al, Z=Zn, E=RE, W=Y, Q=Ag, K=Zr, M=Mn",
+   "v": "ok",
+   "why": "ASTM 기호표와 일치",
+   "url": "https://en.wikipedia.org/wiki/Magnesium_alloy",
+   "src": "Wikipedia — Magnesium alloy"
+  },
+  {
+   "claim": "Al 없는 합금에는 Zr(약 0.8%)을 넣어 조직을 개선한다",
+   "v": "ok",
+   "why": "Al·Mn이 없을 때 Zr을 결정립 개선 목적으로 쓴다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Magnesium_alloy",
+   "src": "Wikipedia — Magnesium alloy"
+  },
+  {
+   "claim": "Mg-Al계는 약 120℃ 이상에서 크리프에 약하다",
+   "v": "open",
+   "why": "한계 온도 수치를 공개 자료 본문에서 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

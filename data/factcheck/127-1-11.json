@@ -1,0 +1,62 @@
+{
+ "id": "127-1-11",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "A3는 912℃(BCC↔FCC), A4는 1394℃(FCC↔BCC)",
+   "v": "ok",
+   "why": "본문 온도·구조와 일치",
+   "url": "https://en.wikipedia.org/wiki/Allotropes_of_iron",
+   "src": "Wikipedia — Allotropes of iron"
+  },
+  {
+   "claim": "A2(퀴리점)는 약 770℃",
+   "v": "ok",
+   "why": "1,043 K = 770℃로 제시(다른 자료는 769~771℃)",
+   "url": "https://en.wikipedia.org/wiki/Curie_temperature",
+   "src": "Wikipedia — Curie temperature"
+  },
+  {
+   "claim": "자기변태에서는 결정구조가 바뀌지 않는다",
+   "v": "ok",
+   "why": "BCC가 유지되고 자성 배열만 바뀐다고 명시",
+   "url": "https://www.dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "D. Raabe 강의 사이트"
+  },
+  {
+   "claim": "상자성 α철의 옛 이름은 β철",
+   "v": "ok",
+   "why": "과거 상자성 α철을 β철로 불렀다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Allotropes_of_iron",
+   "src": "Wikipedia — Allotropes of iron"
+  },
+  {
+   "claim": "A3 가열 시 체적이 약 1% 수축한다",
+   "v": "fix",
+   "was": "FCC로 수축(양 표시 없음)",
+   "why": "912℃에서 γ철 밀도가 1% 큰 것을 근거로 수치 추가",
+   "url": "https://arxiv.org/pdf/2110.09791",
+   "src": "arXiv 2110.09791"
+  },
+  {
+   "claim": "퀴리점 위에서는 투자율이 급감해 유도가열 특성이 달라진다",
+   "v": "ok",
+   "why": "강의 비투자율이 퀴리점 위에서 1로 떨어진다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Induction_heating",
+   "src": "Wikipedia — Induction heating"
+  },
+  {
+   "claim": "팽창곡선은 A3에서 수축, A4에서 팽창하는 하나의 이어진 곡선",
+   "v": "fix",
+   "was": "A3·A4 모양이 뒤엉켜 방향을 읽기 어려운 그림",
+   "why": "A3는 밀도 증가, A4는 다시 BCC로 바뀌는 방향에 맞춰 그림을 새로 그림",
+   "url": "https://en.wikipedia.org/wiki/Allotropes_of_iron",
+   "src": "Wikipedia — Allotropes of iron"
+  },
+  {
+   "claim": "C·Mn·Ni는 γ 영역을, Si·Cr·Mo는 α 영역을 넓힌다",
+   "v": "open",
+   "why": "이번에 연 자료에서 원소별 목록을 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

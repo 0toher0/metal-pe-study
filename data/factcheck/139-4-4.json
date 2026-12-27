@@ -1,0 +1,70 @@
+{
+ "id": "139-4-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "r = 10 μm Al2O3는 3 m 상승에 약 7시간",
+   "v": "ok",
+   "why": "v = 1.23×10⁻⁴ m/s로 계산",
+   "calc": "2×9.81×(1e-5)²×3100/(9×0.0055) = 1.23e-4 m/s → 3/1.23e-4 = 24400 s = 6.8 h"
+  },
+  {
+   "claim": "r = 50 μm Al2O3는 3 m 상승에 약 16분",
+   "v": "fix",
+   "was": "약 17분",
+   "why": "v = 3.07×10⁻³ m/s이므로 3 m에 977초",
+   "calc": "25×1.23e-4 = 3.07e-3 m/s → 3/3.07e-3 = 977 s = 16.3분"
+  },
+  {
+   "claim": "MnO 밀도 약 5.5 g/cm³, Al2O3 약 3.9~4.0 g/cm³",
+   "v": "fix",
+   "was": "MnO 약 5.4",
+   "why": "개재물 물성 표에 MnO 5.5, Al2O3 4.0으로 제시됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture27/27_4.htm",
+   "src": "NPTEL 제강 강의 27강 — Clean Steel: 개재물의 융점·밀도 표"
+  },
+  {
+   "claim": "부상속도는 반경의 제곱과 밀도차에 비례, 점도에 반비례",
+   "v": "ok",
+   "why": "Stokes 종말속도 식과 일치",
+   "url": "https://en.wikipedia.org/wiki/Stokes%27_law",
+   "src": "Wikipedia — Stokes' law"
+  },
+  {
+   "claim": "기포는 약 0.5~2 mm가 최적이고 너무 작아도 불리하다",
+   "v": "fix",
+   "was": "미세 기포일수록 포집 효율↑",
+   "why": "작을수록 충돌 확률은 크지만 최적 크기가 따로 있다고 계산됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/1/36_1_7/_pdf",
+   "src": "Prediction of the Optimum Bubble Size for Inclusion Removal from Molten Steel by Flotation (1996, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "Al2O3는 용강에 잘 젖지 않는다(접촉각 약 144°)",
+   "v": "ok",
+   "why": "알루미나 접촉각 144°로 비젖음이라고 기술됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/1/36_1_7/_pdf",
+   "src": "Prediction of the Optimum Bubble Size for Inclusion Removal from Molten Steel by Flotation (1996, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "1차 생성물은 고온 정련 중, 2차는 응고 중 생긴다",
+   "v": "ok",
+   "why": "같은 구분으로 정의됨",
+   "url": "https://www.ispatguru.com/inclusions-inclusion-engineering-and-clean-steels/",
+   "src": "Inclusions, Inclusion Engineering and Clean Steels (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "적정 교반은 유리하나 과도한 교반은 부적절",
+   "v": "ok",
+   "why": "과교반은 부상에 도움이 되지 않는다고 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_6.htm",
+   "src": "NPTEL 제강 강의 24강 — 탈산생성물의 부상과 슬래그 흡수"
+  },
+  {
+   "claim": "클러스터는 부상하며 미세 단독 입자를 붙잡아 제거한다",
+   "v": "ok",
+   "why": "반복 응집하며 부상 분리된다고 관찰됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/3/60_ISIJINT-2019-107/_html/-char/en",
+   "src": "Agglomeration and Removal of Alumina Inclusions in Molten Steel with Controlled Concentrations of Interfacial Active Elements (2020, ISIJ International)"
+  }
+ ]
+}

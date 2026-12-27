@@ -1,0 +1,75 @@
+{
+ "id": "100-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "장입 능력은 장입물 소비 속도보다 커야 한다",
+   "v": "fix",
+   "was": "장입 사이클 < 장입물 소비 속도",
+   "why": "시간(사이클)과 속도를 부등호로 비교해 단위가 맞지 않음",
+   "calc": "사이클[분/회]과 소비 속도[t/분]는 단위가 달라 비교 불가 → 장입 능력[t/h] > 소비 속도[t/h]"
+  },
+  {
+   "claim": "벨식은 노정압 약 100 kPa를 넘으면 기밀 유지가 어렵다(보강)",
+   "v": "ok",
+   "why": "100 kPa 초과 노정압에서 기밀 유지가 매우 어렵다고 나옴",
+   "url": "https://www.ispatguru.com/blast-furnace-top-charging-systems/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "원료 투입 전 호퍼를 대기압까지 배압하고, 투입 후 노정압까지 균압한다",
+   "v": "ok",
+   "why": "호퍼 압력을 대기압으로 낮춰 투입하고 이후 노정압까지 가압한다고 설명",
+   "url": "https://www.ispatguru.com/blast-furnace-top-charging-systems/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "하부 실 밸브와 유량 조절 게이트를 열어 회전 슈트로 장입한다",
+   "v": "ok",
+   "why": "하부 실 밸브와 하부 게이트가 열리고 회전 슈트로 배출됨",
+   "url": "https://www.ispatguru.com/blast-furnace-top-charging-systems/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "실 밸브는 원료 흐름 밖에 두어 마모를 막는다",
+   "v": "ok",
+   "why": "설계상 실 밸브는 항상 원료 경로 밖에 있다고 나옴",
+   "url": "https://www.ispatguru.com/blast-furnace-top-charging-systems/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "대형 고로 노정압은 대략 2~2.5 bar(게이지)",
+   "v": "fix",
+   "was": "대략 수 bar 게이지 수준",
+   "why": "2~2.5 kg/cm² 운전 사례로 범위를 구체화함",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "균압에는 정제 가스나 질소를 쓴다",
+   "v": "ok",
+   "why": "장입장치 균압에 청정 가스 또는 질소를 쓴다고 나옴",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "슈트 구동 기어박스는 물 또는 가스로 냉각한다",
+   "v": "ok",
+   "why": "슈트 회전·경동 기어박스가 수냉 또는 가스 냉각식이라고 나옴",
+   "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "장입 레벨은 기계식 사운딩 또는 레이더로 잰다",
+   "v": "ok",
+   "why": "기계식 스톡로드 또는 레이더로 감지한다고 나옴",
+   "url": "https://www.ispatguru.com/blast-furnace-top-charging-systems/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "안정 조업 조건 10가지의 항목 구성",
+   "v": "open",
+   "why": "항목은 확인된 기능을 정리한 것으로, 교재의 목록과 대조하지 못함"
+  }
+ ]
+}

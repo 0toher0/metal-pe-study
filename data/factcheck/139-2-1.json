@@ -1,0 +1,77 @@
+{
+ "id": "139-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "가열 연도 온도는 통상 약 1,150~1,350℃",
+   "v": "fix",
+   "was": "약 1,200~1,350℃",
+   "why": "연도 온도가 보통 1150~1350℃라고 나옴",
+   "url": "https://www.ispatguru.com/comparison-of-by-product-coke-ovens-and-heat-recovery-coke-ovens/",
+   "src": "Comparison of By-product Coke Ovens and Heat Recovery Coke Ovens (IspatGuru)"
+  },
+  {
+   "claim": "건류 종료 시 케이크 중심온도 약 950~1,000℃",
+   "v": "fix",
+   "was": "약 1,000℃ 전후",
+   "why": "중심온도 950~1000℃에서 건류 완료로 봄",
+   "url": "https://www.ispatguru.com/coal-carbonization-for-coke-production/",
+   "src": "Coal Carbonization for Coke Production (IspatGuru)"
+  },
+  {
+   "claim": "규석은 약 650℃ 이하에서 팽창·수축이 집중된다",
+   "v": "fix",
+   "was": "저온에 의한 상변태(온도 없음)",
+   "why": "규석 팽창의 거의 전부가 650℃ 아래에서 일어남",
+   "url": "https://www.ispatguru.com/coke-oven-refractory-repairs/",
+   "src": "Coke Oven Refractory Repairs (IspatGuru)"
+  },
+  {
+   "claim": "연소 연도와 배기 연도는 20~30분마다 바뀐다",
+   "v": "ok",
+   "why": "변환 주기로 같은 시간이 제시됨",
+   "url": "https://www.ispatguru.com/understanding-coke-making-in-byproduct-coke-oven-battery/",
+   "src": "Understanding Coke Making in Byproduct Coke Oven Battery (IspatGuru)"
+  },
+  {
+   "claim": "코크스측이 넓어 열을 더 주어야 한다",
+   "v": "ok",
+   "why": "폭 420→480 mm에서 석탄량 약 15% 증가, 열 소비도 증가",
+   "url": "https://patents.google.com/patent/US4113570A/en",
+   "src": "US4113570A — Rich-gas burner arrangement in heating flues for coke oven chambers",
+   "calc": "480/420=1.143"
+  },
+  {
+   "claim": "벽 온도로 횡·종·노단 분포를 감시하고 평균 노단온도를 제어에 쓴다",
+   "v": "ok",
+   "why": "램 고온계 측정과 평균 노단온도 활용이 설명됨",
+   "url": "https://www.ispatguru.com/automation-control-and-measurement-system-of-coke-oven-plant/",
+   "src": "Automation, Control, and Measurement System of Coke Oven Plant (IspatGuru)"
+  },
+  {
+   "claim": "연돌 흡인력이 바뀌면 수직 온도분포가 나빠지고 스티커가 생긴다",
+   "v": "ok",
+   "why": "공기 분배 변화가 화염 길이를 바꿔 불균일 건류로 이어짐",
+   "url": "https://www.ispatguru.com/automation-control-and-measurement-system-of-coke-oven-plant/",
+   "src": "Automation, Control, and Measurement System of Coke Oven Plant (IspatGuru)"
+  },
+  {
+   "claim": "다단 급기·배기 재순환이 NOx를 줄이고 높이 방향 온도를 고르게 한다",
+   "v": "ok",
+   "why": "두 효과가 함께 제시됨",
+   "url": "https://www.ispatguru.com/technologies-for-improvement-in-coking-process-in-byproduct-coke-ovens/",
+   "src": "Technologies for Improvement in Coking process in Byproduct Coke Ovens (IspatGuru)"
+  },
+  {
+   "claim": "연소식 3개의 계수",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "CH4+2O2: C1 H4 O4 = CO2+2H2O: C1 H4 O4"
+  },
+  {
+   "claim": "노온관리 '종류'의 분류 이름",
+   "v": "open",
+   "why": "공개 자료에 정해진 분류가 없음 — 위치별·조업 상태별은 정리용 분류, 교재 대조 필요"
+  }
+ ]
+}

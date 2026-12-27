@@ -2,8 +2,8 @@
  "id": "124-2-3",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -11,7 +11,7 @@
   },
   {
    "h": "2. 관련 이론",
-   "guide": "과포화도·핵생성 자유에너지·임계반경(r* = 2σ/ΔGv) 식 + ΔG–r 곡선"
+   "guide": "과포화도·핵생성 자유에너지·임계반경(r* = −2σ/ΔGv) 식 + ΔG–r 곡선"
   },
   {
    "h": "3. 본론 — 성장 기구",
@@ -33,7 +33,7 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "탈산제를 넣으면 용강 중에 산화물 핵이 생기고, 이 핵이 커져야 부상·분리된다. Stokes 식상 부상속도는 r²에 비례하므로 **핵의 성장 기구**를 이해하는 것이 청정강 제조의 핵심이다.\n- 과정: 과포화 → 핵생성 → 확산 성장 → (오스트발트 성장) → 충돌·응집 → 부상"
+   "body": "탈산제를 넣으면 용강 중에 산화물 핵이 생기고, 이 핵이 커져야 부상·분리된다. Stokes 식상 부상속도는 r²에 비례하므로 **핵의 성장 기구**를 이해하는 것이 청정강 제조의 핵심이다.\n- 과정: 과포화 → 핵생성 → 확산·오스트발트 성장(초기) → 충돌·응집(브라운 → 난류·Stokes) → 부상"
   },
   {
    "h": "2. 관련 이론 — 핵생성",
@@ -41,7 +41,7 @@
   },
   {
    "h": "3. 본론 — 성장 기구",
-   "body": "```\n  탈산제 투입\n     │ 과포화 S ≫ 1\n     ▼\n  ● 핵생성 (r > r*)  ──① 확산 성장(r² ∝ t)── ● (수 μm)\n                                          │\n        ②오스트발트 성장(r³ ∝ t) ←────────┤\n                                          ▼\n        ③ 충돌·응집: 브라운 / Stokes(속도차) / 난류\n                                          │\n            ┌─────────────────────────────┴──────┐\n        액상 생성물: 합체 → 큰 구형          고상 Al2O3: 소결 → 클러스터\n```\n\n**① 확산 성장(diffusion growth)**\n- 핵 주위 과포화된 [M]·[O]가 입자 표면으로 확산해 석출\n- dr/dt ∝ D·ΔC / r → **r² ∝ t**. 과포화가 빠르게 소진되어 수 μm 수준에서 멈춤\n\n**② 오스트발트 성장(Ostwald ripening)**\n- 작은 입자는 곡률 때문에 용해도가 높아(Gibbs-Thomson) 녹고, 큰 입자가 성장\n- LSW 이론: r³ − r0³ ∝ t → 느려서 레이들 처리 시간 내 기여는 제한적\n\n**③ 충돌·응집(collision-coalescence) — 실질적 주기구**\n- 브라운 충돌: 서브 μm 입자에서만 의미\n- Stokes 충돌: 크기 차 → 부상속도 차로 큰 입자가 작은 입자를 포집\n- 난류 충돌: 가스 교반·순환 시 지배적, 충돌계수 β ≈ 1.3·(ε/ν)^½·(r_i + r_j)³ (Saffman-Turner) → 교반 에너지 ε가 클수록 응집 빠름\n\n**④ 응집 후 형태 — 생성물 상태에 따라 다름**\n- 액상(MnO-SiO2, 칼슘알루미네이트): 충돌 즉시 합체 → 큰 구형 → 부상 빠름\n- 고상 Al2O3: 접촉점 소결 → 산호·덴드라이트형 **클러스터** → 크기는 크나 항력·노즐 부착 문제\n\n| 기구 | 구동력 | 성장 법칙 | 유효 크기·조건 |\n|---|---|---|---|\n| 확산 성장 | 과포화(ΔC) | r² ∝ t | 탈산 직후, 수 μm까지 |\n| 오스트발트 | 곡률에 따른 용해도 차 | r³ ∝ t | 장시간, 기여 작음 |\n| 브라운 충돌 | 열운동 | — | 서브 μm |\n| Stokes 충돌 | 부상속도 차 | — | 크기 분포 넓을 때 |\n| 난류 충돌 | 교반 에너지 ε | β ∝ (ε/ν)^½ | 교반 레이들·RH, 주기구 |"
+   "body": "```\n  탈산제 투입\n     │ 과포화 S ≫ 1\n     ▼\n  ● 핵생성 (r > r*)  ──① 확산 성장(r² ∝ t)── ● (수 μm)\n                                          │\n        ②오스트발트 성장(r³ ∝ t) ←────────┤\n                                          ▼\n        ③ 충돌·응집: 브라운 / Stokes(속도차) / 난류\n                                          │\n            ┌─────────────────────────────┴──────┐\n        액상 생성물: 합체 → 큰 구형          고상 Al2O3: 소결 → 클러스터\n```\n\n**① 확산 성장(diffusion growth)**\n- 핵 주위 과포화된 [M]·[O]가 입자 표면으로 확산해 석출\n- dr/dt ∝ D·ΔC / r → **r² ∝ t**. 과포화가 빠르게 소진되어 수 μm 수준에서 멈춤\n\n**② 오스트발트 성장(Ostwald ripening)**\n- 작은 입자는 곡률 때문에 용해도가 높아(Gibbs-Thomson) 녹고, 큰 입자가 성장\n- LSW 이론: r³ − r0³ ∝ t → 핵생성 **직후의 미세 입자 단계에서는 지배적**이나, 입자가 커질수록 급격히 느려져 이후에는 충돌·응집에 주도권을 넘김\n\n**③ 충돌·응집(collision-coalescence) — 실질적 주기구**\n- 브라운 충돌: 오스트발트 성장 다음 단계, 약 1 μm 이하 입자에서 의미\n- Stokes 충돌: 크기 차 → 부상속도 차로 큰 입자가 작은 입자를 포집\n- 난류 충돌: 가스 교반·순환 시 지배적, 충돌계수 β ≈ 1.3·(ε/ν)^½·(r_i + r_j)³ (Saffman-Turner) → 교반 에너지 ε가 클수록 응집 빠름\n\n**④ 응집 후 형태 — 생성물 상태에 따라 다름**\n- 액상(MnO-SiO2, 칼슘알루미네이트): 충돌 즉시 합체 → 큰 구형 → 부상 빠름\n- 고상 Al2O3: 접촉점 소결 → 산호·덴드라이트형 **클러스터** → 크기는 크나 항력·노즐 부착 문제\n\n| 기구 | 구동력 | 성장 법칙 | 유효 크기·조건 |\n|---|---|---|---|\n| 확산 성장 | 과포화(ΔC) | r² ∝ t | 탈산 직후, 수 μm까지 |\n| 오스트발트 | 곡률에 따른 용해도 차 | r³ ∝ t | 핵생성 직후 미세 입자, 이후 기여 작음 |\n| 브라운 충돌 | 열운동 | — | 약 1 μm 이하 |\n| Stokes 충돌 | 부상속도 차 | — | 크기 분포 넓을 때 |\n| 난류 충돌 | 교반 에너지 ε | β ∝ (ε/ν)^½ | 교반 레이들·RH, 주기구 |"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -66,44 +66,69 @@
  ],
  "theories": [
   {
-   "name": "고전적 핵생성 이론",
-   "summary": "ΔG(r) 곡선, 임계반경 r* = 2σ/|Δgv|, 활성화 장벽 — 핵생성 단계의 근거.",
-   "links": [
-    {
-     "title": "Wikipedia — Classical nucleation theory",
-     "url": "https://en.wikipedia.org/wiki/Classical_nucleation_theory",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    },
-    {
-     "title": "Wikipedia — Nucleation",
-     "url": "https://en.wikipedia.org/wiki/Nucleation",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "오스트발트 성장",
-   "summary": "작은 입자는 녹고 큰 입자가 자라는 조대화 현상.",
-   "links": [
-    {
-     "title": "Wikipedia — Ostwald ripening",
-     "url": "https://en.wikipedia.org/wiki/Ostwald_ripening",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "핵생성-성장-제거 통합 모델",
-   "summary": "가스 교반 레이들 탈산 시 개재물 성장 기구(난류 충돌 등)를 CFD로 해석.",
+   "name": "성장 기구의 시간 순서",
+   "summary": "Al 탈산 레이들 해석에서 핵생성 직후는 오스트발트, 다음은 브라운 충돌, 교반이 충분하면 난류 응집, 후기에는 난류와 Stokes 충돌이 함께 지배한다.",
    "links": [
     {
      "title": "A CFD-based Nucleation-growth-removal Model for Inclusion Behavior in a Gas-agitated Ladle during Molten Steel Deoxidation (2008, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/7/48_7_891/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "성장 기구별 기여의 시간 변화와 제거 모델"
+    },
+    {
+     "title": "Liquid Inclusion Collision and Agglomeration in Calcium-Treated Aluminum-Killed Steel (2021, Frontiers in Materials)",
+     "url": "https://www.frontiersin.org/articles/10.3389/fmats.2021.736807/full",
+     "source": "Frontiers in Materials (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "Ar 교반 산업 조건에서는 난류 충돌이 지배한다는 계산"
+    }
+   ]
+  },
+  {
+   "name": "핵생성과 오스트발트 성장",
+   "summary": "과포화도가 클수록 임계핵이 작아 핵이 많이 생긴다. 작은 입자는 곡률 때문에 잘 녹고 큰 입자가 자라며 평균 반경의 세제곱이 시간에 비례한다.",
+   "links": [
+    {
+     "title": "Effect of Mg Treatment on the Nucleation and Ostwald Growth of Inclusions in Fe-O-Al-Mg Melt (2020, Materials)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7435484/",
+     "source": "PMC (MDPI Materials, 오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "Al 탈산 개재물의 임계핵과 오스트발트 조대화 실험·계산"
+    },
+    {
+     "title": "Wikipedia — Classical nucleation theory",
+     "url": "https://en.wikipedia.org/wiki/Classical_nucleation_theory",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "임계반경과 불균일 핵생성 식"
+    },
+    {
+     "title": "Wikipedia — Ostwald ripening",
+     "url": "https://en.wikipedia.org/wiki/Ostwald_ripening",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "LSW 이론과 r³ 성장 법칙"
+    }
+   ]
+  },
+  {
+   "name": "알루미나 클러스터의 응집과 부상",
+   "summary": "고상 알루미나는 용강에 잘 젖지 않아 서로 붙어 클러스터가 되고, 떠오르면서 미세 단독 입자를 붙잡아 제거한다.",
+   "links": [
+    {
+     "title": "Agglomeration and Removal of Alumina Inclusions in Molten Steel with Controlled Concentrations of Interfacial Active Elements (2020, ISIJ International)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/3/60_ISIJINT-2019-107/_html/-char/en",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "단독 입자는 약 2~3 μm에 머물고 클러스터가 응집·부상하는 실험"
+    },
+    {
+     "title": "Inclusions, Inclusion Engineering and Clean Steels (IspatGuru 기술 해설)",
+     "url": "https://www.ispatguru.com/inclusions-inclusion-engineering-and-clean-steels/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "알루미나 클러스터·소결과 Ca 처리에 의한 구형화"
     }
    ]
   }

@@ -1,0 +1,92 @@
+{
+ "id": "133-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "전로용 MgO–C 연와의 흑연은 통상 약 15~20%",
+   "v": "fix",
+   "was": "탄소 통상 약 10~20%",
+   "why": "전로에는 흑연 15~20 mass% 연와를 일반적으로 쓴다고 명시. 제품 전체는 7~30%",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "MgO–C 내부 반응은 분압 1 atm에서 1,850℃부터, 저분압이면 더 낮은 온도에서 진행",
+   "v": "fix",
+   "was": "고온·저P_CO에서 진행(온도 기준 없음)",
+   "why": "평형 온도와 분압 조건을 보완",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "(%MgO)sat은 염기도↓·온도↑일수록 커지고, 염기도 2 이상에서는 FeO↑일 때도 커진다",
+   "v": "fix",
+   "was": "FeO↑·염기도↓·온도↑일수록 커진다(조건 없음)",
+   "why": "FeO의 영향은 염기도 2 이상에서만 증가 방향이고, 1.5에서는 변화가 작음",
+   "url": "https://www.scielo.br/j/mr/a/mMcNkJs4fMBmV3c4xYDdRrk/?lang=en",
+   "src": "MgO Saturation Analysis of CaO-SiO2-FeO-MgO-Al2O3 Slag System (Materials Research)"
+  },
+  {
+   "claim": "C + (FeO) = Fe + CO: 슬래그 산화철이 연와 탄소를 산화해 조직을 약하게 한다",
+   "v": "ok",
+   "why": "액상 산화로 설명, 산화철 농도가 마모속도에 큰 영향",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)",
+   "calc": "C1 Fe1 O1 = Fe1 + C1 O1"
+  },
+  {
+   "claim": "Mg 증기가 표면 근처에서 재산화해 치밀 MgO층을 만든다",
+   "v": "ok",
+   "why": "치밀한 페리클레이스층이 부식을 늦춘다고 설명",
+   "url": "https://mdpi.com/2076-3417/13/22/12473",
+   "src": "Evaluation of Factors Affecting the MgO–C Refractory Lining Degradation in a BOF (2023, Applied Sciences)"
+  },
+  {
+   "claim": "콘은 기상 산화, 장입측은 충격, 저취구는 back attack이 두드러진다",
+   "v": "ok",
+   "why": "부위별 주된 손상 원인 표와 일치",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "트러니언부는 코팅이 닿기 어려워 보수가 까다롭다",
+   "v": "ok",
+   "why": "회전축 위라 슬래그로 씻어 덮을 수 없고 분사 보수에 의존한다고 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+   "src": "Refractory lining of a Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "산화방지제로 Al·Si·B4C를 쓴다",
+   "v": "ok",
+   "why": "세 산화방지제의 반응이 표로 제시됨",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "부위별로 연와 재질·두께를 달리한다(zoned lining)",
+   "v": "ok",
+   "why": "전로 라이닝 설계의 일반 방식으로 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "스플래싱으로 수만 회 조업한 사례가 있다",
+   "v": "ok",
+   "why": "스플래싱 시 최대 약 3만 회까지 조업한다고 기재",
+   "url": "https://patents.google.com/patent/US6197086B1/en",
+   "src": "US6197086B1 Minimizing slag carryover during the production of steel (특허 전문)"
+  },
+  {
+   "claim": "온도 급변과 변질층의 물성 차가 스폴링을 일으킨다",
+   "v": "ok",
+   "why": "탄성률·열팽창계수가 클수록 열충격에 불리하다는 식",
+   "url": "https://en.wikipedia.org/wiki/Thermal_shock",
+   "src": "Wikipedia — Thermal shock"
+  },
+  {
+   "claim": "구조적 스폴링은 침투 변질층과 원조직의 물성 차로 층상 박리하는 것이다",
+   "v": "open",
+   "why": "기술 보고서는 열적·기계적 스폴링으로 나눔. 구조적 스폴링 분류는 교재 대조 필요"
+  }
+ ]
+}

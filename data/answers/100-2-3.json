@@ -2,8 +2,8 @@
  "id": "100-2-3",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -33,15 +33,15 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "UHP(Ultra High Power) 조업은 노 용량 대비 대용량 변압기(통상 약 700 kVA/t 이상)로 단시간 용해하는 전기로 조업이다.\n- 대전력을 넣을 때 **2차 전압은 낮추고 전류를 크게 하여 짧은 아크(단아크)로 투입**하는 것이 UHP의 운전 원칙이다 — 노벽 보호와 열효율을 동시에 확보하기 위함."
+   "body": "UHP(Ultra High Power) 조업은 노 용량 대비 대용량 변압기(분류상 약 700 kVA/t 이상, 최근 UHP로는 900~1,000 kVA/t급)로 단시간 용해하는 전기로 조업이다.\n- 대전력을 넣을 때 **2차 전압은 낮추고 전류를 크게 하여 짧은 아크(단아크)로 투입**하는 것이 UHP의 운전 원칙이다 — 노벽 보호와 열효율을 동시에 확보하기 위함."
   },
   {
    "h": "2. 관련 이론 — 운전 특성",
-   "body": "```\n 1상 등가회로\n   V(상전압) ──[ X: 리액턴스 ]──[ R: 회로저항 ]──[ R_arc: 아크 ]── 중성점\n\n I = V / √((R + R_arc)² + X²)        P_arc = I²·R_arc = V_arc·I\n cosφ = (R + R_arc) / √((R + R_arc)² + X²)\n```\n\n- 탭 전압 V를 고정하고 전극을 내리면(아크 짧게) R_arc↓ → 전류 I↑, cosφ↓\n- 아크전력 P_arc는 I에 대해 최대점을 가진다(R + R_arc ≈ X, cosφ ≈ 0.7)\n\n```\n P_arc\n   │            ●  최대 아크전력 (R + R_arc ≈ X, cosφ ≈ 0.7)\n   │        ╱       ╲\n   │     ╱             ╲\n   │   ╱                  ╲\n   │ ╱                       ╲\n   └──────────────────────────── I(전류)\n     장아크 영역        단아크 영역\n     (저전류·cosφ 높음)  (대전류·cosφ 낮음)\n```\n\n- 아크 길이: V_arc ≈ A + B·l → 저전압 = 단아크\n- 노벽 손모지수(Schwabe의 RE): **RE ≈ P_arc·V_arc / d²** (P_arc: 상당 아크전력, V_arc: 아크전압, d: 전극 측면~노벽 거리)\n  → 같은 전력(P_arc)이라도 **아크전압을 낮추면 노벽 열부하가 비례해서 감소**한다."
+   "body": "```\n 1상 등가회로\n   V(상전압) ──[ X: 리액턴스 ]──[ R: 회로저항 ]──[ R_arc: 아크 ]── 중성점\n\n I = V / √((R + R_arc)² + X²)        P_arc = I²·R_arc = V_arc·I\n cosφ = (R + R_arc) / √((R + R_arc)² + X²)\n```\n\n- 탭 전압 V를 고정하고 전극을 내리면(아크 짧게) R_arc↓ → 전류 I↑, cosφ↓\n- 아크전력 P_arc는 I에 대해 최대점을 가진다: R_arc = √(R² + X²)일 때. R이 작으면 R_arc ≈ X, cosφ ≈ 0.7\n\n```\n P_arc\n   │            ●  최대 아크전력 (R_arc ≈ X, cosφ ≈ 0.7)\n   │        ╱       ╲\n   │     ╱             ╲\n   │   ╱                  ╲\n   │ ╱                       ╲\n   └──────────────────────────── I(전류)\n     장아크 영역        단아크 영역\n     (저전류·cosφ 높음)  (대전류·cosφ 낮음)\n```\n\n- 아크 길이: V_arc ≈ A + B·l → 저전압 = 단아크\n- 노벽(내화물) 손모지수 RE: **RE ≈ P_arc·V_arc / d²** (P_arc: 1상당 아크전력, V_arc: 아크전압, d: 전극 측면~노벽 거리)\n  → 같은 전력(P_arc)이라도 **아크전압을 낮추면 노벽 열부하가 비례해서 감소**한다."
   },
   {
    "h": "3. 본론 — 저전압·대전류 조업을 하는 이유",
-   "body": "**① 노벽·천정 손상 억제**: 단아크로 방사열이 노벽에 덜 닿아 RE↓ → 대전력을 넣어도 내화물·수냉 패널 열부하 허용 범위 유지\n\n**② 열효율 향상**: 아크가 스크랩·탕면에 묻혀 열이 직접 전달 → 전력원단위↓, 용해시간↓\n\n**③ 아크 안정**: 대전류 아크는 굵고 강해 소호·불규칙 변동이 적고, 실투입 전력이 안정\n\n**④ 설비 한계 내 대전력화**: 2차 전압은 절연·변압기·노벽 열부하로 상한이 있어, 전력 증대는 전류 증대로 해결\n\n**⑤ 탕 교반**: 대전류 아크 제트·전자기력으로 탕면 교반 → 평탕기 승온·성분 균일\n\n**[용해 기간별 운전점]**\n\n| 기간 | 노 내 상태 | 운전 | 이유 |\n|---|---|---|---|\n| 천공(bore-down) | 전극이 스크랩 상부 | 중간 전압, 전류 제한 | 천정 방사 손상·전극 파손 방지 |\n| 주용해 | 아크가 스크랩에 둘러싸임 | 고전압·장아크(최대 전력) | 스크랩이 노벽을 차폐 |\n| 용해 말기·평탕 | 노벽 노출 | **저전압·대전류(단아크)** | 노벽 열부하 억제 |\n| 평탕(포밍 확보 시) | 아크가 슬래그에 묻힘 | 다시 장아크 가능 | 역률↑·전극 소모↓ |"
+   "body": "**① 노벽·천정 손상 억제**: 단아크로 방사열이 노벽에 덜 닿아 RE↓ → 대전력을 넣어도 내화물·수냉 패널 열부하 허용 범위 유지\n\n**② 열효율 향상**: 평탕기에 아크가 탕면 가까이에서 열을 전달 → 노벽으로의 방사 손실↓ (단, 스크랩이 아크를 감싼 구간은 장아크가 용해시간 단축에 유리)\n\n**③ 아크 안정**: 짧은 아크는 긴 아크보다 소호·불규칙 변동이 적고, 회로 리액턴스 비중이 커(저역률) 전류가 안정\n\n**④ 설비 한계 내 대전력화**: 2차 전압은 절연·변압기·노벽 열부하로 상한이 있어, 전력 증대는 전류 증대로 해결\n\n**⑤ 탕 교반**: 대전류 아크 제트·전자기력으로 탕면 교반 → 평탕기 승온·성분 균일\n\n**[용해 기간별 운전점]**\n\n| 기간 | 노 내 상태 | 운전 | 이유 |\n|---|---|---|---|\n| 천공(bore-down) | 전극이 스크랩 상부 | 중간 전압, 전류 제한 | 천정 방사 손상·전극 파손 방지 |\n| 주용해 | 아크가 스크랩에 둘러싸임 | 고전압·장아크(최대 전력) | 스크랩이 노벽을 차폐 |\n| 용해 말기·평탕 | 노벽 노출 | **저전압·대전류(단아크)** | 노벽 열부하 억제 |\n| 평탕(포밍 확보 시) | 아크가 슬래그에 묻힘 | 다시 장아크 가능 | 역률↑·전극 소모↓ |"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,43 +67,80 @@
  ],
  "theories": [
   {
-   "name": "전기로 아크 조업",
-   "summary": "전기로 구성과 UHP 조업 개념.",
+   "name": "UHP 저전압·대전류 조업",
+   "summary": "큰 변압기 용량을 짧은 아크로 넣는 조업이다. 노벽 부담은 줄지만 역률이 낮고 전극 손모와 도체 발열이 커진다.",
    "links": [
+    {
+     "title": "US 4077614 — Steelmaking apparatus (1978, 특허)",
+     "url": "https://patents.google.com/patent/US4077614A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "UHP의 저전압·대전류·단아크 조업과 저역률·전극 손모 문제"
+    },
+    {
+     "title": "Steelmaking in Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "천공·주용해·평탕기별 전압 선택, 포밍슬래그, UHP 변압기 용량"
+    }
+   ]
+  },
+  {
+   "name": "용해 기간별 전압 선택",
+   "summary": "천공기는 천정 보호를 위해 낮은~중간 전압, 스크랩이 아크를 감싸면 고전압 장아크, 노벽이 드러나면 전압을 낮추거나 포밍으로 아크를 덮는다.",
+   "links": [
+    {
+     "title": "Electric Furnace Steelmaking — Arc Furnaces Operation (NPTEL Lecture 15)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture15/15_7.htm",
+     "source": "NPTEL · IIT Kanpur",
+     "verified": "2026-12-27",
+     "why": "천공기 저전압 → 스크랩 차폐 후 전압 상승 → 포밍으로 노벽 보호"
+    },
     {
      "title": "Wikipedia — Electric arc furnace",
      "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "용해 초기 저전압 선택, 변압기 용량·2차 전압 규모"
     }
    ]
   },
   {
-   "name": "역률",
-   "summary": "운전점(전류)에 따른 cosφ 변화와 무효전력 보상.",
+   "name": "아크 회로와 최대전력",
+   "summary": "아크저항이 회로 임피던스와 같을 때 아크전력이 최대이며 역률은 약 0.7이다. 아크가 길면 불안정하지만 포밍이 덮으면 안정된다.",
    "links": [
     {
-     "title": "Wikipedia — Power factor",
-     "url": "https://en.wikipedia.org/wiki/Power_factor",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "US 6274851 — Electric arc furnace controller (2001, 특허)",
+     "url": "https://patents.google.com/patent/US6274851B1/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "아크저항 ≈ 리액턴스에서 최대전력, 이때 역률 약 0.7"
+    },
+    {
+     "title": "전기로 PQ 선도와 운전점 분석 (2008, IMIM, 무료 PDF)",
+     "url": "https://imim.pl/files/archiwum/Vol2_2008/artykuly/Munoz.pdf",
+     "source": "IMIM (폴란드 과학원)",
+     "verified": "2026-12-27",
+     "why": "아크 길이·전압·역률의 관계와 포밍 여부에 따른 아크 안정성"
     }
    ]
   },
   {
-   "name": "줄 발열",
-   "summary": "P = I²R — 대전류 시 2차 회로 손실이 커지는 근거.",
+   "name": "노벽 손모지수",
+   "summary": "아크전력과 아크전압의 곱을 노벽 거리의 제곱으로 나눈 값이다. 같은 전력이면 전압이 낮을수록 작다.",
    "links": [
     {
-     "title": "Wikipedia — Joule heating",
-     "url": "https://en.wikipedia.org/wiki/Joule_heating",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "US 6689182 — Method and device for producing molten iron (2004, Kobe Steel 특허)",
+     "url": "https://patents.google.com/patent/US6689182B2/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "내화물 손모지수 RF = P·E/L²의 정의"
     }
    ]
   }
  ],
  "pitfalls": "이유만 나열하면 동일 주제 답안과 차별화가 안 된다 — 운전 특성곡선과 '용해 기간별 운전점 표'를 넣어 저전압·대전류가 언제 왜 필요한지 보여 준다. → 동일 주제 139-4-3·130-3-3·118-2-4 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "용해 기간별 탭 선택(천공·주용해·평탕)의 전압/전류 경향과 RE 식은 교재의 운전 패턴 설명과 대조할 것."
+ "review_notes": "UHP 분류 하한(700 kVA/t)과 아크에 의한 탕 교반 효과는 공개 자료로 확인하지 못함 — 교재 대조 필요."
 }

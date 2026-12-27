@@ -1,0 +1,86 @@
+{
+ "id": "130-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "1600℃·1 atm 용강의 수소 용해도는 약 25 ppm",
+   "v": "ok",
+   "why": "자료의 액상 용해도 식으로 계산",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "IspatGuru",
+   "calc": "log K = −1900/1873+2.423 = 1.409 → 25.6 ppm"
+  },
+  {
+   "claim": "고상에서 수소 용해도는 γ가 α보다 크다",
+   "v": "ok",
+   "why": "α·γ 용해도 식을 비교",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "IspatGuru",
+   "calc": "상수 1.628은 같고 −1182/T(γ) > −1418/T(α)이므로 γ가 큼"
+  },
+  {
+   "claim": "과포화 수소가 모여 큰 내부 압력으로 균열을 만든다",
+   "v": "ok",
+   "why": "수소 분자가 되며 생기는 압력을 주요 요인으로 설명",
+   "url": "https://koreascience.kr/article/JAKO202028959353896.pdf",
+   "src": "한국산학기술학회논문지"
+  },
+  {
+   "claim": "백점은 냉각 중 약 200~250℃ 이하에서 주로 생긴다",
+   "v": "fix",
+   "was": "약 200℃ 이하",
+   "why": "단조품 온도가 약 250℃ 이하일 때 많이 생긴다고 설명",
+   "url": "https://koreascience.kr/article/JAKO202028959353896.pdf",
+   "src": "한국산학기술학회논문지"
+  },
+  {
+   "claim": "개재물 계면·입계·기공이 수소 집적 자리이다",
+   "v": "ok",
+   "why": "기공·미세 균열·입계·MnS 계면으로의 집적을 설명",
+   "url": "https://koreascience.kr/article/JAKO202028959353896.pdf",
+   "src": "한국산학기술학회논문지"
+  },
+  {
+   "claim": "Ni 함유 합금강과 대단면재가 백점에 민감하다",
+   "v": "ok",
+   "why": "Ni 함유 강의 민감성과 대형 단조품의 별도 처리 필요를 설명",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탈수소 열처리는 약 650℃에서 장시간 유지한다",
+   "v": "ok",
+   "why": "대형 단조품을 서냉 후 650℃에서 유지한다고 설명",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "진공 처리로 수소를 2 ppm 이하로 낮춘다",
+   "v": "ok",
+   "why": "규격과 진공 처리 수준을 2 ppm 미만으로 제시",
+   "url": "https://patents.google.com/patent/US4869749A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "단면이 2배면 탈수소 시간은 약 4배",
+   "v": "ok",
+   "why": "수소 방출 시간이 두께 제곱에 비례",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "IspatGuru",
+   "calc": "t ∝ x² → 2² = 4"
+  },
+  {
+   "claim": "백점의 기구는 내압설이 일반적이나 정확한 기구는 논의 중이다",
+   "v": "fix",
+   "was": "내압을 확정 기구로 서술",
+   "why": "대형 잉곳 논문이 기구에 대한 논란이 남아 있다고 밝힘",
+   "url": "https://library.e.abb.com/public/8374eb181aba4555a95811a82c6a568a/Hydrogen%20Control%20of%20Large%20Bottom-Poured%20Forging%20Ingots%20at%20Ellwood%20Quality%20Steels%20with%20LF-EMS.pdf",
+   "src": "ABB / Ellwood"
+  },
+  {
+   "claim": "파단면의 은백색 원형 반점이 수 mm~수십 mm이다",
+   "v": "open",
+   "why": "이번에 연 자료 본문에서 크기·색 설명을 찾지 못함 — 교재 사진 대조 필요"
+  }
+ ]
+}

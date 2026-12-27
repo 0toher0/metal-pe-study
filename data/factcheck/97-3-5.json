@@ -1,0 +1,79 @@
+{
+ "id": "97-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "단면적 730.6 cm², 전류밀도 약 16.4 A/cm²",
+   "v": "ok",
+   "why": "손계산 일치",
+   "calc": "π×30.5²/4 = 730.62, 12,000/730.62 = 16.42"
+  },
+  {
+   "claim": "현재 전류를 약 9.6% 늘리면 상한에 닿는다",
+   "v": "fix",
+   "was": "전류 증대 여유 약 9%",
+   "why": "상한 대비 비율(91%)과 증대 여유를 혼동",
+   "calc": "18×730.62 = 13,151 A, 13,151/12,000 = 1.096"
+  },
+  {
+   "claim": "허용 전류 약 8,770~13,150 A, 적정 지름 약 291~357 mm",
+   "v": "ok",
+   "why": "손계산 일치",
+   "calc": "12×730.62=8,767; √(4×12,000/(18π))=29.1 cm; √(4×12,000/(12π))=35.7 cm"
+  },
+  {
+   "claim": "12,000 A는 300 mm급 일반(RP) 전극의 허용 범위 안이다",
+   "v": "ok",
+   "why": "제원표에 RP 300 mm는 10,000~13,000 A, 14~18 A/cm²",
+   "url": "https://lyyanjun.en.made-in-china.com/product/EvwnLNoZkyRk/China-RP-Graphite-Electrode-300mm.html",
+   "src": "RP·HP·UHP 흑연전극 지름별 허용 전류·전류밀도 표 (제조사)"
+  },
+  {
+   "claim": "전류밀도가 지나치면 전극이 과열되어 심하게 산화한다",
+   "v": "ok",
+   "why": "지름은 공급 전류에 맞춰야 하며 과대 전류밀도에서 가열·산화가 심해진다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture15/15_4.htm",
+   "src": "Steelmaking Lecture 15: Electrode of electric arc furnace (NPTEL)"
+  },
+  {
+   "claim": "전극이 필요 이상으로 굵으면 산화 표면이 늘고 전력 소비도 증가한다",
+   "v": "fix",
+   "was": "굵을 때의 불이익에 전력 소비 증가가 빠짐",
+   "why": "지름이 커지면 전력 소비가 늘어난다고 명시",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture15/15_4.htm",
+   "src": "Steelmaking Lecture 15: Electrode of electric arc furnace (NPTEL)"
+  },
+  {
+   "claim": "연속 소모는 선단 승화와 측면 산화, 불연속 소모는 절손·탈락",
+   "v": "ok",
+   "why": "두 범주와 세부 기구가 그대로 나옴",
+   "url": "https://www.dkg.de/Vortraege%20-%20AKK%20Veranstaltungen/2013-_-2rd_polnisch_deutsches_symposium/abstract_migas_aspects-of-graphite-applications.pdf",
+   "src": "Aspects of graphite applications — 전극 소모 기구 (2013, DKG 심포지엄)"
+  },
+  {
+   "claim": "지름이 클수록 열충격에 불리하다",
+   "v": "ok",
+   "why": "파괴역학식에서 견디는 온도차가 두께의 제곱근에 반비례",
+   "url": "https://en.wikipedia.org/wiki/Thermal_shock",
+   "src": "Wikipedia — Thermal shock",
+   "calc": "ΔT = A·KIc/(E·α·√(πH)) → H가 커지면 ΔT 감소"
+  },
+  {
+   "claim": "접속부 접촉 불량은 니플 과열과 조기 파손으로 이어진다",
+   "v": "ok",
+   "why": "조임 불량 시 전류가 니플로 몰려 과부하가 된다고 설명",
+   "url": "https://etheses.durham.ac.uk/id/eprint/7050/1/7050_4232.PDF",
+   "src": "Stress analysis of graphite electrodes for arc furnaces (Durham University 학위논문)"
+  },
+  {
+   "claim": "전극을 굵게 하면 아크 안정성·노 내 공간이 나빠진다",
+   "v": "open",
+   "why": "직접 설명한 공개 자료를 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "상한의 80~90% 이내로 여유를 둔다",
+   "v": "open",
+   "why": "관행적 표현이며 수치 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

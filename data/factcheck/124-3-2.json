@@ -1,0 +1,76 @@
+{
+ "id": "124-3-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "냉각판은 철피를 관통해 내화물 속을 깊이 냉각하고 내화물을 지지한다",
+   "v": "ok",
+   "why": "삽입 깊이를 따라 냉각하며 라이닝을 기계적으로 지지한다고 설명됨",
+   "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+   "src": "Important Aspects of Design of Blast Furnace and Associated Ancillary Equipments (IspatGuru)"
+  },
+  {
+   "claim": "냉각판은 누수 시 비교적 쉽게 교체할 수 있다",
+   "v": "ok",
+   "why": "전통적 볼트 고정형은 교체가 쉽고, 용접 고정형은 교체는 오래 걸리나 가스 밀봉이 좋음",
+   "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+   "src": "Important Aspects of Design of Blast Furnace and Associated Ancillary Equipments (IspatGuru)"
+  },
+  {
+   "claim": "냉각판 재질은 주로 고전도 주조 구리, 조밀 배치 예는 상하 350~400 mm·원주 600 mm",
+   "v": "fix",
+   "was": "구리(주조·압연) 판, 간격 수치 없음",
+   "why": "대표 재질은 주조 구리로 확인. 조밀 배치 간격을 보탬",
+   "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+   "src": "Important Aspects of Design of Blast Furnace and Associated Ancillary Equipments (IspatGuru)"
+  },
+  {
+   "claim": "스테이브 재질은 구상흑연주철 또는 구리, 전면 리브에 내화물 삽입",
+   "v": "ok",
+   "why": "고열부하부는 구상흑연주철, 최근 구리. 보시·노복·샤프트는 리브형",
+   "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+   "src": "Important Aspects of Design of Blast Furnace and Associated Ancillary Equipments (IspatGuru)"
+  },
+  {
+   "claim": "스테이브는 철피 전면을 덮어 냉각한다",
+   "v": "ok",
+   "why": "냉각판의 한계 때문에 전면 냉각이 되는 주철 스테이브로 바뀌었다고 설명됨",
+   "url": "https://www.primetals.com/en/metals-magazine/the-next-generation-copper-staves",
+   "src": "The Next-Generation Copper Staves (2019, Primetals Metals Magazine)"
+  },
+  {
+   "claim": "주철 스테이브로 평균 노체 수명이 5~7년에서 15~16년으로 늘었다",
+   "v": "ok",
+   "why": "제조사 기술 보고서 수치. 20년 이상은 구리 스테이브로 대응",
+   "url": "https://www.eng.nipponsteel.com/files_publish/page/158/vol08_02_en.pdf",
+   "src": "Long Life Copper Stave for Blast Furnace (Nippon Steel & Sumikin Engineering Technical Report Vol.8)"
+  },
+  {
+   "claim": "구리 스테이브는 벽면에 반용융물이 굳은 단열층을 만들어 스스로 보호한다",
+   "v": "ok",
+   "why": "높은 냉각능으로 전면에 단열층을 형성한다고 설명됨",
+   "url": "https://www.eng.nipponsteel.com/files_publish/page/158/vol08_02_en.pdf",
+   "src": "Long Life Copper Stave for Blast Furnace (Nippon Steel & Sumikin Engineering Technical Report Vol.8)"
+  },
+  {
+   "claim": "구리 스테이브는 마모·변형이 문제이며 리브로 장입물 정체층을 만들어 줄인다",
+   "v": "fix",
+   "was": "구리 스테이브의 문제점이 빠져 있었음",
+   "why": "리브를 둔 마모 저감 사례 확인, 문제점 표에 추가",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/123-19.pdf",
+   "src": "고로 설비 기술 — 구리 스테이브·냉각판 (2020, Nippon Steel Technical Report No.123)"
+  },
+  {
+   "claim": "라이닝이 침식되면 스테이브·냉각판 끝이 노출되어 강하가 흐트러진다",
+   "v": "ok",
+   "why": "내벽 형상 손상 시 느린 강하 영역과 부착물이 생긴다고 설명됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/31/5/31_5_515/_pdf",
+   "src": "Influence of Inner Wall Profile on Descending and Melting Behavior of Burden in Blast Furnace (1991, ISIJ International)"
+  },
+  {
+   "claim": "스테이브의 철피 개구부가 냉각판보다 적고 노내 교체가 어렵다는 비교",
+   "v": "open",
+   "why": "일반적 설명이나 두 방식을 직접 비교한 공개 문장을 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

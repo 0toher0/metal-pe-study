@@ -1,0 +1,61 @@
+{
+ "id": "130-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "TiC 융점 약 3,157℃, TiN 약 2,950℃",
+   "v": "ok",
+   "why": "물성표에서 확인해 수치를 구체화",
+   "url": "https://www.ispatguru.com/protection-of-blast-furnace-hearth-lining-by-the-addition-of-tio2/",
+   "src": "Protection of Blast Furnace Hearth Lining by the Addition of TiO2 (IspatGuru)"
+  },
+  {
+   "claim": "Ti(C,N)는 노저·노벽의 온도가 낮은 손상부에 석출해 내화물을 보호한다",
+   "v": "ok",
+   "why": "온도가 내려가면 용해도가 줄어 석출한다고 설명됨",
+   "url": "https://www.ispatguru.com/protection-of-blast-furnace-hearth-lining-by-the-addition-of-tio2/",
+   "src": "Protection of Blast Furnace Hearth Lining by the Addition of TiO2 (IspatGuru)"
+  },
+  {
+   "claim": "용선 Si가 높을수록 용선 쪽 Ti도 많아진다",
+   "v": "ok",
+   "why": "Si와 슬래그 염기도가 높을수록 Ti/TiO2 분배가 커짐",
+   "url": "https://www.ispatguru.com/protection-of-blast-furnace-hearth-lining-by-the-addition-of-tio2/",
+   "src": "Protection of Blast Furnace Hearth Lining by the Addition of TiO2 (IspatGuru)"
+  },
+  {
+   "claim": "Ti 관리에서 염기도를 과도하게 올리지 않는다",
+   "v": "fix",
+   "was": "슬래그 염기도·MgO로 유동성을 보정한다",
+   "why": "염기도를 높이면 Ti 환원이 촉진되므로 오해를 막도록 고침",
+   "url": "https://www.ispatguru.com/protection-of-blast-furnace-hearth-lining-by-the-addition-of-tio2/",
+   "src": "Protection of Blast Furnace Hearth Lining by the Addition of TiO2 (IspatGuru)"
+  },
+  {
+   "claim": "슬래그 증점의 주원인은 환원으로 생긴 Ti(C,N) 고체 입자다",
+   "v": "fix",
+   "was": "Ti(C,N) 분산·TiO2 환원으로 증점·거품화",
+   "why": "Ti(C,N)가 늘수록 점도가 오르고 TiO2 자체는 고온 점도를 낮춤. 원인을 분명히 함",
+   "url": "https://mdpi.com/2075-4701/9/4/395",
+   "src": "The Effect of Titanium Carbonitride on the Viscosity of High-Titanium-Type Blast Furnace Slag (2019, Metals)"
+  },
+  {
+   "claim": "Ti 과다 시 슬래그-용선 분리가 어렵고 노상 용적이 준다",
+   "v": "ok",
+   "why": "고농도에서 슬래그가 굳고 노상 퇴적층이 두꺼워짐",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "(TiO2) + 2[C] = [Ti] + 2CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Ti1 O2 C2 = 우 Ti1 + C2 O2"
+  },
+  {
+   "claim": "전로에서의 Ti 거동과 래들 지금 부착 증가",
+   "v": "open",
+   "why": "공개 자료에서 직접 근거를 찾지 못함. 슬로핑 경향 문구는 삭제함 — 교재 대조 필요"
+  }
+ ]
+}

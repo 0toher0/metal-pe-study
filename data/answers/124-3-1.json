@@ -2,8 +2,8 @@
  "id": "124-3-1",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "- [C] + ½O2(g) = CO(g)  (직접 산화 — 화점)\n- [C] + [O] = CO(g)  (용존 산소에 의한 탈탄)\n- [C] + (FeO) = [Fe] + CO(g)  (슬래그 FeO에 의한 탈탄 — 슬래그/메탈 계면·액적)\n- (참고) [C] + CO2(g) = 2CO(g)\n- C–O 평형: [%C]·[%O] = m·P_CO, m ≈ 0.002~0.0025 (1,600℃, P_CO = 1 atm 부근)\n\n**CO 기포 핵생성 조건**\n- 기포 내부 압력 P_CO ≥ P_a + ρ·g·h + 2σ/r\n  (P_a: 분위기압, ρgh: 정압, σ: 용강 표면장력 약 1.5~1.9 N/m, r: 기포 반경)\n- 예: r = 1 μm면 2σ/r ≈ 3 MPa(약 30기압) → 용강 내부의 균일 핵생성은 사실상 불가\n- 따라서 탈탄은 **기존 기체상(화점·기포·액적 표면)이나 고체 표면(내화물 기공)에서의 불균일 핵생성**으로 진행된다."
+   "body": "- [C] + ½O2(g) = CO(g)  (직접 산화 — 화점)\n- [C] + [O] = CO(g)  (용존 산소에 의한 탈탄)\n- [C] + (FeO) = [Fe] + CO(g)  (슬래그 FeO에 의한 탈탄 — 슬래그/메탈 계면·액적)\n- (참고) [C] + CO2(g) = 2CO(g)\n- C–O 평형: [%C]·[%O] = m·P_CO, m ≈ 0.002~0.0025 (1,600℃, P_CO = 1 atm 부근)\n\n**CO 기포 핵생성 조건**\n- 기포 내부 압력 P_CO ≥ P_a + ρ·g·h + 2σ/r\n  (P_a: 분위기압, ρgh: 정압, σ: 용강 표면장력 약 1.5~1.9 N/m, r: 기포 반경)\n- 예: r = 1 μm면 2σ/r ≈ 3~4 MPa(약 30~38기압) → 용강 내부의 균일 핵생성은 사실상 불가\n- 따라서 탈탄은 **기존 기체상(화점·기포·액적 표면)이나 고체 표면(내화물 기공)에서의 불균일 핵생성**으로 진행된다."
   },
   {
    "h": "3. 본론 — 탈탄이 일어나는 노내 위치",
-   "body": "```\n            ║║ O2 랜스\n    ┌───────║║─────────┐\n    │  ② 슬래그–가스–금속액적 에멀전   │\n    │   ·  ·○ ·  ·○ (금속액적 탈탄)   │\n    │~~~~~~~~~ ① 화점 ~~~~~~~ ③ 슬래그/메탈 계면 ~~│\n    │   ○       ④ 욕 내부 CO 기포      │\n    │  ○ ⑤ 노벽·노저 내화물 표면       │\n    │      ○ ○ ⑥ 저취 가스 기포 표면   │\n    └─────────▲───▲──────────┘\n             저취 Ar/N2 (복합취련)\n```\n\n| 위치 | 반응 | 특징·기여 |\n|---|---|---|\n| ① 화점(hot spot, 제트 충돌부) | [C] + ½O2 = CO, Fe 산화 | 약 2,000℃ 이상 고온, 산소 직접 공급. 초기·중기 주요 반응대 |\n| ② 에멀전 중 금속액적 | [C] + (FeO) = CO, [C] + [O] = CO | 제트가 튀긴 액적이 슬래그 속에 분산 — 계면적이 매우 커 중기 탈탄의 상당 부분 담당(유력 견해) |\n| ③ 슬래그/메탈 계면(욕면) | [C] + (FeO) = [Fe] + CO | 슬래그 (FeO) 농도에 좌우, 말기 (FeO) 증가 시 기여↑ |\n| ④ 용강 욕 내부(기존 기포) | [C] + [O] = CO (기포로 확산) | 과포화된 [O]·[C]가 기존 기포에 CO로 방출 |\n| ⑤ 노벽·노저 내화물 표면 | [C] + [O] = CO | 내화물 기공·요철이 핵생성 자리 |\n| ⑥ 저취 가스 기포 표면(복합취련) | [C] + [O] = CO | Ar/N2 기포 내 P_CO≈0 → 저C 말기 탈탄에 유리 |\n\n**취련 단계별 주 반응 위치**\n- 초기: 화점(Si·Mn 산화와 경쟁)\n- 중기: 화점 + 에멀전 중 금속액적(탈탄 최대)\n- 말기: 슬래그/메탈 계면·저취 기포 표면(C 물질이동 율속)"
+   "body": "```\n            ║║ O2 랜스\n    ┌───────║║─────────┐\n    │  ② 슬래그–가스–금속액적 에멀전   │\n    │   ·  ·○ ·  ·○ (금속액적 탈탄)   │\n    │~~~~~~~~~ ① 화점 ~~~~~~~ ③ 슬래그/메탈 계면 ~~│\n    │   ○       ④ 욕 내부 CO 기포      │\n    │  ○ ⑤ 노벽·노저 내화물 표면       │\n    │      ○ ○ ⑥ 저취 가스 기포 표면   │\n    └─────────▲───▲──────────┘\n             저취 Ar/N2 (복합취련)\n```\n\n| 위치 | 반응 | 특징·기여 |\n|---|---|---|\n| ① 화점(hot spot, 제트 충돌부) | [C] + ½O2 = CO, Fe 산화 | 약 2,000℃ 이상 고온, 산소 직접 공급. 초기·중기 주요 반응대 |\n| ② 에멀전 중 금속액적 | [C] + (FeO) = [Fe] + CO, [C] + [O] = CO | 제트가 튀긴 액적이 슬래그 속에 분산 — 계면적이 매우 크고, 액적 내부에서도 CO가 생겨 부푼다(bloated droplet). 기여율은 연구마다 약 5~76%로 차이가 큼 |\n| ③ 슬래그/메탈 계면(욕면) | [C] + (FeO) = [Fe] + CO | 슬래그 (FeO) 농도에 좌우, 말기 (FeO) 증가 시 기여↑ |\n| ④ 용강 욕 내부(기존 기포) | [C] + [O] = CO (기포로 확산) | 과포화된 [O]·[C]가 기존 기포에 CO로 방출 |\n| ⑤ 노벽·노저 내화물 표면 | [C] + [O] = CO | 내화물 기공·요철이 핵생성 자리 |\n| ⑥ 저취 가스 기포 표면(복합취련) | [C] + [O] = CO | Ar/N2 기포 내 P_CO≈0 → 저C 말기 탈탄에 유리 |\n\n**취련 단계별 주 반응 위치**\n- 초기: 화점(Si·Mn 산화와 경쟁)\n- 중기: 화점 + 에멀전 중 금속액적(탈탄 최대, 두 곳의 비율은 조업·모델에 따라 다름)\n- 말기: 슬래그/메탈 계면·저취 기포 표면(C 물질이동 율속)"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -66,31 +66,93 @@
  ],
  "theories": [
   {
-   "name": "CO 기포의 불균일 핵생성",
-   "summary": "균일 핵생성은 큰 과포화가 필요 → 기존 계면에서 핵생성. 탈탄 위치를 설명하는 근거.",
+   "name": "화점과 에멀전의 탈탄",
+   "summary": "산소 제트가 부딪히는 화점과 슬래그 속에 흩어진 금속액적이 두 주요 반응 위치다. 두 곳의 비율은 연구마다 크게 다르므로 한쪽이 대부분이라고 단정하지 않는다.",
    "links": [
     {
-     "title": "Wikipedia — Nucleation",
-     "url": "https://en.wikipedia.org/wiki/Nucleation",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Study on Decarburization Behavior in BOF Steelmaking Based on Multi-Zone Reaction Mechanism (2025, Materials)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12526458/",
+     "source": "PubMed Central",
+     "verified": "2026-12-27",
+     "why": "반응대별 탈탄 기여율과 선행연구 비교"
+    },
+    {
+     "title": "Evaporation Phenomena at the Hot Spot of Oxygen Jet in BOF Process (1988, 철과강)",
+     "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/74/5/74_5_831/_article",
+     "source": "J-STAGE 일본철강협회",
+     "verified": "2026-12-27",
+     "why": "화점 온도와 철 증발"
+    },
+    {
+     "title": "Decarburization of Bloated Droplets 초록 (McMaster 대학)",
+     "url": "https://experts.mcmaster.ca/scholarly-works/2139971",
+     "source": "McMaster University",
+     "verified": "2026-12-27",
+     "why": "부푼 액적의 외부·내부 탈탄 3단계"
     }
    ]
   },
   {
-   "name": "전로 취련과 에멀전",
-   "summary": "상취 전로의 제트·슬래그 형성·취련 거동.",
+   "name": "CO 기포 생성과 압력",
+   "summary": "CO 기포는 대기압, 용강 정압, 표면장력에 의한 압력을 이겨야 생긴다. 깊은 곳일수록 P_CO가 커져 불리하므로 기존 계면과 저취 기포가 반응 자리가 된다.",
    "links": [
     {
-     "title": "Wikipedia — Basic oxygen steelmaking",
-     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Steelmaking Lecture 7: Oxidation of Carbon (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_4.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "CO 생성 위치와 P_CO의 관계"
+    },
+    {
+     "title": "Prediction of the Optimum Bubble Size for Inclusion Removal from Molten Steel by Flotation (1996, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/1/36_1_7/_pdf",
+     "source": "J-STAGE ISIJ International",
+     "verified": "2026-12-27",
+     "why": "용강 표면장력 등 물성값"
+    }
+   ]
+  },
+  {
+   "name": "랜스 높이와 반응 위치",
+   "summary": "랜스를 높이면 제트가 얕게 퍼져 철·규소 산화와 슬래그 형성이 우세하다. 낮추면 깊이 파고들어 탈탄과 액적 분산이 활발해진다.",
+   "links": [
+    {
+     "title": "Steelmaking Lecture 12: Physico-chemical interactions (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_4.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "랜스 거리와 반응 위치·3상 분산층"
+    },
+    {
+     "title": "US5584909A Controlled foamy slag process (특허 전문)",
+     "url": "https://patents.google.com/patent/US5584909A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "랜스 높이와 FeO·포밍·슬로핑"
+    }
+   ]
+  },
+  {
+   "name": "저취 교반과 임계 탄소",
+   "summary": "바닥에서 가스를 불어 교반하면 물질이동 능력이 커져 더 낮은 탄소까지 산소 공급 율속이 유지된다. 그만큼 말기의 철 산화가 줄어든다.",
+   "links": [
+    {
+     "title": "Effect of Top and Bottom Blowing Conditions on Metallurgical Characteristics in Converter (2000, 철과강)",
+     "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/86/10/86_10_654/_article",
+     "source": "J-STAGE 일본철강협회",
+     "verified": "2026-12-27",
+     "why": "교반력이 커지면 임계 탄소가 낮아진다는 시험 결과"
+    },
+    {
+     "title": "Influence of Bath Agitation Intensity on Metallurgical Characteristics in Top and Bottom Blown Converter (1982, 철과강)",
+     "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/68/14/68_14_1946/_article",
+     "source": "J-STAGE 일본철강협회",
+     "verified": "2026-12-27",
+     "why": "상저취 전로의 산화철·산소 저하"
     }
    ]
   }
  ],
  "pitfalls": "'모두'를 요구하므로 위치를 번호로 빠짐없이 나열(화점·액적·계면·욕 내부·내화물·저취 기포)하고, 왜 그곳인지 핵생성 조건식으로 묶어 주어야 한다.",
- "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "\"에멀전 금속액적이 중기 탈탄의 큰 몫\"은 유력 견해로 표기함."
+ "books": "제강기능장 / 제철제강공학(양훈영)"
 }

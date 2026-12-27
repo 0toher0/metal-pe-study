@@ -1,0 +1,75 @@
+{
+ "id": "109-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "고로–전로 경로는 조강 1 t당 CO2 약 1.6~2.2 t을 배출한다",
+   "v": "ok",
+   "why": "범위를 확인해 '약 2 t 안팎'에 병기. 다른 자료는 2.2~2.3 t",
+   "url": "https://www.mdpi.com/2227-9717/9/2/402",
+   "src": "Process Improvements for DRI Melting in the EAF with Emphasis on Slag Operation (2021, Processes)"
+  },
+  {
+   "claim": "소결은 일관제철소에서 먼지의 가장 큰 배출원이 될 수 있고 다이옥신도 나온다",
+   "v": "fix",
+   "was": "제철소 대기오염 물질의 큰 비중",
+   "why": "비중 수치가 확인되지 않아 확인된 표현으로 고침",
+   "url": "https://www.ifc.org/content/dam/ifc/doc/2000/2007-integrated-steel-mills-ehs-guidelines-en.pdf",
+   "src": "Environmental, Health, and Safety Guidelines for Integrated Steel Mills (2007, IFC)"
+  },
+  {
+   "claim": "코크스로 폐수에는 암모니아·페놀·시안이 들어 있다",
+   "v": "fix",
+   "was": "악취, 페놀·시안 함유 폐수",
+   "why": "폐수 성분 확인, 확인하지 못한 '악취'는 비산 먼지로 바꿈",
+   "url": "https://www.ifc.org/content/dam/ifc/doc/2000/2007-integrated-steel-mills-ehs-guidelines-en.pdf",
+   "src": "Environmental, Health, and Safety Guidelines for Integrated Steel Mills (2007, IFC)"
+  },
+  {
+   "claim": "고로는 한 번 화입하면 약 15~20년 연속조업한다",
+   "v": "fix",
+   "was": "십수 년 연속조업",
+   "why": "평균 15~16년, 목표 20년 이상으로 구체화",
+   "url": "https://www.eng.nipponsteel.com/files_publish/page/158/vol08_02_en.pdf",
+   "src": "Long Life Copper Stave for Blast Furnace (Nippon Steel & Sumikin Engineering Technical Report Vol.8)"
+  },
+  {
+   "claim": "코크스용 양질의 점결탄은 자원이 한정되어 있다",
+   "v": "ok",
+   "why": "좋은 점결탄 자원이 제한되어 저품위탄 기술이 요구된다고 설명됨",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/123-25.pdf",
+   "src": "SCOPE21 코크스 제조 공정 (2020, Nippon Steel Technical Report No.123)"
+  },
+  {
+   "claim": "용융환원은 소결·코크스 공정을 생략한다",
+   "v": "ok",
+   "why": "분광·일반탄 직접 사용 공정으로 설명됨",
+   "url": "https://www.ispatguru.com/finex-process-for-liquid-iron-production/",
+   "src": "Finex Process for Liquid Iron Production (IspatGuru)"
+  },
+  {
+   "claim": "Fe2O3 + 3H2 = 2Fe + 3H2O",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Fe2 O3 H6 = 우 Fe2 + H6 O3"
+  },
+  {
+   "claim": "Fe2O3 + 3CO = 2Fe + 3CO2, 철 1 t당 이론 CO2는 약 1.18 t",
+   "v": "ok",
+   "why": "환원만으로도 CO2가 불가피함을 검산",
+   "calc": "3×44 ÷ (2×55.85) = 132 ÷ 111.7 = 1.18"
+  },
+  {
+   "claim": "해외에서는 수소 샤프트로 직접환원이 실증되고 있다",
+   "v": "ok",
+   "why": "펠릿을 수소만으로 환원한 파일럿 실증 결과 보고",
+   "url": "https://www.hybritdevelopment.se/wp-content/uploads/2024/08/hybrit-fossil-free-steel-production-ready-for-industrialisation.pdf",
+   "src": "HYBRIT: Fossil-free steel production ready for industrialisation (2024)"
+  },
+  {
+   "claim": "신공정에 고품위 광석(DR급)이 필요하다는 점과 개수 기간의 수치",
+   "v": "open",
+   "why": "이번에 연 자료에서 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

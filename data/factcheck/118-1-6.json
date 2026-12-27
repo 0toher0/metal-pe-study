@@ -1,0 +1,62 @@
+{
+ "id": "118-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "OLP법은 프랑스 IRSID가 개발했다",
+   "v": "fix",
+   "why": "개발자들이 직접 쓴 1959년 논문에서 확인",
+   "url": "https://eprints.nmlindia.org/3049/1/186-190.PDF",
+   "src": "Steelmaking by Injection of Oxygen and Lime Powder: IRSID-O.L.P. Process (1959, Trentini·Allard, 무료 PDF)",
+   "was": "프랑스 계열 개발로 모호하게 표기"
+  },
+  {
+   "claim": "OLP는 LD-AC법과 같은 방식의 프랑스 명칭이다",
+   "v": "fix",
+   "why": "보고서가 LD-AC를 프랑스에서는 OLP라 부른다고 설명",
+   "url": "https://downloads.unido.org/ot/46/84/4684109/00001-10000_01324.pdf",
+   "src": "산소 제강법 비교 보고서 ID/WG.14/59 — LD·LD-AC(OLP)·칼도·로터 (UNIDO, 무료 PDF)",
+   "was": "LD-AC법과 유사한 계열로 표기"
+  },
+  {
+   "claim": "고P 용선은 1차 취련 뒤 중간 슬래그를 배재하고 2차 취련한다",
+   "v": "fix",
+   "why": "P 1.7% 용선의 30톤 조업 예에서 확인 — 고P 대응의 핵심",
+   "url": "https://eprints.nmlindia.org/3049/1/186-190.PDF",
+   "src": "Steelmaking by Injection of Oxygen and Lime Powder: IRSID-O.L.P. Process (1959, Trentini·Allard, 무료 PDF)",
+   "was": "중간 배재 설명이 없었음"
+  },
+  {
+   "claim": "탄소가 높은 상태에서도 탈인이 진행된다",
+   "v": "ok",
+   "why": "1차 취련 끝에 C 약 0.7%, P 약 0.1%로 보고",
+   "url": "https://eprints.nmlindia.org/3049/1/186-190.PDF",
+   "src": "Steelmaking by Injection of Oxygen and Lime Powder: IRSID-O.L.P. Process (1959, Trentini·Allard, 무료 PDF)"
+  },
+  {
+   "claim": "분말 취입으로 슬로핑·비산이 줄고 형석이 필요 없다",
+   "v": "ok",
+   "why": "두 장점을 모두 명시",
+   "url": "https://eprints.nmlindia.org/3049/1/186-190.PDF",
+   "src": "Steelmaking by Injection of Oxygen and Lime Powder: IRSID-O.L.P. Process (1959, Trentini·Allard, 무료 PDF)"
+  },
+  {
+   "claim": "괴상 생석회는 2CaO·SiO2 피막 때문에 용해가 늦다",
+   "v": "ok",
+   "why": "고융점 부착층이 용해를 막는다고 설명",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "Chemistry of Steelmaking by Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "2[P] + 5(FeO) + 3(CaO) = (3CaO·P2O5) + 5Fe",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 P2 Fe5 O8 Ca3 = 우 Ca3 P2 O8 + Fe5"
+  },
+  {
+   "claim": "분체 취입에 따른 랜스 노즐 마모·막힘",
+   "v": "open",
+   "why": "일반적으로 예상되는 단점이나 공개 자료에서 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

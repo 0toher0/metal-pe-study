@@ -1,0 +1,78 @@
+{
+ "id": "124-2-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "횡크랙은 마크 골을 응력집중부로 삼아 γ 입계를 따라 간다",
+   "v": "ok",
+   "why": "본문 설명과 일치",
+   "url": "https://openaccess.city.ac.uk/id/eprint/8416/1/Hot_ductility_and_its_relationship_to_transverse_cracking_in_steels.pdf",
+   "src": "Hot ductility and its relationship to transverse cracking in steels (2004, City University London 박사논문)"
+  },
+  {
+   "claim": "표면온도가 700~900℃일 때 교정하면 횡크랙이 생기기 쉽다",
+   "v": "ok",
+   "why": "본문의 위험 온도 범위와 일치",
+   "url": "https://orbi.uliege.be/bitstream/2268/16027/1/Finite%20element%20study%20of%20the%20effect%20of%20some%20local%20defects%20on%20the%20risk%20of%20transverse%20cracking%20in%20continuous%20casting%20of%20steel%20slabs%20%282007%29%20%28OCR%29.pdf",
+   "src": "Finite element study of the effect of some local defects on the risk of transverse cracking (2007, Univ. Liège)"
+  },
+  {
+   "claim": "t_N=(60/(π·f))·cos⁻¹(V_c/(π·s·f))",
+   "v": "ok",
+   "why": "논문 식과 같은 형태. 수치 예 검산",
+   "url": "http://journals.pan.pl/Content/86318/PDF/10172%20Volume%2057%20Issue%201-49%20paper.pdf.pdf",
+   "src": "The Influence of the Near-Meniscus Zone in Continuous Casting Mold on the Surface Quality of the Continuous Casting Ingots (2012, AMM)",
+   "calc": "f=120,s=8: 0.185초 / f=200,s=6: 0.119초"
+  },
+  {
+   "claim": "t_N이 길수록 오실레이션 마크가 깊어진다",
+   "v": "ok",
+   "why": "0.100초→0.28 mm, 0.088초→0.13 mm 실측 비교도 있음",
+   "url": "https://journals.pan.pl//Content/91519/PDF/10172%20Volume%2061%20Issue%201-53%20paper.%20pdf.pdf",
+   "src": "주형 오실레이션 조건이 빌릿 표면품질에 미치는 영향 (2016, AMM)"
+  },
+  {
+   "claim": "비사인 파형은 t_N을 줄여 마크를 얕게 한다",
+   "v": "ok",
+   "why": "본문 설명과 일치",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/31/3/31_3_254/_pdf",
+   "src": "비사인 몰드 오실레이션과 고속 주조 윤활 (1991, ISIJ International)"
+  },
+  {
+   "claim": "포정강 C 약 0.09~0.18%",
+   "v": "fix",
+   "was": "C 약 0.08~0.16%",
+   "why": "아포정강의 균열 민감 범위로 제시된 값에 맞춤",
+   "url": "https://www.mdpi.com/2075-4701/8/12/982",
+   "src": "Effect of Carbon on the Contraction of Hypo-Peritectic Steels during Initial Solidification (2018, Metals)"
+  },
+  {
+   "claim": "P는 저탄소강 통상 함량에서 영향이 작거나 이로움. 마크 골 아래 국부 편석은 유해",
+   "v": "fix",
+   "was": "B·P 편석, [P]·[S] 저감",
+   "why": "저탄소강에서 약 0.02% P는 고온 연성을 개선한다는 보고가 많음",
+   "url": "https://openaccess.city.ac.uk/id/eprint/8416/1/Hot_ductility_and_its_relationship_to_transverse_cracking_in_steels.pdf",
+   "src": "Hot ductility and its relationship to transverse cracking in steels (2004, City University London 박사논문)"
+  },
+  {
+   "claim": "SSC: γ→α 변태온도 아래로 급랭한 뒤 복열시켜 횡크랙을 막는다",
+   "v": "fix",
+   "was": "표면 급랭으로 γ립 미세화 후 복열",
+   "why": "급랭 때 먼저 변태시키는 것이 핵심이라 순서를 고침",
+   "url": "https://www.nipponsteel.com/tech/report/pdf/414-13.pdf",
+   "src": "鋳型直下急冷復熱法 SSC 등 주편 품질 기술 (일본제철 기보 414호)"
+  },
+  {
+   "claim": "Ti 첨가는 실제 조업에서 횡크랙을 줄인다(조대 TiN)",
+   "v": "ok",
+   "why": "실험실 시험은 반대 결과도 있다고 함께 나옴",
+   "url": "https://openaccess.city.ac.uk/id/eprint/8416/1/Hot_ductility_and_its_relationship_to_transverse_cracking_in_steels.pdf",
+   "src": "Hot ductility and its relationship to transverse cracking in steels (2004, City University London 박사논문)"
+  },
+  {
+   "claim": "B 편석이 횡크랙 원인이라는 주장",
+   "v": "open",
+   "why": "이번 자료에서 확인하지 못해 답안에서 뺌 — 교재 대조 필요"
+  }
+ ]
+}

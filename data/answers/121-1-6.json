@@ -2,8 +2,8 @@
  "id": "121-1-6",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -15,11 +15,11 @@
   },
   {
    "h": "3. 방법(처리별 비교표 + 흐름도)",
-   "guide": "탈Si/탈P/탈S 별 반응식·약제·설비(주상·토페도카·레이들·전로형)"
+   "guide": "탈Si/탈P/탈S별 반응식·약제·설비(주상·토페도카·레이들·전로형) + 현행·종래 흐름도"
   },
   {
    "h": "4. 현장 적용·결론",
-   "guide": "처리 순서(Si→P→S)의 이유, 온도 저하 관리"
+   "guide": "순서의 이유(탈P·탈S 조건 상반, 탈S 선행), 온도 저하 관리"
   }
  ],
  "answer": [
@@ -33,7 +33,7 @@
   },
   {
    "h": "3. 방법",
-   "body": "**(1) 처리별 반응·설비 비교**\n\n| 처리 | 대표 반응 | 약제 | 설비·방법 |\n|---|---|---|---|\n| 탈Si | [Si] + 2(FeO) = (SiO2) + 2Fe | 밀스케일·소결분(산화철), 기체 산소 | 고로 주상(출선통) 투입, 토페도카·레이들 취입 |\n| 탈P | 2[P] + 5(FeO) + 3(CaO) = (3CaO·P2O5) + 5Fe | CaO + 산화철 (+CaF2), 산소 | 토페도카·레이들 인젝션, 전로형 탈인(2기 전로 분업) |\n| 탈S | CaO + [S] = CaS + [O] / Mg + [S] = MgS | CaO, CaC2, Mg, (Na2CO3) | KR(기계교반), 분체 인젝션(토페도카·레이들) |\n\n**(2) 처리 흐름(예)**\n```\n 고로 ─▶ [주상 탈Si] ─▶ 토페도카/레이들 ─▶ [탈P] ─▶ 제재 ─▶ [탈S: KR] ─▶ 제재 ─▶ 전로\n          (Si≤약0.15%)                (저온·고FeO·고염기도)             (S≤약0.005%)\n```\n\n**(3) 처리 순서의 이유**\n- 탈Si 선행: Si가 남으면 SiO2가 생성돼 슬래그 염기도를 낮추고 산소를 먼저 소비 → 탈P 효율 저하\n- 탈P는 산화 반응(고 a_O 필요), 탈S는 환원 반응(저 a_O 필요) → 서로 상반되므로 공정을 분리하고 사이에 제재"
+   "body": "**(1) 처리별 반응·설비 비교**\n\n| 처리 | 대표 반응 | 약제 | 설비·방법 |\n|---|---|---|---|\n| 탈Si | [Si] + 2(FeO) = (SiO2) + 2Fe | 밀스케일·소결분(산화철), 기체 산소 | 고로 주상(출선통) 투입, 토페도카·레이들 취입 |\n| 탈P | 2[P] + 5(FeO) + 3(CaO) = (3CaO·P2O5) + 5Fe | CaO + 산화철 (+CaF2), 산소 | 토페도카·레이들 인젝션, 전로형 탈인(2기 전로 분업) |\n| 탈S | CaO + [S] = CaS + [O] / Mg + [S] = MgS | CaO, CaC2, Mg, (Na2CO3) | KR(기계교반), 분체 인젝션(토페도카·레이들) |\n\n**(2) 처리 흐름(예)**\n```\n 현행 주류: 고로 ─▶ (필요 시 탈Si) ─▶ [탈S: KR·인젝션] ─▶ 제재 ─▶ [전로형 탈P] ─▶ 탈탄 전로\n                                 (S≤약0.005%)            (저온·고 a_O)\n 종래     : 고로 ─▶ [주상 탈Si] ─▶ 토페도카/레이들 [탈P, 탈S는 동시 또는 직후] ─▶ 제재 ─▶ 전로\n                   (Si≤약0.15%)\n```\n\n**(3) 처리 순서의 이유**\n- (인젝션 탈P 시) 탈Si 선행: Si가 남으면 SiO2가 생성돼 슬래그 염기도를 낮추고 산소를 먼저 소비 → 탈P 효율 저하\n- 탈P는 산화 반응(고 a_O 필요), 탈S는 환원 반응(저 a_O 필요) → 서로 상반되므로 공정을 분리하고 사이에 제재. 현재는 탈S를 탈P 앞에서 끝내는 방식이 주류"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -50,42 +50,65 @@
  ],
  "theories": [
   {
-   "name": "용선 탈인 슬래그 상평형",
-   "summary": "CaO–SiO2–FeO–P2O5계 슬래그에서 인이 고상(2CaO·SiO2–3CaO·P2O5 고용체)으로 농축되는 원리 — 저온·고FeO 탈인의 근거.",
+   "name": "예비처리 공정의 발전",
+   "summary": "탈S와 탈P의 조건이 상반되어 탈S를 앞에 두고, 탈P는 전로형으로 옮겨 간 과정을 설명한다. 형석을 쓰지 않는 조업의 배경도 있다.",
    "links": [
     {
-     "title": "Phase Equilibrium for the CaO–SiO2–FeO–5mass%P2O5–5mass%Al2O3 System for Dephosphorization of Hot Metal Pretreatment (ISIJ International, 2013, 무료 PDF)",
+     "title": "Improvement of Flux Reaction Efficiency in Steel Refining (2015, 신일철주금 기보 109호, 무료 PDF)",
+     "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+     "source": "Nippon Steel Technical Report",
+     "verified": "2026-12-27",
+     "why": "탈S 선행, SRP·LD-ORP·MURC, F-free"
+    },
+    {
+     "title": "Progress and Future Prospects of Steelmaking Technology (2020, 일본제철 기보 124호, 무료 PDF)",
+     "url": "https://www.nipponsteel.com/en/tech/report/pdf/124-03.pdf",
+     "source": "Nippon Steel Technical Report",
+     "verified": "2026-12-27",
+     "why": "현재 설비 구성과 슬래그 재활용"
+    }
+   ]
+  },
+  {
+   "name": "처리별 방법",
+   "summary": "주상·토페도카·레이들·전로에서의 탈Si·탈P·탈S 방법과 온도 변화를 비교한다.",
+   "links": [
+    {
+     "title": "Pre-treatment of Hot Metal (IspatGuru)",
+     "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "방법별 약제·온도 변화·효과"
+    }
+   ]
+  },
+  {
+   "name": "용선 탈인 슬래그 상평형",
+   "summary": "P는 2CaO·SiO2–3CaO·P2O5 고용체로 농축된다. FeO와 CaO를 함께 확보해야 하는 이유다.",
+   "links": [
+    {
+     "title": "Phase Equilibrium for CaO–SiO2–FeO–P2O5–Al2O3 System (2013, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/8/53_1381/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "P의 고용체 농축"
     }
    ]
   },
   {
    "name": "탈황 반응",
-   "summary": "CaO·CaC2·Mg 탈황은 환원 반응으로 저 a_O의 용선 단계가 유리.",
+   "summary": "탈황은 산소를 내놓는 환원 반응이다. 산소가 적은 용선 단계가 유리한 근거를 식으로 확인한다.",
    "links": [
     {
-     "title": "Wikipedia — Desulfurization",
-     "url": "https://en.wikipedia.org/wiki/Desulfurization",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "전로 제강과 예비처리",
-   "summary": "BOF 공정에서 용선 예비처리(외부 탈황 등)의 위치.",
-   "links": [
-    {
-     "title": "Wikipedia — Basic oxygen steelmaking",
-     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "용선 예비처리 — 탈황·탈인 조건 (NPTEL 강의 11-3)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture11/11_3.html",
+     "source": "NPTEL (인도 공과대학 공개강의)",
+     "verified": "2026-12-27",
+     "why": "탈황·탈인 최적 조건"
     }
    ]
   }
  ],
- "pitfalls": "목적만 쓰고 방법(반응식·설비)을 빠뜨리기 쉽다. 탈Si→탈P→탈S 순서와 그 이유(산화/환원 상반)를 쓰면 가점.",
+ "pitfalls": "목적만 쓰고 방법(반응식·설비)을 빠뜨리기 쉽다. 순서는 종래(탈Si→탈P→탈S)와 현행(탈S→전로형 탈P)을 나누고 그 이유(산화/환원 상반)를 쓰면 가점.",
  "books": "제강기능장 / 제철제강공학(양훈영)"
 }

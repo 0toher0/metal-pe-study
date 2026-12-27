@@ -1,0 +1,67 @@
+{
+ "id": "106-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "SMP는 신일본제철이 1983년에 도입했고 탈규를 탈린·탈탄과 분리한 것이 핵심",
+   "v": "ok",
+   "why": "본문에 도입 연도와 분리 개념이 나옴(답안에 추가)",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "Pre-treatment of Hot Metal (IspatGuru)"
+  },
+  {
+   "claim": "용선 Si 0.15%에서 슬래그량이 기존의 약 절반",
+   "v": "ok",
+   "why": "본문에 같은 수치로 보고됨(답안에 추가)",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "Pre-treatment of Hot Metal (IspatGuru)"
+  },
+  {
+   "claim": "탈Si·탈P는 산화성, 탈S는 환원성 조건으로 나누며 순서는 제철소마다 다름",
+   "v": "fix",
+   "was": "탈Si → 탈P → 탈S 순서, \"저온·환원성 활용\"으로 묶음",
+   "why": "탈린은 산화성 조건이 필요하고, ZSP는 탈규 → 탈황 → 탈린 순서라 고정 순서가 아님",
+   "url": "https://www.totalmateria.com/articles/more-metal-less-waste-the-zero-slag-process/",
+   "src": "More Metal, Less Waste: The Zero Slag Process (Total Materia)"
+  },
+  {
+   "claim": "탈린은 저온·고산소, 탈황은 고온·저산소에서 유리해 조건이 반대",
+   "v": "ok",
+   "why": "단계별 조건 설명과 일치",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+   "src": "제강 정련 플럭스 효율 향상과 슬래그 저감 기술 (Nippon Steel & Sumitomo Metal Technical Report No.109, 무료 PDF)"
+  },
+  {
+   "claim": "탈린은 용선 Si가 약 0.15% 미만일 때 진행",
+   "v": "ok",
+   "why": "본문 설명·조건 표에 나옴(답안에 추가)",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "Pre-treatment of Hot Metal (IspatGuru)"
+  },
+  {
+   "claim": "2[P] + 5(FeO) + 3(CaO) = (3CaO·P2O5) + 5Fe",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "P 2=2, Fe 5=5, Ca 3=3, O 5+3=8=3+5"
+  },
+  {
+   "claim": "슬래그가 줄면 철 실수율과 종점 적중률이 좋아지고 Mn광석 환원에 유리",
+   "v": "ok",
+   "why": "NKK ZSP 실적 설명에 같은 효과가 나옴",
+   "url": "https://www.totalmateria.com/articles/more-metal-less-waste-the-zero-slag-process/",
+   "src": "More Metal, Less Waste: The Zero Slag Process (Total Materia)"
+  },
+  {
+   "claim": "예비처리 때문에 전로 열 여유가 줄어 고철 장입비가 제한됨",
+   "v": "ok",
+   "why": "탈탄로의 열 여유가 낮아 고철비가 제한된다고 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+   "src": "제강 정련 플럭스 효율 향상과 슬래그 저감 기술 (Nippon Steel & Sumitomo Metal Technical Report No.109, 무료 PDF)"
+  },
+  {
+   "claim": "용선 예비처리 온도 약 1,300~1,400℃",
+   "v": "open",
+   "why": "1,400℃(1673 K)를 쓴 논문은 확인했으나 하한은 공개 자료에서 못 찾음 — 교재 대조"
+  }
+ ]
+}

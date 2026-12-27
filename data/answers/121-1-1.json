@@ -2,8 +2,8 @@
  "id": "121-1-1",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-15",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -33,11 +33,11 @@
   },
   {
    "h": "3. 시험 방법·판정",
-   "body": "**(1) 시험 절차**\n| 단계 | 내용 |\n|---|---|\n| ① 시편 준비 | 단면을 절단·연마, 기름·녹 제거 |\n| ② 인화지 처리 | 브로마이드 인화지를 묽은 황산(통상 수 % 농도)에 수 분 담금 |\n| ③ 밀착 | 감광면을 시험면에 밀착, 기포 제거 후 수 분 유지 |\n| ④ 정착·수세 | 인화지를 떼어 정착액(티오황산나트륨)으로 정착 → 수세·건조 |\n| ⑤ 판정 | 반점의 위치·형상으로 편석 분류 |\n\n**(2) 편석 분류(판정 예)**\n| 분류 | 모양 |\n|---|---|\n| 정편석 | 황이 외주→중심으로 갈수록 증가 (림드강 전형) |\n| 역편석 | 외주부에 많고 중심부에 적음 |\n| 중심부 편석 | 중심부에 집중 (연주 슬래브 중심편석) |\n| 점상 편석 | 점 모양으로 산재 (킬드강 V·역V 편석 대응) |\n| 선상·주상 편석 | 가공 방향의 선·기둥 모양 |"
+   "body": "**(1) 시험 절차**\n| 단계 | 내용 |\n|---|---|\n| ① 시편 준비 | 단면을 절단·연마, 기름·녹 제거 |\n| ② 인화지 처리 | 브로마이드 인화지를 묽은 황산에 약 5분 담금 (ISO 4968: S 0.015~0.035%는 약 2 vol%, S가 더 낮으면 5~10 vol%로 진하게) |\n| ③ 밀착 | 감광면을 시험면에 밀착, 기포 제거 후 30초~10분 유지 |\n| ④ 정착·수세 | 인화지를 떼어 약 10분 수세 → 정착액(티오황산나트륨 15~20%)에 10분 이상 → 30분 이상 수세·건조 |\n| ⑤ 판정 | 반점의 위치·형상으로 편석 분류 |\n\n**(2) 편석 분류(판정 예)** — ISO 4968은 정·역·중심·분산(점상)·선상의 5종\n| 분류 | 모양 |\n|---|---|\n| 정편석 | 황이 외주→중심으로 갈수록 증가 (림드강 전형) |\n| 역편석 | 외주부에 많고 중심부에 적음 |\n| 중심부 편석 | 중심부에 집중 (연주 슬래브 중심편석) |\n| 점상 편석 | 점 모양으로 산재 (킬드강 V·역V 편석 대응) |\n| 선상·주상 편석 | 가공 방향의 선·기둥 모양 |"
   },
   {
    "h": "4. 현장 적용·결론",
-   "body": "- 연주 슬래브·블룸의 **중심편석·내부균열** 점검, 압연재의 황 편석 확인에 일상적으로 사용한다.\n- 장점: 간단·저렴·넓은 면적 일괄 관찰 / 한계: **정성적**(S 함량 정량 불가) → 정량은 화학분석·EPMA로 보완\n- 기술사 의견: 내HIC강 등 극저S강은 반점이 약해 판정이 어려우므로 경압하(soft reduction)·EMS 조업 효과는 매크로 에칭·EPMA와 병행 평가한다."
+   "body": "- 연주 슬래브·블룸의 **중심편석·내부균열** 점검, 압연재의 황 편석 확인에 일상적으로 사용한다.\n- 장점: 간단·저렴·넓은 면적 일괄 관찰 / 한계: **정성적**(S 함량 정량 불가) → 정량은 화학분석·EPMA로 보완\n- 기술사 의견: 내HIC강 등 극저S강(S 0.005% 미만)은 반점이 약해 판정이 어려우므로 경압하(soft reduction)·EMS 조업 효과는 매크로 에칭·EPMA와 병행 평가한다."
   }
  ],
  "keywords": [
@@ -50,37 +50,67 @@
  ],
  "theories": [
   {
-   "name": "황화물(MnS) 개재물",
-   "summary": "강 중 S는 Mn과 결합해 MnS로 존재 — 설퍼프린트가 검출하는 대상이며 적열취성 방지와도 연결된다.",
+   "name": "설퍼프린트(Baumann)법 표준",
+   "summary": "황산을 적신 인화지를 연마면에 붙여 황화물 분포를 옮기는 매크로 시험이다. 강의 S 함량에 맞춰 산 농도를 고르며, 정성 시험이라 S 함량을 정하지는 못한다.",
    "links": [
     {
-     "title": "Wikipedia — Manganese(II) sulfide",
-     "url": "https://en.wikipedia.org/wiki/Manganese(II)_sulfide",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "ISO/FDIS 4968 Steel — Macrographic examination by sulfur print (Baumann method) 미리보기본 (2021)",
+     "url": "https://cdn.standards.iteh.ai/samples/74322/2817541adeb74522b20fdfaf68b7a71d/ISO-FDIS-4968.pdf",
+     "source": "iTeh Standards (공개 샘플 PDF)",
+     "verified": "2026-12-27",
+     "why": "S 함량별 산 농도, 접촉 시간, 정착, 편석 분류"
+    },
+    {
+     "title": "US4643979A — Method for detecting phosphorus segregates in steel",
+     "url": "https://patents.google.com/patent/US4643979",
+     "source": "Google Patents (특허 원문)",
+     "verified": "2026-12-27",
+     "why": "극저S강에서 설퍼프린트의 한계와 대안"
+    }
+   ]
+  },
+  {
+   "name": "강 중 황화물",
+   "summary": "S는 Mn이 있으면 MnS로, 부족하면 저융점 FeS로 입계에 남아 적열취성을 일으킨다. 이 황화물이 설퍼프린트의 검출 대상이다.",
+   "links": [
+    {
+     "title": "Sulphur in Steels (IspatGuru)",
+     "url": "https://www.ispatguru.com/sulphur-in-steels/",
+     "source": "IspatGuru (제철 해설)",
+     "verified": "2026-12-27",
+     "why": "MnS·FeS와 적열취성, S의 편석"
     },
     {
      "title": "Wikipedia — Non-metallic inclusions",
      "url": "https://en.wikipedia.org/wiki/Non-metallic_inclusions",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "황화물 개재물의 분류"
     }
    ]
   },
   {
-   "name": "응고 편석",
-   "summary": "용질(S·P·C)이 응고 중 액상에 농화되어 중심·V자 편석을 만든다 — 설퍼프린트 판정 패턴의 원인.",
+   "name": "응고 편석과 중심편석",
+   "summary": "용질이 응고 중 액상에 모여 마지막에 굳는 중심부에 남는다. 연주 슬래브에서는 MnS가 중심에 무리 지어 나타난다.",
    "links": [
     {
      "title": "Wikipedia — Segregation (materials science)",
      "url": "https://en.wikipedia.org/wiki/Segregation_(materials_science)",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "편석의 기본 원리"
+    },
+    {
+     "title": "Centerline Segregation of Continuously Cast Slabs: Influence on Microstructure and Fracture Morphology (2005, J. Metals, Materials and Minerals)",
+     "url": "https://www.jmmm.material.chula.ac.th/index.php/jmmm/article/download/1340/966",
+     "source": "JMMM (출랄롱꼰대, 오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "연주 슬래브 중심편석과 MnS 군집 관찰"
     }
    ]
   }
  ],
  "pitfalls": "반응식 2단(H2S 발생 → Ag2S 생성)을 빠뜨리면 원리 점수가 날아간다. 편석 기구 자체는 118-1-9(강괴 편석) 답안 참고.",
- "review_notes": "황산 농도·밀착 시간 등 표준 조건과 편석 분류 기호(KS·JIS 규격)를 교재로 확인할 것.",
+ "review_notes": "KS·JIS의 황산 농도와 편석 분류 기호, '주상 편석' 용어는 규격 원문·교재로 확인할 것(ISO 4968의 5종에는 주상이 없음).",
  "books": "실전 금속재료 기술사"
 }

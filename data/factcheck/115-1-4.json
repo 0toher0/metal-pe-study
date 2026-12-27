@@ -1,0 +1,60 @@
+{
+ "id": "115-1-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "전로의 황 분배비는 약 4~8",
+   "v": "fix",
+   "why": "약 4~8이며 레이들은 약 300~500으로 확인",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "Chemistry of Steelmaking by Basic Oxygen Furnace (IspatGuru)",
+   "was": "통상 한 자릿수~수십 수준"
+  },
+  {
+   "claim": "전로에서 황이 늘어나는 일이 드물지 않다",
+   "v": "ok",
+   "why": "높은 산소 활동도와 고철·부원료의 S 유입을 원인으로 제시",
+   "url": "https://repository.tudelft.nl/record/uuid:896d5bfb-c46c-40a6-9ed8-037d0af66b11",
+   "src": "Sulphur removal in ironmaking and oxygen steelmaking (2017, Ironmaking & Steelmaking 초록)"
+  },
+  {
+   "claim": "탈황 슬래그가 전로에 섞이면 용강 S가 오른다",
+   "v": "ok",
+   "why": "제재가 덜 된 고S 슬래그가 전로에서 S 상승을 일으킨다고 설명",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "Materials needed for Steel Production in Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "고염기도·고온·환원성에서 황 분배비가 커진다",
+   "v": "ok",
+   "why": "슬래그-메탈 탈황의 유리한 조건으로 명시",
+   "url": "https://www.totalmateria.com/articles/control-of-sulfur-in-melts/",
+   "src": "Control of Sulfur in Melts (Total Materia)"
+  },
+  {
+   "claim": "[S] + (O²⁻) = (S²⁻) + [O]",
+   "v": "ok",
+   "why": "출처의 반응식 (1)과 같음",
+   "url": "https://www.totalmateria.com/articles/control-of-sulfur-in-melts/",
+   "src": "Control of Sulfur in Melts (Total Materia)"
+  },
+  {
+   "claim": "(CaS) + [O] = (CaO) + [S]",
+   "v": "ok",
+   "why": "탈황 반응의 역반응으로 원자 수 일치",
+   "calc": "좌 Ca1 S1 O1 = 우 Ca1 O1 S1"
+  },
+  {
+   "claim": "산소와 직접 반응해 SO2로 나가는 S는 약 10~20%",
+   "v": "ok",
+   "why": "취련 중 기화 비율로 제시",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "Chemistry of Steelmaking by Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "재취련 때 용강 S가 실제로 얼마나 오르는지",
+   "v": "open",
+   "why": "산화성 증가로 불리해지는 방향은 맞으나 상승량 자료는 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

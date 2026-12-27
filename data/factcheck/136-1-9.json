@@ -1,0 +1,68 @@
+{
+ "id": "136-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "여러 전동기와 피니언이 큰 기어를 돌리고 토크 지지대가 반력을 받는다",
+   "v": "ok",
+   "why": "특허의 경동 구동부 구조와 일치",
+   "url": "https://patents.google.com/patent/US4121481",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "취련 중 경동 전동기는 브레이크로 고정된다",
+   "v": "ok",
+   "why": "취련 중 제동 상태를 유지한다고 설명",
+   "url": "https://patents.google.com/patent/US4121481",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "경동 토크는 경동각과 노체 형상에 따라 변한다",
+   "v": "ok",
+   "why": "경동각에 따른 불균형 토크 곡선을 제시",
+   "url": "https://downloads.unido.org/ot/46/91/4691602/00001-10000_04703.pdf",
+   "src": "UNIDO"
+  },
+  {
+   "claim": "자기복원하는 노체와 비상 구동이 필요한 노체가 있다",
+   "v": "fix",
+   "was": "자기복원성 언급 없음",
+   "why": "노체 형상에 따라 브레이크를 풀 때 직립 여부가 다르다는 핵심을 보탬",
+   "url": "https://downloads.unido.org/ot/46/91/4691602/00001-10000_04703.pdf",
+   "src": "UNIDO"
+  },
+  {
+   "claim": "정적 시험은 브레이크를 건 상태에서 시험 토크를 가해 확인한다",
+   "v": "ok",
+   "why": "정적 브레이크 시험의 정의와 일치",
+   "url": "https://download.sew-eurodrive.com/download/html/31986773/en-EN/4600239796355852060811.html",
+   "src": "SEW-EURODRIVE"
+  },
+  {
+   "claim": "시험은 브레이크마다 따로 하고 위험구역을 비운다",
+   "v": "ok",
+   "why": "브레이크별로 토크를 가한다고 설명",
+   "url": "https://download.sew-eurodrive.com/download/html/31986854/en-EN/55198275723.html",
+   "src": "SEW-EURODRIVE"
+  },
+  {
+   "claim": "마모는 간극을 키우고 스프링 열화는 제동력을 떨어뜨린다",
+   "v": "ok",
+   "why": "크레인 브레이크 평가 보고서의 열화 요인과 일치",
+   "url": "https://www.hse.gov.uk/researcH/assets/docs/rr1172.pdf",
+   "src": "영국 HSE"
+  },
+  {
+   "claim": "경동 브레이크는 유지 시험과 라이닝 마모 점검을 정기적으로 한다",
+   "v": "ok",
+   "why": "전로 정비 계획의 브레이크 항목으로 제시",
+   "url": "https://ifactoryapp.com/article/bof-converter-maintenance-plan-trunnion-lining-lance",
+   "src": "iFactory"
+  },
+  {
+   "claim": "경동 브레이크의 형식(스러스터식)과 시험 주기",
+   "v": "open",
+   "why": "공개 자료에서 전로 전용 기준을 찾지 못함 — 사내 기준 대조 필요"
+  }
+ ]
+}

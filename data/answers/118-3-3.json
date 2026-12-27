@@ -2,8 +2,8 @@
  "id": "118-3-3",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -41,7 +41,7 @@
   },
   {
    "h": "3. 본론 ① 탈산반응 기구 5단계",
-   "body": "```\n ① 탈산제 용해·확산 → ② 탈산 반응(과포화 형성) → ③ 핵생성(r > r*)\n        → ④ 성장(확산·충돌응집) → ⑤ 부상분리(슬래그 흡수)\n```\n| 단계 | 내용 | 율속·지배 인자 |\n|---|---|---|\n| ① 용해·확산 | Al 괴·와이어·FeSi가 녹아 용강 중으로 퍼짐 | 융점·밀도·투입 방법, 교반 |\n| ② 탈산 반응 | [M]+[O] 화학반응, 국부 과포화 형성 | 탈산력(ΔG°), 고온에서 매우 빠름 |\n| ③ 핵생성 | 임계 크기 이상 산화물 핵 생성 | 과포화도 S, 계면에너지 σ, 불균일 사이트 |\n| ④ 성장 | 확산 성장(r² ∝ t) → 난류·Stokes 충돌 응집 | 교반 에너지, 생성물 액상/고상 |\n| ⑤ 부상분리 | Stokes 부상·기포 부착·슬래그 흡수 | r², 밀도차, 슬래그 조성, 시간 |\n\n- ①~③은 수 초 이내로 빠르고, 실제 청정도의 율속은 ④·⑤이다(교반·진정 시간이 필요한 이유)."
+   "body": "```\n ① 탈산제 용해·확산 → ② 탈산 반응(과포화 형성) → ③ 핵생성(r > r*)\n        → ④ 성장(확산·충돌응집) → ⑤ 부상분리(슬래그 흡수)\n```\n| 단계 | 내용 | 율속·지배 인자 |\n|---|---|---|\n| ① 용해·확산 | Al 괴·와이어·FeSi가 녹아 용강 중으로 퍼짐 | 융점·밀도·투입 방법, 교반 |\n| ② 탈산 반응 | [M]+[O] 화학반응, 국부 과포화 형성 | 탈산력(ΔG°), 고온에서 매우 빠름 |\n| ③ 핵생성 | 임계 크기 이상 산화물 핵 생성 | 과포화도 S, 계면에너지 σ, 불균일 사이트 |\n| ④ 성장 | 확산 성장(r² ∝ t)·오스트발트 → 브라운 → 난류·Stokes 충돌 응집 | 교반 에너지, 생성물 액상/고상 |\n| ⑤ 부상분리 | Stokes 부상·기포 부착·슬래그 흡수 | r², 밀도차, 슬래그 조성, 시간 |\n\n- ②·③(반응·핵생성)은 과포화가 생기면 매우 빠르고, ①의 균일화는 교반에 좌우된다(가스 교반 레이들 혼합시간 계산 예 약 130초). 실제 청정도의 율속은 ④·⑤이다(교반·진정 시간이 필요한 이유)."
   },
   {
    "h": "3. 본론 ② 핵생성 과정",
@@ -66,49 +66,67 @@
  ],
  "theories": [
   {
-   "name": "핵생성-성장-제거 통합 모델",
-   "summary": "가스 교반 레이들에서 탈산 개재물의 핵생성→성장→제거를 CFD로 해석 — 5단계의 근거.",
+   "name": "탈산 단계와 통합 모델",
+   "summary": "탈산은 용해·균일화, 반응, 핵생성, 성장, 제거가 이어지는 과정이다. 핵생성 직후에는 오스트발트 성장, 이후 충돌 응집이 입자를 키우고 부상·기포 부착으로 제거된다.",
    "links": [
     {
      "title": "A CFD-based Nucleation-growth-removal Model for Inclusion Behavior in a Gas-agitated Ladle during Molten Steel Deoxidation (2008, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/7/48_7_891/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "핵생성→오스트발트→충돌 성장→제거의 단계와 레이들 혼합시간 약 130초"
+    },
+    {
+     "title": "NPTEL 제강 강의 24강 — Kinetics of Deoxidation",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_5.htm",
+     "source": "NPTEL (인도 공과대학 공개강의)",
+     "verified": "2026-12-27",
+     "why": "탈산 속도론의 단계 구분과 고상·액상 생성물의 차이"
     }
    ]
   },
   {
    "name": "고전적 핵생성 이론",
-   "summary": "ΔG(r), 임계반경, 활성화 장벽, 불균일 핵생성 개념.",
+   "summary": "부피 자유에너지 이득과 계면에너지 부담이 맞서 임계반경과 장벽이 생긴다. 과포화도가 클수록 둘 다 작아지고, 기존 표면 위에서는 장벽이 f(θ)배로 줄어든다.",
    "links": [
     {
      "title": "Wikipedia — Classical nucleation theory",
      "url": "https://en.wikipedia.org/wiki/Classical_nucleation_theory",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "임계반경·장벽·불균일 핵생성 f(θ) 식"
     },
     {
-     "title": "Wikipedia — Nucleation",
-     "url": "https://en.wikipedia.org/wiki/Nucleation",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Effect of Mg Treatment on the Nucleation and Ostwald Growth of Inclusions in Fe-O-Al-Mg Melt (2020, Materials)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7435484/",
+     "source": "PMC (MDPI Materials, 오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "1600℃ Al 탈산에서 임계핵 r* = 2γV/(RT ln S)와 핵생성 속도 계산"
     }
    ]
   },
   {
-   "name": "Stokes 부상",
-   "summary": "⑤단계 부상속도 ∝ r².",
+   "name": "부상분리와 개재물 형태",
+   "summary": "부상속도는 크기의 제곱에 비례한다. 고상 알루미나는 충돌해 클러스터가 되고, Ca 처리로 액상 칼슘알루미네이트가 되면 구형으로 합체한다.",
    "links": [
     {
-     "title": "Wikipedia — Stokes' law",
-     "url": "https://en.wikipedia.org/wiki/Stokes%27_law",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "NPTEL 제강 강의 24강 — 탈산생성물의 부상과 슬래그 흡수",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_6.htm",
+     "source": "NPTEL (인도 공과대학 공개강의)",
+     "verified": "2026-12-27",
+     "why": "Stokes 부상, 과도한 교반의 한계, 슬래그 흡수"
+    },
+    {
+     "title": "Inclusions, Inclusion Engineering and Clean Steels (IspatGuru 기술 해설)",
+     "url": "https://www.ispatguru.com/inclusions-inclusion-engineering-and-clean-steels/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "핵생성·성장·합체·부상 단계와 클러스터, Ca 처리"
     }
    ]
   }
  ],
  "pitfalls": "5단계 나열 + 핵생성 '정의'만 쓰면 부족 — 문제는 '핵 생성과정'을 별도로 묻는다. ΔG(r) 식·r*·ΔG* 곡선과 균일/불균일(f(θ)) 구분, Al과 Si의 핵생성 차이를 써야 한다. → 124-1-6(5단계), 124-2-3(성장 기구)과 연계 학습.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "탈산 5단계 명칭은 교재 표현과 대조 필요."
+ "review_notes": "탈산 5단계의 명칭·구분은 교재 표현과 대조 필요(공개 강의 자료는 용해·균일화, 핵생성, 성장, 제거로 구분)."
 }

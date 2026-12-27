@@ -1,0 +1,71 @@
+{
+ "id": "130-1-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "침입형은 반경비 약 0.59 미만, 치환형은 반경 차 15% 이내",
+   "v": "ok",
+   "why": "두 규칙이 본문에 나옴",
+   "url": "https://en.wikipedia.org/wiki/Hume-Rothery_rules",
+   "src": "Wikipedia — Hume-Rothery rules"
+  },
+  {
+   "claim": "Mn의 금속반경은 약 1.27 Å, Fe 대비 약 1.02",
+   "v": "fix",
+   "was": "1.12 Å, 약 0.90",
+   "why": "금속반경 표의 값은 127 pm로 Fe와 거의 같음",
+   "url": "https://en.wikipedia.org/wiki/Atomic_radii_of_the_elements_(data_page)",
+   "src": "Wikipedia — Atomic radii of the elements (data page)",
+   "calc": "1.27/1.24 = 1.02"
+  },
+  {
+   "claim": "Fe 금속반경은 약 1.24~1.26 Å",
+   "v": "fix",
+   "was": "1.24 Å 한 값만 표기",
+   "why": "표의 값은 126 pm, BCC 격자상수 계산값은 약 1.24 Å",
+   "url": "https://en.wikipedia.org/wiki/Atomic_radii_of_the_elements_(data_page)",
+   "src": "Wikipedia — Atomic radii of the elements (data page)",
+   "calc": "√3×2.866/4 = 1.241"
+  },
+  {
+   "claim": "Ni 약 1.25, Cu 1.28 Å",
+   "v": "ok",
+   "why": "표의 금속반경 124, 128 pm와 거의 일치",
+   "url": "https://en.wikipedia.org/wiki/Atomic_radii_of_the_elements_(data_page)",
+   "src": "Wikipedia — Atomic radii of the elements (data page)"
+  },
+  {
+   "claim": "C는 반경비 약 0.62지만 침입형이다",
+   "v": "ok",
+   "why": "C·N이 침입형으로 고용된다고 나옴",
+   "url": "https://www.totalmateria.com/articles/iron-and-its-interstitial-solid-solutions/",
+   "src": "Iron and Its Interstitial Solid Solutions (Total Materia)",
+   "calc": "0.77/1.24 = 0.62"
+  },
+  {
+   "claim": "Mn·Ni는 치환형이다",
+   "v": "ok",
+   "why": "Fe 자리를 바꾸는 원소로 설명됨",
+   "url": "https://www.totalmateria.com/articles/iron-and-its-interstitial-solid-solutions/",
+   "src": "Iron and Its Interstitial Solid Solutions (Total Materia)"
+  },
+  {
+   "claim": "팔면체 틈은 FCC 0.414R, BCC 0.155R이다",
+   "v": "ok",
+   "why": "강구 모형으로 계산",
+   "calc": "FCC √2−1=0.414, BCC 2/√3−1=0.155"
+  },
+  {
+   "claim": "P는 치환 자리, H·C는 침입 자리로 다룬다",
+   "v": "ok",
+   "why": "α-Fe 입계 편석 계산에서 구분해 다룸",
+   "url": "https://arxiv.org/pdf/1310.3413",
+   "src": "Grain Boundary Segregation of Interstitial and Substitutional Impurity Atoms in Alpha-Iron (2013, JOM)"
+  },
+  {
+   "claim": "O를 침입형, S를 치환형으로 분류",
+   "v": "open",
+   "why": "둘 다 고용도가 매우 작고 책마다 표기가 다를 수 있어 교재 대조 필요"
+  }
+ ]
+}

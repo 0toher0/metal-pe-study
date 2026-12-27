@@ -2,8 +2,8 @@
  "id": "130-4-3",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) Sieverts 법칙 — 수소의 용해**\n- ½H2(g) = [H],  **[H] = K_H·√P_H2**\n- 용철의 수소 용해도는 1,600℃·P_H2 = 1 atm에서 약 25 ppm 내외이며, 온도가 높을수록 증가(흡열 용해)\n- 기상 중 P_H2를 낮추면 평형 [H]가 √에 비례해 감소\n\n**(2) 수분과의 평형(흡수원)**\n- H2O(g) = 2[H] + [O],  K = [H]²·[O] / P_H2O  →  **[H] = √(K·P_H2O / [O])**\n- 분위기 수증기 분압이 높으면 흡수, **강욕 [O]가 높을수록 평형 [H]는 낮다** → 산화성 강욕(산화기)이 탈수소에 유리\n\n**(3) 속도식**\n- −d[H]/dt = k_H·(A/V)·([H] − [H]eq)\n- A: 기포-용강 계면적(CO 발생량에 비례), k_H: 물질이동계수(교반에 비례), [H]eq: 기포 내 P_H2에 대응하는 평형값(≈0)"
+   "body": "**(1) Sieverts 법칙 — 수소의 용해**\n- ½H2(g) = [H],  **[H] = K_H·√P_H2**\n- 용철의 수소 용해도는 1,600℃·P_H2 = 1 atm에서 약 25 ppm이며(log[H]ppm = −1900/T + 2.423 + ½log P_H2), 온도가 높을수록 증가(흡열 용해)\n- 기상 중 P_H2를 낮추면 평형 [H]가 √에 비례해 감소 → [H] 2 ppm에 대응하는 평형 P_H2는 약 0.006 atm\n\n**(2) 수분과의 평형(흡수원)**\n- H2O(g) = 2[H] + [O],  K = [H]²·[O] / P_H2O  →  **[H] = √(K·P_H2O / [O])**\n- 분위기 수증기 분압이 높으면 흡수, **강욕 [O]가 높을수록 평형 [H]는 낮다** → 산화성 강욕(산화기)이 탈수소에 유리\n\n**(3) 속도식**\n- −d[H]/dt = k_H·(A/V)·([H] − [H]eq)\n- A: 기포-용강 계면적(CO 발생량에 비례), k_H: 물질이동계수(교반에 비례), [H]eq: 기포 내 P_H2에 대응하는 평형값(≈0)"
   },
   {
    "h": "3. 본론 — 수소 제거 기구와 유리한 조건",
-   "body": "**(1) 수소 제거 기구 — CO 기포에 의한 탈가스**\n① 탈탄 반응 [C] + [O] = CO(g)로 강욕 내부(노상·랜스 선단)에 CO 기포 생성 — 기포 내부 **P_H2 ≈ 0**\n② 강욕 중 [H]가 **기포 표면까지 확산**(용강 측 물질이동)\n③ 기포 표면에서 **2[H] = H2(g)** 로 결합·탈착하여 기포 속으로 이동\n④ 기포가 부상·성장하며 H2를 싣고 탕면 밖으로 배출, 동시에 강욕을 교반해 ②를 가속\n```\n            ↑ CO + H2 배출 (탕면)\n   ~~~~~~~~~~~~~~~~~~~~~~~   ← 용강 탕면\n        ( ○ )   ← CO 기포: 내부 P_H2 ≈ 0\n     [H]→ ○ ←[H]   ← ② 용강 중 [H] 확산\n        ( ○ )   ← ③ 2[H] → H2 (기포 표면)\n   [C]+[O] → CO   ← ① 기포 생성(노상·랜스 선단)\n```\n- 율속: 일반적으로 **용강 측 [H] 확산(②)** 이 율속 → 기포 계면적(탈탄 속도)과 교반이 탈수소 속도를 결정\n- 수소는 원자가 작아 확산이 빠르므로 N보다 훨씬 쉽게 제거된다(탈N은 표면활성원소 O·S의 방해를 받음)\n\n**(2) 수소 제거에 유리한 조건**\n| 조건 | 근거(식·기구) |\n|---|---|\n| 충분한 탈탄량·탈탄 속도 | CO 기포량 = 계면적 A↑, 기포 내 P_H2 희석 |\n| 높은 강욕 [O](산화성) | H2O 평형: [O]↑ → [H]eq↓ |\n| 원료 건조(고철·석회·합금철·탄재) | 흡수원 P_H2O↓ — 소성 석회 사용, 우천 고철 관리 |\n| 적정 고온·유동성 좋은 강욕 | 확산계수↑, 기포 통과 용이(단, 과열은 용해도↑) |\n| 얇고 유동성 좋은 슬래그 | 기포 배출 저항↓, 수분 함유 슬래그 차단 |\n| 강한 교반(산소 취입·저취 Ar) | 물질이동계수 k↑ |\n| 분위기 수증기 분압 낮게 | 수냉 패널·랜스 누수 방지, 다습기 관리 |\n| 탈수소 후 재흡수 차단 | 환원기 투입재 건조, 출강 시간 단축 |"
+   "body": "**(1) 수소 제거 기구 — CO 기포에 의한 탈가스**\n① 탈탄 반응 [C] + [O] = CO(g)로 강욕 내부(노상·랜스 선단)에 CO 기포 생성 — 기포 내부 **P_H2 ≈ 0**\n② 강욕 중 [H]가 **기포 표면까지 확산**(용강 측 물질이동)\n③ 기포 표면에서 **2[H] = H2(g)** 로 결합·탈착하여 기포 속으로 이동\n④ 기포가 부상·성장하며 H2를 싣고 탕면 밖으로 배출, 동시에 강욕을 교반해 ②를 가속\n```\n            ↑ CO + H2 배출 (탕면)\n   ~~~~~~~~~~~~~~~~~~~~~~~   ← 용강 탕면\n        ( ○ )   ← CO 기포: 내부 P_H2 ≈ 0\n     [H]→ ○ ←[H]   ← ② 용강 중 [H] 확산\n        ( ○ )   ← ③ 2[H] → H2 (기포 표면)\n   [C]+[O] → CO   ← ① 기포 생성(노상·랜스 선단)\n```\n- 율속: 일반적으로 **용강 측 [H] 확산(②)** 이 율속 → 기포 계면적(탈탄 속도)과 교반이 탈수소 속도를 결정\n- 효과 예: 탈탄 속도 1%/h이면 약 10분에 [H] 8 → 2 ppm까지 저하한다는 보고\n- 수소는 원자가 작아 확산이 빠르므로 N보다 훨씬 쉽게 제거된다(탈N은 표면활성원소 O·S의 방해를 받음)\n\n**(2) 수소 제거에 유리한 조건**\n| 조건 | 근거(식·기구) |\n|---|---|\n| 충분한 탈탄량·탈탄 속도 | CO 기포량 = 계면적 A↑, 기포 내 P_H2 희석 |\n| 높은 강욕 [O](산화성) | H2O 평형: [O]↑ → [H]eq↓ |\n| 원료 건조(고철·석회·합금철·탄재) | 흡수원 P_H2O↓ — 소성 석회 사용, 우천 고철 관리 |\n| 적정 고온·유동성 좋은 강욕 | 확산계수↑, 기포 통과 용이(단, 과열은 용해도↑) |\n| 얇고 유동성 좋은 슬래그 | 기포 배출 저항↓, 수분 함유 슬래그 차단 |\n| 강한 교반(산소 취입·저취 Ar) | 물질이동계수 k↑ |\n| 분위기 수증기 분압 낮게 | 수냉 패널·랜스 누수 방지, 다습기 관리 |\n| 탈수소 후 재흡수 차단 | 환원기 투입재 건조, 출강 시간 단축 |"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,49 +67,107 @@
  ],
  "theories": [
   {
-   "name": "Sieverts 법칙",
-   "summary": "이원자 기체의 금속 중 용해도는 분압의 제곱근에 비례 — 기포·진공 탈가스의 기본식.",
+   "name": "수소의 용해와 Sieverts 법칙",
+   "summary": "수소는 원자로 쪼개져 녹으므로 용해도가 수소 분압의 제곱근에 비례한다. 온도가 높을수록 많이 녹고, 굳을 때 급격히 줄어 결함을 만든다.",
    "links": [
     {
-     "title": "Wikipedia — Sieverts' law",
-     "url": "https://en.wikipedia.org/wiki/Sieverts%27_law",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "수소취성",
-   "summary": "강 중 수소가 백점·지연파괴를 일으키는 기구 — 탈수소가 필요한 이유.",
-   "links": [
-    {
-     "title": "Wikipedia — Hydrogen embrittlement",
-     "url": "https://en.wikipedia.org/wiki/Hydrogen_embrittlement",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "물질이동 율속",
-   "summary": "용강 측 확산 경계층이 기체 제거 속도를 지배하는 물질이동계수 개념.",
-   "links": [
-    {
-     "title": "Wikipedia — Mass transfer coefficient",
-     "url": "https://en.wikipedia.org/wiki/Mass_transfer_coefficient",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Hydrogen in Steels (IspatGuru)",
+     "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "용해도 온도식(액상 −1900/T + 2.423, ppm), 수소의 공급원과 백점"
     },
     {
-     "title": "Wikipedia — Vacuum degassing",
-     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
+     "title": "위키백과: Sieverts's law",
+     "url": "https://en.wikipedia.org/wiki/Sieverts%27_law",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "제곱근 법칙의 정의와 유도"
+    }
+   ]
+  },
+  {
+   "name": "CO 보일에 의한 탈수소",
+   "summary": "탈탄으로 생긴 기포 안에는 수소가 거의 없어 용강의 수소가 기포로 옮겨 간다. 탈탄 속도가 빠를수록 기포가 많아 잘 빠진다.",
+   "links": [
+    {
+     "title": "Understanding Electric Arc Furnace Steel Making Operations (IspatGuru)",
+     "url": "https://www.ispatguru.com/understanding-electric-arc-furnace-steel-making-operations/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "탈탄 속도 시간당 1%로 10분에 8 → 2 ppm, 강욕 내 CO의 가스 제거"
+    },
+    {
+     "title": "Study on Decarburization and Dehydrogenation of Molten Steel under CO2/Ar Mixed Blowing (2026, Archives of Foundry Engineering, 초록)",
+     "url": "https://wydawnictwo.pan.pl/index.php/afe/article/view/3639",
+     "source": "폴란드 과학아카데미",
+     "verified": "2026-12-27",
+     "why": "CO 기포 부상이 탈수소를 촉진한다는 실험"
+    }
+   ]
+  },
+  {
+   "name": "탈수소 속도",
+   "summary": "용강 쪽 물질이동이 속도를 정하므로 기포 계면적과 교반이 중요하다. 구동력은 현재 수소와 평형 수소의 차이다.",
+   "links": [
+    {
+     "title": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)",
+     "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "탈가스 속도가 용강 측 물질이동에 지배됨, H2O = 2[H] + [O] 반응"
+    },
+    {
+     "title": "진공 아크 탈가스에서 조업 조건이 탈수소에 미치는 영향 (2018, ISIJ International, 저자 공개본 PDF)",
+     "url": "https://strathprints.strath.ac.uk/71801/1/Karouni_etal_ISIJ2018_A_parametric_study_effects_process_conditions_dehydrogenation_wall_shear_slag_entrainment.pdf",
+     "source": "University of Strathclyde",
+     "verified": "2026-12-27",
+     "why": "계면적·물질이동계수·농도차로 쓴 수소 이동 모델"
+    }
+   ]
+  },
+  {
+   "name": "진공 탈가스",
+   "summary": "기상의 압력을 낮춰 평형 수소를 떨어뜨리는 2차정련이다. 대기압 전기로의 한계를 마무리한다.",
+   "links": [
+    {
+     "title": "Vacuum Degassing Processes for Liquid Steel (IspatGuru)",
+     "url": "https://www.ispatguru.com/vacuum-degassing-processes-for-liquid-steel/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "VD에서 수소 2 ppm 미만, 1.5 ppm 수준 달성"
+    },
+    {
+     "title": "RH Vacuum Degassing Technology (IspatGuru)",
+     "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "RH로 1 ppm 미만 도달"
+    },
+    {
+     "title": "Hydrogen Control of Large Bottom-Poured Forging Ingots at Ellwood Quality Steels (2020, Iron & Steel Technology, 무료 PDF)",
+     "url": "https://library.e.abb.com/public/8374eb181aba4555a95811a82c6a568a/Hydrogen%20Control%20of%20Large%20Bottom-Poured%20Forging%20Ingots%20at%20Ellwood%20Quality%20Steels%20with%20LF-EMS.pdf",
+     "source": "ABB · AIST",
+     "verified": "2026-12-27",
+     "why": "제거 인자(분압·계면적·교반)와 처리 후 재흡수 관리"
+    }
+   ]
+  },
+  {
+   "name": "수소의 유해성",
+   "summary": "강 중 수소는 응력을 받는 강을 지연 파괴시키고 백점과 균열을 만든다. 탈수소가 필요한 이유다.",
+   "links": [
+    {
+     "title": "위키백과: Hydrogen embrittlement",
+     "url": "https://en.wikipedia.org/wiki/Hydrogen_embrittlement",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "수소에 의한 지연 파괴"
     }
    ]
   }
  ],
  "pitfalls": "'산화기에 수소가 줄어든다'만 쓰면 기구 점수를 놓친다 — 기포 내 P_H2≈0 → 확산 → 2[H]=H2 → 부상의 단계와 율속단계를 그림으로 보여야 한다. 조업 전체의 탈수소 조건은 → 127-3-6, 진공 탈가스는 → 136-4-3 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "1,600℃·1 atm에서의 수소 용해도(약 25 ppm 내외)와 H2O 평형식의 표기를 교재 수치와 대조할 것."
+ "review_notes": "수소와 질소의 제거 난이도 비교(확산·표면활성원소)는 교재 서술과 대조할 것."
 }

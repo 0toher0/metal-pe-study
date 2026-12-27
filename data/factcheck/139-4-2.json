@@ -1,0 +1,68 @@
+{
+ "id": "139-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "고로의 황 분배비 (S)/[S]는 약 20~120",
+   "v": "fix",
+   "was": "통상 수십 수준",
+   "why": "범위를 확인해 구체화. 흑연 도가니 재용해에서는 120~220까지 올라감",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "산화물은 FeO·P2O5가 쉽고 MnO, SiO2, TiO2 순으로 환원이 어렵다",
+   "v": "fix",
+   "was": "FeO > P2O5 > MnO 순",
+   "why": "노상 온도에서 인 산화물은 철 산화물보다 불안정하다고 설명됨 — FeO와 P2O5의 선후를 단정하지 않게 고침",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "Si는 SiO2 + C = SiO + CO, SiO + [C] = [Si] + CO의 가스 경로가 주경로",
+   "v": "ok",
+   "why": "SiO 가스 경로의 속도가 슬래그-금속 반응보다 크다고 정리됨",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/123-17.pdf",
+   "src": "고PCR 조업의 노하부 열 수준과 SiO 가스 경유 Si 이행 (2020, Nippon Steel Technical Report No.123)"
+  },
+  {
+   "claim": "슬래그층을 지날 때 [Si] + 2(FeO) = (SiO2) + 2[Fe]로 일부 재산화",
+   "v": "ok",
+   "why": "같은 반응식이 MnO 반응과 함께 제시됨. MnO 식도 답안에 보탬",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "P는 거의 전량 용선으로 가며 원료 장입량으로만 제어한다",
+   "v": "ok",
+   "why": "인은 사실상 완전히 환원되고 장입량 제한이 유일한 수단이라고 설명됨",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "[S] + (CaO) + C = (CaS) + CO, 염기도↑·FeO↓일수록 탈황 유리",
+   "v": "ok",
+   "why": "염기도는 반응을 오른쪽으로, 산소 포텐셜과 FeO는 왼쪽으로 민다",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "알칼리는 저염기도에서 슬래그로 잘 배출된다",
+   "v": "ok",
+   "why": "염기도가 낮을수록 K·Na가 슬래그에 흡수됨. 대신 용선 S가 오름",
+   "url": "https://www.ispatguru.com/effect-of-alkalis-on-ironmaking-process-in-a-blast-furnace/",
+   "src": "Effect of Alkalis on Ironmaking Process in a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "(P2O5) + 5[C] = 2[P] + 5CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 P2 O5 C5 = 우 P2 + C5 O5"
+  },
+  {
+   "claim": "Mn의 용선 이행률 수치",
+   "v": "open",
+   "why": "온도·슬래그 조성에 따라 분배된다는 것만 확인. 이행률 수치는 교재 대조 필요"
+  }
+ ]
+}

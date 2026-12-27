@@ -1,0 +1,78 @@
+{
+ "id": "130-4-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "소결광 염기도는 통상 약 1.6~2.2",
+   "v": "fix",
+   "was": "약 1.8~2.2",
+   "why": "바람직한 범위를 1.6~2.1로 제시. 고로 비교표의 실적은 1.77~2.65",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "핵 입자는 약 0.7~1mm 이상, 부착 미분은 약 0.2~0.5mm 이하",
+   "v": "fix",
+   "was": "핵 입자 약 1~3mm",
+   "why": "연구자별로 핵 +1mm·부착 -0.5mm, 핵 +0.7mm·부착 -0.2mm로 정의",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/6/51_6_922/_pdf",
+   "src": "ISIJ International (2011)"
+  },
+  {
+   "claim": "분광 입도는 약 10mm 이하",
+   "v": "fix",
+   "was": "약 8mm 이하",
+   "why": "소결용 분광을 0~10mm로 제시",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "연료는 소결광 1t당 약 40~55kg",
+   "v": "ok",
+   "why": "서유럽 소결 공장 코크스 원단위 39~54 kg/t",
+   "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+   "src": "Dyna (2014)"
+  },
+  {
+   "claim": "반광 발생량은 약 20~40%",
+   "v": "fix",
+   "was": "신원료 대비 약 20~30%",
+   "why": "소결 과정에서 약 20~40%의 분이 발생한다고 기술",
+   "url": "https://publications.polymtl.ca/57964/1/1991_Choudhury.pdf",
+   "src": "Polytechnique Montréal 학위논문 (1991)"
+  },
+  {
+   "claim": "반광 밸런스 = 발생량/사용량 = 0.95~1.05",
+   "v": "fix",
+   "was": "발생량 ≈ 사용량(기준값 없음)",
+   "why": "같은 식과 허용 범위를 제시",
+   "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+   "src": "Dyna (2014)"
+  },
+  {
+   "claim": "첨가 수분은 약 6~8%",
+   "v": "ok",
+   "why": "원료에 물 6~8%를 더해 드럼에서 조립한다고 기술",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "고결정수 광석(강열감량 큰 광석)은 생산성을 낮추고 연료를 늘린다",
+   "v": "ok",
+   "why": "강열감량이 큰 광석의 악영향을 설명",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "CaCO3 = CaO + CO2, CaO + H2O = Ca(OH)2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Ca1 C1 O3 = Ca1 O1 + C1 O2 / Ca1 O2 H2 = Ca1 O2 H2"
+  },
+  {
+   "claim": "전원료 = 신원료 + 반광이라는 용어 정의",
+   "v": "open",
+   "why": "국내 현장 용어로 공개 자료에서 정의를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

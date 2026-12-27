@@ -1,0 +1,65 @@
+{
+ "id": "115-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "이론 Fe 품위 Fe2O3 약 69.9%, Fe3O4 약 72.4%",
+   "v": "ok",
+   "why": "광물 표와 일치",
+   "url": "https://www.ispatguru.com/iron-ores-4/",
+   "src": "Iron Ores (IspatGuru)",
+   "calc": "2×55.85/159.7=0.6994, 3×55.85/231.5=0.7238"
+  },
+  {
+   "claim": "Fe 품위가 높으면 슬래그량·연료비가 준다",
+   "v": "ok",
+   "why": "Fe 1% 상승 시 코크스비 0.8~1.2% 감소라는 경험칙이 제시됨",
+   "url": "https://www.ispatguru.com/factors-affecting-coke-rate-in-a-blast-furnace/",
+   "src": "Factors affecting Coke rate in a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "Al2O3가 많으면 슬래그 점성이 높아진다",
+   "v": "ok",
+   "why": "알루미나가 점도를 높인다고 설명됨",
+   "url": "https://www.ispatguru.com/slag-and-its-role-in-blast-furnace-ironmaking/",
+   "src": "Slag and its Role in Blast Furnace Ironmaking (IspatGuru)"
+  },
+  {
+   "claim": "P는 용선으로 거의 다 이행, Cu는 제강에서 산화 제거 불가",
+   "v": "fix",
+   "was": "P·Cu는 강에 잔류",
+   "why": "P는 제강에서 탈인되므로 두 원소를 구분. Cu는 철보다 귀해 산화로 제거되지 않음",
+   "url": "https://mdpi.com/2075-4701/12/3/466",
+   "src": "Green LD (BOF) Steelmaking—Reduced CO2 Emissions via Increased Scrap Rate (2022, Metals)"
+  },
+  {
+   "claim": "고로에 들어온 P는 대부분 용선으로 간다",
+   "v": "ok",
+   "why": "고로 반응 해설에 인이 용선으로 이행한다고 나옴",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "Zn·알칼리는 증기로 순환하며 벽에 부착물을 만든다",
+   "v": "ok",
+   "why": "하부에서 증기로 환원되어 상부 벽에 붙는 과정이 설명됨",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "분이 적고 강하며 입도가 고르고 환원성이 좋아야 한다",
+   "v": "ok",
+   "why": "고로 철원료 요구조건으로 같은 항목을 듦",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "Technologies for Improving Blast Furnace Operating Performance (IspatGuru)"
+  },
+  {
+   "claim": "간접환원 3단계 반응식",
+   "v": "ok",
+   "why": "양변 원자 수 일치하고 출처의 식과 같음",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+   "calc": "3Fe2O3+CO: Fe6 O10 C1 = 2Fe3O4+CO2: Fe6 O10 C1"
+  }
+ ]
+}

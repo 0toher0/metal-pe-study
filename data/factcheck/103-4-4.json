@@ -1,0 +1,61 @@
+{
+ "id": "103-4-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "1,700℃·Cr 18%에서 평형 [C]는 P_CO 1 atm 약 0.31%, 0.1 atm 약 0.03%",
+   "v": "ok",
+   "why": "Hilty식에 직접 대입해 검산",
+   "calc": "−13800/1973+8.76=1.766 → 비 58.3; 18×1/58.3=0.309, 18×0.1/58.3=0.031"
+  },
+  {
+   "claim": "VOD를 쓰면 전기로는 '용해·예비탈탄'까지 담당한다",
+   "v": "fix",
+   "was": "전기로는 '용해'만 담당",
+   "why": "VOD 장입 C가 약 0.3%(최대 약 1%)라 전기로에서 어느 정도 탈탄해 넘겨야 함",
+   "url": "https://www.totalmateria.com/articles/production-of-stainless-steels-3",
+   "src": "Production of Stainless Steels: Part Three — VOD (2008, Total Materia)"
+  },
+  {
+   "claim": "전기로 단독보다 저C FeCr 의존이 줄지만 원료 유연성은 AOD보다 작다",
+   "v": "fix",
+   "was": "저가 고C FeCr 사용 가능 → 원료비 절감",
+   "why": "VOD는 AOD 등 전로보다 원료 사용이 덜 유연하다고 명시됨",
+   "url": "https://www.ispatguru.com/stainless-steel-manufacturing-processes/",
+   "src": "Stainless Steel Production Processes (IspatGuru)"
+  },
+  {
+   "claim": "SS-VOD는 레이들에 다공질 플러그를 여러 개 달아 교반을 강화한 VOD다",
+   "v": "ok",
+   "why": "1970년대 초 가와사키제철이 개량한 공정으로 설명됨",
+   "url": "https://www.ispatguru.com/stainless-steel-manufacturing-processes/",
+   "src": "Stainless Steel Production Processes (IspatGuru)"
+  },
+  {
+   "claim": "VOD 환원기에 염기도 2.5 이상 슬래그로 S 0.005% 이하가 가능하다",
+   "v": "ok",
+   "why": "환원·탈황 조건으로 같은 수치 제시",
+   "url": "https://www.totalmateria.com/articles/production-of-stainless-steels-3",
+   "src": "Production of Stainless Steels: Part Three — VOD (2008, Total Materia)"
+  },
+  {
+   "claim": "VOD 적용 시 전기로 처리시간이 약 25% 줄어든다",
+   "v": "ok",
+   "why": "전로형 공정은 50%, VOD는 25% 단축으로 비교됨",
+   "url": "https://www.totalmateria.com/articles/production-of-stainless-steels-3",
+   "src": "Production of Stainless Steels: Part Three — VOD (2008, Total Materia)"
+  },
+  {
+   "claim": "레이들째 처리·주조해 출강 중 질소·산소 흡수가 없다(탈가스 효과 유지)",
+   "v": "ok",
+   "why": "진공 공정의 장점으로 명시",
+   "url": "https://www.ispatguru.com/stainless-steel-manufacturing-processes/",
+   "src": "Stainless Steel Production Processes (IspatGuru)"
+  },
+  {
+   "claim": "MVOD의 세부 설비 사양",
+   "v": "open",
+   "why": "공개 자료에서 MVOD 명칭의 설비 설명을 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

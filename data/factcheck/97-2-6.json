@@ -1,0 +1,84 @@
+{
+ "id": "97-2-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "LD전로 1회 제강시간은 약 40~60분(취련 15~20분)",
+   "v": "fix",
+   "was": "약 30~40분(취련 약 15~20분)",
+   "why": "출강 간 시간을 50~60분, 다른 자료는 40분 미만으로 제시해 범위를 고침",
+   "url": "https://www.ispatguru.com/blowing-of-oxygen-in-converter-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "평로 1회 제강시간은 약 8시간 이상",
+   "v": "fix",
+   "was": "수 시간",
+   "why": "평로 1회 준비에 8~8.5시간이 걸린다고 제시",
+   "url": "https://en.wikipedia.org/wiki/Open-hearth_furnace",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "SiO2·CaO는 MgO 입계로 침투하고 FeO는 고용체를 만들어 융점을 낮춘다",
+   "v": "fix",
+   "was": "MgO + SiO2계 저융점 화합물 생성",
+   "why": "MgO-SiO2만으로는 저융점이 아님. 기구를 입계 침투와 FeO 고용으로 바로잡음",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "화점은 약 2,000℃ 이상이다",
+   "v": "ok",
+   "why": "화점 휘도온도가 2,000~2,600℃로 측정됨",
+   "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/74/5/74_5_831/_article",
+   "src": "鉄と鋼 (J-STAGE)"
+  },
+  {
+   "claim": "돌로마이트계 → 돌로마이트-카본 → 1980년대 MgO-C로 바뀌었다",
+   "v": "ok",
+   "why": "돌로마이트의 수화·스폴링 문제와 MgO-C 보급 시기를 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-05.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "흑연은 슬래그 젖음을 막고 스폴링을 줄인다(전로용 약 15~20%)",
+   "v": "ok",
+   "why": "흑연 함유량과 내스폴링성 관계를 제시",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "C + (FeO) = Fe + CO, MgO + C = Mg + CO로 탄소가 소모된다",
+   "v": "ok",
+   "why": "액상 산화와 MgO-C 반응을 손상 기구로 제시",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "취련 초기 슬래그는 염기도가 낮고 FeO가 높다",
+   "v": "ok",
+   "why": "초기 염기도 1~1.5, FeO 최대 30%로 설명",
+   "url": "https://www.ispatguru.com/89-2/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "부위마다 손상이 달라 부위별 축로를 한다",
+   "v": "ok",
+   "why": "손상 균형을 맞추기 위한 부위별 축로를 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "질소로 잔류 슬래그를 불어 붙이는 스플래싱이 노체 수명을 늘린다",
+   "v": "ok",
+   "why": "출강 후 2~3분 질소 취입으로 수명을 연장한다고 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "초기 LD 노체 수명의 구체 히트 수",
+   "v": "open",
+   "why": "공개 자료에서 수치를 찾지 못해 답안에는 정성적으로만 표현"
+  }
+ ]
+}

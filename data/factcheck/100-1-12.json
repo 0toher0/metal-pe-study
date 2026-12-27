@@ -1,0 +1,51 @@
+{
+ "id": "100-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "log[%O]sat = −6320/T + 2.734",
+   "v": "ok",
+   "why": "논문은 역반응 [Fe]+[O]=FeO의 lgK = 6320/T − 2.734로 제시(부호만 반대)",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/57/4/57_ISIJINT-2016-655/_pdf",
+   "src": "ISIJ International (2017)"
+  },
+  {
+   "claim": "이 식은 Taylor–Chipman의 산소 용해도 식이며 1,550℃에서 약 0.19%",
+   "v": "ok",
+   "why": "학위논문이 같은 상수 2.734와 0.19%를 인용",
+   "url": "https://theses.gla.ac.uk/79137/1/13838877.pdf",
+   "src": "University of Glasgow 학위논문"
+  },
+  {
+   "claim": "1,550℃ [%O]sat ≈ 0.185%",
+   "v": "fix",
+   "was": "약 0.18%",
+   "why": "계산값이 0.185라 0.18로 내려 쓰면 어긋남",
+   "calc": "10^(−6320/1823+2.734)=0.1850"
+  },
+  {
+   "claim": "1,600℃ 0.23%, 1,650℃ 0.28%",
+   "v": "ok",
+   "why": "계산 검산",
+   "calc": "10^(−0.6403)=0.229, 10^(−0.5525)=0.280"
+  },
+  {
+   "claim": "ΔG° ≈ 121,000 − 52.3T J/mol",
+   "v": "ok",
+   "why": "ΔG° = −2.303RT log K로 환산",
+   "calc": "2.303×8.314×6320=121,010; 2.303×8.314×2.734=52.35"
+  },
+  {
+   "claim": "ΔG° = −RT lnK, K는 활동도의 비",
+   "v": "ok",
+   "why": "정의와 일치",
+   "url": "https://en.wikipedia.org/wiki/Equilibrium_constant",
+   "src": "Wikipedia — Equilibrium constant"
+  },
+  {
+   "claim": "시험지에 제시된 원래 식의 형태",
+   "v": "open",
+   "why": "문제지 식을 확인하지 못함 — 가스 기준이면 K = [%O]/√pO2로 바꿔 써야 함"
+  }
+ ]
+}

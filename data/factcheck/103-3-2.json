@@ -1,0 +1,76 @@
+{
+ "id": "103-3-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "탈인은 저온·고FeO·고염기도에서 유리하다",
+   "v": "ok",
+   "why": "전기로 탈인 조건으로 명시",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "Steelmaking in Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "산화기 슬래그 FeO는 약 10~30%",
+   "v": "fix",
+   "why": "대표 조성 범위로 확인",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "Steelmaking in Electric Arc Furnace (IspatGuru)",
+   "was": "15~20% 이상"
+  },
+  {
+   "claim": "S 분배비는 산화성 약 3~5, 환원성 약 20~100",
+   "v": "fix",
+   "why": "두 조건의 값을 확인해 보강",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "Steelmaking in Electric Arc Furnace (IspatGuru)",
+   "was": "분배비 수치가 없었음"
+  },
+  {
+   "claim": "(CaO)+[S]+C=(CaS)+CO는 탄소에 의한 환원 반응이다",
+   "v": "fix",
+   "why": "C가 산소를 가져가는 반응으로 Si·Al 강제 탈산과 다름",
+   "calc": "좌 Ca1 O1 S1 C1 = 우 Ca1 S1 + C1 O1",
+   "was": "강제 탈산 병행으로 표기"
+  },
+  {
+   "claim": "산화기 슬래그가 환원기에 남으면 복인이 일어난다",
+   "v": "ok",
+   "why": "P2O5가 환원되어 P가 돌아온다고 설명",
+   "url": "https://patents.google.com/patent/US4214898A/en",
+   "src": "US4214898A — 전기로강 복인 방지법 (1980, 특허)"
+  },
+  {
+   "claim": "P·S를 모두 빼려면 이중 슬래그법을 쓴다",
+   "v": "ok",
+   "why": "산화 슬래그 배재 뒤 환원 슬래그로 전환한다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture15/15_7.htm",
+   "src": "NPTEL 제강 강의 15강 — Arc Furnace Operation, 산소제강과 비교 (IIT Kanpur)"
+  },
+  {
+   "claim": "카바이드 슬래그 관리 예: 염기도 약 2.0~2.5, FeO 0.5% 이하",
+   "v": "fix",
+   "why": "환원기 모델 연구의 조업 조건을 확인해 보강",
+   "url": "https://jsee.uctm.edu/index.php/see/article/download/153/164/454",
+   "src": "Material Balance Model for Steel Production in Electric Arc Furnace — Reduction Period (2025, Science, Engineering & Education, 무료 PDF)",
+   "was": "관리 예가 없었음"
+  },
+  {
+   "claim": "2[P] + 5(FeO) + 4(CaO) = (4CaO·P2O5) + 5Fe",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 P2 Fe5 O9 Ca4 = 우 Ca4 P2 O9 + Fe5"
+  },
+  {
+   "claim": "현재 탈황은 출강 중이나 LF에서 주로 한다",
+   "v": "ok",
+   "why": "탈황을 출강과 레이들로에서 수행한다고 설명",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "Steelmaking in Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "백색 슬래그의 FeO는 약 1% 이하",
+   "v": "open",
+   "why": "카바이드 슬래그 0.5% 이하는 확인했으나 백색 슬래그 기준은 본문으로 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

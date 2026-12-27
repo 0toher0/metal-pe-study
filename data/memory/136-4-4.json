@@ -8,9 +8,9 @@
  ],
  "formula": "[C] + [O] = CO(g)",
  "numbers": [
-  "처리시간 통상 15~30분 수준",
+  "처리 사이클 통상 20~30분 수준",
   "[H] 통상 2 ppm 이하",
-  "1 atm → 약 1 torr면 평형 [H] 약 1/27"
+  "1 atm → 약 1 torr면 평형 [H] 약 1/28"
  ],
  "confuse": "탈수소는 Sieverts 법칙([H]=K_H·√P_H2), 탈탄은 [C][O]≈P_CO/K로 서로 다른 평형식을 쓴다.",
  "recall": [

@@ -2,37 +2,180 @@
  "id": "127-2-4",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
-  {"h": "1. 개요", "guide": "고로-전로 CO2 다배출 배경 + 수소환원제철 정의(H2로 철광석 환원 → 부산물 H2O)"},
-  {"h": "2. 원리(반응식·열역학)", "guide": "단계 환원 반응식, CO 환원과 발열/흡열 비교, Baur-Glaessner 개념, 수소 원단위 계산"},
-  {"h": "3. 공정 구성(본론)", "guide": "샤프트로 DRI·유동층(HyREX)·고로 수소 취입 + 전기로 조합 흐름도와 비교표"},
-  {"h": "4. 장단점 및 대책", "guide": "장점 표 + 단점(흡열·수소 수급·맥석·안전)→대책 표"},
-  {"h": "5. 최신 동향", "guide": "국내외 실증 프로젝트 1~2줄(이름 위주, 수치 단정 금지)"},
-  {"h": "6. 결론(기술사 의견)", "guide": "그린수소·전력·고품위 원료 3박자가 관건"}
+  {
+   "h": "1. 개요",
+   "guide": "고로-전로 CO2 다배출 배경 + 수소환원제철 정의(H2로 철광석 환원 → 부산물 H2O)"
+  },
+  {
+   "h": "2. 원리(반응식·열역학)",
+   "guide": "단계 환원 반응식, CO 환원과 발열/흡열 비교, Baur-Glaessner 개념, 수소 원단위 계산"
+  },
+  {
+   "h": "3. 공정 구성(본론)",
+   "guide": "샤프트로 DRI·유동층(HyREX)·고로 수소 취입 + 전기로 조합 흐름도와 비교표"
+  },
+  {
+   "h": "4. 장단점 및 대책",
+   "guide": "장점 표 + 단점(흡열·수소 수급·맥석·안전)→대책 표"
+  },
+  {
+   "h": "5. 최신 동향",
+   "guide": "국내외 실증 프로젝트 1~2줄(이름 위주, 수치 단정 금지)"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "그린수소·전력·고품위 원료 3박자가 관건"
+  }
  ],
  "answer": [
-  {"h": "1. 개요", "body": "고로-전로 일관제철은 코크스(탄소)로 철광석을 환원하므로 조강 1톤당 약 2톤 안팎의 CO2를 배출하여 국가 산업 부문 배출의 큰 비중을 차지한다.\n- **수소환원제철**은 탄소 대신 **수소(H2)를 환원제로 써서 철광석을 환원**하고, 부산물로 CO2 대신 **물(H2O)** 을 내는 제철법이다.\n- 통상 수소로 고체 상태의 직접환원철(DRI)을 만든 뒤 전기로에서 녹이는 경로로 구성된다."},
-  {"h": "2. 원리", "body": "**(1) 단계 환원 반응(약 570℃ 이상)**\n- 3Fe2O3 + H2 = 2Fe3O4 + H2O\n- Fe3O4 + H2 = 3FeO + H2O\n- FeO + H2 = Fe + H2O\n- 전체: Fe2O3 + 3H2 = 2Fe + 3H2O  (ΔH° 약 +96~99 kJ, **흡열**)\n- 비교(CO 환원): Fe2O3 + 3CO = 2Fe + 3CO2  (ΔH° 약 −25 kJ, 발열)\n\n**(2) 열역학·속도론 특징**\n- 수소의 환원력은 온도가 높을수록 커져, 약 800℃ 이상에서는 CO보다 환원력이 크다(Baur-Glaessner 도표상 두 곡선이 교차).\n- H2 분자는 작아 기공 내 확산이 빨라 환원 속도가 CO보다 빠르다.\n- 흡열 반응이므로 환원가스를 약 800~1,000℃로 예열해 열을 공급해야 한다.\n\n**(3) 수소 원단위(이론값) 계산**\n- Fe2O3 + 3H2 → 2Fe: Fe 2×55.85 = 111.7 g 당 H2 3×2.016 = 6.05 g\n- Fe 1 t 당 H2 = 6.05/111.7 × 1,000 kg ≈ **54 kg-H2/t-Fe** (이론량, 실제는 반응 평형상 과잉 공급·순환 사용)\n\n**(4) 반응 개략(그림)**\n```\n   펠릿(Fe2O3) ↓                    \n  ┌────────────┐                     \n  │ Fe2O3→Fe3O4 │ ← 상부: 저온         \n  │ Fe3O4→FeO   │                     \n  │ FeO → Fe    │ ← 하부: 고온 H2 유입 (약 900℃)\n  └────────────┘ → 배가스 H2O+H2 → 응축 후 H2 재순환\n        ↓ DRI → 전기로\n```"},
-  {"h": "3. 공정 구성", "body": "**(1) 흐름**\n```\n 재생에너지 전력 → 수전해 → H2 ┐\n 철광석 펠릿 ────────────→ [샤프트로/유동층 환원] → DRI(HBI) → [전기로] → 용강 → 2차정련·연주\n```\n\n**(2) 방식 비교**\n| 구분 | 샤프트로 DRI | 유동층 환원 | 고로 수소 취입 |\n|---|---|---|---|\n| 원료 | 직접환원용 고품위 펠릿 | 분광(粉鑛) 직접 사용 | 기존 소결광·코크스 |\n| 대표 | MIDREX H2, HYL·Energiron, HYBRIT | POSCO HyREX(FINEX 유동층 기반) | 일본 COURSE50 등 |\n| CO2 저감 | 그린수소 시 대폭 | 그린수소 시 대폭 | 부분 저감(코크스 일부 대체) |\n| 과제 | 펠릿 수급 | 점착(sticking)·유동 안정 | 노열 저하, 저감 폭 제한 |\n\n**(3) 핵심 조업 인자**\n- 환원 온도·가스 예열, H2/H2O 비, 가스 순환·탈수, 펠릿 환원성·강도, DRI 금속화율"},
-  {"h": "4. 장단점 및 대책", "body": "**(1) 장점**\n- CO2 대폭 저감(그린수소·재생전력 사용 시)\n- 환원 속도 빠름, 탄화물·황 오염 적음\n- 유동층 방식은 소결·코크스 공정 생략 가능 → 설비 단순화·대기오염원 감소\n\n**(2) 단점과 대책**\n| 단점 | 원인 | 대책 |\n|---|---|---|\n| 흡열 반응으로 열 부족 | H2 환원 ΔH > 0 | 가스 예열(전기·산소 부분연소), 고온 공급 |\n| 수소 가격·수급 | 그린수소 생산비·인프라 | 수전해 대형화, 재생전력·원전 연계, 단계적 혼합 사용 |\n| 맥석 제거 곤란 | 고체 환원이라 슬래그 분리 없음 | 고품위(직접환원용) 펠릿 사용, 전기로·용융로에서 슬래그 분리 |\n| DRI 무탄소 → 전기로 부담 | 탄소 없음(융점↑·포밍 불리) | 탄소 첨가, 천연가스 일부 혼합으로 침탄, 전기로 조업 최적화 |\n| DRI 재산화·발화 | 다공질 활성 금속철 | HBI(열간 성형)로 운반, 불활성 보관 |\n| 수소 안전 | 폭발 범위 넓음, 수소 취화 | 누설 감지, 방폭 설계, 내수소 재료 |\n| 전력 다소비 | 수전해 + 전기로 | 저탄소 전원 확보, 폐열 회수 |"},
-  {"h": "5. 최신 기술·동향", "body": "- 스웨덴 HYBRIT·H2 Green Steel(Stegra), 독일 등 유럽은 샤프트로 수소 DRI 실증·상용화를 추진하고, 국내는 POSCO가 유동층 기반 HyREX 실증을 진행 중이다.\n- 과도기에는 천연가스 기반 DRI에 수소 혼입 비율을 점차 높이는 방식과 고로 수소 취입이 병행된다."},
-  {"h": "6. 결론(기술사 의견)", "body": "- 수소환원제철의 원리는 단순하지만, 성패는 '값싼 그린수소 + 저탄소 전력 + 직접환원용 고품위 원료' 세 조건의 확보에 달려 있다.\n- 현장 관점에서는 흡열 보상과 DRI-전기로 연계 조업(탄소·슬래그 관리) 기술을 미리 축적하는 것이 전환 리스크를 줄이는 길이다."}
+  {
+   "h": "1. 개요",
+   "body": "고로-전로 일관제철은 코크스(탄소)로 철광석을 환원하므로 조강 1톤당 약 2.3톤의 CO2를 배출하여 국가 산업 부문 배출의 큰 비중을 차지한다.\n- **수소환원제철**은 탄소 대신 **수소(H2)를 환원제로 써서 철광석을 환원**하고, 부산물로 CO2 대신 **물(H2O)** 을 내는 제철법이다.\n- 통상 수소로 고체 상태의 직접환원철(DRI)을 만든 뒤 전기로(EAF)나 전기용융로(ESF)에서 녹이는 경로로 구성된다."
+  },
+  {
+   "h": "2. 원리",
+   "body": "**(1) 단계 환원 반응(약 570℃ 이상)**\n- 3Fe2O3 + H2 = 2Fe3O4 + H2O\n- Fe3O4 + H2 = 3FeO + H2O\n- FeO + H2 = Fe + H2O\n- 전체: Fe2O3 + 3H2 = 2Fe + 3H2O  (ΔH° 약 +99 kJ, 수증기 기준, **흡열**)\n- 비교(CO 환원): Fe2O3 + 3CO = 2Fe + 3CO2  (ΔH° 약 −25 kJ, 발열)\n\n**(2) 열역학·속도론 특징**\n- 수소의 환원력은 온도가 높을수록 커져, 약 820℃(문헌 800~820℃) 이상에서는 CO보다 환원력이 크다(Baur-Glaessner 도표상 두 곡선이 교차 = 수성가스 전이 K = 1).\n- H2 분자는 작아 기공 내 확산이 빨라 환원 속도가 CO보다 빠르다.\n- 흡열 반응이므로 환원가스를 약 800~1,000℃로 예열해 열을 공급해야 한다.\n\n**(3) 수소 원단위(이론값) 계산**\n- Fe2O3 + 3H2 → 2Fe + 3H2O: Fe 2×55.85 = 111.7 g 당 H2 3×2.016 = 6.05 g\n- Fe 1 t 당 H2 = 6.05/111.7 × 1,000 kg ≈ **54 kg-H2/t-Fe** (이론량, 실제는 반응 평형상 과잉 공급·순환 사용)\n\n**(4) 반응 개략(그림)**\n```\n   펠릿(Fe2O3) ↓                    \n  ┌────────────┐                     \n  │ Fe2O3→Fe3O4 │ ← 상부: 저온         \n  │ Fe3O4→FeO   │                     \n  │ FeO → Fe    │ ← 하부: 고온 H2 유입 (약 900℃)\n  └────────────┘ → 배가스 H2O+H2 → 응축 후 H2 재순환\n        ↓ DRI → 전기로\n```"
+  },
+  {
+   "h": "3. 공정 구성",
+   "body": "**(1) 흐름**\n```\n 재생에너지 전력 → 수전해 → H2 ┐\n 철광석 펠릿 ────────────→ [샤프트로/유동층 환원] → DRI(HBI) → [전기로(EAF)] → 용강 → 2차정련·연주\n 분광 → [다단 유동환원로(HyREX)] → DRI → [전기용융로(ESF)] → 용선 → 전로 → 2차정련·연주\n```\n\n**(2) 방식 비교**\n| 구분 | 샤프트로 DRI | 유동층 환원 | 고로 수소 취입 |\n|---|---|---|---|\n| 원료 | 직접환원용 고품위 펠릿 | 분광(粉鑛) 직접 사용 | 기존 소결광·코크스 |\n| 대표 | MIDREX H2, HYL·Energiron, HYBRIT | POSCO HyREX(FINEX 유동층 기반) | 일본 COURSE50 등 |\n| CO2 저감 | 그린수소 시 대폭 | 그린수소 시 대폭 | 부분 저감(코크스 일부 대체) |\n| 후공정 | 전기로(EAF) → 용강 | 전기용융로(ESF) → 용선 → 전로 | 전로 |\n| 과제 | 펠릿 수급 | 점착(sticking)·유동 안정 | 노열 저하, 저감 폭 제한 |\n\n**(3) 핵심 조업 인자**\n- 환원 온도·가스 예열, H2/H2O 비, 가스 순환·탈수, 펠릿 환원성·강도, DRI 금속화율"
+  },
+  {
+   "h": "4. 장단점 및 대책",
+   "body": "**(1) 장점**\n- CO2 대폭 저감(그린수소·재생전력 사용 시)\n- 환원 속도 빠름, 탄화물·황 오염 적음\n- 유동층 방식은 소결·코크스 공정 생략 가능 → 설비 단순화·대기오염원 감소\n\n**(2) 단점과 대책**\n| 단점 | 원인 | 대책 |\n|---|---|---|\n| 흡열 반응으로 열 부족 | H2 환원 ΔH > 0 | 가스 예열(전기·산소 부분연소), 고온 공급 |\n| 수소 가격·수급 | 그린수소 생산비·인프라 | 수전해 대형화, 재생전력·원전 연계, 단계적 혼합 사용 |\n| 맥석 제거 곤란 | 고체 환원이라 슬래그 분리 없음 | 고품위(직접환원용) 펠릿 사용, 전기로·용융로에서 슬래그 분리 |\n| DRI 무탄소 → 전기로 부담 | 탄소 없음(융점↑·포밍 불리) | 탄소 첨가, 천연가스 일부 혼합으로 침탄, 전기로 조업 최적화 |\n| DRI 재산화·발화 | 다공질 활성 금속철 | HBI(열간 성형)로 운반, 불활성 보관 |\n| 수소 안전 | 가연 범위 넓음(공기 중 4~75 vol%), 수소 취화 | 누설 감지, 방폭 설계, 내수소 재료 |\n| 전력 다소비 | 수전해 + 전기로 | 저탄소 전원 확보, 폐열 회수 |"
+  },
+  {
+   "h": "5. 최신 기술·동향",
+   "body": "- 스웨덴 HYBRIT는 파일럿에서 수소 DRI 5,000톤 이상을 생산해 금속화율 98~99%를 확인했다. Stegra(옛 H2 Green Steel)는 보덴 공장 가동을 2027년 초로 미뤘고 일정을 재검토 중이다(2026년 6월 보도).\n- 국내는 POSCO가 유동층 기반 HyREX의 연 30만 톤 실증설비를 2028년 완공, 2030년까지 상용 기술 확보를 목표로 추진한다.\n- 과도기에는 천연가스 기반 DRI에 수소 혼입 비율을 점차 높이는 방식과 고로 수소 취입이 병행된다."
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- 수소환원제철의 원리는 단순하지만, 성패는 '값싼 그린수소 + 저탄소 전력 + 직접환원용 고품위 원료' 세 조건의 확보에 달려 있다.\n- 현장 관점에서는 흡열 보상과 DRI-전기로 연계 조업(탄소·슬래그 관리) 기술을 미리 축적하는 것이 전환 리스크를 줄이는 길이다."
+  }
  ],
- "keywords": ["수소환원제철", "직접환원철(DRI)", "흡열 반응", "HyREX", "샤프트로", "그린수소", "전기로 연계"],
+ "keywords": [
+  "수소환원제철",
+  "직접환원철(DRI)",
+  "흡열 반응",
+  "HyREX",
+  "샤프트로",
+  "그린수소",
+  "전기로 연계"
+ ],
  "theories": [
-  {"name": "직접환원철(DRI)", "summary": "고체 상태에서 가스(H2·CO)로 철광석을 환원하는 공정과 MIDREX·HYL 방식, 수소 DRI 동향.", "links": [
-   {"title": "위키백과: Direct reduced iron", "url": "https://en.wikipedia.org/wiki/Direct_reduced_iron", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
-  ]},
-  {"name": "환원 열역학", "summary": "엘링감 도표로 본 산화철 환원 가능성. H2/H2O와 CO/CO2 환원력의 온도 의존성 비교.", "links": [
-   {"title": "Wikipedia — Ellingham diagram", "url": "https://en.wikipedia.org/wiki/Ellingham_diagram", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
-  ]},
-  {"name": "전기로 연계", "summary": "DRI를 녹이는 전기로의 원리와 조업 — 수소환원 경로의 후공정.", "links": [
-   {"title": "Wikipedia — Electric arc furnace", "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
-  ]}
+  {
+   "name": "직접환원철(DRI)",
+   "summary": "철광석을 녹이지 않고 고체 상태에서 가스로 환원한 철이다. 맥석이 그대로 남고 재산화하기 쉬워, 고품위 원료와 HBI 성형이 필요하다.",
+   "links": [
+    {
+     "title": "위키백과: Direct reduced iron",
+     "url": "https://en.wikipedia.org/wiki/Direct_reduced_iron",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "DRI의 원리, 맥석 잔류, 자연 발화성과 HBI"
+    },
+    {
+     "title": "Hydrogen-Based Direct Reduction of Iron Oxides: A Review on the Influence of Impurities (2023, Sustainability)",
+     "url": "https://mdpi.com/2071-1050/15/17/13047",
+     "source": "MDPI (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "맥석·불순물이 수소 환원과 점착에 주는 영향"
+    }
+   ]
+  },
+  {
+   "name": "수소 환원의 열역학과 속도",
+   "summary": "수소 환원은 흡열이고 CO 환원은 발열이다. 약 820℃를 넘으면 수소의 환원력이 CO보다 커지며, 확산이 빨라 속도도 유리하다.",
+   "links": [
+    {
+     "title": "An Overview Analysis of Current Research Status in Iron Oxides Reduction by Hydrogen (2024, Metals)",
+     "url": "https://mdpi.com/2075-4701/14/5/589",
+     "source": "MDPI (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "단계별 반응열, 570℃ 기준 환원 순서, H2와 CO의 속도 비교"
+    },
+    {
+     "title": "A Laboratory Study of the Reduction of Iron Oxides by Hydrogen (2006, TMS Sohn Symposium)",
+     "url": "https://arxiv.org/pdf/0803.2831",
+     "source": "arXiv",
+     "verified": "2026-12-27",
+     "why": "800℃ 이상에서 수소가 유리한 이유와 열 공급 문제"
+    },
+    {
+     "title": "Thermochemical Reduction of Iron Oxide Powders with Hydrogen (2023, Thermochimica Acta)",
+     "url": "https://elib.dlr.de/195544/1/1-s2.0-S0040603123001211-main.pdf",
+     "source": "DLR 공개본",
+     "verified": "2026-12-27",
+     "why": "Baur-Glaessner 도표와 환원 속도 연구 정리"
+    },
+    {
+     "title": "Wikipedia — Ellingham diagram",
+     "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "산화물 안정성과 H2/H2O·CO/CO2 비의 관계"
+    }
+   ]
+  },
+  {
+   "name": "상용화 동향",
+   "summary": "유럽은 펠릿을 쓰는 샤프트로와 전기로 조합, 국내는 분광을 쓰는 유동환원로와 전기용융로 조합을 추진한다. 실증 단계의 수치와 목표를 구분해 써야 한다.",
+   "links": [
+    {
+     "title": "HyREX (POSCO)",
+     "url": "https://www.posco.com/homepage/docs/eng7/jsp/hyrex/",
+     "source": "POSCO",
+     "verified": "2026-12-27",
+     "why": "다단 유동환원로와 ESF로 이루어진 공정 설명"
+    },
+    {
+     "title": "Posco teams up with BHP to accelerate hydrogen-based steelmaking commercialization",
+     "url": "https://mbiz.heraldcorp.com/article/10861161",
+     "source": "The Herald Business",
+     "verified": "2026-12-27",
+     "why": "HyREX 실증설비 규모와 2028년·2030년 목표"
+    },
+    {
+     "title": "HYBRIT — Fossil-free steel production ready for industrialisation (2024)",
+     "url": "https://www.hybritdevelopment.se/wp-content/uploads/2024/08/hybrit-fossil-free-steel-production-ready-for-industrialisation.pdf",
+     "source": "HYBRIT Development",
+     "verified": "2026-12-27",
+     "why": "파일럿 생산량, 금속화율, 전기로 용해 결과"
+    },
+    {
+     "title": "Stegra secures EUR 1.4 billion to complete green steel plant (2026, High North News)",
+     "url": "https://en.highnorthnews.com/business/stegra-secures-eur-14-billion-to-complete-green-steel-plant-in-northern-sweden/1114775",
+     "source": "High North News",
+     "verified": "2026-12-27",
+     "why": "보덴 공장 가동 연기와 일정 재검토"
+    }
+   ]
+  },
+  {
+   "name": "배출량과 후공정",
+   "summary": "고로-전로 경로는 조강 1톤당 CO2를 약 2.3톤 낸다. 수소 경로는 DRI를 녹이는 전기로의 전력까지 저탄소여야 저감 효과가 산다.",
+   "links": [
+    {
+     "title": "World Steel in Figures 2026 (worldsteel)",
+     "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+     "source": "세계철강협회",
+     "verified": "2026-12-27",
+     "why": "공정 경로별 조강 톤당 CO2 배출량"
+    },
+    {
+     "title": "Wikipedia — Electric arc furnace",
+     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "DRI를 녹이는 전기로의 원리와 조업"
+    }
+   ]
+  }
  ],
- "review_notes": "반응 엔탈피(H2 환원 약 +96~99 kJ, CO 환원 약 −25 kJ)와 H2·CO 환원력 교차 온도(약 810℃ 부근)를 열역학 교재 데이터로 확인할 것.",
+ "review_notes": "환원가스 예열 온도(약 800~1,000℃)의 정확한 범위는 웹 자료로 확인하지 못했으므로 교재와 대조할 것.",
  "pitfalls": "'수소로 환원한다'만 쓰면 부족 — 흡열(열 보상)·맥석·DRI-전기로 연계를 단점으로 꼭 쓴다. 용융환원 FINEX는 118-3-1, 환원방법 전반은 136-2-3 답안 참고.",
  "books": "제철공학 / 제선기능장 — 최신 동향은 논문 보충"
 }

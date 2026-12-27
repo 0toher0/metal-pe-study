@@ -7,7 +7,10 @@
   "열역학 외에 유동성·교반·제재(복황 방지)도 관리"
  ],
  "formula": "[S] + (O²⁻) = (S²⁻) + [O]",
- "numbers": [],
+ "numbers": [
+  "log Ls = log C_S + log f_S − log a_O − 935/T + 1.375",
+  "Ls 100, 슬래그 10kg/t → [S] 절반"
+ ],
  "confuse": "분자식 (CaO)+[S]=(CaS)+[O]와 이온식은 같은 반응의 다른 표현. f_S↑는 고C·고Si 용선에서",
  "recall": [
   "이온론의 탈황 반응식은?",

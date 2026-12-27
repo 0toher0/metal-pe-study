@@ -1,0 +1,68 @@
+{
+ "id": "124-2-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "오스트발트 성장은 핵생성 직후 초기 단계에서 지배적이다",
+   "v": "fix",
+   "was": "느려서 레이들 처리 시간 내 기여는 제한적",
+   "why": "초기에는 오스트발트가 지배 기구이고 이후 브라운, 난류로 넘어간다고 계산됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/7/48_7_891/_pdf",
+   "src": "A CFD-based Nucleation-growth-removal Model for Inclusion Behavior in a Gas-agitated Ladle during Molten Steel Deoxidation (2008, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "교반이 충분하면 난류 충돌·응집이 주기구",
+   "v": "ok",
+   "why": "산업 조건의 Ar 교반에서 난류 충돌이 지배한다고 결론냄",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmats.2021.736807/full",
+   "src": "Liquid Inclusion Collision and Agglomeration in Calcium-Treated Aluminum-Killed Steel (2021, Frontiers in Materials)"
+  },
+  {
+   "claim": "브라운 충돌은 약 1 μm 이하에서 의미",
+   "v": "ok",
+   "why": "5~10 μm에서는 매우 작고 1 μm 입자에서 지배적이라고 계산됨",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmats.2021.736807/full",
+   "src": "Liquid Inclusion Collision and Agglomeration in Calcium-Treated Aluminum-Killed Steel (2021, Frontiers in Materials)"
+  },
+  {
+   "claim": "Stokes 충돌은 부상속도 차이로 일어나 큰 입자가 작은 입자를 붙잡는다",
+   "v": "ok",
+   "why": "클러스터가 부상하며 미세 단독 입자와 응집한다고 관찰됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/3/60_ISIJINT-2019-107/_html/-char/en",
+   "src": "Agglomeration and Removal of Alumina Inclusions in Molten Steel with Controlled Concentrations of Interfacial Active Elements (2020, ISIJ International)"
+  },
+  {
+   "claim": "확산 성장만으로는 수 μm 수준에 머문다",
+   "v": "ok",
+   "why": "단독 알루미나 입자의 평균 지름이 1.8~3.0 μm에서 거의 자라지 않음",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/3/60_ISIJINT-2019-107/_html/-char/en",
+   "src": "Agglomeration and Removal of Alumina Inclusions in Molten Steel with Controlled Concentrations of Interfacial Active Elements (2020, ISIJ International)"
+  },
+  {
+   "claim": "오스트발트 성장은 r³ ∝ t",
+   "v": "ok",
+   "why": "LSW 이론의 확산 지배 성장 법칙",
+   "url": "https://en.wikipedia.org/wiki/Ostwald_ripening",
+   "src": "Wikipedia — Ostwald ripening"
+  },
+  {
+   "claim": "난류 충돌계수의 계수 1.3",
+   "v": "ok",
+   "why": "Saffman-Turner 식의 √(8π/15)를 계산",
+   "calc": "√(8π/15) = √1.6755 = 1.294 ≈ 1.3"
+  },
+  {
+   "claim": "확산 성장은 r² ∝ t",
+   "v": "ok",
+   "why": "과포화가 일정하다고 보고 성장식을 적분",
+   "calc": "dr/dt = K/r → r dr = K dt → r² − r0² = 2Kt"
+  },
+  {
+   "claim": "r* = −2σ/ΔGv, 과포화도가 클수록 임계핵이 작다",
+   "v": "ok",
+   "why": "r = 2γV/(RT ln S)로 S가 커지면 r*가 작아짐",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7435484/",
+   "src": "Effect of Mg Treatment on the Nucleation and Ostwald Growth of Inclusions in Fe-O-Al-Mg Melt (2020, Materials)"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "100-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "소성 온도는 약 1250~1350℃",
+   "v": "ok",
+   "why": "상업 펠릿의 소성 온도 범위로 제시",
+   "url": "https://www.ispatguru.com/iron-ore-pellets/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "생펠릿 수분은 약 8~10%, 결합제는 벤토나이트 약 0.5~1%",
+   "v": "ok",
+   "why": "생펠릿 수분 8~9%로 조립. 다른 공장 자료는 수분 9.7~9.8%, 벤토나이트 0.7%",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/1/51_1_14/_pdf",
+   "src": "ISIJ International (2011)"
+  },
+  {
+   "claim": "4Fe3O4 + O2 = 6Fe2O3, 발열 반응",
+   "v": "ok",
+   "why": "양변 원자 수 일치. 자철광 산화가 소성에 필요한 열 일부를 댄다고 설명",
+   "url": "https://www.ispatguru.com/iron-ore-pellets-and-pelletizing-processes/",
+   "src": "IspatGuru",
+   "calc": "Fe12 O18 = Fe12 O18"
+  },
+  {
+   "claim": "이상팽창은 MgO 없는 펠릿의 중간 염기도(약 0.6~0.8)와 알칼리 함유 시 심하다",
+   "v": "fix",
+   "was": "산성 펠릿에서 쉽게 발생",
+   "why": "염기도 0.8에서 굵은 휘스커와 최대 팽창 관찰(K·Na 함유 정광)",
+   "url": "https://www.mdpi.com/2073-4352/12/10/1399",
+   "src": "Crystals (2022)"
+  },
+  {
+   "claim": "이상팽창은 FeO가 Fe로 바뀔 때 휘스커 금속철이 자라서 생긴다",
+   "v": "ok",
+   "why": "파국적 팽창(catastrophic swelling)의 원인으로 설명",
+   "url": "https://www.ispatguru.com/theoretical-aspects-of-direct-reduction-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "피환원성은 염기도 약 1.3에서 최대, 그 이상은 다시 낮아진다",
+   "v": "fix",
+   "was": "자용성 펠릿은 피환원성 개선(한계 언급 없음)",
+   "why": "융제 첨가 펠릿의 환원 실험에서 1.3 부근 최대 확인",
+   "url": "https://publications.polymtl.ca/57957/1/1989_Jena.pdf",
+   "src": "Polytechnique Montréal (1989)"
+  },
+  {
+   "claim": "펠릿 기공률은 대략 20% 안팎",
+   "v": "fix",
+   "was": "대략 20~30%",
+   "why": "제품 규격표의 기공률이 18%. 펠릿 종류에 따라 다름",
+   "url": "https://www.ispatguru.com/iron-ore-pellets/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "건조 온도 약 180~350℃",
+   "v": "fix",
+   "was": "약 300℃ 이하",
+   "why": "건조 구간을 180~350℃, 예열 500~1100℃로 제시",
+   "url": "https://www.ispatguru.com/iron-ore-pellets-and-pelletizing-processes/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "기공률이 클수록 환원가스 확산이 쉬워 피환원성이 좋다",
+   "v": "ok",
+   "why": "기공률과 피환원성의 비례 관계 설명",
+   "url": "https://www.ispatguru.com/theoretical-aspects-of-direct-reduction-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "피환원성 시험의 표준 조건(온도·가스 조성·판정 시간)",
+   "v": "open",
+   "why": "900℃ 전후 시험은 여러 자료에 나오나 규격 본문은 확인하지 못함"
+  }
+ ]
+}

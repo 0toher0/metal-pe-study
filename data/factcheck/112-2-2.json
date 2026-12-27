@@ -1,0 +1,67 @@
+{
+ "id": "112-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "주조속도가 높으면 셸(칠층)이 얇아지고 심하면 터진다",
+   "v": "ok",
+   "why": "본문 설명과 일치",
+   "url": "https://www.ispatguru.com/defects-in-continuous-cast-steels/",
+   "src": "Defects in Continuous Cast Steels (IspatGuru)"
+  },
+  {
+   "claim": "과열도가 매우 높으면 등축정대가 없어지고 주상정만 남을 수 있다",
+   "v": "ok",
+   "why": "본문 서론의 응고 조직 설명과 일치",
+   "url": "http://journals.pan.pl/Content/113580/PDF/AMM-2019-4-11-Drozdz.pdf",
+   "src": "The Influence of the Superheat Temperature on the Slab Structure in the Continuous Steel Casting Process (2019, AMM)"
+  },
+  {
+   "claim": "과열도가 커질수록 등축정 비율이 줄어든다(20 K에서 최고 약 53%)",
+   "v": "ok",
+   "why": "빌릿 해석·실험 결과와 일치(답안에 추가)",
+   "url": "https://www.mdpi.com/1996-1944/17/3/682",
+   "src": "Effect of Superheat on Solidification Microstructure Evolution of Billet in Continuous Casting (2024, Materials)"
+  },
+  {
+   "claim": "높은 과열도는 중심편석을 키우고 셸을 얇게 해 브레이크아웃을 부른다",
+   "v": "ok",
+   "why": "턴디시 온도 설명과 일치",
+   "url": "https://www.ispatguru.com/tundish-metallurgy-2/",
+   "src": "Tundish Metallurgy (IspatGuru)"
+  },
+  {
+   "claim": "과열도가 너무 낮으면 노즐 막힘·개재물 포집·스티커가 는다",
+   "v": "ok",
+   "why": "같은 문단에서 확인",
+   "url": "https://www.ispatguru.com/tundish-metallurgy-2/",
+   "src": "Tundish Metallurgy (IspatGuru)"
+  },
+  {
+   "claim": "액심 길이 L_M = V_c·D²/(4k²)",
+   "v": "ok",
+   "why": "D/2=k√t에서 유도",
+   "calc": "t=(D/2)²/k², L=Vc·t=Vc·D²/(4k²)"
+  },
+  {
+   "claim": "턴디시에 유도·플라즈마 가열 장치를 써서 주조 온도를 조절한다",
+   "v": "ok",
+   "why": "적용 사실이 본문에 있음",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-04.pdf",
+   "src": "일본제철 연속주조 기술의 역사와 현황 (2013, Nippon Steel Technical Report No.104)"
+  },
+  {
+   "claim": "고속이면 주편 온도가 높아 열간장입·직송압연(HCR·HDR)에 유리",
+   "v": "fix",
+   "was": "직송압연(HCR) 유리",
+   "why": "HCR은 열간장입이고 직송압연과 구분됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/27/2/27_2_81/_pdf",
+   "src": "NKK 연주-직송압연과 주편 결함 대책 해설 (1987, Trans. ISIJ)"
+  },
+  {
+   "claim": "적정 과열도 통상 약 15~30℃",
+   "v": "open",
+   "why": "강종·형상에 따라 다르고 일반 기준값을 본문에서 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

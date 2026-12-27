@@ -1,0 +1,52 @@
+{
+ "id": "127-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "환원기는 침전탈산 후 확산탈산으로 이어지는 병용 조업",
+   "v": "ok",
+   "why": "Al·FeSi 괴 탈산 뒤 분쇄 FeSi·탄소로 확산탈산을 계속한다고 기술됨",
+   "url": "https://jsee.uctm.edu/index.php/see/article/download/153/164/454",
+   "src": "전기로 환원기 물질수지 계산 — 카바이드 슬래그 하 침전·확산탈산 (P. Petrov, 불가리아 화공야금대 학술지, 무료 PDF)"
+  },
+  {
+   "claim": "환원기 슬래그 예: 염기도 2.0~2.5, FeO 0.5% 이하",
+   "v": "ok",
+   "why": "카바이드 슬래그 조건으로 같은 수치가 제시됨",
+   "url": "https://jsee.uctm.edu/index.php/see/article/download/153/164/454",
+   "src": "전기로 환원기 물질수지 계산 — 카바이드 슬래그 하 침전·확산탈산 (P. Petrov, 불가리아 화공야금대 학술지, 무료 PDF)"
+  },
+  {
+   "claim": "백색 슬래그는 FeO 1% 미만으로 탈황을 돕는다",
+   "v": "ok",
+   "why": "슬래그 FeO를 1% 미만으로 낮춰 황 제거를 돕는다고 설명됨",
+   "url": "https://patents.google.com/patent/US8828117B2/en",
+   "src": "US8828117B2 — 제강 효율 개선 조성물과 방법: 백색 슬래그 해설 (특허 명세서)"
+  },
+  {
+   "claim": "슬래그 FeO를 낮추면 용강의 용존 산소도 내려간다",
+   "v": "ok",
+   "why": "슬래그 FeO가 떨어지면 용존 산소도 떨어진다고 명시됨",
+   "url": "https://patents.google.com/patent/US8828117B2/en",
+   "src": "US8828117B2 — 제강 효율 개선 조성물과 방법: 백색 슬래그 해설 (특허 명세서)"
+  },
+  {
+   "claim": "강제탈산 생성물은 부상 분리가 필요하다",
+   "v": "ok",
+   "why": "용존 산소가 낮아도 생성물을 제거해야 청정강이라고 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_5.htm",
+   "src": "NPTEL 제강 강의 24강 — Kinetics of Deoxidation"
+  },
+  {
+   "claim": "2(FeO) + Si = 2Fe + (SiO2)",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Fe2 O2 Si = 우 Fe2 Si O2"
+  },
+  {
+   "claim": "확산탈산의 율속이 용강 중 O의 계면 확산",
+   "v": "open",
+   "why": "느린 공정임은 처리시간으로 확인했으나 율속 단계를 명시한 원문은 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

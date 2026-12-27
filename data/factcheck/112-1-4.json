@@ -1,0 +1,58 @@
+{
+ "id": "112-1-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "소성 온도는 약 1250~1350℃",
+   "v": "ok",
+   "why": "상업 펠릿의 소성 온도 범위로 제시",
+   "url": "https://www.ispatguru.com/iron-ore-pellets/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "생펠릿 수분은 약 8~10%, 결합제는 벤토나이트 약 0.5~1%",
+   "v": "ok",
+   "why": "생펠릿 수분 8~9%로 조립. 다른 공장 자료는 수분 9.7~9.8%, 벤토나이트 0.7%",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/1/51_1_14/_pdf",
+   "src": "ISIJ International (2011)"
+  },
+  {
+   "claim": "4Fe3O4 + O2 = 6Fe2O3, 발열 반응",
+   "v": "ok",
+   "why": "양변 원자 수 일치. 자철광 산화가 소성에 필요한 열 일부를 댄다고 설명",
+   "url": "https://www.ispatguru.com/iron-ore-pellets-and-pelletizing-processes/",
+   "src": "IspatGuru",
+   "calc": "Fe12 O18 = Fe12 O18"
+  },
+  {
+   "claim": "상업 펠릿의 압축강도는 개당 약 200~350kg(약 2,000~3,400N)",
+   "v": "ok",
+   "why": "9~18mm 펠릿 범위. 제품 규격표는 250daN(2,500N) 이상",
+   "url": "https://www.ispatguru.com/iron-ore-pellets/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "고로용 펠릿의 환원팽창률은 약 16~18% 이하로 관리",
+   "v": "fix",
+   "was": "통상 약 20% 이하 관리",
+   "why": "고로용 허용 최대 팽창률을 16~18%로 제시",
+   "url": "https://www.ispatguru.com/iron-ore-pellets/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "산성 펠릿(염기도 0.08)은 강도 176kg/개로, 염기도 1.15의 264kg/개보다 약하다",
+   "v": "fix",
+   "was": "산성 펠릿은 강도는 좋으나",
+   "why": "염기도를 올릴수록 냉간압축강도가 커진 실험 결과",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/1/51_1_14/_pdf",
+   "src": "ISIJ International (2011)"
+  },
+  {
+   "claim": "직선 그레이트와 그레이트-킬른이 상용 소성 설비의 주력",
+   "v": "ok",
+   "why": "현재 상업적으로 쓰이는 공정은 이 두 가지가 중심이라고 설명",
+   "url": "https://www.ispatguru.com/iron-ore-pellets-and-pelletizing-processes/",
+   "src": "IspatGuru"
+  }
+ ]
+}

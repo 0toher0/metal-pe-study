@@ -1,0 +1,64 @@
+{
+ "id": "118-1-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "23Cr + 6C → Cr23C6",
+   "v": "ok",
+   "why": "원자 수 일치",
+   "calc": "Cr 23=23, C 6=6"
+  },
+  {
+   "claim": "예민화 구간은 약 450~850℃이다",
+   "v": "ok",
+   "why": "용접 열영향부가 이 구간에 머물 때 생긴다고 나옴",
+   "url": "https://blog.projectmaterials.com/quick-answers/materials/what-is-knife-line-attack/",
+   "src": "What Is Knife-Line Attack? (Projectmaterials)"
+  },
+  {
+   "claim": "부동태 유지에 필요한 Cr은 약 12%이다",
+   "v": "ok",
+   "why": "약 12%로 나옴(케임브리지 자료는 약 11%)",
+   "url": "https://en.wikipedia.org/wiki/Intergranular_corrosion",
+   "src": "Wikipedia — Intergranular corrosion"
+  },
+  {
+   "claim": "용체화는 약 1,040~1,120℃ 가열 후 급랭이다",
+   "v": "fix",
+   "was": "약 1,010~1,120℃",
+   "why": "출처 범위 1,060~1,120℃와 1,040~1,175℃에 맞춰 하한을 올림",
+   "url": "https://en.wikipedia.org/wiki/Intergranular_corrosion",
+   "src": "Wikipedia — Intergranular corrosion"
+  },
+  {
+   "claim": "321은 Ti 5×C 이상, 347은 Nb 10×C 이상",
+   "v": "ok",
+   "why": "규격 표에 최소값으로 나옴",
+   "url": "https://www.sandia.gov/app/uploads/sites/158/2021/12/2104TechRef_321SS_347SS.pdf",
+   "src": "Technical Reference on Hydrogen Compatibility: Types 321 & 347 (2008, Sandia)"
+  },
+  {
+   "claim": "이론 화학량비는 Ti/C 약 4, Nb/C 약 7.7이다",
+   "v": "ok",
+   "why": "원자량으로 계산",
+   "url": "https://nvlpubs.nist.gov/nistpubs/jres/40/jresv40n4p321_A1b.pdf",
+   "src": "Stabilization of Austenitic Stainless Steel (1948, Journal of Research of the National Bureau of Standards)",
+   "calc": "47.9/12.0=4.0, 92.9/12.0=7.7"
+  },
+  {
+   "claim": "나이프라인 어택은 용접 후 예민화 온도역 재가열을 피하는 것이 우선이다",
+   "v": "fix",
+   "was": "용접 후 안정화 열처리가 필요하다",
+   "why": "재고용된 뒤 후속 가열 때 Cr 탄화물이 생겨 발생하므로 무조건 열처리는 아님",
+   "url": "https://worldstainless.org/wp-content/uploads/2025/03/Austenitics.pdf",
+   "src": "Practical guide to using high performance austenitic stainless steels 2판 (IMOA·Nickel Institute, worldstainless)"
+  },
+  {
+   "claim": "L강은 C 약 0.03% 이하로 예민화를 늦춘다",
+   "v": "ok",
+   "why": "표준 0.08%와 비교해 설명됨",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2005/Stainless_steels/Sensitisation/single_page/",
+   "src": "Sensitisation of austenitic stainless steels (2005, Cambridge Phase Transformations Group)"
+  }
+ ]
+}

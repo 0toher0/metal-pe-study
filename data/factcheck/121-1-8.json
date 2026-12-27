@@ -1,0 +1,64 @@
+{
+ "id": "121-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "경동각은 출강통식 약 45°, EBT 약 15° 안팎(자료별 12~20°)",
+   "v": "fix",
+   "was": "출강통식 약 40~45°, EBT 약 10~15°",
+   "why": "출강통식은 45°, 노저출강은 최대 15~20°로 설명. 제조사 자료는 42~45°에서 12~15°로 감소",
+   "url": "https://www.ispatguru.com/design-features-of-an-ac-electric-arc-furnace/",
+   "src": "Design Features of an AC Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "출강구는 샌드로 채워 두고, 개폐장치를 열면 샌드가 떨어지고 용강 정압으로 개공된다",
+   "v": "ok",
+   "why": "MgO·SiO2계 샌드 충전과 철정압 개공, 미개공 시 산소 개공이 본문에 나옴",
+   "url": "https://patents.google.com/patent/KR20020041059A/ko",
+   "src": "전기로의 경사형 출강구 구조 KR20020041059A (특허 전문)"
+  },
+  {
+   "claim": "EBT는 출강시간·온도손실·슬래그 유입을 줄인다",
+   "v": "ok",
+   "why": "세 가지 감소와 전력 절감(12~15 kWh/t 추정)이 명시됨",
+   "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+   "src": "Development of the Technology of Electric Arc Furnace Steelmaking (IspatGuru)"
+  },
+  {
+   "claim": "EBT로 바꾸면 노벽 수냉 면적을 약 70%에서 87~90%로 넓힐 수 있다",
+   "v": "fix",
+   "was": "노벽 둘레 거의 전체를 수냉 패널로 할 수 있음",
+   "why": "제조사 자료의 수치에 맞춰 과장 표현을 고침",
+   "url": "https://www.srfurnace.com/advantages-of-the-electric-bottom-tapping-ebt-electric-arc-furnace.html",
+   "src": "Advantages of the EBT Electric Arc Furnace (Sanrui)"
+  },
+  {
+   "claim": "잔탕은 복인을 막고 다음 장입 용해를 빠르게 한다",
+   "v": "ok",
+   "why": "잔탕 조업이 재복인 방지와 용해 촉진에 유리하다고 설명",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "Steelmaking in Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "짧고 단단한 출강류는 저질소 유지에 유리하다",
+   "v": "ok",
+   "why": "노저출강은 출강이 빠르고 흐름이 조여 있어 질소가 낮게 유지됨",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "Steelmaking in Electric Arc Furnace (IspatGuru)"
+  },
+  {
+   "claim": "경동각이 작아 2차 도체를 짧게 하고 경동 구조를 단순하게 할 수 있다",
+   "v": "ok",
+   "why": "모선 길이 단축과 경동부 경량화가 명시됨",
+   "url": "https://www.srfurnace.com/advantages-of-the-electric-bottom-tapping-ebt-electric-arc-furnace.html",
+   "src": "Advantages of the EBT Electric Arc Furnace (Sanrui)"
+  },
+  {
+   "claim": "EBT도 말기 와류로 슬래그가 일부 들어갈 수 있다",
+   "v": "ok",
+   "why": "EBT 부근 와류가 슬래그 유입의 원인이라고 설명",
+   "url": "https://library.e.abb.com/public/f51152175d504c6aa0fb1f75e69d4079/Electromagnetic%20Stirring%20and%20EAF%20-%20(ArcSave)%20Steel%20Times%20International%20November%20December%202020.pdf",
+   "src": "Electromagnetic Stirring and EAF (2020, Steel Times International)"
+  }
+ ]
+}

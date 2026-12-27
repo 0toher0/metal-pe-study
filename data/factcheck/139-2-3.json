@@ -1,0 +1,67 @@
+{
+ "id": "139-2-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Hilty식 log([%Cr]·P_CO/[%C]) = −13,800/T + 8.76, Cr 3~30%·약 1,700~1,815℃ 근사식",
+   "v": "ok",
+   "why": "P_CO 1 atm 형태의 같은 상수와 적용 범위가 본문에 있음",
+   "url": "https://www.totalmateria.com/articles/production-of-stainless-steel-1/",
+   "src": "Production of Stainless Steel: Part One (2007, Total Materia)"
+  },
+  {
+   "claim": "1,700℃·Cr 18%에서 평형 [C]는 P_CO 1 atm 약 0.31%, 0.1 atm 약 0.03%",
+   "v": "ok",
+   "why": "Hilty식에 직접 대입해 검산",
+   "calc": "−13800/1973+8.76=1.766 → 비 58.3; 18×1/58.3=0.309, 18×0.1/58.3=0.031"
+  },
+  {
+   "claim": "η = 탈탄에 소비된 O2 ÷ 취입 총 O2 × 100",
+   "v": "ok",
+   "why": "특허 본문의 산소효율 정의와 같음",
+   "url": "https://patents.google.com/patent/US6468467",
+   "src": "US 6468467 — Vacuum decarburization refining of molten steel (2002, Nippon Steel 특허)"
+  },
+  {
+   "claim": "임계 [C]는 약 0.1~0.3%이고 그 아래에서 η가 급감한다",
+   "v": "fix",
+   "was": "그림에서 임계 [C]가 약 0.05% 부근으로 표시됨",
+   "why": "감압 송산의 임계 탄소가 0.1~0.3%로 나와 그림의 꺾임 위치를 고침",
+   "url": "https://patents.google.com/patent/US6468467",
+   "src": "US 6468467 — Vacuum decarburization refining of molten steel (2002, Nippon Steel 특허)"
+  },
+  {
+   "claim": "송산은 임계 [C]를 지나 C 약 0.08% 부근에서 멈춘다",
+   "v": "fix",
+   "was": "임계 [C] 부근에서 O2 취입을 멈춤",
+   "why": "율속이 바뀌는 지점과 실제 차단 시점은 다름. 차단은 0.08% C 부근",
+   "url": "https://www.ispatguru.com/vacuum-degassing-processes-for-liquid-steel/",
+   "src": "Vacuum Degassing Processes for Liquid Steel — VOD 항목 (IspatGuru)"
+  },
+  {
+   "claim": "60 t에서 Δ[C] 0.30% 제거 시 이론 O2 약 168 Nm³, 240 Nm³ 취입이면 η 약 70%",
+   "v": "ok",
+   "why": "직접 검산",
+   "calc": "10×60×0.30=180 kg C; ×11.2/12=168 Nm³; 168/240=70%"
+  },
+  {
+   "claim": "진공도가 나쁘면 송산 말기에 Cr이 과다 산화된다",
+   "v": "ok",
+   "why": "탱크 압력이 100 Torr보다 나쁘면 말기 Cr 산화가 심하다고 설명",
+   "url": "https://patents.google.com/patent/US6468467",
+   "src": "US 6468467 — Vacuum decarburization refining of molten steel (2002, Nippon Steel 특허)"
+  },
+  {
+   "claim": "CO가 탱크 안에서 CO2로 타는 2차연소가 일어난다",
+   "v": "ok",
+   "why": "화점 위에서 CO + ½O2 → CO2 반응을 설명",
+   "url": "https://patents.google.com/patent/US6468467",
+   "src": "US 6468467 — Vacuum decarburization refining of molten steel (2002, Nippon Steel 특허)"
+  },
+  {
+   "claim": "랜스가 높으면 η가 낮아진다",
+   "v": "open",
+   "why": "정량 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "139-1-5",
  "type": "cause",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -33,11 +33,11 @@
   },
   {
    "h": "3. 종류와 현상",
-   "body": "| 종류 | 원인 | 현상 | 주요 발생 |\n|---|---|---|---|\n| 열적 스폴링 | 급가열·급냉각에 의한 내외부 온도구배(열충격) | 표면과 평행한 균열 → 표면층이 얇게 벗겨짐 | 전로·레이들 간헐 조업, 급속 승온·냉각 시 |\n| 기계적 스폴링 | 열팽창 구속·하중 집중·장입물 충격으로 인한 압축·전단 응력 | 벽돌 모서리·접합부가 깨져 떨어짐(모서리 박리) | 줄눈 부족한 축로, 장입 충격부, 노 구조 변형 |\n| 구조적 스폴링 | 슬래그·금속·가스 침투로 표면 변질층 형성 → 원질층과 열팽창·물성 차 | 변질층이 통째로 두껍게 박리 | 슬래그라인, 염기성/산성 이종 접촉부 |\n\n- 현상 공통: 박리 → 신생면 노출 → 다시 침투·박리의 반복으로 손상이 가속된다."
+   "body": "| 종류 | 원인 | 현상 | 주요 발생 |\n|---|---|---|---|\n| 열적 스폴링 | 급가열·급냉각에 의한 내외부 온도구배(열충격) | 표면부에 균열이 생겨 이어지면서 표면층이 떨어짐 | 전로·레이들 간헐 조업, 급속 승온·냉각 시 |\n| 기계적 스폴링 | 열팽창 구속·하중 집중·장입물 충격으로 인한 압축·전단 응력 | 벽돌 모서리·접합부가 눌려 깨져 떨어짐(핀치 스폴링) | 줄눈 부족한 축로, 장입 충격부, 노 구조 변형 |\n| 구조적 스폴링 | 슬래그·금속·가스 침투로 표면 변질층 형성 → 원질층과 열팽창·물성 차 | 변질층이 경계를 따라 통째로 박리 | 슬래그라인, 염기성/산성 이종 접촉부 |\n\n- 현상 공통: 박리 → 신생면 노출 → 다시 침투·박리의 반복으로 손상이 가속된다."
   },
   {
    "h": "4. 현장 적용·결론",
-   "body": "- 대책: 열팽창 작은 재질·탄소 함유 내화물(MgO-C 등)로 열전도↑·탄성률↓, 승온·냉각 속도 관리(예열), 팽창 줄눈 확보, 슬래그 침투 억제(치밀화·염기도 관리).\n- 기술사 의견: 스폴링은 '재질'만이 아니라 '온도 이력과 축로 설계'의 문제이므로, 조업 패턴(간헐 조업 최소화)과 함께 관리해야 수명이 늘어난다."
+   "body": "- 대책: 열팽창 작은 재질·탄소 함유 내화물(MgO-C 등)로 열전도↑·열팽창↓·슬래그 침투↓, 승온·냉각 속도 관리(예열), 팽창 줄눈 확보, 슬래그 침투 억제(치밀화·염기도 관리).\n- 기술사 의견: 스폴링은 '재질'만이 아니라 '온도 이력과 축로 설계'의 문제이므로, 조업 패턴(간헐 조업 최소화)과 함께 관리해야 수명이 늘어난다."
   }
  ],
  "keywords": [
@@ -51,43 +51,67 @@
  ],
  "theories": [
   {
-   "name": "내화물 일반",
-   "summary": "내화물의 분류와 요구 특성(내열충격성·내식성).",
+   "name": "스폴링의 3분류",
+   "summary": "스폴링은 내화물 표면부가 균열로 떨어져 나가는 손상이다. 온도 급변이면 열적, 외력이나 팽창 구속이면 기계적, 슬래그 침투로 조직이 바뀌면 구조적 스폴링이다.",
    "links": [
     {
-     "title": "Wikipedia — Refractory",
-     "url": "https://en.wikipedia.org/wiki/Refractory",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Introduction to the Properties of Refractories and Refractory Materials",
+     "url": "https://www.ispatguru.com/introduction-to-the-characteristics-of-refractories-and-refractory-materials/",
+     "source": "IspatGuru (제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "열적·기계적·구조적 스폴링 3분류의 원인과 스폴링 시험법"
+    },
+    {
+     "title": "석탄 가스화기에서의 고알루미나 내화물의 손상 기구 규명 (2009, 공업화학)",
+     "url": "https://koreascience.kr/article/JAKO200910103472091.page?lang=ko",
+     "source": "KoreaScience",
+     "verified": "2026-12-27",
+     "why": "슬래그 접촉면과 평행한 균열, 구조적 스폴링 손상 사례"
     }
    ]
   },
   {
-   "name": "스폴링 현상",
-   "summary": "스폴링의 정의와 내화 콘크리트의 열적 스폴링 사례.",
+   "name": "열응력과 내열충격 지수",
+   "summary": "온도차에 의한 열팽창이 구속되면 응력이 생긴다. 강도와 열전도도가 크고 탄성률과 열팽창계수가 작을수록 잘 견딘다.",
    "links": [
     {
-     "title": "Wikipedia — Spall",
-     "url": "https://en.wikipedia.org/wiki/Spall",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "열충격과 내열충격 지수",
-   "summary": "온도구배에 의한 열응력과 저항 지수(R) 개념.",
-   "links": [
-    {
-     "title": "Wikipedia — Thermal shock",
+     "title": "Thermal shock",
      "url": "https://en.wikipedia.org/wiki/Thermal_shock",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "열충격 저항식, 구속 조건별 (1−ν) 계수, 열전도도를 넣은 저항 지수"
+    }
+   ]
+  },
+  {
+   "name": "침투층 박리와 탄소 함유 내화물",
+   "summary": "슬래그가 스며든 층은 원래 층과 성질이 달라 경계에서 떨어진다. 탄소를 넣으면 슬래그가 잘 젖지 않고 열충격에도 강해진다.",
+   "links": [
+    {
+     "title": "Refractory Technology of Ladle (2020, Nippon Steel Technical Report No.125)",
+     "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-10.pdf",
+     "source": "Nippon Steel",
+     "verified": "2026-12-27",
+     "why": "레이들 내화물에서 슬래그 침투층이 벗겨지는 구조적 스폴링과 억제 재질"
+    },
+    {
+     "title": "Oxidation Resistance and Wetting Behavior of MgO-C Refractories (2018)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6024937",
+     "source": "PMC (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "탄소의 낮은 열팽창·슬래그 비젖음성이 내열충격성과 내침식성을 높이는 이유"
+    },
+    {
+     "title": "Increasing the service life of basic converter refractory lining at Pobuzhsky ferronickel plant (2026)",
+     "url": "https://tpm.ust.edu.ua/article/download/369098/353883",
+     "source": "Theory and Practice of Metallurgy (무료 PDF)",
+     "verified": "2026-12-27",
+     "why": "MgO-C 적용으로 전로 수명 500~550 → 822~852회, 보수 방법"
     }
    ]
   }
  ],
  "pitfalls": "종류 3가지(열적·기계적·구조적)를 원인-현상 쌍으로 표에 정리하고 열응력식을 넣을 것. 25점 확장판(대책·시험법 포함) → 118-4-1 답안 참고.",
  "books": "제선기능장·제강기능장(내화물) / 제철제강공학(양훈영)",
- "review_notes": "열응력식의 (1−ν) 위치(평판 구속 조건)와 스폴링 3분류 명칭은 교재(내화물 장)와 대조할 것."
+ "review_notes": "열적 스폴링의 균열 방향(표면 평행 여부) 서술을 교재(내화물 장)와 대조할 것."
 }

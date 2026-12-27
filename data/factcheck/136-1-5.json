@@ -1,0 +1,58 @@
+{
+ "id": "136-1-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "아연당량 = (Zn+Σtq)/(Cu+Zn+Σtq)×100",
+   "v": "ok",
+   "why": "같은 형태의 겉보기 Zn 식이 나옴",
+   "url": "https://patents.google.com/patent/US9963764",
+   "src": "US9963764B2 — Lead-free free-machining brass having improved castability"
+  },
+  {
+   "claim": "계수 Si 10, Al 6, Sn 2, Pb 1, Fe 0.9, Mn 0.5, Ni −1.3",
+   "v": "ok",
+   "why": "특허 본문의 값과 일치",
+   "url": "https://patents.google.com/patent/US9963764",
+   "src": "US9963764B2 — Lead-free free-machining brass having improved castability"
+  },
+  {
+   "claim": "예제 아연당량은 약 44.2%이다",
+   "v": "ok",
+   "why": "직접 계산",
+   "calc": "(38+1.0+0.9+6)/(58+45.9) = 45.9/103.9 = 0.4418"
+  },
+  {
+   "claim": "주물 한계 45%는 β 과다로 연신율이 떨어지는 지점이다",
+   "v": "fix",
+   "was": "45% 한계의 이유를 γ 출현으로만 설명",
+   "why": "겉보기 Zn 45%를 넘으면 β가 늘어 연신율이 나빠진다고 나옴",
+   "url": "https://patents.google.com/patent/US9963764",
+   "src": "US9963764B2 — Lead-free free-machining brass having improved castability"
+  },
+  {
+   "claim": "γ상은 Zn 약 50% 초과에서 나타나 매우 취약하다",
+   "v": "ok",
+   "why": "50% 초과 합금은 가공할 수 없을 만큼 취약하다고 나옴",
+   "url": "https://www.totalmateria.com/articles/copper-zinc-alloys-the-brasses",
+   "src": "Copper-Zinc Alloys: The Brasses (Total Materia)"
+  },
+  {
+   "claim": "α+β는 약 39~45.5%, 그 위는 β′이다",
+   "v": "ok",
+   "why": "논문의 상 구간 설명과 일치",
+   "url": "https://ee.iust.ac.ir/ijmse/article-1-2063-en.pdf",
+   "src": "The Influence of Silicon Addition on Microstructure and Mechanical Properties of Manganese Bronze Alloys (2021, IJMSE)"
+  },
+  {
+   "claim": "판재 약 38~39%, 주물 약 45% 이하라는 제한값",
+   "v": "open",
+   "why": "상 경계와는 맞지만 제한값으로 적은 공개 출처를 못 찾음"
+  },
+  {
+   "claim": "Mg의 아연당량 계수 약 2",
+   "v": "open",
+   "why": "확인한 특허의 계수 목록에 Mg가 없음"
+  }
+ ]
+}

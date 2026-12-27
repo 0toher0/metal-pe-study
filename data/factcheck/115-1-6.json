@@ -1,0 +1,57 @@
+{
+ "id": "115-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "역할 네 가지: 열원·환원제·통기 골격·침탄",
+   "v": "ok",
+   "why": "본문이 열원, 환원제, 구조 지지, 침탄을 들음",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "골격 역할은 대체 불가",
+   "v": "ok",
+   "why": "노 하부에서 다른 재료가 대신할 수 없다고 나옴",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "연소대는 약 2,000℃ 이상",
+   "v": "ok",
+   "why": "풍구 높이에서 2,000℃를 넘을 수 있다고 나옴",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "고체 철의 가스 침탄: 2CO = [C] + CO2",
+   "v": "fix",
+   "why": "왼쪽에만 Fe가 있어 원자 수가 맞지 않았음",
+   "calc": "2CO: C2 O2 = [C] C1 + CO2 C1 O2",
+   "was": "Fe + 2CO = [C] + CO2"
+  },
+  {
+   "claim": "침탄으로 순철 1,538℃ → 공정 약 1,147℃까지 융점 강하",
+   "v": "fix",
+   "why": "액상선의 공정 온도로 바로잡음",
+   "url": "https://www.dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "Thermodynamics of Steels: The Iron-Carbon Phase Diagram (Dierk Raabe)",
+   "was": "용선 약 1,150~1,200℃"
+  },
+  {
+   "claim": "고정탄소 약 85~88%",
+   "v": "ok",
+   "why": "회분 약 11.4%, 휘발분 약 0.5%를 빼면 약 88%",
+   "url": "https://www.ispatguru.com/technologies-for-improvement-in-coking-process-in-byproduct-coke-ovens/",
+   "src": "Technologies for Improvement in Coking Process (IspatGuru 기술 해설)",
+   "calc": "100 − 11.4 − 0.5 ≈ 88(%)"
+  },
+  {
+   "claim": "미분탄 취입이 늘면 코크스 강도 요구가 높아짐",
+   "v": "ok",
+   "why": "고PCI에 더 높은 강도와 낮은 반응성이 필요하다고 나옴",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)"
+  }
+ ]
+}

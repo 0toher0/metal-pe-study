@@ -1,0 +1,75 @@
+{
+ "id": "130-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "알루미늄을 탄환으로 고속 발사하면 부력을 이기고 용강 깊이 들어간다",
+   "v": "ok",
+   "why": "특허의 배경 설명이 높은 운동에너지로 마찰과 부력을 이겨 깊이 들어간다고 쓴다.",
+   "url": "https://patents.google.com/patent/US6077326A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "알루미늄 밀도는 상온 약 2.7이지만 1600℃ 액체는 약 2 g/cm³이다",
+   "v": "fix",
+   "why": "특허가 1600℃ 액체 알루미늄을 약 2, 용강을 7 초과로 적는다.",
+   "was": "Al 밀도 약 2.7 g/cm³만 제시",
+   "url": "https://patents.google.com/patent/US6350295B1/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "발사 장치는 압축공기로 탄환을 쏜다",
+   "v": "fix",
+   "why": "확인된 장치는 압축공기 총이다. 근거를 못 찾은 질소·아르곤 표기는 뺐다.",
+   "was": "압축 가스(공기·N2·Ar)",
+   "url": "https://patents.google.com/patent/US4728361A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "탄환을 탄창에 넣어 연속 자동 발사할 수 있다",
+   "v": "ok",
+   "why": "여러 매거진으로 연속 자동 발사하는 장치 특허가 있다.",
+   "url": "https://patents.google.com/patent/JPS5375113A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "발사 첨가는 탈산제가 공기·슬래그와 반응해 낭비되는 것을 막는다",
+   "v": "ok",
+   "why": "스미토모금속 특허가 같은 목적을 발명의 이유로 든다.",
+   "url": "https://patents.google.com/patent/JPS5215412A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "출강 중 단순 투입한 알루미늄의 회수율은 약 15~40%로 낮다",
+   "v": "fix",
+   "why": "특허가 출강 첨가 회수율을 15~40%로 적어 비교표에 보탰다.",
+   "was": "실수율: 낮고 변동 큼(수치 없음)",
+   "url": "https://patents.google.com/patent/US6350295B1/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "와이어 피딩도 떠오르기 전에 깊이 넣어 실수율을 높인다",
+   "v": "ok",
+   "why": "와이어 속도가 느리면 떠오르고 빠르면 슬래그·대기 반응 없이 들어간다고 쓴다.",
+   "url": "https://patents.google.com/patent/US3729309A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "Al 와이어 첨가는 회수율과 청정도를 높인다",
+   "v": "ok",
+   "why": "레이들 조업 자료가 회수율과 알루미늄 제어, 청정도 향상을 든다.",
+   "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "주형 안 알루미늄 보정에도 이 방법을 쓴다",
+   "v": "open",
+   "why": "근거를 찾지 못해 답안에서 뺐다. 교재에 있으면 다시 넣는다."
+  },
+  {
+   "claim": "ABS는 Alloy Bullets Shooting의 약자다",
+   "v": "open",
+   "why": "발사 첨가 방식은 특허로 확인했지만 약어의 원문은 확인하지 못했다."
+  }
+ ]
+}

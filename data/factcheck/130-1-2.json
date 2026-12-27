@@ -1,0 +1,68 @@
+{
+ "id": "130-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "CaF2 첨가로 실리케이트 망목이 해중합되어 점도가 낮아짐",
+   "v": "ok",
+   "why": "라만 분석과 점도 측정으로 확인한 논문",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/6/53_958/_pdf",
+   "src": "ISIJ International (2013)"
+  },
+  {
+   "claim": "점성은 망목이 클수록 커진다",
+   "v": "fix",
+   "was": "점성은 망목 크기에 비례",
+   "why": "비례식이 성립하는 것이 아니라 중합될수록 커지는 경향임",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/6/53_958/_pdf",
+   "src": "ISIJ International (2013)"
+  },
+  {
+   "claim": "고염기도 슬래그에서는 고상 석출 억제 효과가 중요",
+   "v": "fix",
+   "was": "망목 절단만 점도 저하의 주원인처럼 서술",
+   "why": "SiO2 약 10% 미만의 고염기도 슬래그에서 CaF2가 고상 석출을 억제한다고 정리됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/6/53_958/_pdf",
+   "src": "ISIJ International (2013)"
+  },
+  {
+   "claim": "형석이 석회 표면의 2CaO·SiO2 층을 녹여 재화를 촉진",
+   "v": "ok",
+   "why": "본문에 같은 기구로 설명됨",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "형석은 모든 내화물을 심하게 침식해 최근 사용을 크게 줄임",
+   "v": "ok",
+   "why": "전로·레이들 내화물 침식과 산성 폐수 문제를 함께 언급",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "SiO2 + 2CaF2 → SiF4 + 2CaO",
+   "v": "ok",
+   "why": "같은 반응식이 논문에 있음",
+   "url": "https://scielo.br/j/remi/a/ynjsvdy7LjDQMPKRWp9xmTg/?lang=en",
+   "src": "REM Int. Eng. J. (2018)",
+   "calc": "좌 Si1 O2 Ca2 F4 = 우 Si1 F4 + Ca2 O2"
+  },
+  {
+   "claim": "과다 첨가하면 커스피딘이 석출됨",
+   "v": "ok",
+   "why": "CaF2 15%에서 커스피딘 결정화로 임계 온도가 급상승",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/6/53_958/_pdf",
+   "src": "ISIJ International (2013)"
+  },
+  {
+   "claim": "슬래그의 불소 용출로 골재·토목 재활용이 제약됨",
+   "v": "open",
+   "why": "국내 기준·규정 본문을 확인하지 못함 — 교재·법령 대조 필요"
+  },
+  {
+   "claim": "F⁻가 가교 산소를 직접 끊는지, 망목을 희석하는지",
+   "v": "open",
+   "why": "분자동역학 논문은 희석제로 보지만 본문을 열지 못함 — 교재 대조 필요"
+  }
+ ]
+}

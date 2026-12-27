@@ -1,0 +1,62 @@
+{
+ "id": "100-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "소수성 입자가 기포에 붙어 떠오르고 친수성 맥석은 남는다",
+   "v": "ok",
+   "why": "소수성 차이를 이용한 분리 공정으로 설명",
+   "url": "https://en.wikipedia.org/wiki/Froth_flotation",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "Young 식 γ(SG) = γ(SL) + γ(LG)·cosθ",
+   "v": "ok",
+   "why": "본문의 식 γlv·cosθ = γsv − γsl과 같은 식",
+   "url": "https://en.wikipedia.org/wiki/Froth_flotation",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "잔세이트는 극성기가 광물에 붙고 탄화수소 사슬이 바깥을 향한다",
+   "v": "ok",
+   "why": "극성기 흡착과 비극성 사슬의 방향을 설명",
+   "url": "https://www.ausimm.com/globalassets/insights-and-resources/minerals-processing-toolbox/omc_flotation_guidebook.pdf",
+   "src": "Orica Flotation Guidebook"
+  },
+  {
+   "claim": "CuSO4는 섬아연석의 활성제",
+   "v": "ok",
+   "why": "황산구리로 섬아연석을 활성화한다고 설명",
+   "url": "https://www.911metallurgist.com/blog/flotation-reagents",
+   "src": "911Metallurgist"
+  },
+  {
+   "claim": "억제제: 석회는 황철석, ZnSO4·NaCN은 섬아연석",
+   "v": "fix",
+   "was": "NaCN(황철석·섬아연석), 석회(황철석)",
+   "why": "석회가 황화철에 대표적이고 황산아연·시안화나트륨이 황화아연을 억제한다고 나와 대표 짝으로 정리",
+   "url": "https://www.911metallurgist.com/blog/flotation-reagents",
+   "src": "911Metallurgist"
+  },
+  {
+   "claim": "기포제는 물의 표면장력을 낮추어 거품을 만든다",
+   "v": "ok",
+   "why": "기포제의 작용을 표면장력 저하로 설명",
+   "url": "https://www.911metallurgist.com/blog/flotation-reagents",
+   "src": "911Metallurgist"
+  },
+  {
+   "claim": "Na2S는 산화된 광물의 황화제로 쓴다",
+   "v": "ok",
+   "why": "탄산납 광석 등의 황화에 쓴다고 나옴",
+   "url": "https://www.911metallurgist.com/blog/flotation-reagents",
+   "src": "911Metallurgist"
+  },
+  {
+   "claim": "ZnS + Cu²⁺ → CuS + Zn²⁺",
+   "v": "ok",
+   "why": "양변 원자 수와 전하 일치",
+   "calc": "Zn1 S1 Cu1, 전하 +2 = +2"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "139-3-3",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,7 +37,7 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 산화 순서의 근거 — 엘링감 도표**\n- 같은 산소 포텐셜에서 ΔG°(산화물 생성)가 더 음(−)인 원소가 먼저 산화: 제강 온도에서 대략 **Si > Mn > (Cr) > Fe** 순으로 안정\n- C의 산화(2C + O2 = 2CO)는 ΔG°선 기울기가 음(−) → **온도가 높을수록 C가 우선 산화**\n```\n ΔG°   ↑ (위로 갈수록 덜 안정)\n       │ 4P/5+O2 → 2/5P2O5 ─────(발열, 고온일수록 불리)\n       │ 2Fe+O2 ────────────────\n       │ 2Mn+O2 ─────────────\n       │ Si+O2 ──────────\n       │      ＼ 2C+O2=2CO (온도↑ → 더 음)\n       └────────────────────────→ 온도\n```\n**(2) 반응열**\n- 탈인 반응은 강한 발열 → **저온·고FeO·고염기도**에서 유리\n- 탈탄은 고온일수록 유리 → 산화기 후반(승온 후) 활발"
+   "body": "**(1) 산화 순서의 근거 — 엘링감 도표**\n- 같은 산소 포텐셜에서 ΔG°(산화물 생성)가 더 음(−)인 원소가 먼저 산화: 제강 온도에서 대략 **Si > Mn > (Cr) > Fe** 순으로 안정\n- P는 순수 P2O5로는 제강 온도에서 불안정(2P + 5O = P2O5의 ΔG°가 양) → **CaO로 붙잡아 슬래그에 고정해야** 제거됨\n- C의 산화(2C + O2 = 2CO)는 ΔG°선 기울기가 음(−) → **온도가 높을수록 C가 우선 산화**\n```\n ΔG°   ↑ (위로 갈수록 덜 안정)\n       │ 4/5P+O2 = 2/5P2O5 ─────(발열, 고온일수록 불리)\n       │ 2Fe+O2 ────────────────\n       │ 2Mn+O2 ─────────────\n       │ Si+O2 ──────────\n       │      ＼ 2C+O2=2CO (온도↑ → 더 음)\n       └────────────────────────→ 온도\n```\n**(2) 반응열**\n- 탈인 반응은 강한 발열 → **저온·고FeO·고염기도**에서 유리\n- 탈탄은 고온일수록 유리 → 산화기 후반(승온 후) 활발"
   },
   {
    "h": "3. 본론 — 목적과 원소별 반응 순서",
@@ -67,50 +67,76 @@
  ],
  "theories": [
   {
-   "name": "엘링감 도표",
-   "summary": "산화물 생성 ΔG°–온도 관계로 원소 산화 순서와 C 산화의 고온 우선성을 설명.",
+   "name": "산화 순서의 열역학",
+   "summary": "산화물 생성 자유에너지 선이 아래에 있을수록 먼저 산화된다. 일산화탄소 선만 기울기가 음이라 온도가 오르면 탄소 산화가 유리해진다.",
    "links": [
     {
      "title": "Wikipedia — Ellingham diagram",
      "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "산화물 선과 CO 선의 기울기가 반대인 이유"
+    },
+    {
+     "title": "Dephosphorization of Steels (IspatGuru)",
+     "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "순수 P2O5가 제강 온도에서 불안정하고 탈인이 발열인 근거"
     }
    ]
   },
   {
-   "name": "전기로 열화학",
-   "summary": "전기로 산화 반응(C·Si·Mn·Fe)과 슬래그 형성의 열·물질수지 모델.",
+   "name": "전기로 산화 정련",
+   "summary": "전기로에서는 용해 중에 규소·망간이 먼저 타고, 온도가 낮을 때 인을 슬래그로 뺀 뒤 탄소 보일로 넘어간다. 인이 든 슬래그를 버리지 않으면 복인된다.",
    "links": [
+    {
+     "title": "Steelmaking in Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "탈인 조건, 조기 배재, CO 보일의 탈가스 효과"
+    },
+    {
+     "title": "NPTEL 강의 15: 전기로 제강 조업 (인도 공과대학 공개강의)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture15/15_7.htm",
+     "source": "NPTEL",
+     "verified": "2026-12-27",
+     "why": "탈인을 승온과 탄소 보일 전에 끝내야 한다는 설명"
+    },
     {
      "title": "Modeling and Validation of an Electric Arc Furnace: Part 2, Thermo-chemistry (2012, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/3/52_3_413/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "C·Si·Mn·Cr·P 산화 반응식을 모두 담은 전기로 모델"
     },
     {
      "title": "Wikipedia — Electric arc furnace",
      "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "산소 취입으로 불순물이 타는 순서"
     }
    ]
   },
   {
    "name": "제강 정련 일반",
-   "summary": "산소로 C·Si·P를 제거하는 제강 화학의 큰 흐름(전로와 공통).",
+   "summary": "산소로 불순물을 태워 슬래그와 가스로 빼는 원리는 전로와 전기로가 같다. 산화 슬래그의 역할을 함께 본다.",
    "links": [
     {
      "title": "Wikipedia — Steelmaking",
      "url": "https://en.wikipedia.org/wiki/Steelmaking",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "제강에서 탄소·규소·인을 빼는 큰 흐름"
     },
     {
      "title": "Wikipedia — Slag",
      "url": "https://en.wikipedia.org/wiki/Slag",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "산화 정련으로 생기는 슬래그의 성분"
     }
    ]
   }

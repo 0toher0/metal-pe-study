@@ -1,0 +1,77 @@
+{
+ "id": "127-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "노상은 용선이 고이는 도가니형 최하부로 카본 블록을 쓴다",
+   "v": "ok",
+   "why": "노상을 카본 블록으로 라이닝한 도가니형 바닥으로 정의",
+   "url": "https://www.ispatguru.com/glossary-of-terms-used-for-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "풍구는 수냉 구리 노즐이다",
+   "v": "ok",
+   "why": "구리로 만들고 보통 수냉한다고 나옴",
+   "url": "https://www.ispatguru.com/glossary-of-terms-used-for-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "출선구는 고로 크기에 따라 1~4개, 대형로는 통상 4개까지",
+   "v": "fix",
+   "was": "대형로는 통상 3~4개",
+   "why": "고생산성 대형 고로에는 4개가 바람직하다고 나옴",
+   "url": "https://www.ispatguru.com/operation-practices-and-campaign-life-of-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "노상 가장자리 순환류가 코끼리발형 침식을 만든다",
+   "v": "ok",
+   "why": "환상 흐름이 코끼리발 형상 마모의 주원인이라고 설명",
+   "url": "https://www.ispatguru.com/importance-of-hearth-dead-man-and-tapping-in-blast-furnace-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "상부 샤프트는 장입물·분진에 의한 마모가 주된 손상",
+   "v": "ok",
+   "why": "상부 스택에서 기계적 마모가 주로 일어난다고 나옴",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "풍구·보시·노복·하부 샤프트에는 SiC계 내화물과 스테이브",
+   "v": "ok",
+   "why": "SiC계가 이 부위에서 기존 내화물을 대체했다고 나옴",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "고로 수명은 약 15년 이상, 20년을 넘는 사례도 있음",
+   "v": "fix",
+   "was": "약 15~20년 이상",
+   "why": "현재 기대 수명이 약 15년 이상이라고 제시됨",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "대형 고로 용적은 5,000 m³ 이상까지 커졌다",
+   "v": "ok",
+   "why": "작업 용적이 5000 m³를 넘었다고 나옴",
+   "url": "https://www.ispatguru.com/blast-furnace-productivity-and-the-influencing-parameters/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "FeO + C = Fe + CO는 강한 흡열",
+   "v": "ok",
+   "why": "많은 열을 흡수한다고 명시",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "IspatGuru",
+   "calc": "좌 Fe1 O1 C1 = 우 Fe1 + C1 O1"
+  },
+  {
+   "claim": "샤프트 상부 온도 약 200~500℃와 부위별 온도 구분",
+   "v": "open",
+   "why": "대략의 구분으로 넣은 값이며 본문 수치를 확인하지 못함"
+  }
+ ]
+}

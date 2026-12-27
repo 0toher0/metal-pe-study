@@ -2,8 +2,8 @@
  "id": "124-1-13",
  "type": "compare",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 원리",
-   "body": "- 황화동 정광의 자열(autogenous) 용련: 2CuFeS2 + O2 → Cu2S + 2FeS(→ 매트) + SO2, 2FeS + 3O2 + SiO2 → 2FeO·SiO2 + 2SO2 (강한 발열)\n- 귀금속(Au·Ag)은 매트·조동에 포집되어 전해정련 양극 슬라임으로 회수\n\n```\n 건식:  정광 ──(고온, 수 시간 이내)──▶ 매트/조금속 + 슬래그 + SO2(→ 황산)\n 습식:  광석 ──침출(수~수십 시간)──▶ 고액분리 ──▶ 정제 ──▶ 전해채취\n```"
+   "body": "- 황화동 정광의 자열(autogenous) 용련: 2CuFeS2 + O2 → Cu2S + 2FeS(→ 매트) + SO2, 2FeS + 3O2 + SiO2 → 2FeO·SiO2 + 2SO2 (강한 발열)\n- 귀금속(Au·Ag)은 매트·조동에 포집되어 전해정련 양극 슬라임으로 회수\n\n```\n 건식:  정광 ──(고온, 반응은 분 단위)──▶ 매트/조금속 + 슬래그 + SO2(→ 황산)\n 습식:  광석 ──침출(수 시간~수개월 이상)──▶ 고액분리 ──▶ 정제 ──▶ 전해채취\n```"
   },
   {
    "h": "3. 장점 3가지·단점 2가지",
-   "body": "**[장점]**\n| 구분 | 내용 | 습식과 비교 |\n|---|---|---|\n| ① 반응속도·처리량 | 고온이라 반응이 빠르고 대형 설비로 연속 대량 처리 | 습식은 침출·고액분리에 시간이 걸리고 설비 부피가 큼 |\n| ② 반응열 이용 | 황화광은 산화 반응열로 자열 용련 가능, 배가스 SO2는 황산으로 회수 | 습식은 전해 전력·시약 비용이 큼 |\n| ③ 유가금속 포집·분리 용이 | Au·Ag·PGM 등이 매트·조금속에 포집되고, 맥석은 슬래그로 비중 분리 | 습식은 고액분리·잔재 처리, 다금속 분리 공정이 복잡 |\n\n**[단점]**\n| 구분 | 내용 | 습식과 비교 |\n|---|---|---|\n| ① 저품위·복합광 부적합 | 맥석 가열·슬래그화에 열이 소모되어 저품위일수록 에너지·원가 급증 | 습식은 저품위·산화광·잔재도 경제적 처리 가능 |\n| ② 환경 부하 | SO2·분진·CO2 배출, 휘발성 중금속(Pb·As·Cd) 관리 필요 | 습식은 대기 배출이 적음(대신 폐액 관리) |\n\n- 그 밖에 건식은 선택성이 낮아 정련이 추가로 필요하고, 고온 내화물 손상이 단점으로 거론된다."
+   "body": "**[장점]**\n| 구분 | 내용 | 습식과 비교 |\n|---|---|---|\n| ① 반응속도·처리량 | 고온이라 반응이 빠르고(분 단위) 대형 설비로 연속 대량 처리 | 습식은 시간~년 단위(더미침출은 한두 달~2년)이고 묽은 용액을 다뤄 고액분리 부담이 큼 |\n| ② 반응열 이용 | 황화광은 산화 반응열로 자열 용련 가능, 배가스 SO2는 황산으로 회수 | 습식은 전해 전력·시약 비용이 큼 |\n| ③ 유가금속 포집·분리 용이 | Au·Ag·PGM 등이 매트·조금속에 포집되고, 맥석은 슬래그로 비중 분리 | 습식은 고액분리·잔재 처리, 다금속 분리 공정이 복잡 |\n\n**[단점]**\n| 구분 | 내용 | 습식과 비교 |\n|---|---|---|\n| ① 저품위·복합광 부적합 | 맥석 가열·슬래그화에 열이 소모되어 저품위일수록 에너지·원가 급증 | 습식은 저품위·산화광·잔재도 경제적 처리 가능 |\n| ② 환경 부하 | SO2·분진·CO2 배출, 휘발성 중금속(Pb·As·Cd) 관리 필요 | 습식은 대기 배출이 적음(대신 폐액·침출 잔재 관리) |\n\n- 그 밖에 건식은 선택성이 낮아 정련이 추가로 필요하고, 고온 내화물 손상이 단점으로 거론된다."
   },
   {
    "h": "4. 현장 적용·결론",
@@ -51,41 +51,66 @@
  "theories": [
   {
    "name": "건식제련",
-   "summary": "고온 제련의 단위공정과 특징.",
+   "summary": "고온에서 하소·배소·용련·정련으로 금속을 뽑는 방법이다. 황화광은 산화열만으로 온도가 유지되는 자열 조업이 가능하다. 대신 SO2와 분진을 처리하는 설비가 필요하다.",
    "links": [
     {
-     "title": "위키백과: Pyrometallurgy",
+     "title": "Pyrometallurgy",
      "url": "https://en.wikipedia.org/wiki/Pyrometallurgy",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "하소·배소·용련·정련 분류, 자열(autogenous)과 부분배소의 정의"
+    },
+    {
+     "title": "Environmental Code of Practice for Base Metals Smelters and Refineries — Ch. 3",
+     "url": "https://www.canada.ca/en/environment-climate-change/services/canadian-environmental-protection-act-registry/publications/code-practice-base-metals-smelters/chapter-3.html",
+     "source": "캐나다 정부",
+     "verified": "2026-12-27",
+     "why": "자용제련의 에너지 이점, SO2·분진·중금속, 양극 슬라임, 침출 잔재 문제"
     }
    ]
   },
   {
-   "name": "습식제련",
-   "summary": "비교 대상인 습식제련의 침출·정제·회수 흐름.",
+   "name": "건식·습식 비교",
+   "summary": "건식은 빠르고 고품위 정광에 알맞으며 귀금속 분리가 편하다. 습식은 느리지만 저품위·복합 원료와 재활용 원료까지 다룰 수 있다.",
    "links": [
     {
-     "title": "위키백과: Hydrometallurgy",
+     "title": "Basics of Extractive Metallurgy Processes — Aqueous Pathways",
+     "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/basics-of-extractive-metallurgy-processes/",
+     "source": "BCcampus 공개 교재",
+     "verified": "2026-12-27",
+     "why": "표 6.1 건식·습식 비교: 속도, 품위, 온도, 부산물, 환경, 규모"
+    },
+    {
+     "title": "Hydrometallurgy",
      "url": "https://en.wikipedia.org/wiki/Hydrometallurgy",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "침출 → 용액 정제·농축 → 금속 회수의 세 단계와 침출 방식"
     }
    ]
   },
   {
-   "name": "동 제련 사례",
-   "summary": "매트 제련·전로 조동·전해정련 및 SX-EW 비교로 장단점 체감.",
+   "name": "동 제련·침출 사례",
+   "summary": "고품위 황화동은 용련과 전해정련으로, 저품위 산화동은 더미침출과 SX-EW로 처리한다. 한 금속 안에서 두 방법의 장단점이 갈리는 예다.",
    "links": [
     {
-     "title": "Wikipedia — Copper extraction",
+     "title": "Copper extraction",
      "url": "https://en.wikipedia.org/wiki/Copper_extraction",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "동 정광의 배소·용련·전해정련(양극 슬라임)과 산화광 침출-SX-EW"
+    },
+    {
+     "title": "Heap leaching",
+     "url": "https://en.wikipedia.org/wiki/Heap_leaching",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "더미침출 기간(한두 달~2년)과 저품위광 적용, 회수율"
     }
    ]
   }
  ],
  "pitfalls": "장점 3·단점 2 개수를 정확히 맞추고, 각 항목에 '습식과 비교'를 붙여야 문제 요구에 부합한다. 전반적 차이점 비교 → 136-1-12 답안 참고.",
- "books": "비철금속 고온제련 원리"
+ "books": "비철금속 고온제련 원리",
+ "review_notes": "배가스 황산 회수의 '이중접촉' 방식 서술은 교재와 대조할 것."
 }

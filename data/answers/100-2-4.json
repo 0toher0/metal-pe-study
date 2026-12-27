@@ -2,8 +2,8 @@
  "id": "100-2-4",
  "type": "cause",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -37,15 +37,15 @@
   },
   {
    "h": "2. 관련 이론(발생 기구)",
-   "body": "**(1) 반응**\n- 탈탄: [C] + [O] = CO(g),  (FeO) + [C] = Fe + CO(g) — 슬래그 중 FeO와 금속 액적의 반응이 대량 CO를 급발생\n- 초기 산화: [Si] + 2[O] = (SiO2) → 저염기도 슬래그\n\n**(2) 포밍 조건**\n- 포밍 지수 Σ ∝ μ / √(σ·ρ)  (μ: 점도, σ: 표면장력, ρ: 밀도) → 점도가 크고 표면장력이 작을수록 거품 유지\n- 고상 입자(미용해 CaO, 2CaO·SiO2) 현탁 시 점도↑ → 포밍↑\n- 포밍 높이 ∝ (가스 발생 속도) × Σ → **가스 발생 급증 + 포밍성 슬래그**가 겹칠 때 슬로핑\n\n**(3) 취련 단계와 슬로핑 위치**\n```\n 탈탄속도\n   ↑        ┌──────────┐\n   │       ╱  (중기)    ╲    ← 중기 슬로핑: 축적 FeO + 탈탄 피크\n   │      ╱  최대 탈탄    ╲\n   │  ___╱                ╲___\n   │ (초기) Si 산화·재화        \n   └──────────────────────────▶ 취련 시간\n     ↑ 초기 슬로핑: 저염기도 고점성 슬래그 + FeO 축적\n```"
+   "body": "**(1) 반응**\n- 탈탄: [C] + [O] = CO(g),  (FeO) + [C] = Fe + CO(g) — 슬래그 중 FeO와 금속 액적의 반응이 대량 CO를 급발생\n- 초기 산화: [Si] + 2[O] = (SiO2) → 저염기도 슬래그\n\n**(2) 포밍 조건**\n- 포밍 지수 Σ ∝ μ / √(σ·ρ)  (μ: 점도, σ: 표면장력, ρ: 밀도) → 점도가 크고 표면장력이 작을수록 거품 유지\n- 고상 입자(미용해 CaO, 2CaO·SiO2) 현탁 시 점도↑ → 포밍↑\n- 포밍 높이 ∝ (가스 발생 속도) × Σ → **가스 발생 급증 + 포밍성 슬래그**가 겹칠 때 슬로핑\n\n- 폼 높이는 취련 약 35% 시점에 최대 — 최대 탈탄기와 겹침\n\n**(3) 취련 단계와 슬로핑 위치**\n```\n 탈탄속도\n   ↑        ┌──────────┐\n   │       ╱  (중기)    ╲    ← 중기 슬로핑: 축적 FeO + 탈탄 피크\n   │      ╱  최대 탈탄    ╲\n   │  ___╱                ╲___\n   │ (초기) Si 산화·재화        \n   └──────────────────────────▶ 취련 시간\n     ↑ 초기 슬로핑: 저염기도 고점성 슬래그 + FeO 축적\n```"
   },
   {
    "h": "3. 본론 — 취련 초기 슬로핑 원인과 방지대책",
-   "body": "**(1) 원인**\n- 용선 Si 산화로 SiO2가 많고 CaO 미용해 → **저염기도·고점성 슬래그**(포밍성 큼)\n- 높은 랜스(소프트 블로우)로 슬래그 중 FeO가 과도하게 축적된 뒤 탈탄이 갑자기 시작\n- 용선 Si 과다·장입량 과다(노내 자유공간 부족), 전 차지 잔류 슬래그 과다\n- 저온 취련 개시로 재화 지연\n\n**(2) 방지대책**\n\n| 대책 | 내용 |\n|---|---|\n| 용선 Si 관리 | 용선 예비처리(탈규)·고Si 용선 배합 조절로 SiO2 발생량 저감 |\n| 조기 재화 | 생석회 반응성 향상, 돌로마이트·형석 대체 플럭스로 조기 염기도 확보 |\n| 랜스 패턴 | 초기 랜스 높이 과다 금지, FeO 축적량 제어 |\n| 장입 관리 | 노내 용적 대비 장입량 준수, 잔류 슬래그량 조절 |\n| 첨가 시기 | 부원료 분할 투입으로 슬래그 성상 급변 방지 |"
+   "body": "**(1) 원인**\n- 용선 Si 산화로 SiO2가 많고 CaO 미용해 → **저염기도·고점성 슬래그**(포밍성 큼)\n- 높은 랜스(소프트 블로우)로 슬래그 중 FeO가 과도하게 축적된 뒤 탈탄이 갑자기 시작\n- 용선 Si 과다·장입량 과다(노내 자유공간 부족), 전 차지 잔류 슬래그 과다\n- 용선 Si가 낮아도 탈탄이 일찍 시작되어 초기에 급격한 슬로핑이 날 수 있음\n- 저온 취련 개시로 재화 지연\n\n**(2) 방지대책**\n\n| 대책 | 내용 |\n|---|---|\n| 용선 Si 관리 | 용선 예비처리(탈규)·고Si 용선 배합 조절로 SiO2 발생량 저감 |\n| 조기 재화 | 생석회 반응성 향상, 돌로마이트·형석 대체 플럭스로 조기 염기도 확보 |\n| 랜스 패턴 | 초기 랜스 높이 과다 금지, FeO 축적량 제어 |\n| 장입 관리 | 노내 용적 대비 장입량 준수, 잔류 슬래그량 조절 |\n| 첨가 시기 | 부원료 분할 투입으로 슬래그 성상 급변 방지 |"
   },
   {
    "h": "4. 본론 — 취련 중기 슬로핑 원인과 방지대책(문제점 및 대책)",
-   "body": "**(1) 원인**\n- 탈탄 최성기에 CO 발생 속도 최대 + 초기에 축적된 슬래그 FeO가 금속 액적과 급반응 → CO 폭발적 발생\n- 슬래그 FeO가 소모되며 2CaO·SiO2 등 고상 석출(점도↑)로 포밍 유지력 증가\n- 산소 유량 과다, 랜스 높이 부적정(높은 랜스 지속)\n\n**(2) 방지대책**\n\n| 원인 | 대책 |\n|---|---|\n| FeO 축적 후 급반응 | 중기에 랜스를 낮춰(하드 블로우 쪽) FeO 축적 억제 — 단, 과도하면 슬래그 건조(스피팅) |\n| CO 발생 속도 과다 | 슬로핑 징후 시 산소 유량 일시 감소 |\n| 포밍 과다 | 진정제(코크스 분·탄재·석회석 등) 투입으로 거품 파괴·점도 조절 |\n| 교반 부족(비평형) | 복합취련 저취 교반으로 슬래그-메탈 평형 접근, FeO 과축적 방지 |\n| 징후 감지 지연 | 음향(사운드미터)·랜스 진동·배가스(CO·유량) 감시로 조기 검지 → 랜스·유량 조정 |\n| 노내 자유공간 부족 | 노체 지금·연와 상태 관리로 유효 용적 확보 |"
+   "body": "**(1) 원인**\n- 탈탄 최성기에 CO 발생 속도 최대 + 초기에 축적된 슬래그 FeO가 금속 액적과 급반응 → CO 폭발적 발생\n- 슬래그 FeO가 소모되며 2CaO·SiO2 등 고상 석출(점도↑)로 포밍 유지력 증가\n- 산소 유량 과다, 랜스 높이 부적정(높은 랜스 지속)\n\n**(2) 방지대책**\n\n| 원인 | 대책 |\n|---|---|\n| FeO 축적 후 급반응 | (예방) 랜스를 점차 낮춰(하드 블로우 쪽) FeO 축적 억제 — 단, 과도하면 슬래그 건조(스피팅) |\n| CO 발생 속도 과다 | (징후·발생 시) 산소 유량 일시 감소, 랜스 일시 상승으로 탈탄 속도를 늦춤 |\n| 포밍 과다 | 진정제(코크스 분·탄재·석회석 등) 투입으로 거품 파괴·점도 조절 |\n| 교반 부족(비평형) | 복합취련 저취 교반으로 슬래그-메탈 평형 접근, FeO 과축적 방지 |\n| 징후 감지 지연 | 음향(사운드미터)·랜스 진동·배가스(CO·유량) 감시로 조기 검지 → 랜스·유량 조정 |\n| 노내 자유공간 부족 | 노체 지금·연와 상태 관리로 유효 용적 확보 |"
   },
   {
    "h": "5. 최신 기술·동향",
@@ -67,43 +67,81 @@
  ],
  "theories": [
   {
-   "name": "전로 제강",
-   "summary": "상취 산소 전로의 취련 과정과 슬래그 형성.",
+   "name": "슬로핑의 원인과 대책",
+   "summary": "슬로핑은 거품을 오래 붙드는 슬래그와 급격한 일산화탄소 발생이 겹칠 때 생긴다. 예방은 산화철 축적을 막는 것이고, 발생 후에는 산소를 줄이고 랜스를 올리며 진정제를 넣는다.",
    "links": [
     {
-     "title": "Wikipedia — Basic oxygen steelmaking",
-     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Slopping of Slag in Basic Oxygen Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "원인·시기·용선 Si별 대책·감지 방법을 정리한 글"
+    },
+    {
+     "title": "US8808421B2 — 슬로핑 완화 조치 (특허)",
+     "url": "https://patents.google.com/patent/US8808421B2/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "산소 감소·랜스 상승·석회석 투입 등 완화 조치"
+    },
+    {
+     "title": "Blowing of Oxygen in Converter Steelmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/blowing-of-oxygen-in-converter-steelmaking/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "소프트 블로우가 지나치면 과산화로 슬로핑이 나는 이유"
     }
    ]
   },
   {
-   "name": "슬래그 포밍 물리모델",
-   "summary": "조업 조건·슬래그 조성에 따른 포밍 거동 물리 모델링.",
+   "name": "전로 취련과 슬래그",
+   "summary": "취련 초기에는 규소가 먼저 타서 산성 슬래그가 생기고, 석회가 녹으면서 염기도가 올라간다. 랜스 높이로 슬래그 산화철을 조절한다.",
+   "links": [
+    {
+     "title": "Role of Slag in Converter Steelmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/role-of-slag-in-converter-steelmaking/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "소프트 블로우→FeO 증가→포밍·슬로핑 증가의 연결"
+    },
+    {
+     "title": "Chemistry of Steelmaking by Basic Oxygen Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "규소가 첫 3~5분에 산화되는 시기와 초기 반응"
+    },
+    {
+     "title": "Wikipedia — Basic oxygen steelmaking",
+     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "전로 취련의 기본 흐름"
+    }
+   ]
+  },
+  {
+   "name": "포밍 이론",
+   "summary": "거품이 버티는 정도는 포밍 지수로 나타낸다. 점도가 높고 표면장력이 낮을수록 커지고, 고체 입자가 섞이면 점도가 올라간다.",
    "links": [
     {
      "title": "Physical Modeling of Slag Foaming for Various Operating Conditions and Slag Compositions (2005, ISIJ International) (무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/45/6/45_6_835/_pdf",
      "source": "ISIJ International (무료 PDF)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "포밍 슬래그 점도",
-   "summary": "포밍 슬래그 점도 — 포밍 지수의 점도 항 이해.",
-   "links": [
+     "verified": "2026-12-27",
+     "why": "포밍 지수와 물성의 관계, 조업 조건별 폼 높이"
+    },
     {
      "title": "Viscosity Measurement of CaO–SiO2–FexO Foaming Slag at 1673 K (2024, ISIJ International) (무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/64/15/64_ISIJINT-2024-222/_pdf",
      "source": "ISIJ International (무료 PDF)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "포밍 슬래그의 점도 측정 결과"
     }
    ]
   }
  ],
  "pitfalls": "정의와 함께 대책을 반드시 '취련 초기 / 취련 중기'로 나눠야 하며, 스피팅과 혼동하지 않는다. 소프트·하드 블로우 → 121-2-4·106-2-4, 슬래그 포밍 → 121-2-5 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "포밍 지수 식의 형태와 초기·중기 원인 구분(교재가 초기 원인을 무엇으로 보는지)을 교재로 대조할 것."
+ "review_notes": "초기·중기 구분 기준(교재가 초기 원인을 무엇으로 보는지)을 교재로 대조할 것."
 }

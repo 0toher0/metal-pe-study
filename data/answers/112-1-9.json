@@ -2,8 +2,8 @@
  "id": "112-1-9",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,15 +29,15 @@
   },
   {
    "h": "2. 기본식",
-   "body": "- [C] + ½O2(g) = CO(g)  (직접 산화 — 화점)\n- [C] + [O] = CO(g)  (용존 산소에 의한 탈탄)\n- [C] + (FeO) = [Fe] + CO(g)  (슬래그 FeO에 의한 탈탄 — 슬래그/메탈 계면·액적)\n- (참고) [C] + CO2(g) = 2CO(g)\n- C–O 평형: [%C]·[%O] = m·P_CO, m ≈ 0.002~0.0025 (1,600℃, P_CO = 1 atm 부근)\n- 해석: P_CO가 낮을수록(진공·불활성가스 희석) 같은 [C]에서 평형 [O]가 낮아진다 → 극저C 영역에서 과산화를 줄이는 원리"
+   "body": "- [C] + ½O2(g) = CO(g)  (**gas–metal 직접 산화** — 화점, 기본식)\n- [C] + CO2(g) = 2CO(g)  (CO2에 의한 gas–metal 탈탄)\n- [C] + [O] = CO(g)  (용존 산소에 의한 탈탄)\n- [C] + (FeO) = [Fe] + CO(g)  (슬래그 FeO에 의한 탈탄 — 슬래그/메탈 계면·액적)\n- C–O 평형: [%C]·[%O] = m·P_CO, m ≈ 0.002~0.0025 (1,600℃, P_CO = 1 atm 부근)\n- 해석: P_CO가 낮을수록(진공·불활성가스 희석) 같은 [C]에서 평형 [O]가 낮아진다 → 극저C 영역에서 과산화를 줄이는 원리"
   },
   {
    "h": "3. 취련 전·중·후기 탈탄속도",
-   "body": "```\n 탈탄속도 −d[C]/dt\n   │          ┌──────────────────┐\n   │         ╱  Ⅱ 중기: 최대·일정   ╲\n   │        ╱   (산소공급 율속)       ╲   Ⅲ 말기\n   │       ╱                         ╲  (C 물질이동 율속)\n   │  Ⅰ   ╱ Si·Mn 우선 산화,             ╲\n   │ 초기 ╱  온도 상승 중                   ╲____\n   └────┴───────────────────────┴──────────────→ 취련 시간\n                               ↑ 임계 [C](약 0.3~0.5%)\n```\n\n- Ⅰ 초기: −d[C]/dt = k1·t  (시간에 따라 증가)\n- Ⅱ 중기: −d[C]/dt = k2 ≈ 일정 (k2 ∝ 송산 속도 F_O2)\n- Ⅲ 말기: −d[C]/dt = k3·([%C] − [%C]e)  (1차 반응형, [C] 감소에 비례해 감속)\n\n| 구분 | 전기(초기) | 중기 | 후기(말기) |\n|---|---|---|---|\n| 속도 | 증가 | 최대·일정 | 감소 |\n| 율속 | Si·Mn 산화 경쟁, 승온 | 산소 공급 | C 물질이동 |\n| 산소 사용처 | Si·Mn·C | 대부분 C | C + Fe(과산화) |"
+   "body": "```\n 탈탄속도 −d[C]/dt\n   │          ┌──────────────────┐\n   │         ╱  Ⅱ 중기: 최대·일정   ╲\n   │        ╱   (산소공급 율속)       ╲   Ⅲ 말기\n   │       ╱                         ╲  (C 물질이동 율속)\n   │  Ⅰ   ╱ Si·Mn 우선 산화,             ╲\n   │ 초기 ╱  온도 상승 중                   ╲____\n   └────┴───────────────────────┴──────────────→ 취련 시간\n                               ↑ 임계 [C](약 0.2~0.6%)\n```\n\n- Ⅰ 초기: −d[C]/dt = k1·t  (시간에 따라 증가)\n- Ⅱ 중기: −d[C]/dt = k2 ≈ 일정 (k2 ∝ 송산 속도 F_O2)\n- Ⅲ 말기: −d[C]/dt = k3·([%C] − [%C]e)  (1차 반응형, [C] 감소에 비례해 감속)\n\n| 구분 | 전기(초기) | 중기 | 후기(말기) |\n|---|---|---|---|\n| 속도 | 증가 | 최대·일정 | 감소 |\n| 율속 | Si·Mn 우선 산화, 승온 | 산소 공급 | C 물질이동 |\n| 산소 사용처 | Si·Mn·C | 대부분 C | C + Fe(과산화) |"
   },
   {
    "h": "4. 현장 적용·결론",
-   "body": "- 중기 탈탄속도는 송산 속도로 조절되고, 후기는 교반 강도가 지배한다 → 복합취련 저취 가스 증대로 말기 탈탄 촉진·(T.Fe) 저감.\n- 서브랜스 측정과 배가스 분석으로 후기 종점을 동적 제어하는 것이 실무 포인트다."
+   "body": "- 임계 [C]는 고정값이 아니다: 교반↑ → 낮아지고, 송산 속도↑ → 높아진다.\n- 중기 탈탄속도는 송산 속도로 조절되고, 후기는 교반 강도가 지배한다 → 복합취련 저취 가스 증대로 말기 탈탄 촉진·(T.Fe) 저감.\n- 서브랜스 측정과 배가스 분석으로 후기 종점을 동적 제어하는 것이 실무 포인트다."
   }
  ],
  "keywords": [
@@ -49,26 +49,62 @@
  ],
  "theories": [
   {
-   "name": "전로 탈탄반응",
-   "summary": "상취 전로의 화점 반응과 취련 단계.",
+   "name": "탈탄 반응식과 C–O 평형",
+   "summary": "탄소 산화는 생성물이 CO 기체인 유일한 주요 제강 반응이다. 묽은 용액에서 [%C]·[%O]는 온도와 P_CO로 정해지며, P_CO가 낮으면 같은 [C]에서 평형 [O]도 낮아진다.",
    "links": [
     {
-     "title": "Wikipedia — Basic oxygen steelmaking",
-     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Steelmaking Lecture 7: Oxidation of Carbon (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_4.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "탄소 산화 반응식과 P_CO의 영향"
+    },
+    {
+     "title": "Steelmaking Lecture 7: C–O 평형 계산표 (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_5.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "1,600℃에서 [C]별 평형 [O] 계산표"
     }
    ]
   },
   {
-   "name": "물질이동 율속",
-   "summary": "후기 탈탄속도의 C 물질이동 지배.",
+   "name": "취련 3단계와 임계 탄소",
+   "summary": "초기는 Si·Mn 산화가 산소를 먼저 써서 탈탄이 점차 빨라지고, 중기는 산소 공급이 속도를 정해 최대로 일정하다. 임계 탄소 아래에서는 용강 속 탄소가 계면까지 오는 속도가 지배해 탄소 농도에 비례해 느려진다.",
    "links": [
     {
-     "title": "Wikipedia — Mass transfer",
-     "url": "https://en.wikipedia.org/wiki/Mass_transfer",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Continuous Prediction Model of Carbon Content in 120 t Converter Blowing Process (2022, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/12/1/151",
+     "source": "MDPI Metals",
+     "verified": "2026-12-27",
+     "why": "3단계 속도식 (12)~(14)와 임계 탄소 0.2~0.6%"
+    },
+    {
+     "title": "Steelmaking Lecture 12: Concept of bottom stirring (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_5.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "탈탄속도 곡선과 초기·말기 교반 부족"
+    }
+   ]
+  },
+  {
+   "name": "저취 교반과 임계 탄소",
+   "summary": "바닥에서 가스를 불어 교반하면 물질이동 능력이 커져 더 낮은 탄소까지 산소 공급 율속이 유지된다. 그만큼 말기의 철 산화가 줄어든다.",
+   "links": [
+    {
+     "title": "Effect of Top and Bottom Blowing Conditions on Metallurgical Characteristics in Converter (2000, 철과강)",
+     "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/86/10/86_10_654/_article",
+     "source": "J-STAGE 일본철강협회",
+     "verified": "2026-12-27",
+     "why": "교반력이 커지면 임계 탄소가 낮아진다는 시험 결과"
+    },
+    {
+     "title": "Influence of Bath Agitation Intensity on Metallurgical Characteristics in Top and Bottom Blown Converter (1982, 철과강)",
+     "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/68/14/68_14_1946/_article",
+     "source": "J-STAGE 일본철강협회",
+     "verified": "2026-12-27",
+     "why": "상저취 전로의 산화철·산소 저하"
     }
    ]
   }

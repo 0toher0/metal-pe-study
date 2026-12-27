@@ -1,0 +1,76 @@
+{
+ "id": "106-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "CBT는 노 하부 중심, EBT는 편심 노저 출강이며 EBT가 일반적",
+   "v": "ok",
+   "why": "두 방식을 정의(CBT는 Centric으로 표기)",
+   "url": "https://patents.google.com/patent/KR20020041059A/ko",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "Tea Spout 경동각 약 42~45°",
+   "v": "fix",
+   "was": "약 40~45°",
+   "why": "43~45° 경동이 필요하다고 서술, 설비사 자료는 42~45°",
+   "url": "https://patents.google.com/patent/US4679773A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "EBT 경동각 약 10~15°",
+   "v": "ok",
+   "why": "12~15°로 제시, Kirschen 논문은 10° 가정",
+   "url": "https://www.srfurnace.com/advantages-of-the-electric-bottom-tapping-ebt-electric-arc-furnace.html",
+   "src": "srfurnace.com"
+  },
+  {
+   "claim": "EBT도 출강 말기 와류로 슬래그가 일부 나온다",
+   "v": "fix",
+   "was": "slag-free로만 서술",
+   "why": "이론은 무슬래그이나 실제로는 항상 일부 유출된다고 설명",
+   "url": "https://library.e.abb.com/public/14c2dcf7000e4b69b45433a3c2c2b2f1/25-31%203m540_EN_72dpi.pdf",
+   "src": "ABB"
+  },
+  {
+   "claim": "EBT로 수냉 면적이 약 70%에서 87~90%로 확대",
+   "v": "fix",
+   "was": "노벽 거의 전면 수냉",
+   "why": "설비사 자료의 비교값",
+   "url": "https://www.srfurnace.com/advantages-of-the-electric-bottom-tapping-ebt-electric-arc-furnace.html",
+   "src": "srfurnace.com"
+  },
+  {
+   "claim": "잔류 슬래그 P2O5가 탈산 중 환원되어 복인",
+   "v": "ok",
+   "why": "킬드강 환원기에 P가 돌아오는 기구를 설명",
+   "url": "https://patents.google.com/patent/US4214898A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "3(P2O5)+10[Al]=6[P]+5(Al2O3)",
+   "v": "ok",
+   "why": "양변 원자수가 일치",
+   "calc": "P 6=6, O 15=15, Al 10=10"
+  },
+  {
+   "claim": "EBT는 출강시간·온도 손실·슬래그 유출을 줄인다",
+   "v": "ok",
+   "why": "EBT 설계의 효과로 서술",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture16/16_3.htm",
+   "src": "NPTEL (인도 공과대학 공개강의)"
+  },
+  {
+   "claim": "잔탕 약 10~20% 유지",
+   "v": "ok",
+   "why": "잔탕 15~20%로 제시, 설비사 자료는 10~15%",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "CBT는 잔탕 유지와 출강구 보수가 어렵다",
+   "v": "open",
+   "why": "직접 다룬 본문을 찾지 못해 교재 대조 대상으로 남김"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "124-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "EMBR은 정(static) 자기장으로 용강 흐름의 반대 방향 제동력을 만든다",
+   "v": "ok",
+   "why": "정자장에서 전도성 용강의 이동 방향과 반대로 제동력이 생긴다고 설명됨",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/124-03.pdf",
+   "src": "Nippon Steel Technical Report 124 — 제강 기술 동향"
+  },
+  {
+   "claim": "제동력은 속도에 비례하고, 멈춘 도체에는 힘이 없다",
+   "v": "ok",
+   "why": "와전류 제동의 힘이 속도에 비례하며 정지 시 유지력이 없다고 서술됨",
+   "url": "https://en.wikipedia.org/wiki/Eddy_current_brake",
+   "src": "Eddy current brake"
+  },
+  {
+   "claim": "F ≈ −σB²v",
+   "v": "ok",
+   "why": "v⊥B일 때 J=σvB, F=JB이고 방향은 v의 반대",
+   "calc": "J=σ(v×B), F=J×B=σ(v×B)×B=−σB²v (v⊥B)"
+  },
+  {
+   "claim": "고속 주조의 강한 토출류는 탕면을 흔들고 개재물·Ar 기포를 깊이 끌고 간다",
+   "v": "ok",
+   "why": "상승류의 탕면 불안정과 하강류의 개재물·기포 집적을 설명함",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/Suppl/36_Suppl_S201/_pdf",
+   "src": "Flow Control of Molten Steel by Electromagnetic Brake in the Continuous Casting Mold (1996, ISIJ International)"
+  },
+  {
+   "claim": "자기장은 두께 방향이며 N·S극은 앞뒤 광폭면에 있다",
+   "v": "fix",
+   "was": "그림에서 N·S극을 좌우(단변 쪽)에 표시",
+   "why": "한 쌍의 수평 자극이 몰드 광폭면 전체를 덮는 배치로 설명됨",
+   "url": "https://www.mdpi.com/2227-9717/11/1/33",
+   "src": "Influences of the Braking Effect of Ruler EMBr on Molten Steel Flow and Steel–Slag Interface Fluctuation (2023, Processes)"
+  },
+  {
+   "claim": "종류는 국부형, 전폭(ruler)형, 2단 FC Mold로 나뉜다",
+   "v": "ok",
+   "why": "세 배치를 비교하고 FC Mold는 노즐이 두 자장 사이에 있다고 서술됨",
+   "url": "https://library.e.abb.com/public/3800d818dfc774f2c1256ddd00346f1a/04-10m176.pdf",
+   "src": "Electromagnetic braking improves steel quality in continuous casting (1996, ABB Review)"
+  },
+  {
+   "claim": "FC Mold의 상단은 탕면 유속, 하단은 토출류 침투 깊이를 제어한다",
+   "v": "ok",
+   "why": "두 정자장의 역할이 그대로 설명됨",
+   "url": "https://library.e.abb.com/public/85a5df8d57351e7ac1256e3f004b9bf7/06-12%20M844.pdf",
+   "src": "FC Mold — Speed trap (2004, ABB Review)"
+  },
+  {
+   "claim": "자장이 과하면 탕면 용강이 정체되어 저온화·파우더 응고가 생긴다",
+   "v": "ok",
+   "why": "과도한 탕면 자장이 저온 용강과 파우더 동결을 부른다고 서술됨",
+   "url": "https://www.mdpi.com/2227-9717/11/1/33",
+   "src": "Influences of the Braking Effect of Ruler EMBr on Molten Steel Flow and Steel–Slag Interface Fluctuation (2023, Processes)"
+  },
+  {
+   "claim": "전자제동 시 탕면 온도가 약 5~15℃ 오른다",
+   "v": "ok",
+   "why": "ABB 해석에서 탕면 온도 상승 폭으로 제시됨",
+   "url": "https://library.e.abb.com/public/3800d818dfc774f2c1256ddd00346f1a/04-10m176.pdf",
+   "src": "Electromagnetic braking improves steel quality in continuous casting (1996, ABB Review)"
+  }
+ ]
+}

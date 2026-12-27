@@ -7,7 +7,10 @@
   "ESR은 탈황 우수·탈가스 약함, VAR은 반대"
  ],
  "formula": "(CaO) + [S] = (CaS) + [O]",
- "numbers": [],
+ "numbers": [
+  "슬래그 예: CaF2 70%–Al2O3 30%",
+  "가압 ESR 조업 예 42 bar"
+ ],
  "confuse": "ESR(대기압, 슬래그 정련, 탈황 우수, 공구강·대형 단조강) vs VAR(진공, 탈가스 우수, 초합금·Ti 합금)",
  "recall": [
   "ESR의 열원과 정련 매체는 무엇인가?",

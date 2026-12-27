@@ -1,0 +1,61 @@
+{
+ "id": "121-1-7",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "더블슬래그는 저린강 제조에 쓰지만 시간이 늘고 실수율이 떨어진다",
+   "v": "ok",
+   "why": "탈린 자료가 같은 장단점을 적는다.",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탈린은 저온·고염기도·고FeO에서 유리하다",
+   "v": "ok",
+   "why": "전로 화학 자료가 탈린 조건으로 세 가지를 든다.",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "2P+5FeO+3CaO=3CaO·P2O5+5Fe의 계수가 맞다",
+   "v": "ok",
+   "why": "좌우 원자 수를 세면 같다.",
+   "calc": "왼쪽 P 2, Fe 5, Ca 3, O 5+3=8 / 오른쪽 Ca 3, P 2, O 3+5=8, Fe 5"
+  },
+  {
+   "claim": "MURC는 한 전로에서 탈린-중간배재-탈탄을 하고 탈탄 슬래그를 재활용한다",
+   "v": "ok",
+   "why": "신일철주금 기술보고서가 같은 순서를 설명한다.",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+   "src": "Nippon Steel"
+  },
+  {
+   "claim": "MURC는 석회를 약 40% 줄인다",
+   "v": "fix",
+   "why": "기술보고서의 절감 효과를 결론에 보탰다.",
+   "was": "중간배재형(예: MURC 계열)만 언급",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+   "src": "Nippon Steel"
+  },
+  {
+   "claim": "중간배재형은 일반강 중심이고 극저린강은 용기 분리형이 유리하다",
+   "v": "fix",
+   "why": "배재율 차이 때문에 극저린강은 분리형이 유리하다고 설명한다.",
+   "was": "두 방식의 적용 강종 구분 없음",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/124-14.pdf",
+   "src": "Nippon Steel"
+  },
+  {
+   "claim": "전기로에서는 산화 뒤 환원 슬래그를 만드는 것을 더블슬래그라 한다",
+   "v": "ok",
+   "why": "공개강의가 전기로의 이중 슬래그를 산화·환원 슬래그로 설명한다.",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture15/15_7.htm",
+   "src": "NPTEL"
+  },
+  {
+   "claim": "더블슬래그를 적용하는 용선 인 농도 기준이 정해져 있다",
+   "v": "open",
+   "why": "적용 기준 농도는 자료에서 확인하지 못했다."
+  }
+ ]
+}

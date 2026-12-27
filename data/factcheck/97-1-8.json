@@ -1,0 +1,55 @@
+{
+ "id": "97-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Fe–FeS 공정 온도는 약 988℃",
+   "v": "fix",
+   "why": "상태도 인용값 988℃로 정확히 표기",
+   "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/76359/ISIJ%20Int.%2049(12)_%201938-1944.pdf",
+   "src": "The Effect of S and Mn on the High-temperature Oxidation and Scale Spallation Behavior of Low-carbon Steels — Fe–FeS 공정 988℃ (2009, ISIJ International 49권 12호, 무료 PDF)",
+   "was": "약 990℃ 부근"
+  },
+  {
+   "claim": "열간압연 온도(약 900~1200℃)는 공정 온도와 겹치거나 더 높다",
+   "v": "ok",
+   "why": "가열 약 1200℃, 압연은 900℃ 이상으로 설명",
+   "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/76359/ISIJ%20Int.%2049(12)_%201938-1944.pdf",
+   "src": "The Effect of S and Mn on the High-temperature Oxidation and Scale Spallation Behavior of Low-carbon Steels — Fe–FeS 공정 988℃ (2009, ISIJ International 49권 12호, 무료 PDF)"
+  },
+  {
+   "claim": "MnS는 고융점(약 1610℃)이라 열간가공 때 고체로 남는다",
+   "v": "ok",
+   "why": "융점 값을 확인",
+   "url": "https://en.wikipedia.org/wiki/Manganese(II)_sulfide",
+   "src": "Wikipedia — Manganese(II) sulfide"
+  },
+  {
+   "claim": "Mn/S는 통상 약 20 이상",
+   "v": "fix",
+   "why": "20 미만에서 입계 취화, 50 초과에서 억제로 보고된 시험 결과를 반영",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/27/6/27_6_506/_pdf",
+   "src": "Influence of manganese and sulfur on hot ductility of carbon steels at high strain rate (1987, Transactions of the ISIJ, 무료 PDF)",
+   "was": "수십 배 수준으로 모호하게 표기"
+  },
+  {
+   "claim": "입계 황화철이 녹아 적열취성이 생긴다",
+   "v": "ok",
+   "why": "결정립계의 저융점 혼합물이 원인이라고 설명",
+   "url": "https://en.wikipedia.org/wiki/Red-short_carbon_steel",
+   "src": "Wikipedia — Red-short carbon steel"
+  },
+  {
+   "claim": "S가 많고 Mn이 적을수록 열간연성이 나빠져 압연 균열로 이어진다",
+   "v": "ok",
+   "why": "고변형속도 시험에서 확인",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/9/49_9_1424/_pdf",
+   "src": "Hot Ductility of Sulfur-containing Low Manganese Mild Steels at High Strain Rate (2009, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "용접부 고온균열도 FeS 저융점 액막이 원인이다",
+   "v": "open",
+   "why": "일반적으로 알려진 내용이나 이번에 본문으로 확인한 자료가 없음 — 교재 대조 필요"
+  }
+ ]
+}

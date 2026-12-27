@@ -2,8 +2,8 @@
  "id": "133-4-4",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "- 2[C] + O2 = 2CO(g)  (탈탄, 발열)\n- [Si] + O2 = (SiO2)  (초기 우선 산화, 큰 발열)\n- 3[Cr] + 2O2 = Cr3O4  (경쟁 산화)\n- (Cr3O4) + 4[C] = 3[Cr] + 4CO(g)  → P_CO↓에서 우측(탈탄·Cr 보존)\n- 선택산화 평형(대표형, Hilty식): log([%Cr]·P_CO/[%C]) ≈ −13,800/T + 8.76  (Cr3O4 평형, T[K], P_CO[atm]; 교재별 상수 차이 있음)\n- 해석: 같은 [%Cr]에서 [%C]를 낮추려면 **P_CO↓(진공·Ar 희석)** 또는 **T↑**가 필요하다.\n- 즉 대기압에서는 고온이 아니면 Cr이 먼저 산화되지만, 감압하면 같은 온도에서도 C가 우선 산화된다 → 진공 하 송산의 근거"
+   "body": "- 2[C] + O2 = 2CO(g)  (탈탄, 발열)\n- [Si] + O2 = (SiO2)  (초기 우선 산화, 큰 발열)\n- 3[Cr] + 2O2 = Cr3O4  (경쟁 산화)\n- (Cr3O4) + 4[C] = 3[Cr] + 4CO(g)  → P_CO↓에서 우측(탈탄·Cr 보존)\n- 선택산화 평형(Hilty식): log([%Cr]·P_CO/[%C]) = −13,800/T + 8.76  (T[K], P_CO[atm]; Cr 3~30%·약 1,700~1,815℃에서 쓰는 근사식)\n- 계산 예: 1,700℃·Cr 18% → 평형 [C]는 P_CO 1 atm에서 약 0.31%, 0.1 atm에서 약 0.03%\n- 해석: 같은 [%Cr]에서 [%C]를 낮추려면 **P_CO↓(진공·Ar 희석)** 또는 **T↑**가 필요하다.\n- 즉 대기압에서는 고온이 아니면 Cr이 먼저 산화되지만, 감압하면 같은 온도에서도 C가 우선 산화된다 → 진공 하 송산의 근거"
   },
   {
    "h": "3. O2 blowing 단계 상세(본론)",
-   "body": "**(1) 진행 순서**\n1. 준비: 출강 슬래그 제재(산화성 슬래그 최소화), 온도·[C]·[Si] 측정, 레이들 freeboard 확인\n2. 배기·감압: 진공 탱크 밀폐 후 배기 개시. 급감압은 CO 폭발적 발생(boiling) 위험 → **단계적 감압**\n3. 송산 초기: 랜스 하강, O2 취입 + 저취 Ar 교반. [Si]가 먼저 산화되며 온도 상승\n4. 주 탈탄기: 산소공급 율속 — 송산량에 비례해 탈탄. 배가스 CO·온도 급증\n5. 후기: [C]가 임계 부근으로 낮아지면 탈탄속도 저하, Cr 산화 증가 경향 → 송산 속도 단계 감소\n6. 종점 판정: 배가스 CO 농도·유량 감소, 적산 O2량(물질수지), 배가스 온도 하강 등으로 판단해 **O2 차단**\n7. 전환: 고진공으로 전환해 용존 [O]·슬래그 중 Cr 산화물로 **free decarb** → 극저C·탈가스\n\n**(2) 주요 제어 변수**\n| 변수 | 역할 | 관리 방향 |\n|---|---|---|\n| 진공 압력 | P_CO 저하, 선택산화 | 단계적 감압, 슬로핑 감시 |\n| O2 유량 | 탈탄속도 결정 | [C] 저하에 맞춰 단계 감소 |\n| 랜스 높이 | 화점 위치·산소 침투 | 스플래시·랜스 수명과 절충 |\n| Ar 저취 유량 | 교반·물질이동 | 후기·free decarb 시 증대 |\n| 온도 | 선택산화·내화물 | 산화열 고려해 상한 관리 |\n| 배가스 정보 | 탈탄량·종점 | CO·CO2·유량 연속 측정 |\n\n**(3) 압력·[C] 추이(개략)**\n```\n 압력·[C]\n  │ 대기압\n  │ ▔▔▔╲          ← 배기 시작·단계적 감압(슬로핑 방지)\n  │      ╲___________   ← O2 blowing(감압 하 송산)\n  │  [C]  ╲_          ╲\n  │          ╲__        ╲___________ ← 고진공 free decarb(O2 정지)\n  │              ╲______       환원 → 탈황·성분조정\n  └──────┬────────────┬─────────┬────────→ 시간\n       송산 시작     O2 차단(임계[C] 부근)   복압\n```"
+   "body": "**(1) 진행 순서**\n1. 준비: 출강 슬래그 제재(산화성 슬래그 최소화), 온도·[C]·[Si] 측정, 레이들 freeboard 확인\n2. 배기·감압: 진공 탱크 밀폐 후 배기 개시. 급감압은 CO 폭발적 발생(boiling) 위험 → **단계적 감압**, 송산 중 압력은 약 0.1~0.3 atm(100~250 mmHg)\n3. 송산 초기: 랜스 하강, O2 취입 + 저취 Ar 교반. [Si]가 먼저 산화되며 온도 상승(송산 전체로 약 80~150℃ 승온)\n4. 주 탈탄기: 산소공급 율속 — 송산량에 비례해 탈탄. 배가스 CO·온도 급증\n5. 후기: [C]가 임계(약 0.1~0.3%) 부근으로 낮아지면 탈탄속도 저하, Cr 산화 증가 경향 → 송산 속도 단계 감소\n6. 종점 판정(C 약 0.08% 부근): 배가스 CO/CO2비 급변·CO 유량 감소, 적산 O2량(물질수지), 배가스 온도 하강 등으로 판단해 **O2 차단**\n7. 전환: 고진공으로 전환해 용존 [O]·슬래그 중 Cr 산화물로 **free decarb** → 극저C·탈가스\n\n**(2) 주요 제어 변수**\n| 변수 | 역할 | 관리 방향 |\n|---|---|---|\n| 진공 압력 | P_CO 저하, 선택산화 | 단계적 감압, 슬로핑 감시 |\n| O2 유량 | 탈탄속도 결정 | [C] 저하에 맞춰 단계 감소 |\n| 랜스 높이 | 화점 위치·산소 침투 | 스플래시·랜스 수명과 절충 |\n| Ar 저취 유량 | 교반·물질이동 | 후기·free decarb 시 증대 |\n| 온도 | 선택산화·내화물 | 산화열 고려해 상한 관리 |\n| 배가스 정보 | 탈탄량·종점 | CO·CO2·유량 연속 측정 |\n\n**(3) 압력·[C] 추이(개략)**\n```\n 압력·[C]\n  │ 대기압\n  │ ▔▔▔╲          ← 배기 시작·단계적 감압(슬로핑 방지)\n  │      ╲___________   ← O2 blowing(감압 하 송산)\n  │  [C]  ╲_          ╲\n  │          ╲__        ╲___________ ← 고진공 free decarb(O2 정지)\n  │              ╲______       환원 → 탈황·성분조정\n  └──────┬────────────┬─────────┬────────→ 시간\n       송산 시작     O2 차단(C 약 0.08%)   복압\n```"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,31 +67,68 @@
  "theories": [
   {
    "name": "Cr–C 선택산화와 감압 효과",
-   "summary": "P_CO를 낮추면 C가 Cr보다 먼저 산화 — VOD 송산의 열역학적 근거.",
+   "summary": "P_CO를 낮추면 같은 온도에서도 탄소가 크롬보다 먼저 산화된다. 대기압이라면 평형 탄소가 약 0.3%인 조건이 감압에서는 그 1/10 수준으로 내려간다.",
    "links": [
     {
-     "title": "Wikipedia — Ellingham diagram",
-     "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Production of Stainless Steel: Part One (2007, Total Materia)",
+     "url": "https://www.totalmateria.com/articles/production-of-stainless-steel-1/",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "Hilty식 −13,800/T + 8.76과 적용 범위, P_CO를 낮추는 이유"
     },
     {
-     "title": "Wikipedia — Vacuum degassing",
-     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "US 6468467 — Vacuum decarburization refining of molten steel (2002, Nippon Steel 특허)",
+     "url": "https://patents.google.com/patent/US6468467",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "탈탄 산소효율의 정의, 임계 탄소 0.1~0.3%, 진공도·교반·송산량의 영향"
+    }
+   ]
+  },
+  {
+   "name": "VOD의 단계별 조업",
+   "summary": "규소 산화 → 주 탈탄 → 종점의 순서로 배가스가 변한다. C 약 0.08%에서 송산을 멈추고 고진공으로 옮긴 뒤 환원·탈황한다.",
+   "links": [
+    {
+     "title": "Vacuum Degassing Processes for Liquid Steel — VOD 항목 (IspatGuru)",
+     "url": "https://www.ispatguru.com/vacuum-degassing-processes-for-liquid-steel/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "freeboard에 따른 초기 C 제한, 송산 압력, 0.08% C에서의 송산 정지"
+    },
+    {
+     "title": "Production of Stainless Steels: Part Three — VOD (2008, Total Materia)",
+     "url": "https://www.totalmateria.com/articles/production-of-stainless-steels-3",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "VOD 장입 C·송산 압력·종점·승온 폭·장단점·SS-VOD"
+    },
+    {
+     "title": "Simulating Vacuum Oxygen Decarburization Kinetics (Thermo-Calc, 무료 PDF)",
+     "url": "https://thermocalc.com/content/uploads/Application_Examples/VOD_Vacuum_Oxygen_Decarburization/simulating-vacuum-oxygen-decarburization-kinetics-using-the-process-metallurgy-module-1.pdf",
+     "source": "Thermo-Calc Software",
+     "verified": "2026-12-27",
+     "why": "송산 → 진공 탈가스 → 환원 3단계와 Cr 회수 반응"
     }
    ]
   },
   {
    "name": "진공 탈탄 반응 모델",
-   "summary": "진공 탈가스 설비에서 탈탄·탈질 동시 진행 모델.",
+   "summary": "송산기와 무산소 탈탄기를 함께 계산한 모델이다. 탈탄은 주로 탕면에서, 탈질은 CO 기포에서 많이 일어난다.",
    "links": [
     {
-     "title": "Mathematical Model for Nitrogen Desorption and Decarburization Reaction in Vacuum Degasser (1996, 무료 PDF)",
+     "title": "Mathematical Model for Nitrogen Desorption and Decarburization Reaction in Vacuum Degasser (1996, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/4/36_4_395/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "실제 VOD 해석 — 탈탄은 주로 탕면, 탈질은 CO 기포가 절반가량 담당"
+    },
+    {
+     "title": "Vacuum Oxygen Decarburization Process Simulation (서울대, 무료 PDF)",
+     "url": "https://in-ho-group.snu.ac.kr/wp-content/uploads/sites/98/2024/12/Vacuum-Oxygen-Decarburization-Process-Simulation.pdf",
+     "source": "서울대학교 In-Ho Jung 연구실",
+     "verified": "2026-12-27",
+     "why": "120톤 VOD 계산 예 — 압력을 낮출수록 C와 Cr2O3가 줄어드는 경향"
     }
    ]
   }

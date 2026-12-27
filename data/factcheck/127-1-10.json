@@ -1,0 +1,64 @@
+{
+ "id": "127-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "용해도는 분압의 제곱근에 비례: [H]=K_H√P_H2",
+   "v": "ok",
+   "why": "이원자 기체의 용해도가 분압의 제곱근에 비례한다고 정의",
+   "url": "https://en.wikipedia.org/wiki/Sieverts%27_law",
+   "src": "Wikipedia — Sieverts's law"
+  },
+  {
+   "claim": "1,600℃, 1기압 수소에서 [H] 약 25~27 ppm, 약 1 torr에서 약 1 ppm",
+   "v": "ok",
+   "why": "진공 자료 표에 1000 mbar 25.8 ppm, 1 mbar 0.81 ppm",
+   "url": "https://koreascience.or.kr/article/JAKO201510254116731.pdf",
+   "src": "Steel Degassing에 사용되는 진공 기술 (2015, 진공 이야기, 무료 PDF)",
+   "calc": "25×√(1/760)=0.91 ppm"
+  },
+  {
+   "claim": "실조업에서 [H]는 통상 2 ppm 이하로 낮아진다",
+   "v": "ok",
+   "why": "4~6 ppm에서 2 ppm 아래로 줄인다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture26/26_3.htm",
+   "src": "Steelmaking Lecture 26: Ladle degassing (NPTEL)"
+  },
+  {
+   "claim": "탈질은 제한적이며 통상 제거율 20% 미만",
+   "v": "fix",
+   "was": "탈질은 가능하나 제한적(수치 없음)",
+   "why": "보고서에 질소 제거율이 보통 20% 미만이라고 나옴",
+   "url": "https://www.energy.gov/sites/prod/files/2013/11/f4/casting_ops.pdf",
+   "src": "Hydrogen and Nitrogen Control in Ladle and Casting Operations (미국 에너지부 보고서, 무료 PDF)"
+  },
+  {
+   "claim": "처리 진공도는 약 67~133 Pa(0.5~1 torr) 이하",
+   "v": "ok",
+   "why": "VD 공정 압력이 1 mbar에서 0.67 mbar(0.5 torr) 미만으로 제시됨",
+   "url": "https://koreascience.or.kr/article/JAKO201510254116731.pdf",
+   "src": "Steel Degassing에 사용되는 진공 기술 (2015, 진공 이야기, 무료 PDF)"
+  },
+  {
+   "claim": "극저탄소강 [C] 수십 ppm 이하 제조",
+   "v": "ok",
+   "why": "RH에서 0.003%C까지 10.8~12.4분에 도달한 결과",
+   "url": "https://www.mdpi.com/1996-1944/18/21/4891",
+   "src": "Study on Decarburization and Mechanical Properties of Ultra-Low Carbon Steel by Enlarged Vacuum Chamber Volume (2025, Materials)"
+  },
+  {
+   "claim": "탄소 탈산으로 Al2O3 개재물이 줄어든다",
+   "v": "ok",
+   "why": "탄소 예비탈산 시 개재물 양이 감소",
+   "url": "https://mdpi.com/2073-4352/11/8/893",
+   "src": "Simulation of the Refining Process of Ultra-Low Carbon (ULC) Steel (2021, Crystals)"
+  },
+  {
+   "claim": "대형 단조품·후판은 수소에 의한 백점·균열에 민감해 [H] 2 ppm 이하가 요구되기도 한다",
+   "v": "ok",
+   "why": "대형 단조품과 두꺼운 압연재의 flaking 위험과 2 ppm 규격을 설명",
+   "url": "https://patents.google.com/patent/US4869749A/en",
+   "src": "US4869749A Dehydrogenation of molten ferrous alloys (특허 전문)"
+  }
+ ]
+}

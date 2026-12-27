@@ -1,0 +1,77 @@
+{
+ "id": "121-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "A3는 C가 늘수록 내려가고 Acm은 올라간다(공석점에서 V자)",
+   "v": "fix",
+   "was": "그림의 A3와 Acm 기울기가 거꾸로였음",
+   "why": "912℃와 0.77%C·727℃, 2.11%C·1148℃를 잇도록 다시 그림",
+   "url": "https://dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "Thermodynamics of Steels: Introduction (Dierk Raabe)"
+  },
+  {
+   "claim": "공석은 727℃, 약 0.77%C에서 γ → α + Fe3C",
+   "v": "ok",
+   "why": "727℃, 0.76~0.8%C로 나옴",
+   "url": "https://dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "Thermodynamics of Steels: Introduction (Dierk Raabe)"
+  },
+  {
+   "claim": "시멘타이트는 사방정, C 6.67%이다",
+   "v": "ok",
+   "why": "구조와 조성이 나옴",
+   "url": "https://en.wikipedia.org/wiki/Cementite",
+   "src": "Wikipedia — Cementite"
+  },
+  {
+   "claim": "Fe3C의 C 질량%는 6.67이다",
+   "v": "ok",
+   "why": "원자량으로 직접 계산",
+   "calc": "12.01/(3×55.85+12.01) = 0.0669"
+  },
+  {
+   "claim": "시멘타이트는 약 210℃(A0) 이하에서 강자성이다",
+   "v": "ok",
+   "why": "A0 210℃로 나옴",
+   "url": "https://dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "Thermodynamics of Steels: Introduction (Dierk Raabe)"
+  },
+  {
+   "claim": "페라이트의 A2는 약 768~770℃이다",
+   "v": "ok",
+   "why": "출처는 768℃로 표기",
+   "url": "https://dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "Thermodynamics of Steels: Introduction (Dierk Raabe)"
+  },
+  {
+   "claim": "베이나이트는 약 250~550℃에서 생긴다",
+   "v": "ok",
+   "why": "상부 400~550℃, 하부 250~400℃로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Bainite",
+   "src": "Wikipedia — Bainite"
+  },
+  {
+   "claim": "하부 베이나이트의 탄화물은 판 사이와 내부 모두에 있다",
+   "v": "fix",
+   "was": "탄화물이 라스 내부에 석출",
+   "why": "상부는 판 사이에만, 하부는 내부에도 생긴다고 설명됨",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2007/POSCO_Bainite_Notes.pdf",
+   "src": "Bainite 강의 노트 (2007, Cambridge·POSCO)"
+  },
+  {
+   "claim": "조대 시멘타이트는 베이나이트 인성에 해롭고 Si가 석출을 억제한다",
+   "v": "ok",
+   "why": "약 1.5% Si로 시멘타이트를 막는 설계가 나옴",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2000/C9/C9-8.pdf",
+   "src": "Case Study: Design of Bainitic Steels (2000, Cambridge C9 강의)"
+  },
+  {
+   "claim": "펄라이트는 층간격이 좁을수록 강하다",
+   "v": "ok",
+   "why": "층간격과 강도 관계가 나옴",
+   "url": "https://en.wikipedia.org/wiki/Pearlite",
+   "src": "Wikipedia — Pearlite"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "130-4-2",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -33,7 +33,7 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "**ABS(Alloy Bullets Shooting)법**은 Al 등 첨가 합금을 **탄환(bullet) 모양으로 성형**하여 압축 가스로 고속 발사, 레이들(또는 주형) 상부의 슬래그층을 관통해 **용강 깊숙이** 투입하는 합금·탈산제 첨가법이다.\n- 배경: Al은 밀도(약 2.7 g/cm³)가 용강(약 7.0 g/cm³)보다 훨씬 작아, 단순 투입 시 곧바로 떠올라 슬래그·대기와 반응해 산화 손실된다.\n- 목적: Al 실수율 향상과 산가용 Al(sol.Al) 적중률 안정, 탈산 생성물 감소에 따른 청정도 향상."
+   "body": "**ABS(Alloy Bullets Shooting)법**은 Al 등 첨가 합금을 **탄환(bullet) 모양으로 성형**하여 압축공기 등으로 고속 발사, 레이들 상부의 슬래그층을 관통해 **용강 깊숙이** 투입하는 합금·탈산제 첨가법이다.\n- 배경: Al은 밀도(상온 고체 약 2.7, 1600℃ 액체 약 2 g/cm³)가 용강(약 7.0 g/cm³)보다 훨씬 작아, 단순 투입 시 곧바로 떠올라 슬래그·대기와 반응해 산화 손실된다.\n- 목적: Al 실수율 향상과 산가용 Al(sol.Al) 적중률 안정, 탈산 생성물 감소에 따른 청정도 향상."
   },
   {
    "h": "2. 관련 이론",
@@ -41,7 +41,7 @@
   },
   {
    "h": "3. 본론 — 원리·설비·효과",
-   "body": "**(1) 설비 개략**\n```\n   탄환 호퍼 → 장전부 → [ 발사관(gun) ] ← 압축 가스(공기·N2·Ar)\n                              ╲  고속 발사\n                    ~~~~~~~~~~~╲~~~~~~  ← 슬래그층 관통\n                    │           ●     │  ← 용강 내부에서 용해\n                    │                 │     레이들\n                    └─────────────────┘\n```\n\n**(2) 원리(단계)**\n- ① Al(필요시 다른 합금)을 일정 질량·형상의 탄환으로 성형\n- ② 압축 가스로 가속하여 슬래그층을 짧은 시간에 관통\n- ③ 용강 깊은 위치에서 용해·확산 → 부상 중에도 용강과 먼저 반응\n- ④ 투입량은 탄환 개수로 정량 제어 → 미세 성분 조정 가능\n\n**(3) 효과**\n- 실수율 향상·편차 감소 → Al 원단위 절감, sol.Al 적중률 향상\n- 슬래그와의 접촉 감소 → 슬래그 FeO 환원에 따른 Al 낭비·Al2O3 과다 생성 억제\n- 성분 미세조정(trimming)이 정량적·자동화 가능\n- 출강 후·주형 단계에서도 적용 가능(주형 내 Al 보정)\n\n**(4) 첨가법 비교**\n\n| 항목 | 단순 투입 | ABS법 | 와이어 피딩 | 분체 인젝션 |\n|---|---|---|---|---|\n| 투입 깊이 | 표면 | 깊음 | 깊음 | 깊음 |\n| 실수율 | 낮고 변동 큼 | 높음 | 높음 | 높음 |\n| 정량성 | 낮음 | 높음(탄환 개수) | 높음(길이) | 중간 |\n| 설비 | 불필요 | 발사 장치 | 피더 | 분체 탱크·랜스 |\n| 비고 | — | 탄환 성형비 | 현재 가장 보편적 | 탈황 겸용 |"
+   "body": "**(1) 설비 개략**\n```\n   탄환 호퍼 → 장전부 → [ 발사관(gun) ] ← 압축공기 등\n                              ╲  고속 발사\n                    ~~~~~~~~~~~╲~~~~~~  ← 슬래그층 관통\n                    │           ●     │  ← 용강 내부에서 용해\n                    │                 │     레이들\n                    └─────────────────┘\n```\n\n**(2) 원리(단계)**\n- ① Al(필요시 다른 합금)을 일정 질량·형상의 탄환으로 성형\n- ② 압축 가스로 가속하여 슬래그층을 짧은 시간에 관통\n- ③ 용강 깊은 위치에서 용해·확산 → 부상 중에도 용강과 먼저 반응\n- ④ 투입량은 탄환 개수로 정량 제어 → 미세 성분 조정 가능\n\n**(3) 효과**\n- 실수율 향상·편차 감소 → Al 원단위 절감, sol.Al 적중률 향상\n- 슬래그와의 접촉 감소 → 슬래그 FeO 환원에 따른 Al 낭비·Al2O3 과다 생성 억제\n- 성분 미세조정(trimming)이 정량적·자동화 가능\n- 출강 후 레이들에서 성분을 분석한 뒤 부족분만 보정하는 데 적합\n\n**(4) 첨가법 비교**\n\n| 항목 | 단순 투입 | ABS법 | 와이어 피딩 | 분체 인젝션 |\n|---|---|---|---|---|\n| 투입 깊이 | 표면 | 깊음 | 깊음 | 깊음 |\n| 실수율 | 낮고 변동 큼(출강 중 Al 투입 약 15~40%) | 높음 | 높음 | 높음 |\n| 정량성 | 낮음 | 높음(탄환 개수) | 높음(길이) | 중간 |\n| 설비 | 불필요 | 발사 장치 | 피더 | 분체 탱크·랜스 |\n| 비고 | — | 탄환 성형비 | 현재 가장 보편적 | 탈황 겸용 |"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -66,43 +66,102 @@
  ],
  "theories": [
   {
-   "name": "킬드강·Al 탈산",
-   "summary": "Al 탈산에 의한 킬드강 제조 — 탈산제 첨가의 목적.",
+   "name": "탄환 발사 첨가의 원리와 장치",
+   "summary": "가벼운 알루미늄은 그냥 넣으면 떠올라 슬래그와 공기에 타 버린다. 탄환으로 만들어 압축공기로 쏘면 부력과 마찰을 이기고 용강 속으로 들어간다.",
    "links": [
     {
-     "title": "Wikipedia — Killed steel",
-     "url": "https://en.wikipedia.org/wiki/Killed_steel",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "US6077326A — 알루미늄 탄환 고속 투입의 원리 설명 (특허)",
+     "url": "https://patents.google.com/patent/US6077326A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "알루미늄 탄환을 고속으로 쏘는 이유(부력 극복) 설명"
+    },
+    {
+     "title": "US4728361A — 압축공기로 첨가제 탄환을 용강에 쏘는 장치 (특허)",
+     "url": "https://patents.google.com/patent/US4728361A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "압축공기 총·탄창·솔레노이드로 이루어진 발사 장치"
+    },
+    {
+     "title": "JPS5215412A — 탈산제·합금 발사 첨가 (스미토모금속, 1977 공개 특허)",
+     "url": "https://patents.google.com/patent/JPS5215412A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "스미토모금속의 탈산제 발사 첨가 특허(1975 출원)"
+    },
+    {
+     "title": "JPS5375113A — 다연발 매거진식 첨가재 발사기 (1978 공개 특허)",
+     "url": "https://patents.google.com/patent/JPS5375113A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "여러 탄창으로 연속 자동 발사하는 장치"
     }
    ]
   },
   {
-   "name": "합금철·첨가제",
-   "summary": "합금철 종류와 첨가 — 실수율 개념과 연결.",
+   "name": "알루미늄 실수율과 밀도",
+   "summary": "액체 알루미늄은 용강보다 훨씬 가벼워 슬래그 경계에 떠서 산화된다. 출강 중 단순 투입의 회수율은 낮고 들쭉날쭉하다.",
    "links": [
     {
-     "title": "Wikipedia — Ferroalloy",
-     "url": "https://en.wikipedia.org/wiki/Ferroalloy",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "부상 거동",
-   "summary": "밀도차에 의한 부상 — 저밀도 첨가물이 떠오르는 이유.",
-   "links": [
+     "title": "US6350295B1 — 알루미늄 밀도·부상·회수율 설명 (특허)",
+     "url": "https://patents.google.com/patent/US6350295B1/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "1600℃ 알루미늄 밀도 약 2, 회수율 15~40%"
+    },
+    {
+     "title": "US4152140A — 알루미늄 첨가 실수율 (특허)",
+     "url": "https://patents.google.com/patent/US4152140A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "알루미늄 첨가 실수율 약 30~40% 보고"
+    },
     {
      "title": "Wikipedia — Stokes' law",
      "url": "https://en.wikipedia.org/wiki/Stokes%27_law",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "밀도차로 물체가 떠오르는 속도의 원리"
+    }
+   ]
+  },
+  {
+   "name": "경쟁 기술: 와이어 피딩과 탈산",
+   "summary": "와이어를 빠르게 넣어도 떠오르기 전에 깊은 곳에서 녹일 수 있다. 탈산제와 합금철의 기본 역할도 함께 확인한다.",
+   "links": [
+    {
+     "title": "US3729309A — 알루미늄 와이어 고속 공급 (특허)",
+     "url": "https://patents.google.com/patent/US3729309A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "알루미늄 와이어 공급 속도와 실수율 관계"
+    },
+    {
+     "title": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)",
+     "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "Al 와이어 첨가가 회수율과 청정도를 높인다는 설명"
+    },
+    {
+     "title": "Wikipedia — Killed steel",
+     "url": "https://en.wikipedia.org/wiki/Killed_steel",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "알루미늄 탈산과 킬드강"
+    },
+    {
+     "title": "Wikipedia — Ferroalloy",
+     "url": "https://en.wikipedia.org/wiki/Ferroalloy",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "합금철 첨가의 기초"
     }
    ]
   }
  ],
  "pitfalls": "원리(밀도차·슬래그 산화 손실을 깊은 투입으로 회피)와 효과(실수율·청정도·정량성)를 반드시 분리해 쓴다. 탈산제·실수율 → 103-1-1, 출강 중 첨가 → 127-1-4 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "ABS법의 개발사·적용 위치(레이들/주형)·탄환 구성(순Al 또는 피복)·발사 가스 등 세부는 기억에 의존했으므로 교재로 대조할 것."
+ "review_notes": "ABS 약어의 원문, 탄환 구성(순Al 또는 피복), 주형 적용 여부는 교재로 대조할 것(탄환 발사 첨가 방식 자체는 1970년대 특허로 확인)."
 }

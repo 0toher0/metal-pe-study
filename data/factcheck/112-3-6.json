@@ -1,0 +1,82 @@
+{
+ "id": "112-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "교반이 없으면 강욕에 강한 온도 성층이 생김",
+   "v": "ok",
+   "why": "해석 결과에 같은 현상이 나옴",
+   "url": "https://library.e.abb.com/public/c6577f6a9f91b38485257961006aa934/Modeling%20of%20Electric%20Arc.pdf",
+   "src": "전기로 전자기 교반 유동·열전달 해석 (ABB 기술 자료, 무료 PDF)"
+  },
+  {
+   "claim": "무교반 온도 차 50~70℃, EMS 시 약 25%",
+   "v": "ok",
+   "why": "본문 수치(답안에 추가)",
+   "url": "https://library.e.abb.com/public/30e180f9a8b248c197751e8a8d508175/Process%20improvements%20with%20ArcSave%20electromagnetic%20stirring%20for%20EAF.pdf",
+   "src": "Process improvements with ArcSave electromagnetic stirring for EAF (2016, Steel Times International, 무료 PDF)"
+  },
+  {
+   "claim": "하부 강욕은 유동이 매우 약하고, 실조업은 산소 취입으로 완화됨",
+   "v": "fix",
+   "was": "자연대류 거의 없음, 전도로만 전달",
+   "why": "하부 절반의 유동이 약하며 실제 노에서는 산소 취입 등으로 덜하다고 나옴",
+   "url": "https://library.e.abb.com/public/c6577f6a9f91b38485257961006aa934/Modeling%20of%20Electric%20Arc.pdf",
+   "src": "전기로 전자기 교반 유동·열전달 해석 (ABB 기술 자료, 무료 PDF)"
+  },
+  {
+   "claim": "가스 저취의 적용이 확대되었고 EMS도 대안",
+   "v": "fix",
+   "was": "저취가 고능률 전기로의 표준 설비가 됨",
+   "why": "표준이라는 근거는 없고, 플러그에서 먼 곳은 덜 섞인다는 한계가 나옴",
+   "url": "https://library.e.abb.com/public/30e180f9a8b248c197751e8a8d508175/Process%20improvements%20with%20ArcSave%20electromagnetic%20stirring%20for%20EAF.pdf",
+   "src": "Process improvements with ArcSave electromagnetic stirring for EAF (2016, Steel Times International, 무료 PDF)"
+  },
+  {
+   "claim": "저취 교반은 온도와 농도 구배를 없앰",
+   "v": "ok",
+   "why": "Ar·N2 교반 효과로 설명",
+   "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+   "src": "Development of the Technology of Electric Arc Furnace Steelmaking (IspatGuru)"
+  },
+  {
+   "claim": "바닥 스컬이 교반으로 줄어듦",
+   "v": "ok",
+   "why": "EMS 적용 효과로 나옴",
+   "url": "https://library.e.abb.com/public/30e180f9a8b248c197751e8a8d508175/Process%20improvements%20with%20ArcSave%20electromagnetic%20stirring%20for%20EAF.pdf",
+   "src": "Process improvements with ArcSave electromagnetic stirring for EAF (2016, Steel Times International, 무료 PDF)"
+  },
+  {
+   "claim": "측온 신뢰성과 출강이 교반으로 개선됨",
+   "v": "ok",
+   "why": "온도 균일화 효과로 함께 보고",
+   "url": "https://library.e.abb.com/public/30e180f9a8b248c197751e8a8d508175/Process%20improvements%20with%20ArcSave%20electromagnetic%20stirring%20for%20EAF.pdf",
+   "src": "Process improvements with ArcSave electromagnetic stirring for EAF (2016, Steel Times International, 무료 PDF)"
+  },
+  {
+   "claim": "τ ≈ 800·ε^(−0.4)",
+   "v": "ok",
+   "why": "Nakanishi의 식으로 인용됨(레이들 기반)",
+   "url": "https://mdpi.com/2075-4701/11/2/369/html",
+   "src": "가스 교반 레이들의 유동·혼합시간 수모델 연구 (2021, Metals)"
+  },
+  {
+   "claim": "과열 용강일수록 수소 용해도 증가",
+   "v": "ok",
+   "why": "용해도 온도식으로 계산",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)",
+   "calc": "1600℃ 25.6 → 1700℃ 10^(−1900/1973+2.423)=28.8 ppm"
+  },
+  {
+   "claim": "미용해물이 갑자기 떠올라 보일 오버가 일어남",
+   "v": "open",
+   "why": "근거 본문을 확인하지 못함 — 교재 대조"
+  },
+  {
+   "claim": "'노 상부·하부'의 해석",
+   "v": "open",
+   "why": "출제 의도를 확인할 공개 자료가 없음. 답안에 해석을 밝혀 둠"
+  }
+ ]
+}

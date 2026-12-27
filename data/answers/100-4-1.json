@@ -2,8 +2,8 @@
  "id": "100-4-1",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론 — 탈탄 기본 반응식",
-   "body": "**(1) 기본 반응식**\n- 직접 산화(화점, hot spot): [C] + ½O2(g) = CO(g)\n- 용존 산소에 의한 탈탄: [C] + [O] = CO(g)\n- 슬래그 FeO에 의한 탈탄(에멀전 내 메탈 액적·슬래그/메탈 계면): [C] + (FeO) = [Fe] + CO(g)\n- 산소 용해: ½O2(g) = [O],  Fe 산화: [Fe] + ½O2 = (FeO)\n- 모두 발열 또는 CO 생성으로 엔트로피 증가 → 고온일수록 C 산화가 상대적으로 유리(엘링감 도표에서 2C+O2=2CO 선이 우하향)\n\n**(2) C–O 평형**\n- [%C]·[%O] = m·P_CO,  m ≈ 0.002~0.0025 (1,600℃, P_CO ≈ 1 atm)\n- 저C 영역에서는 평형 [O]가 급증 → 말기 과산화의 열역학적 배경\n\n**(3) 반응 단계(직렬 과정)**\n① 산소 제트 공급 → ② 화점·슬래그에서 FeO/[O] 생성 → ③ [C]·[O]의 반응 계면까지 물질이동 → ④ 계면 화학반응 → ⑤ CO 핵생성·성장·이탈\n- 제강 온도에서 ④는 매우 빠르므로 실제 율속은 ① 산소 공급 또는 ③ C 물질이동\n- CO 핵생성은 균일 핵생성이 어려워 노벽·기포·슬래그 계면 등 기존 계면에서 불균일 핵생성"
+   "body": "**(1) 기본 반응식**\n- 직접 산화(화점, hot spot): [C] + ½O2(g) = CO(g)\n- 용존 산소에 의한 탈탄: [C] + [O] = CO(g)\n- 슬래그 FeO에 의한 탈탄(에멀전 내 메탈 액적·슬래그/메탈 계면): [C] + (FeO) = [Fe] + CO(g)\n- 산소 용해: ½O2(g) = [O],  Fe 산화: [Fe] + ½O2 = (FeO)\n- 열수지: 직접 산화는 발열, [C] + [O]는 약한 발열, [C] + (FeO)는 흡열이다. 공통으로 CO 기체가 생겨 엔트로피 증가 → 고온일수록 C 산화가 상대적으로 유리(엘링감 도표에서 2C+O2=2CO 선이 우하향)\n\n**(2) C–O 평형**\n- [%C]·[%O] = m·P_CO,  m ≈ 0.002~0.0025 (1,600℃, P_CO ≈ 1 atm)\n- 저C 영역에서는 평형 [O]가 급증 → 말기 과산화의 열역학적 배경\n\n**(3) 반응 단계(직렬 과정)**\n① 산소 제트 공급 → ② 화점·슬래그에서 FeO/[O] 생성 → ③ [C]·[O]의 반응 계면까지 물질이동 → ④ 계면 화학반응 → ⑤ CO 핵생성·성장·이탈\n- 제강 온도에서 ④는 매우 빠르므로 실제 율속은 ① 산소 공급 또는 ③ C 물질이동\n- CO 핵생성은 균일 핵생성이 어려워 노벽·기포·슬래그 계면 등 기존 계면에서 불균일 핵생성"
   },
   {
    "h": "3. 본론 — 전기·중기·후기 탈탄속도",
-   "body": "**(1) 탈탄속도 곡선**\n```\n -d[C]/dt\n   ^\n   |            +----------------+\n   |           /     Ⅱ 중기      \\\n   |          /   (산소공급 율속)    \\    Ⅲ 후기\n   |         /                      \\  (C 물질이동 율속)\n   |   Ⅰ    /                         \\\n   |  전기  /                            \\____\n   +------+----------------------------+-----------> 취련 시간\n                                       ^ 임계 [C] 약 0.3~0.5%\n```\n\n**(2) 단계별 속도식**\n- Ⅰ 전기: −d[C]/dt = k1·t  (시간에 비례해 증가)\n- Ⅱ 중기: −d[C]/dt = k2 ≈ 일정, k2 ∝ 송산 속도(F_O2)×탈탄 산소효율\n- Ⅲ 후기: −d[C]/dt = k3·([%C] − [%C]e)  (1차 반응형)\n- 참고: O2 1 Nm³가 전량 CO 생성에 쓰이면 C 약 1.07 kg(= 2×12/22.4) 제거 → 중기 최대 탈탄속도의 상한\n\n**(3) 단계별 특징**\n| 항목 | 전기(초기) | 중기 | 후기(말기) |\n|---|---|---|---|\n| 속도 거동 | 0에서 점차 증가 | 최대·거의 일정 | [C] 감소에 비례해 감소 |\n| 율속 | Si·Mn 우선 산화, 승온·재화 과정 | 산소 공급 | 용강 중 C 물질이동 |\n| 지배 인자 | 용선 [Si]·온도, 재화 속도 | 송산 속도, 랜스 높이 | 교반(저취 유량), [C] |\n| 산소의 쓰임 | Si·Mn·Fe 산화에 상당량 소비 | 대부분 탈탄 | Fe 산화 증가(과산화) |\n| 슬래그 (T.Fe) | 초기 높음 → 재화 | 탈탄에 소비되어 낮음 | 다시 급증 |\n| 주요 현상 | 슬래그 형성·승온 | CO 대량 발생·에멀전, 슬로핑 위험 | [O]·(T.Fe) 상승 |\n\n**(4) 임계 [C]**\n- 중기→후기 전환점. 송산 속도↑이면 임계 [C]↑, 교반 강도↑(복합취련)이면 임계 [C]↓\n- 즉 '산소 공급 능력 vs C 공급(물질이동) 능력'의 균형점이다."
+   "body": "**(1) 탈탄속도 곡선**\n```\n -d[C]/dt\n   ^\n   |            +----------------+\n   |           /     Ⅱ 중기      \\\n   |          /   (산소공급 율속)    \\    Ⅲ 후기\n   |         /                      \\  (C 물질이동 율속)\n   |   Ⅰ    /                         \\\n   |  전기  /                            \\____\n   +------+----------------------------+-----------> 취련 시간\n                                       ^ 임계 [C] 약 0.2~0.6%\n```\n\n**(2) 단계별 속도식**\n- Ⅰ 전기: −d[C]/dt = k1·t  (시간에 비례해 증가)\n- Ⅱ 중기: −d[C]/dt = k2 ≈ 일정, k2 ∝ 송산 속도(F_O2)×탈탄 산소효율\n- Ⅲ 후기: −d[C]/dt = k3·([%C] − [%C]e)  (1차 반응형)\n- 참고: O2 1 Nm³가 전량 CO 생성에 쓰이면 C 약 1.07 kg(= 2×12/22.4) 제거 → 중기 최대 탈탄속도의 상한\n\n**(3) 단계별 특징**\n| 항목 | 전기(초기) | 중기 | 후기(말기) |\n|---|---|---|---|\n| 속도 거동 | 0에서 점차 증가 | 최대·거의 일정 | [C] 감소에 비례해 감소 |\n| 율속 | Si·Mn 우선 산화, 승온·재화 과정 | 산소 공급 | 용강 중 C 물질이동 |\n| 지배 인자 | 용선 [Si]·온도, 재화 속도 | 송산 속도, 랜스 높이 | 교반(저취 유량), [C] |\n| 산소의 쓰임 | Si·Mn·Fe 산화에 상당량 소비 | 대부분 탈탄 | Fe 산화 증가(과산화) |\n| 슬래그 (T.Fe) | 초기 높음 → 재화 | 탈탄에 소비되어 낮음 | 다시 급증 |\n| 주요 현상 | 슬래그 형성·승온 | CO 대량 발생·에멀전, 슬로핑 위험 | [O]·(T.Fe) 상승 |\n\n**(4) 임계 [C]**\n- 중기→후기 전환점(약 0.2~0.6%, 조업 조건에 따라 변함). 송산 속도↑이면 임계 [C]↑, 교반 강도↑(복합취련)이면 임계 [C]↓\n- 즉 '산소 공급 능력 vs C 공급(물질이동) 능력'의 균형점이다."
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,50 +67,89 @@
  ],
  "theories": [
   {
-   "name": "전로 제강과 취련 진행",
-   "summary": "상취 산소 전로의 취련 흐름, 탈탄·슬래그 형성·승온의 관계.",
+   "name": "탈탄 반응과 C–O 평형",
+   "summary": "탄소는 산소 기체, 용존 산소, 슬래그 산화철과 만나 CO 기체가 된다. 1,600℃에서 [%C]와 [%O]의 곱은 CO 분압에 비례하므로 저탄소일수록 평형 산소가 급히 늘어난다.",
    "links": [
     {
-     "title": "Wikipedia — Basic oxygen steelmaking",
-     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Steelmaking Lecture 7: Oxidation of Carbon (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_4.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "탄소 산화 반응의 열역학"
+    },
+    {
+     "title": "Steelmaking Lecture 7: C–O 평형 계산표 (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_5.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "평형상수와 탄소별 평형 산소 표"
     }
    ]
   },
   {
-   "name": "물질이동 율속",
-   "summary": "후기 탈탄속도 = k·A/V·([C]−[C]e) — 교반이 k·A를 키워 임계 [C]를 낮춘다.",
+   "name": "취련 3단계 속도 모델",
+   "summary": "초기는 시간에 비례해 빨라지고, 중기는 송산 속도에 비례해 일정하며, 후기는 탄소 농도에 비례해 느려진다. 전환점인 임계 탄소는 교반 강도에 따라 달라진다.",
    "links": [
     {
-     "title": "Wikipedia — Mass transfer",
-     "url": "https://en.wikipedia.org/wiki/Mass_transfer",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Continuous Prediction Model of Carbon Content in 120 t Converter Blowing Process (2022, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/12/1/151",
+     "source": "MDPI Metals",
+     "verified": "2026-12-27",
+     "why": "3단계 속도식 (12)~(14)와 임계 탄소 0.2~0.6%"
+    },
+    {
+     "title": "Contribution of Hot-Spot Zone in Decarburization of BOF Steel-Making (2022, Metals)",
+     "url": "https://mdpi.com/2075-4701/12/4/638",
+     "source": "MDPI Metals",
+     "verified": "2026-12-27",
+     "why": "초기·중기 탈탄속도와 화점 기여 분석"
+    },
+    {
+     "title": "Decarburization Behavior in BOF Based on Multi-Zone Reaction Mechanism (2025, PMC)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12526458/",
+     "source": "PubMed Central",
+     "verified": "2026-12-27",
+     "why": "반응 구역별 탈탄과 말기 물질이동"
     }
    ]
   },
   {
-   "name": "CO 기포 핵생성",
-   "summary": "CO는 기존 계면에서 불균일 핵생성 — 반응 위치(노벽·기포·슬래그 계면)와 연결.",
+   "name": "저취 교반과 물질이동",
+   "summary": "후기에는 용강 속 탄소가 반응 계면까지 오는 속도가 전체 속도를 정한다. 바닥에서 가스를 불어 저으면 임계 탄소가 낮아져 과산화가 줄어든다.",
    "links": [
     {
-     "title": "Wikipedia — Nucleation",
-     "url": "https://en.wikipedia.org/wiki/Nucleation",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Steelmaking Lecture 12: Concept of bottom stirring (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_5.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "저취 교반의 목적과 저탄소 물질이동"
+    },
+    {
+     "title": "Effect of Top and Bottom Blowing Conditions on Metallurgical Characteristics in Converter (2000, 철과강)",
+     "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/86/10/86_10_654/_article",
+     "source": "J-STAGE 일본철강협회",
+     "verified": "2026-12-27",
+     "why": "저취 교반력과 임계 탄소의 관계"
     }
    ]
   },
   {
-   "name": "산화물 안정성(엘링감 도표)",
-   "summary": "고온에서 C의 CO 생성 반응이 상대적으로 유리해지는 열역학적 근거.",
+   "name": "엘링감 도표와 CO 핵생성",
+   "summary": "CO가 생기는 반응선은 온도가 오를수록 내려가 고온에서 탄소 산화가 유리해진다. CO 기포는 새로 생기기보다 이미 있는 계면에서 생기기 쉽다.",
    "links": [
     {
      "title": "Wikipedia — Ellingham diagram",
      "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "CO 생성선의 음의 기울기"
+    },
+    {
+     "title": "Wikipedia — Nucleation",
+     "url": "https://en.wikipedia.org/wiki/Nucleation",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "불균일 핵생성이 쉬운 이유"
     }
    ]
   }

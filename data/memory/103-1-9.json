@@ -8,7 +8,7 @@
  ],
  "formula": "Q = I²·R_slag·t",
  "numbers": [
-  "CaF2 약 70%–Al2O3 약 30% 조성이 널리 인용"
+  "CaF2–CaO–Al2O3계, 예: CaF2 70%–Al2O3 30%"
  ],
  "confuse": "열원은 아크가 아니라 슬래그 저항 발열, 한 성질만 바꾸면 다른 기능이 흔들림",
  "recall": [

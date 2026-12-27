@@ -1,0 +1,67 @@
+{
+ "id": "130-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "광석비 = 용선 1t당 광석 사용량(t/tHM), O/C는 별도 지표로 구분",
+   "v": "fix",
+   "was": "광석비를 O/C(광석/코크스)로만 정의",
+   "why": "ore ratio는 연료비처럼 용선 t당 원단위로 보는 것이 일관됨. 물질수지로 약 1.6 확인",
+   "calc": "용선 Fe 약 94.5%, 장입물 Fe 약 58% 가정 → 0.945/0.58 ≈ 1.63 t/tHM"
+  },
+  {
+   "claim": "O/C는 고로 조업에서 통상 약 4 전후",
+   "v": "ok",
+   "why": "고로 계산 조건의 O/C가 4.15~4.27로 제시됨",
+   "url": "https://tohoku.repo.nii.ac.jp/record/131314/files/190925-KASHIHARA-5693-1.pdf",
+   "src": "도호쿠대 박사논문 (2019)"
+  },
+  {
+   "claim": "K = (Pb² − Pt²)/V^1.7, 낮을수록 통기 양호",
+   "v": "ok",
+   "why": "같은 식과 낮을수록 통기성이 좋다는 설명이 있음",
+   "url": "https://tohoku.repo.nii.ac.jp/record/131314/files/190925-KASHIHARA-5693-1.pdf",
+   "src": "도호쿠대 박사논문 (2019)"
+  },
+  {
+   "claim": "K 상승은 통기 악화이며 조업이 불안정해진다",
+   "v": "ok",
+   "why": "지수가 오르면 통기성이 나빠지고 조업이 불안정해진다고 나옴",
+   "url": "https://patents.google.com/patent/US12584690B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "출선비는 t/d·m³, 통상 2.0~2.6 수준",
+   "v": "ok",
+   "why": "여러 고로가 약 2.5 t/d·m³로 조업한다고 나옴",
+   "url": "https://www.ispatguru.com/blast-furnace-productivity-and-the-influencing-parameters/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "4원 염기도 = (CaO+MgO)/(SiO2+Al2O3)",
+   "v": "ok",
+   "why": "같은 식이 염기도 지수로 제시됨",
+   "url": "https://www.ispatguru.com/blast-furnace-slag-and-its-role-in-furnace-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "4원 염기도는 통상 약 1.0 전후",
+   "v": "ok",
+   "why": "대표 조성을 가정한 검산",
+   "calc": "CaO 42, MgO 6, SiO2 34, Al2O3 15 가정 → 48/49 ≈ 0.98, 2원은 42/34 ≈ 1.24"
+  },
+  {
+   "claim": "연료비는 통상 약 500 kg/tHM 전후(조건에 따라 다름)",
+   "v": "fix",
+   "was": "통상 약 490~520 kg/tHM 수준",
+   "why": "고로 모델·조업값이 약 513~554로 범위가 더 넓음",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/5/51_5_748/_pdf",
+   "src": "ISIJ International (2011)"
+  },
+  {
+   "claim": "'Po 출선량'의 정확한 정의(일산량인지 기준 출선량인지)",
+   "v": "open",
+   "why": "공개 자료에서 기호 Po의 정의를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

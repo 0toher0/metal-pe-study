@@ -1,0 +1,68 @@
+{
+ "id": "97-1-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "시효경화는 1906년 Wilm이 발견했다",
+   "v": "ok",
+   "why": "논문 서론에 1906년으로 기술(위키의 한 문서는 1903년으로 적어 자료 간 차이 있음)",
+   "url": "https://www.mdpi.com/1996-1944/18/23/5406",
+   "src": "Materials (2025)"
+  },
+  {
+   "claim": "Cu 최대 고용도는 548℃에서 약 5.65 wt%",
+   "v": "fix",
+   "was": "약 5.6%",
+   "why": "본문의 548℃·5.65 wt% 값으로 맞춤",
+   "url": "https://scindeks-clanci.ceon.rs/data/pdf/proc-0055/2025/proc-00552505478Z.pdf",
+   "src": "SCIndeks (2025)"
+  },
+  {
+   "claim": "석출 순서는 SSSS → GP대 → θ″ → θ′ → θ",
+   "v": "ok",
+   "why": "본문의 순서와 일치, θ′는 반정합",
+   "url": "https://www.mdpi.com/1996-1944/18/23/5406",
+   "src": "Materials (2025)"
+  },
+  {
+   "claim": "성립 조건은 온도가 내려갈수록 고용도가 줄어드는 것",
+   "v": "ok",
+   "why": "같은 조건을 전제로 설명",
+   "url": "https://www.mdpi.com/1996-1944/18/23/5406",
+   "src": "Materials (2025)"
+  },
+  {
+   "claim": "미세 석출물은 절단, 커지면 우회로 바뀐다",
+   "v": "ok",
+   "why": "절단에서 우회로 넘어가는 전환을 설명",
+   "url": "https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2018.10.012.pdf",
+   "src": "Comptes Rendus Physique (2018)"
+  },
+  {
+   "claim": "경도는 최대점을 지나 과시효로 떨어진다",
+   "v": "ok",
+   "why": "입자가 커지며 경도가 최대 후 감소한다고 설명",
+   "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_8/advanced/a8_2_2.html",
+   "src": "Kiel University"
+  },
+  {
+   "claim": "7075는 T6에서 최고 강도, T7계 과시효로 응력부식 저항이 좋아진다",
+   "v": "ok",
+   "why": "T7·T73을 과시효로 분류하고 응력부식 감수성이 낮다고 설명",
+   "url": "https://en.wikipedia.org/wiki/7075_aluminium_alloy",
+   "src": "Wikipedia — 7075 aluminium alloy"
+  },
+  {
+   "claim": "급랭이 늦으면 조대 석출·무석출대(PFZ)가 생긴다",
+   "v": "ok",
+   "why": "6000계 급랭 민감도 논문에 같은 현상 기술",
+   "url": "https://www.jstage.jst.go.jp/article/matertrans/52/5/52_L-MZ201111/_pdf",
+   "src": "MATERIALS TRANSACTIONS (2011)"
+  },
+  {
+   "claim": "2xxx의 S′, 7xxx의 η′ 강화상 명칭과 인공시효 온도 약 100~200℃",
+   "v": "open",
+   "why": "이번에 연 자료 본문에서 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

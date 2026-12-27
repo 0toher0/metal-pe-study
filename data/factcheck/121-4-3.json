@@ -1,0 +1,68 @@
+{
+ "id": "121-4-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Hilty식 log([%Cr]·P_CO/[%C]) = −13,800/T + 8.76, Cr 3~30%·약 1,700~1,815℃ 근사식",
+   "v": "ok",
+   "why": "P_CO 1 atm 형태의 같은 상수와 적용 범위가 본문에 있음",
+   "url": "https://www.totalmateria.com/articles/production-of-stainless-steel-1/",
+   "src": "Production of Stainless Steel: Part One (2007, Total Materia)"
+  },
+  {
+   "claim": "1,700℃·Cr 18%에서 평형 [C]는 P_CO 1 atm 약 0.31%, 0.1 atm 약 0.03%",
+   "v": "ok",
+   "why": "Hilty식에 직접 대입해 검산",
+   "calc": "−13800/1973+8.76=1.766 → 비 58.3; 18×1/58.3=0.309, 18×0.1/58.3=0.031"
+  },
+  {
+   "claim": "AOD 장입 [C] 약 1.5~2.5%, VOD는 보통 1% 이하(일반 약 0.3%)",
+   "v": "ok",
+   "why": "컨버터 시작 C 1.5~2.5%, 진공처리 시작 C 0.3%로 비교됨",
+   "url": "https://www.ispatguru.com/stainless-steel-manufacturing-processes/",
+   "src": "Stainless Steel Production Processes (IspatGuru)"
+  },
+  {
+   "claim": "처리시간 AOD 약 40~60분, VOD 약 50~70분",
+   "v": "ok",
+   "why": "같은 문장에서 두 시간을 비교",
+   "url": "https://www.ispatguru.com/stainless-steel-manufacturing-processes/",
+   "src": "Stainless Steel Production Processes (IspatGuru)"
+  },
+  {
+   "claim": "AOD는 고C부터 처리하고 효율이 높으나 저C에서 탈탄속도가 떨어지고 종점 C가 VOD보다 높다",
+   "v": "ok",
+   "why": "공정 비교 문단에 같은 내용",
+   "url": "https://www.ispatguru.com/stainless-steel-manufacturing-processes/",
+   "src": "Stainless Steel Production Processes (IspatGuru)"
+  },
+  {
+   "claim": "VOD는 Ar 소비와 Cr 산화가 적고 극저 C·N이 가능하다",
+   "v": "ok",
+   "why": "진공 공정의 장점으로 명시",
+   "url": "https://www.ispatguru.com/stainless-steel-manufacturing-processes/",
+   "src": "Stainless Steel Production Processes (IspatGuru)"
+  },
+  {
+   "claim": "VOD의 탈황 능력은 AOD보다 낮지만 염기도 2.5 이상이면 S 0.005% 이하도 가능하다",
+   "v": "ok",
+   "why": "탈황 능력 저하를 단점으로 들면서 환원기 S 수치도 제시",
+   "url": "https://www.totalmateria.com/articles/production-of-stainless-steels-3",
+   "src": "Production of Stainless Steels: Part Three — VOD (2008, Total Materia)"
+  },
+  {
+   "claim": "고순도 페라이트계는 전로–VOD 계열 공정으로 발전했다",
+   "v": "ok",
+   "why": "converter-VOD 공정이 고순도 페라이트계 개발에 기여했다고 설명",
+   "url": "https://www.ispatguru.com/stainless-steel-manufacturing-processes/",
+   "src": "Stainless Steel Production Processes (IspatGuru)"
+  },
+  {
+   "claim": "AOD는 초기에 N2를 Ar 대신 쓸 수 있다",
+   "v": "ok",
+   "why": "탈탄 희석가스로 아르곤 또는 질소를 쓴다고 나옴",
+   "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
+   "src": "Wikipedia — Argon oxygen decarburization"
+  }
+ ]
+}

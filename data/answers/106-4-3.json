@@ -2,8 +2,8 @@
  "id": "106-4-3",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 에너지 수지**\n- E_전력 + E_화학(산화·연소) + E_예열 = H_용강 + H_슬래그 + Q_배가스 + Q_냉각수 + Q_방사·기타\n- 절감 = 좌변의 **전력 항을 줄이고**(화학·예열로 대체), 우변의 **손실 항을 줄이거나 회수**\n```\n  전력 ──┐                ┌──→ 용강·슬래그 (유효)\n  화학 ──┼──→ [ 전기로 ] ─┼──→ 배가스 손실 ──→ (예열·폐열보일러로 회수)\n  예열 ──┘                ├──→ 냉각수 손실\n                          └──→ 방사·기타\n```\n**(2) 주요 반응열**\n- [C] + ½O2 → CO (발열), CO + ½O2 → CO2 (후연소, 발열 큼)\n- Fe + ½O2 → FeO (발열, 단 철 수율 손실)\n- CH4 + 2O2 → CO2 + 2H2O (산소-연료 버너)\n- 예열 효과: Q = m·cp·ΔT → 고철 예열 100℃당 이론상 약 14~19 kWh/t"
+   "body": "**(1) 에너지 수지**\n- E_전력 + E_화학(산화·연소) + E_예열 = H_용강 + H_슬래그 + Q_배가스 + Q_냉각수 + Q_방사·기타\n- 절감 = 좌변의 **전력 항을 줄이고**(화학·예열로 대체), 우변의 **손실 항을 줄이거나 회수**\n```\n  전력 ──┐                ┌──→ 용강·슬래그 (유효)\n  화학 ──┼──→ [ 전기로 ] ─┼──→ 배가스 손실 ──→ (예열·폐열보일러로 회수)\n  예열 ──┘                ├──→ 냉각수 손실\n                          └──→ 방사·기타\n```\n**(2) 주요 반응열**\n- [C] + ½O2 → CO (발열), CO + ½O2 → CO2 (후연소, C → CO보다 약 2.6배 발열)\n- Fe + ½O2 → FeO (발열, 단 철 수율 손실)\n- CH4 + 2O2 → CO2 + 2H2O (산소-연료 버너)\n- 예열 효과: Q = m·cp·ΔT → 고철 예열 100℃당 이론상 약 14~19 kWh/t"
   },
   {
    "h": "3. 본론 — 에너지 절감 신설비",
-   "body": "**(1) 전력 투입 효율 향상 설비**\n① **UHP 변압기·저임피던스 2차 회로**: 고전력 단시간 용해, 2차 도체 단축·전류도전 암으로 I²R 손실↓\n② **수냉 노벽 패널·수냉 천정**: 노벽 보호로 대전력 투입 가능 → 용해시간 단축(내화물 보수 정지 감소)\n③ **DC 전기로**: 전극 원단위·플리커 감소, 강욕 교반\n④ **전극 자동제어·최적전력 제어·SVC**: 운전점 최적화, 역률 개선\n\n**(2) 화학에너지 활용 설비**\n⑤ **산소-연료 버너**: 노벽 냉점 고철 가열\n⑥ **산소 랜스(수냉 매니퓰레이터·초음속 코히런트 제트)**: 고철 절단·탈탄·승온\n⑦ **탄재 취입 + 포밍슬래그**: 아크를 감싸 노벽 방사 손실↓, 장아크 고역률 운전\n⑧ **후연소(post-combustion) 노즐**: 노내 CO를 CO2로 연소해 고철·슬래그에 열 전달\n\n**(3) 손실열 회수 설비**\n⑨ **고철 예열**: 버킷 예열, 샤프트형(FSF), 연속 장입형(Consteel) — 배가스 현열을 고철로 회수\n⑩ **배가스 폐열 보일러(증기 회수)**: 배가스 냉각 덕트 열을 증기로 회수해 공장 내 사용\n\n**(4) 공정 분업·연계 설비**\n⑪ **EBT(편심 노저 출강)**: 출강 시간·경동 각도 감소, 슬래그 혼입 방지, **핫힐 조업** 가능\n⑫ **노저 가스 교반**: 강욕 균일화로 승온 효율↑\n⑬ **LF 분업(2차정련)**: 환원·성분 조정을 LF로 이관 → 전기로는 용해 전용(통전 시간 단축)\n⑭ **DRI·HBI 열간 장입 / 용선 장입**: 현열·화학에너지 이용\n\n| 구분 | 설비 | 절감 원리 | 주 효과 |\n|---|---|---|---|\n| 전력 효율 | UHP·저임피던스 2차 회로 | 손실↓, 고전력 단시간 | 용해시간↓ |\n| 전력 효율 | 수냉 패널·천정 | 노벽 보호 → 대전력 | 가동률↑ |\n| 화학에너지 | 버너·산소 랜스 | 전력 대체 | kWh/t↓ |\n| 화학에너지 | 탄재 취입·포밍 | 방사 손실↓ | 열효율↑ |\n| 화학에너지 | 후연소 | CO 연소열 회수 | kWh/t↓ |\n| 열 회수 | 고철 예열(FSF·Consteel) | 배가스 현열 회수 | kWh/t↓ |\n| 열 회수 | 폐열 보일러 | 증기 회수 | 공장 에너지↓ |\n| 공정 연계 | EBT·핫힐·저취·LF | 시간 단축·균일화 | 생산성↑ |"
+   "body": "**(1) 전력 투입 효율 향상 설비**\n① **UHP 변압기·저임피던스 2차 회로**: 고전력 단시간 용해, 2차 도체 단축·전류도전 암으로 I²R 손실↓\n② **수냉 노벽 패널·수냉 천정**: 노벽 보호로 대전력 투입 가능 → 용해시간 단축(내화물 보수 정지 감소)\n③ **DC 전기로**: 전극 원단위·플리커 감소, 강욕 교반\n④ **전극 자동제어·최적전력 제어·SVC**: 운전점 최적화, 역률 개선\n\n**(2) 화학에너지 활용 설비**\n⑤ **산소-연료 버너**: 노벽 냉점 고철 가열\n⑥ **산소 랜스(수냉 매니퓰레이터·초음속 코히런트 제트)**: 고철 절단·탈탄·승온\n⑦ **탄재 취입 + 포밍슬래그**: 아크를 감싸 노벽 방사 손실↓, 장아크 고역률 운전\n⑧ **후연소(post-combustion) 노즐**: 노내 CO를 CO2로 연소해 고철·슬래그에 열 전달\n\n**(3) 손실열 회수 설비**\n⑨ **고철 예열**: 버킷 예열, 샤프트형(FSF), 연속 장입형(Consteel) — 배가스 현열을 고철로 회수\n⑩ **배가스 폐열 보일러(증기 회수)**: 배가스 냉각 덕트 열을 증기로 회수해 공장 내 사용\n\n**(4) 공정 분업·연계 설비**\n⑪ **EBT(편심 노저 출강)**: 출강 시간·경동 각도 감소, 슬래그 혼입 방지, **핫힐 조업** 가능\n⑫ **노저 가스 교반**: 강욕 균일화로 승온 효율↑\n⑬ **LF 분업(2차정련)**: 환원·성분 조정을 LF로 이관 → 전기로는 용해 전용(통전 시간 단축)\n⑭ **DRI·HBI 열간 장입 / 용선 장입**: 현열·화학에너지 이용\n\n| 구분 | 설비 | 절감 원리 | 주 효과 |\n|---|---|---|---|\n| 전력 효율 | UHP·저임피던스 2차 회로 | 손실↓, 고전력 단시간 | 용해시간↓ |\n| 전력 효율 | 수냉 패널·천정 | 노벽 보호 → 대전력 | 가동률↑ |\n| 화학에너지 | 버너·산소 랜스 | 전력 대체 | kWh/t↓ |\n| 화학에너지 | 탄재 취입·포밍 | 방사 손실↓ | 열효율↑ |\n| 화학에너지 | 후연소 | CO 연소열 회수 | kWh/t↓ |\n| 열 회수 | 고철 예열(FSF·Consteel) | 배가스 현열 회수 | kWh/t↓ |\n| 열 회수 | 폐열 보일러 | 증기 회수 | 공장 에너지↓ |\n| 공정 연계 | EBT·핫힐·저취·LF | 시간 단축·균일화 | 생산성↑ |\n\n- 보고된 절감량 예(kWh/t): 산소 버너 35~40, 고철 예열(버킷 40~60, 샤프트 최대 약 77, 핑거 샤프트 최대 약 110), 노저 교반 12~24, 후연소·EBT 각 12~15, 포밍 6~30. 설비마다 기준이 달라 **단순 합산은 불가**"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,61 +67,107 @@
  ],
  "theories": [
   {
-   "name": "전기로 에너지 투입",
-   "summary": "아크 전력·화학에너지·예열 설비 등 전기로 에너지 구성 전반.",
+   "name": "전기로 에너지 절감 설비",
+   "summary": "전력, 화학에너지, 배가스 회수, 시간 단축의 네 길로 전력원단위를 낮춘다. 설비별 절감량은 조업 조건에 따라 달라진다.",
    "links": [
     {
-     "title": "Wikipedia — Electric arc furnace",
+     "title": "Development of the Technology of Electric Arc Furnace Steelmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "UHP·버너·EBT·교반·후연소·예열의 절감량을 한곳에 정리"
+    },
+    {
+     "title": "위키백과: Electric arc furnace",
      "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "전기로 구조와 전력 소비, 예열·버너·핫힐"
     }
    ]
   },
   {
-   "name": "폐열 회수",
-   "summary": "배가스 등 공정 폐열을 열교환기로 회수해 재사용하는 개념.",
+   "name": "고철 예열과 배가스 열 회수",
+   "summary": "배가스의 현열로 고철을 데우는 설비로, 버킷형, 샤프트형, 연속 장입형이 있다.",
    "links": [
     {
-     "title": "Wikipedia — Waste heat recovery unit",
-     "url": "https://en.wikipedia.org/wiki/Waste_heat_recovery_unit",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Consteel Electric Arc Furnace Process (IspatGuru)",
+     "url": "https://www.ispatguru.com/consteel-electric-arc-furnace-process/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "연속 예열 장입의 원리와 버킷 예열과의 비교"
+    },
+    {
+     "title": "NPTEL 제강 강의 16 — 고철 예열과 전기로 에너지 수지",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture16/16_5.htm",
+     "source": "NPTEL (인도 공과대학 공개 강의)",
+     "verified": "2026-12-27",
+     "why": "배가스 손실 비율과 예열 효과 수치"
+    },
+    {
+     "title": "고철 예열 장치를 갖춘 트윈셸 DC 전기로 조업 (1996, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/Suppl/36_Suppl_S93/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "예열과 후연소를 함께 적용한 실조업 결과"
     }
    ]
   },
   {
-   "name": "포밍슬래그의 에너지 절감 효과",
-   "summary": "포밍슬래그가 아크 열효율을 높이고 전력을 절감하는 효과의 정량 연구.",
+   "name": "포밍 슬래그의 에너지 절감",
+   "summary": "거품 슬래그가 아크를 감싸 복사 손실을 막고, 열이 용강으로 가는 비율을 높인다.",
    "links": [
     {
      "title": "Energy Saving Effect of Slag Foaming by Carbonate Additions in EAF Process (2010, Archives of Metallurgy and Materials, 무료 PDF)",
      "url": "http://journals.pan.pl/Content/85171/PDF/10172%20Volume55%20Issue1-11%20paper.pdf",
      "source": "Archives of Metallurgy and Materials",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "포밍에 따른 열전달 효율 향상과 전력 절감량"
     },
     {
-     "title": "Slag Foaming in an Electric Arc Furnace (2009, ISIJ International) (무료 PDF)",
+     "title": "Slag Foaming in an Electric Arc Furnace (2009, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/10/49_10_1530/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "포밍이 잘 되는 산화철 범위와 점도"
     }
    ]
   },
   {
-   "name": "직접환원철(DRI)",
-   "summary": "고철 대체 철원 DRI·HBI와 전기로 장입 — 열간 장입·탄소중립 동향과 연결.",
+   "name": "직류 전기로와 수냉 설비",
+   "summary": "직류는 전극 소모와 플리커를 줄이고, 수냉 패널은 큰 전력을 넣을 수 있게 하지만 열을 빼앗는다.",
    "links": [
     {
-     "title": "Wikipedia — Direct reduced iron",
-     "url": "https://en.wikipedia.org/wiki/Direct_reduced_iron",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "DC Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/dc-electric-arc-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "플리커 저감, 강욕 온도 분포"
+    },
+    {
+     "title": "Electric Arc Furnace Cooling System (IspatGuru)",
+     "url": "https://www.ispatguru.com/electric-arc-furnace-cooling-system/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "수냉 패널의 이점과 열손실·누수 위험"
+    }
+   ]
+  },
+  {
+   "name": "직접환원철의 열간 장입",
+   "summary": "환원로에서 나온 뜨거운 철원을 식히지 않고 넣어 용해 전력을 줄인다.",
+   "links": [
+    {
+     "title": "Use of Direct Reduced Iron in Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/use-of-direct-reduced-iron-in-electric-arc-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "600℃ 이상 열간 장입 시 전력 16~20% 절감"
     }
    ]
   }
  ],
  "pitfalls": "'신설비'를 묻는 문제이므로 조업 요령보다 설비명(수냉 패널·EBT·FSF·Consteel·후연소·폐열보일러 등)을 원리와 함께 분류해 써야 한다. 예열 상세 → 124-3-3·133-1-7, 산소·탄소 취입 → 97-2-5 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "근대 전기로 전력원단위 범위(약 350~450 kWh/t)와 교재가 예시하는 '에너지 절감 신설비' 목록을 대조할 것."
+ "review_notes": "근대 전기로 전력원단위 범위(약 350~450 kWh/t)와 교재가 예시하는 신설비 목록을 대조할 것."
 }

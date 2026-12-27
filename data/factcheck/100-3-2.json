@@ -1,0 +1,76 @@
+{
+ "id": "100-3-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "습식은 미리 혼련해 저수분·치밀하고 내구성이 좋다",
+   "v": "fix",
+   "was": "습식은 수분이 많아 부착률·내구성이 낮음",
+   "why": "건식보다 수분·기공이 적고 내구성이 좋다고 설명. 장단점이 뒤바뀌어 있었음",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-16.pdf",
+   "src": "Refractory repair techniques (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "건식·반건식은 노즐에서 가수하며 간편하나 기공이 많아지기 쉽다",
+   "v": "fix",
+   "was": "반건식이 부착률·밀도가 높음",
+   "why": "혼합이 부족하고 수분이 늘 수 있어 내구성이 낮아진다고 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-18.pdf",
+   "src": "Gunning repair by Mist Injection Shot (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "건식 분사는 열간 보수에 널리 쓰인다",
+   "v": "ok",
+   "why": "열간 보수에 자주 사용된다고 명시",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-16.pdf",
+   "src": "Refractory repair techniques (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "수분이 많으면 보수재가 일찍 박리한다",
+   "v": "ok",
+   "why": "종래 수분 15~20%에서 급팽창으로 박리, 15% 초과 시 내구성 저하",
+   "url": "https://patents.google.com/patent/US4390166A/en",
+   "src": "US4390166A Hot-gunning method for repairing converters (1983, 특허 전문)"
+  },
+  {
+   "claim": "화염 용사는 산소와 프로판 화염으로 내화재를 녹여 붙인다",
+   "v": "ok",
+   "why": "전로 보수에 실용화된 공법으로 소개",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-16.pdf",
+   "src": "Refractory repair techniques (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "슬래그 스플래싱은 출강 후 질소로 잔류 슬래그를 노벽에 붙이는 것이다",
+   "v": "ok",
+   "why": "산소 랜스로 질소를 2~3분 불어 코팅한다고 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+   "src": "Refractory lining of a Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "직접 출강은 신속한 강·슬래그 분석과 모델로 가능해진다",
+   "v": "ok",
+   "why": "신속 분석과 모델로 안전한 직접 출강을 하려는 연구",
+   "url": "https://cambridge.org/core/journals/metallurgical-research-and-technology/article/abs/dynamic-endpoint-control-in-bof-through-a-fast-and-simultaneous-determination-of-the-steelslag-composition/053C0B29B03C86E2EBB46B6C6615DF9E",
+   "src": "Dynamic end-point control in BOF: safe direct tapping (2006, Metallurgical Research & Technology)"
+  },
+  {
+   "claim": "서브랜스와 모델은 사이클을 줄이고 내화물비를 낮춘다",
+   "v": "ok",
+   "why": "tap-to-tap 단축과 내화물비 절감이 명시됨",
+   "url": "https://www.totalmateria.com/articles/bof-sublance-technology",
+   "src": "BOF Sublance Technology (Total Materia)"
+  },
+  {
+   "claim": "'무도로 출강'은 노를 눕히지 않고 바로 출강한다는 뜻이다",
+   "v": "open",
+   "why": "용어를 정의한 공개 본문을 열지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "트러니언부는 코팅이 닿기 어려워 보수가 까다롭다",
+   "v": "ok",
+   "why": "회전축 위라 슬래그로 씻어 덮을 수 없고 분사 보수에 의존한다고 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+   "src": "Refractory lining of a Basic Oxygen Furnace (IspatGuru)"
+  }
+ ]
+}

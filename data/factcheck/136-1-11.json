@@ -1,0 +1,70 @@
+{
+ "id": "136-1-11",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "이론 Fe: 적철광 약 70.0, 자철광 약 72.4, 능철광 약 48.2%",
+   "v": "ok",
+   "why": "광물 표의 69.94·72.36·48.2%와 일치",
+   "url": "https://www.ispatguru.com/iron-ores-4/",
+   "src": "Iron Ores (IspatGuru)",
+   "calc": "111.69/159.69=69.9%, 167.54/231.53=72.4%, 55.85/115.85=48.2%"
+  },
+  {
+   "claim": "갈철광 이론 Fe는 약 63% 이하, 결정수 n=1이면 약 52%",
+   "v": "fix",
+   "was": "약 63 이하(결정수 영향 수치 없음)",
+   "why": "침철광 62.58%, 갈철광(n=1) 52%로 구분되어 있어 보탬",
+   "url": "https://www.ispatguru.com/iron-ores-4/",
+   "src": "Iron Ores (IspatGuru)",
+   "calc": "55.85/88.85=62.9%, 55.85/106.87=52.3%"
+  },
+  {
+   "claim": "자철광은 치밀해 피환원성이 낮고 자성이 강하다",
+   "v": "ok",
+   "why": "단단하고 치밀하며 환원성이 나쁘다고 설명됨",
+   "url": "https://www.ispatguru.com/iron-ores-4/",
+   "src": "Iron Ores (IspatGuru)"
+  },
+  {
+   "claim": "자철광 펠렛 소성은 산화 발열을 이용한다",
+   "v": "ok",
+   "why": "자철광의 FeO가 Fe2O3로 바뀌는 반응이 발열이라고 설명됨",
+   "url": "https://www.ispatguru.com/iron-ore-pellets-and-pelletizing-processes/",
+   "src": "Introduction to Iron ore Pellets and Pelletizing processes (IspatGuru)"
+  },
+  {
+   "claim": "갈철광은 탈수 후 다공질로 환원이 쉽지만 열균열·분 발생이 많다",
+   "v": "fix",
+   "was": "소결 수분·열 부담만 기술",
+   "why": "탈수 뒤 기공이 많아 환원이 쉽고, 침철광이 많을수록 열균열이 나빠짐",
+   "url": "https://www.mdpi.com/2075-4701/12/11/1805",
+   "src": "Study of Mineralogy and Metallurgical Properties of Lump Ores (2022, Metals)"
+  },
+  {
+   "claim": "능철광은 하소가 필요하고 하소하면 CO2가 빠진다",
+   "v": "ok",
+   "why": "사전 배소 단계가 필요하고 하소 후 철 함량이 오른다고 설명됨",
+   "url": "https://www.ispatguru.com/iron-ores-4/",
+   "src": "Iron Ores (IspatGuru)"
+  },
+  {
+   "claim": "단계 환원은 약 570℃ 이상에서 FeO를 거친다",
+   "v": "ok",
+   "why": "570℃ 아래에서 뷔스타이트가 불안정하다고 나옴",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "열분해식 2FeOOH → Fe2O3 + H2O, FeCO3 → FeO + CO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Fe2 O4 H2 = 우 Fe2 O3 + H2 O1; 좌 Fe1 C1 O3 = 우 Fe1 O1 + C1 O2"
+  },
+  {
+   "claim": "괴광 적정 입도 약 10~30 mm",
+   "v": "open",
+   "why": "시험 괴광이 +10 mm 90% 이상, −5 mm 5% 미만인 것만 확인. 범위 자체는 교재 대조 필요"
+  }
+ ]
+}

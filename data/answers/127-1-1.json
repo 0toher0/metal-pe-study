@@ -2,32 +2,119 @@
  "id": "127-1-1",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
-  {"h": "1. 개요(정의)", "guide": "KR법 = 임펠러 기계교반식 용선 탈황법. 목적 한 줄(전로 전 극저S)"},
-  {"h": "2. 원리(반응식·설비 그림)", "guide": "CaO 탈황 반응식 + 레이들·임펠러 개략도. 교반이 왜 효율을 올리는지(물질이동)"},
-  {"h": "3. 특징(인젝션법과 비교표)", "guide": "탈황률·탈황제·온도강하·설비·처리시간 5행 비교"},
-  {"h": "4. 현장 적용·결론", "guide": "임펠러 수명·무형석(F-free) 탈황제 동향 1~2줄"}
+  {
+   "h": "1. 개요(정의)",
+   "guide": "KR법 = 임펠러 기계교반식 용선 탈황법. 목적 한 줄(전로 전 극저S)"
+  },
+  {
+   "h": "2. 원리(반응식·설비 그림)",
+   "guide": "CaO 탈황 반응식 + 레이들·임펠러 개략도. 교반이 왜 효율을 올리는지(물질이동)"
+  },
+  {
+   "h": "3. 특징(인젝션법과 비교표)",
+   "guide": "탈황률·탈황제·온도강하·설비·처리시간 5행 비교"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "임펠러 수명·무형석(F-free) 탈황제 동향 1~2줄"
+  }
  ],
  "answer": [
-  {"h": "1. 개요", "body": "KR(Kanbara Reactor)법은 레이들에 담긴 용선에 내화물로 피복한 **임펠러(교반 날개)를 침지·회전**시켜 와류를 만들고, 상부에 투입한 CaO계 탈황제를 용선 속으로 말려 들어가게 하여 탈황하는 **기계교반식 노외(용선) 탈황법**이다.\n- 목적: 전로 장입 전 [S]를 극저 수준(통상 0.005% 이하)으로 낮춰 전로 부하를 줄이고 고급강(내HIC강·고장력강) 요구를 맞춘다."},
-  {"h": "2. 원리", "body": "**(1) 탈황 반응**\n- CaO(s) + [S] = CaS(s) + [O]\n- 용선 중 [Si]가 [O]를 소비: 2CaO + [S] + ½[Si] = CaS + ½(2CaO·SiO2)\n- 용선은 [C]·[Si]가 높아 산소 포텐셜이 낮고 S 활동도가 높아 → 탈황 평형에 유리\n\n**(2) 교반의 역할**\n- 탈황은 '용선 중 S의 탈황제 표면까지 물질이동'이 율속 → 강한 기계교반으로 계면적·물질이동계수(k) 증가\n- 반응속도식: -d[S]/dt = k·A/V·([S] − [S]eq)  → 교반(k·A↑)이 곧 탈황속도\n\n**(3) 설비 개략(그림)**\n```\n   탈황제 투입 ↓        ↑ 집진\n   ┌──────────────────┐\n   │   ↻  와류(vortex)  │  ← 용선 레이들\n   │      ║ 샤프트      │\n   │   ═══╬═══ 임펠러   │  (내화물 피복, 회전)\n   │                  │\n   └──────────────────┘\n```"},
-  {"h": "3. 특징 — 인젝션법과 비교", "body": "| 항목 | KR법(기계교반) | 인젝션법(분체 취입) |\n|---|---|---|\n| 교반 방식 | 임펠러 회전 | 캐리어 가스로 분체 취입 |\n| 탈황 효율 | 높고 안정적 | 상대적으로 변동 큼 |\n| 탈황제 | 값싼 CaO 위주 | CaC2·Mg·CaO 혼합 등 |\n| 온도 강하 | 상대적으로 큼 | 상대적으로 작음 |\n| 설비·보수 | 임펠러 내화물 마모·교체 필요 | 랜스 교체, 설비 단순 |\n| 처리 후 | 탈황 슬래그 제재(skimming) 필수 | 동일 |\n\n- 장점: 탈황률이 높아 극저S강 대응, 저가 탈황제 사용으로 원단위 유리\n- 단점: 온도 강하, 임펠러 수명·교체 비용, 처리 중 슬래그 부착"},
-  {"h": "4. 현장 적용·결론", "body": "- 처리 후 탈황 슬래그를 반드시 제재해야 전로에서 복황(S 재흡수)을 막을 수 있다.\n- 최근에는 환경 규제로 형석(CaF2) 없는 탈황제 사용, 임펠러 수명 연장과 종점 [S] 예측 모델(데이터 기반) 적용이 동향이다.\n- 기술사 의견: 탈황을 용선 단계에서 끝내는 것이 전로·2차정련 부하와 원가를 함께 줄이는 가장 경제적인 배분이다."}
+  {
+   "h": "1. 개요",
+   "body": "KR(Kanbara Reactor)법은 레이들에 담긴 용선에 내화물로 피복한 **임펠러(교반 날개)를 침지·회전**시켜 와류를 만들고, 상부에 투입한 CaO계 탈황제를 용선 속으로 말려 들어가게 하여 탈황하는 **기계교반식 노외(용선) 탈황법**이다(1965년 일본 히로하타 제철소에서 개발).\n- 목적: 전로 장입 전 [S]를 극저 수준(통상 0.005% 이하)으로 낮춰 전로 부하를 줄이고 고급강(내HIC강·고장력강) 요구를 맞춘다."
+  },
+  {
+   "h": "2. 원리",
+   "body": "**(1) 탈황 반응**\n- CaO(s) + [S] = CaS(s) + [O]\n- 용선 중 [Si]가 [O]를 소비: 2CaO + [S] + ½[Si] = CaS + ½(2CaO·SiO2)\n- 용선은 [C]·[Si]가 높아 산소 포텐셜이 낮고 S 활동도가 높아 → 탈황 평형에 유리\n\n**(2) 교반의 역할**\n- 탈황은 '용선 중 S의 탈황제 표면까지 물질이동'이 율속 → 강한 기계교반으로 계면적·물질이동계수(k) 증가\n- 반응속도식: -d[S]/dt = k·A/V·([S] − [S]eq)  → 교반(k·A↑)이 곧 탈황속도\n- 조업 예: 임펠러 약 60~120rpm, CaO계 약 5~15kg/t, 교반 약 5~15분(설비별 차이)\n\n**(3) 설비 개략(그림)**\n```\n   탈황제 투입 ↓        ↑ 집진\n   ┌──────────────────┐\n   │   ↻  와류(vortex)  │  ← 용선 레이들\n   │      ║ 샤프트      │\n   │   ═══╬═══ 임펠러   │  (내화물 피복, 회전)\n   │                  │\n   └──────────────────┘\n```"
+  },
+  {
+   "h": "3. 특징 — 인젝션법과 비교",
+   "body": "| 항목 | KR법(기계교반) | 인젝션법(분체 취입) |\n|---|---|---|\n| 교반 방식 | 임펠러 회전 | 캐리어 가스로 분체 취입 |\n| 탈황 효율 | 높고 안정적 | 상대적으로 변동 큼 |\n| 탈황제 | 값싼 CaO 위주 | CaC2·Mg·CaO 혼합 등 |\n| 온도 강하 | 큼(긴 처리·강교반·무발열) | 상대적으로 작음(Mg는 발열) |\n| 철손 | 큼(슬래그량↑·사전 제재) | 작음 |\n| 설비·보수 | 임펠러·레이들 내화물 마모, 프리보드 필요 | 랜스 교체 |\n| 처리 후 | 탈황 슬래그 제재(skimming) 필수 | 동일 |\n\n- 장점: 탈황률이 높아 극저S강 대응, 저가 탈황제 사용으로 약제비 유리\n- 단점: 온도 강하·철손, 임펠러 수명·교체 비용 → 총 운영비 우열은 조업 조건에 따라 다름"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 처리 후 탈황 슬래그를 반드시 제재해야 전로에서 복황(S 재흡수)을 막을 수 있다.\n- 최근에는 환경 규제로 형석(CaF2) 없는 탈황제 사용, 임펠러 수명 연장과 종점 [S] 예측 모델(데이터 기반) 적용이 동향이다.\n- 기술사 의견: 탈황을 용선 단계에서 끝내는 것이 전로·2차정련 부하와 원가를 함께 줄이는 가장 경제적인 배분이다."
+  }
  ],
- "keywords": ["KR법", "기계교반", "CaO 탈황", "물질이동 율속", "제재(skimming)", "복황"],
+ "keywords": [
+  "KR법",
+  "기계교반",
+  "CaO 탈황",
+  "물질이동 율속",
+  "제재(skimming)",
+  "복황"
+ ],
  "theories": [
-  {"name": "탈황 반응과 황 분배", "summary": "CaO·CaC2·Mg에 의한 탈황 반응, 산소 포텐셜이 낮을수록 유리. 용선 단계 탈황이 유리한 이유와 연결.", "links": [
-   {"title": "Wikipedia — Desulfurization", "url": "https://en.wikipedia.org/wiki/Desulfurization", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
-   {"title": "Wikipedia — Calcium oxide", "url": "https://en.wikipedia.org/wiki/Calcium_oxide", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
-  ]},
-  {"name": "KR 탈황 조업 데이터", "summary": "KR 탈황 종점 [S]를 조업 변수로 예측하는 연구 — 영향 변수(탈황제량·교반·온도) 감 잡기용.", "links": [
-   {"title": "Prediction of Endpoint Sulfur Content in KR Desulfurization (IEEE Access, 무료 PDF)", "url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/08982000.pdf", "source": "IEEE Access (오픈액세스)", "verified": "2026-10-03"}
-  ]},
-  {"name": "제강 공정 전체 흐름", "summary": "용선 예비처리 → 전로 → 2차정련 → 연주 흐름 속에서 KR의 위치를 확인.", "links": [
-   {"title": "Wikipedia — Basic oxygen steelmaking", "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking", "source": "Wikipedia (영문)", "verified": "2026-12-14"}
-  ]}
+  {
+   "name": "KR법의 원리와 조업",
+   "summary": "임펠러 와류로 석회를 말아 넣는 기계교반법이다. 개발 연혁과 회전수·석회량·처리시간 범위를 확인할 수 있다.",
+   "links": [
+    {
+     "title": "Desulphurisation in 21st century iron- and steelmaking (2021, TU Delft 박사논문)",
+     "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+     "source": "TU Delft Repository",
+     "verified": "2026-12-27",
+     "why": "KR 연혁·조업 조건·도달 [S]"
+    },
+    {
+     "title": "Desulphurization of Hot Metal (IspatGuru)",
+     "url": "https://www.ispatguru.com/desulphurization-of-hot-metal/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "KR·MMI·공동취입의 철손·온도·시간 비교"
+    }
+   ]
+  },
+  {
+   "name": "탈황제와 반응 속도",
+   "summary": "석회는 싸지만 표면에 규산이칼슘·CaS 층이 생겨 느려진다. 그래서 강한 교반으로 물질이동을 키운다.",
+   "links": [
+    {
+     "title": "Reagents for Desulphurization of Hot Metal (IspatGuru)",
+     "url": "https://www.ispatguru.com/reagents-for-desulphurization-of-hot-metal",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "CaO 피막과 율속 단계"
+    },
+    {
+     "title": "Influence of Solid CaO and Liquid Slag on Hot Metal Desulfurization (2012, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/1/52_1_10/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "고체 CaO와 액상 슬래그의 역할"
+    }
+   ]
+  },
+  {
+   "name": "KR 종점 [S] 예측",
+   "summary": "회전수·탈황제량·온도로 종점 황을 예측하는 연구다. 과도한 교반의 부작용도 함께 다룬다.",
+   "links": [
+    {
+     "title": "Prediction of Endpoint Sulfur Content in KR Desulfurization (2020, IEEE Access, 무료 PDF)",
+     "url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/08982000.pdf",
+     "source": "IEEE Access (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "조업 변수와 종점 [S] 예측"
+    }
+   ]
+  },
+  {
+   "name": "인젝션과의 비용 비교",
+   "summary": "약제비는 KR이 싸지만 철손과 마모까지 넣으면 평가가 달라진다. 설비 공급사 쪽 자료라는 점은 감안해 읽는다.",
+   "links": [
+    {
+     "title": "The Leading Hot Metal Desulfurization Methods: KR, MMI and Co-injection (2015, ABM 제강 세미나 초록)",
+     "url": "https://abmproceedings.com.br/en/article/download-pdf/the-leading-hot-metal-desulfurization-methods-a-comparison-between-kr-mmi-and-co-injection",
+     "source": "ABM Proceedings",
+     "verified": "2026-12-27",
+     "why": "KR·공동취입 운영비 비교 주장"
+    }
+   ]
+  }
  ],
  "pitfalls": "KR을 '전로 탈황'으로 쓰면 감점 — 용선 레이들 단계 처리다. 반응식과 임펠러 그림을 반드시 넣고, 인젝션법과의 비교표로 분량을 채운다.",
  "books": "제강기능장 / 제철제강공학(양훈영) — 용선 예비처리 장"

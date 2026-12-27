@@ -2,34 +2,127 @@
  "id": "97-1-3",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-15",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
-  {"h": "1. 개요(정의)", "guide": "레이들 버블링 = 연주 전 레이들 바닥 포러스 플러그/랜스로 Ar 취입. 연주 전처리로서의 의의"},
-  {"h": "2. 원리(교반·기포 부상 그림)", "guide": "기포 부상 → 순환류(plume). 교반동력과 균일혼합시간 관계식, 기포-개재물 부착"},
-  {"h": "3. 목적(표)", "guide": "온도 균일·조정 / 성분 균일 / 개재물 부상 / 슬래그-메탈 반응 촉진 — 4~5행, 과잉 시 부작용 1줄"},
-  {"h": "4. 현장 적용·결론", "guide": "강교반 → 약교반(soft bubbling) 2단계 운용, 연주 과열도 적중과 청정도 연결"}
+  {
+   "h": "1. 개요(정의)",
+   "guide": "레이들 버블링 = 연주 전 레이들 바닥 포러스 플러그/랜스로 Ar 취입. 연주 전처리로서의 의의"
+  },
+  {
+   "h": "2. 원리(교반·기포 부상 그림)",
+   "guide": "기포 부상 → 순환류(plume). 교반동력과 균일혼합시간 관계식, 기포-개재물 부착"
+  },
+  {
+   "h": "3. 목적(표)",
+   "guide": "온도 균일·조정 / 성분 균일 / 개재물 부상 / 슬래그-메탈 반응 촉진 — 4~5행, 과잉 시 부작용 1줄"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "강교반 → 약교반(soft bubbling) 2단계 운용, 연주 과열도 적중과 청정도 연결"
+  }
  ],
  "answer": [
-  {"h": "1. 개요", "body": "레이들 가스 버블링은 출강 후(또는 2차정련 후) 연속주조로 보내기 전에 레이들 바닥의 **포러스 플러그(다공질 내화물)** 또는 침지 랜스로 **Ar 등 불활성 가스를 취입하여 용강을 교반**하는 처리이다.\n- 연주는 일정한 온도·성분·청정도의 용강을 장시간 안정 공급받아야 하므로, 버블링은 연주 직전의 '균질화·청정화' 전처리에 해당한다."},
-  {"h": "2. 원리", "body": "**(1) 기포 상승류에 의한 순환 교반**\n```\n        Ar 기포 상승 → 탕면(open eye)\n   ┌────────────────────────┐\n   │ ↙ ← ← ←  ○  → → → ↘ │\n   │ ↓        ○        ↓ │  ← 기포 플룸이 순환류 형성\n   │ ↓        ○        ↓ │\n   │ ↘ → → →  ○  ← ← ↙ │\n   └──────────┬─────────────┘\n        포러스 플러그 ← Ar\n```\n- 기포의 부력 일(교반동력 ε, W/t)이 클수록 균일혼합시간 τ가 짧아진다. 경험식 예: τ ≈ 800·ε^(−0.4) (s)\n\n**(2) 개재물 제거 기구**\n- 미세 개재물(Al2O3 등)이 기포 표면에 부착(포집) → 기포와 함께 부상 → 슬래그에 흡수\n- 교반 난류로 개재물끼리 충돌·응집 → 크기 증가 → Stokes 부상속도 v = 2gr²(ρ강 − ρ개재물)/(9μ) 증가"},
-  {"h": "3. 버블링의 목적", "body": "| 목적 | 내용 | 연주에 주는 효과 |\n|---|---|---|\n| ① 온도 균일화·조정 | 레이들 내 온도 성층(상부 고온·하부 저온) 해소, 필요 시 냉각으로 목표 온도 조정 | 턴디시 과열도 적중 → 브레이크아웃·노즐막힘·중심편석 감소 |\n| ② 성분 균일화 | 합금철·탈산제 첨가 후 신속 혼합 | 주편 성분 편차 감소, 성분 적중률 향상 |\n| ③ 개재물 부상 분리 | 기포 포집·응집 촉진 → 슬래그로 흡수 | 청정도 향상, 노즐막힘(clogging) 감소 |\n| ④ 슬래그-메탈 반응 촉진 | 계면 갱신으로 탈황·개재물 조성 제어 | 품질 요구강(저S강) 대응 |\n\n- 부작용: 과도한 강교반은 슬래그 말림(개재물 생성)과 탕면 노출부의 공기 접촉에 의한 재산화·질소 흡수, 온도 강하를 일으킨다."},
-  {"h": "4. 현장 적용·결론", "body": "- 실조업은 합금 첨가·혼합 단계에서는 강교반, 주조 전 마무리 단계에서는 탕면이 크게 열리지 않는 **약교반(soft bubbling)**으로 개재물 부상을 유도하는 2단계 운용이 일반적이다.\n- 기술사 의견: 버블링은 '온도·성분·청정도'를 동시에 맞추는 연주 전 마지막 조정 수단이며, 가스 유량을 단계별로 관리하는 것이 재산화를 막는 핵심이다."}
+  {
+   "h": "1. 개요",
+   "body": "레이들 가스 버블링은 출강 후(또는 2차정련 후) 연속주조로 보내기 전에 레이들 바닥의 **포러스 플러그(다공질 내화물)** 또는 침지 랜스로 **Ar 등 불활성 가스를 취입하여 용강을 교반**하는 처리이다.\n- 연주는 일정한 온도·성분·청정도의 용강을 장시간 안정 공급받아야 하므로, 버블링은 연주 직전의 '균질화·청정화' 전처리에 해당한다."
+  },
+  {
+   "h": "2. 원리",
+   "body": "**(1) 기포 상승류에 의한 순환 교반**\n```\n        Ar 기포 상승 → 탕면(open eye)\n   ┌────────────────────────┐\n   │ ↙ ← ← ←  ○  → → → ↘ │\n   │ ↓        ○        ↓ │  ← 기포 플룸이 순환류 형성\n   │ ↓        ○        ↓ │\n   │ ↘ → → →  ○  ← ← ↙ │\n   └──────────┬─────────────┘\n        포러스 플러그 ← Ar\n```\n- 기포의 부력 일(교반동력 ε, W/t)이 클수록 균일혼합시간 τ가 짧아진다. 경험식 예(Nakanishi): τ ≈ 800·ε^(−0.4) (τ: s, ε: W/t). 200톤 레이들에서 Ar 약 0.2 Nm³/min으로 2~2.5분이면 균일화된다는 계산 예가 있다.\n\n**(2) 개재물 제거 기구**\n- 미세 개재물(Al2O3 등)이 기포 표면에 부착(포집) → 기포와 함께 부상 → 슬래그에 흡수 (**기포가 작을수록 제거 효율↑**, 큰 개재물은 스스로 부상)\n- 교반 난류로 개재물끼리 충돌·응집 → 크기 증가 → Stokes 부상속도 v = 2gr²(ρ강 − ρ개재물)/(9μ) 증가"
+  },
+  {
+   "h": "3. 버블링의 목적",
+   "body": "| 목적 | 내용 | 연주에 주는 효과 |\n|---|---|---|\n| ① 온도 균일화·조정 | 레이들 내 온도 성층(상부 고온·하부 저온) 해소, 필요 시 냉각으로 목표 온도 조정 | 턴디시 과열도 적중 → 브레이크아웃·노즐막힘·중심편석 감소 |\n| ② 성분 균일화 | 합금철·탈산제 첨가 후 신속 혼합 | 주편 성분 편차 감소, 성분 적중률 향상 |\n| ③ 개재물 부상 분리 | 기포 포집·응집 촉진 → 슬래그로 흡수 | 청정도 향상, 노즐막힘(clogging) 감소 |\n| ④ 슬래그-메탈 반응 촉진 | 계면 갱신으로 탈황·개재물 조성 제어 | 품질 요구강(저S강) 대응 |\n\n- 부작용: 과도한 강교반은 슬래그 말림(개재물 생성)과 탕면 노출부의 공기 접촉에 의한 재산화·질소 흡수, 온도 강하를 일으킨다."
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 실조업은 합금 첨가·혼합 단계에서는 강교반, 주조 전 마무리 단계에서는 탕면이 크게 열리지 않는 **약교반(soft bubbling)**으로 개재물 부상을 유도하는 2단계 운용이 일반적이다.\n- 기술사 의견: 버블링은 '온도·성분·청정도'를 동시에 맞추는 연주 전 마지막 조정 수단이며, 가스 유량을 단계별로 관리하는 것이 재산화를 막는 핵심이다."
+  }
  ],
- "keywords": ["Ar 버블링", "포러스 플러그", "균일혼합시간", "개재물 부상", "soft bubbling", "재산화"],
+ "keywords": [
+  "Ar 버블링",
+  "포러스 플러그",
+  "균일혼합시간",
+  "개재물 부상",
+  "soft bubbling",
+  "재산화"
+ ],
  "theories": [
-  {"name": "가스 교반 레이들의 유동·개재물 거동", "summary": "기포 플룸에 의한 순환류와 개재물의 성장·제거를 수치해석으로 보인 연구들 — 교반 강도와 제거 효율의 관계 확인용.", "links": [
-   {"title": "Mathematical Model for Growth and Removal of Inclusion in a Multi-tuyere Ladle during Gas-stirring (2005, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/45/3/45_3_331/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"},
-   {"title": "A CFD-based Nucleation-growth-removal Model for Inclusion Behavior in a Gas-agitated Ladle during Molten Steel Deoxidation (2008, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/7/48_7_891/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"}
-  ]},
-  {"name": "슬래그-메탈 계면과 탕면 노출(open eye)", "summary": "Ar 저취 시 3상(가스·슬래그·용강) 유동과 슬래그 층 거동 — 강교반 시 재산화 위험의 근거.", "links": [
-   {"title": "Modeling of Three-phase Flows and Behavior of Slag/Steel Interface in an Argon Gas Stirred Ladle (2008, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/12/48_12_1704/_pdf", "source": "ISIJ International (J-STAGE)", "verified": "2026-10-03"}
-  ]},
-  {"name": "연속주조 공정", "summary": "레이들 → 턴디시 → 몰드 흐름에서 버블링 처리의 위치.", "links": [
-   {"title": "위키백과: Continuous casting", "url": "https://en.wikipedia.org/wiki/Continuous_casting", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
-  ]}
+  {
+   "name": "레이들 교반의 목적과 혼합시간",
+   "summary": "아르곤 기포의 부력이 용강을 돌려 온도와 성분을 고르게 한다. 교반동력이 클수록 균일혼합시간이 짧아진다.",
+   "links": [
+    {
+     "title": "Ladle Metallurgy (IspatGuru)",
+     "url": "https://www.ispatguru.com/ladle-metallurgy/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "교반의 목적: 균일화, 개재물 부상, 반응 촉진, 출강 후 성층 해소"
+    },
+    {
+     "title": "가스 교반 레이들의 유동·혼합시간 수모델 연구 (2021, Metals)",
+     "url": "https://mdpi.com/2075-4701/11/2/369/html",
+     "source": "Metals (MDPI 오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "Nakanishi 식 τ = 800ε^−0.4와 다른 혼합시간 식 비교"
+    }
+   ]
+  },
+  {
+   "name": "가스 교반 레이들의 개재물 거동",
+   "summary": "개재물은 난류 충돌로 커지고, 큰 것은 스스로 떠오르며 작은 것은 기포에 붙어 올라간다. 기포가 작을수록 제거 효율이 높다.",
+   "links": [
+    {
+     "title": "Mathematical Model for Growth and Removal of Inclusion in a Multi-tuyere Ladle during Gas-stirring (2005, ISIJ International)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/45/3/45_3_331/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "난류 충돌에 의한 성장, 부상·기포 부착 제거의 비교"
+    },
+    {
+     "title": "A CFD-based Nucleation-growth-removal Model for Inclusion Behavior in a Gas-agitated Ladle during Molten Steel Deoxidation (2008, ISIJ International)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/7/48_7_891/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "합금 첨가 후 혼합과 기포 부착 제거 계산"
+    }
+   ]
+  },
+  {
+   "name": "탕면 노출(open eye)과 약교반",
+   "summary": "가스 유량이 크면 슬래그 층이 벌어져 용강이 공기와 만나 산소·질소를 흡수한다. 그래서 마무리는 약하게 저어 개재물만 띄운다.",
+   "links": [
+    {
+     "title": "Modeling of Three-phase Flows and Behavior of Slag/Steel Interface in an Argon Gas Stirred Ladle (2008, ISIJ International)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/12/48_12_1704/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "유량에 따른 슬래그 눈 크기, 슬래그 혼입과 산소·질소 흡수"
+    },
+    {
+     "title": "Steel Cleanliness and Clean Steel Technologies (IspatGuru)",
+     "url": "https://www.ispatguru.com/steel-cleanliness-and-clean-steel-technologies/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "강교반 후 느린 마무리 교반으로 개재물을 띄우는 조업"
+    }
+   ]
+  },
+  {
+   "name": "연속주조 공정",
+   "summary": "레이들에서 턴디시, 몰드로 이어지는 흐름에서 버블링이 놓이는 위치를 확인한다.",
+   "links": [
+    {
+     "title": "위키백과: Continuous casting",
+     "url": "https://en.wikipedia.org/wiki/Continuous_casting",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-10-03"
+    }
+   ]
+  }
  ],
- "review_notes": "균일혼합시간 경험식(τ ≈ 800·ε^−0.4, Nakanishi 계열)의 계수·단위는 교재와 대조할 것.",
  "pitfalls": "'탈가스'를 주목적으로 쓰면 틀린다 — 대기압 버블링은 탈가스 효과가 작고, 핵심은 온도·성분 균일과 개재물 부상이다. 개재물 부상 조건은 → 109-4-6 답안, 진공 중 Ar 취입은 → 106-1-9 답안 참고.",
- "books": "제강기능장 / 제철제강공학(양훈영)"
+ "books": "제강기능장 / 제철제강공학(양훈영)",
+ "review_notes": "균일혼합시간 식의 적용 범위(수모델 기반)와 교재가 드는 버블링 목적의 항목 수를 대조할 것."
 }

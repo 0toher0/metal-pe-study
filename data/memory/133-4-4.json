@@ -8,7 +8,10 @@
  ],
  "formula": "(Cr3O4) + 4[C] = 3[Cr] + 4CO(g)",
  "numbers": [
-  "Hilty식 log([%Cr]·P_CO/[%C]) ≈ −13,800/T + 8.76 (교재별 상수 차이 있음)"
+  "Hilty식 log([%Cr]·P_CO/[%C]) ≈ −13,800/T + 8.76 (Cr 3~30% 근사식)",
+  "송산 압력 약 0.1~0.3 atm",
+  "O2 차단 C 약 0.08% 부근",
+  "송산기 승온 약 80~150℃"
  ],
  "confuse": "O2 blowing(송산 탈탄)과 O2 차단 후 free decarb(무산소 진공 탈탄)를 구분",
  "recall": [

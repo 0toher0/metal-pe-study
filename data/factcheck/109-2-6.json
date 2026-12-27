@@ -1,0 +1,83 @@
+{
+ "id": "109-2-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "CO2 + C = 2CO는 ΔH 약 +172 kJ/mol의 흡열 반응",
+   "v": "ok",
+   "why": "본문에 172.4 kJ로 나옴",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "ΔG° = 170,700 − 174.5T에서 평형 온도 약 700℃",
+   "v": "ok",
+   "why": "0이 되는 온도가 본문의 갈림점 700℃와 일치",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+   "calc": "170,700/174.5 = 978 K = 705℃"
+  },
+  {
+   "claim": "저압일수록 CO 분율이 커지고 고압일수록 작아진다",
+   "v": "ok",
+   "why": "압력별 곡선 설명과 일치",
+   "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/illustr/sa_2_1f.html",
+   "src": "Smelting Science — Boudouard Equilibrium & Baur-Glaessner Diagram (킬 대학 강의)"
+  },
+  {
+   "claim": "570℃ 이상 3단계, 이하 2단계로 환원된다",
+   "v": "ok",
+   "why": "우스타이트가 570℃ 아래에서 Fe와 Fe3O4로 분해",
+   "url": "https://www.ispatguru.com/theoretical-aspects-of-direct-reduction-process/",
+   "src": "Theoretical Aspects of Direct Reduction Process (IspatGuru)"
+  },
+  {
+   "claim": "FeO + CO = Fe + CO2의 평형 CO%는 800℃에서 약 65%",
+   "v": "ok",
+   "why": "본문에 CO 65%·CO2 35%로 나옴",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "570℃ 이하 Fe3O4 → Fe에는 CO 약 50% 이상이 필요",
+   "v": "fix",
+   "was": "CO 대략 40~50%대 이상",
+   "why": "초기 측정값이 490℃에서 47%로 최대, 40%로는 환원되지 않음",
+   "url": "https://fischer-tropsch.org/Bureau_of_Mines/abs_of_lit/lit-abs/0100/lit0168.htm",
+   "src": "Baur·Glaessner 1903년 논문 초록 (Bureau of Mines 문헌집)"
+  },
+  {
+   "claim": "FeO → Fe는 평형상 CO를 가장 많이 요구하는 가장 어려운 단계",
+   "v": "fix",
+   "was": "FeO → Fe가 율속 단계",
+   "why": "평형 조건과 속도를 섞어 쓴 표현이었음. 본문은 가장 달성하기 어려운 단계로 설명",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "세 산화철 공존점은 약 570℃·CO 약 50%",
+   "v": "fix",
+   "was": "평형도 그림에서 공존점이 CO 40% 자리에 있었음",
+   "why": "세 상 반응의 평형식을 풀면 공존점에서 두 선이 만나는 값이 약 50%",
+   "calc": "FeO+CO ΔG=−17,490+21.13T(J) → 570℃ CO 약 51%. 같은 식의 800℃ 값 64%는 공개 자료 65%와 맞음"
+  },
+  {
+   "claim": "탄소 석출은 약 400~600℃, 특히 500℃에서 활발",
+   "v": "ok",
+   "why": "광석층 실험에서 이 온도만 압력이 오르고 미세 탄소가 공극을 메움",
+   "url": "https://www.jstage.jst.go.jp/article/isijintoverseas/4/1/4_26/_pdf",
+   "src": "Studies on Hanging in a Blast Furnace (1964, Tetsu-to-Hagané Overseas)"
+  },
+  {
+   "claim": "반응식 계수(3Fe2O3+CO, Fe3O4+4CO 등)",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Fe3O4+4CO: Fe3 C4 O8 = 3Fe+4CO2: Fe3 C4 O8"
+  },
+  {
+   "claim": "Fe3O4/FeO 선이 800~1000℃에서 CO 약 20~30%대",
+   "v": "open",
+   "why": "근사식 계산값만 있고 수치를 적은 공개 본문을 찾지 못함 — 교재 평형도와 대조"
+  }
+ ]
+}

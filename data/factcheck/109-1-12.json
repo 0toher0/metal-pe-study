@@ -1,0 +1,64 @@
+{
+ "id": "109-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "슬로핑은 슬래그가 과도하게 거품이 되어 노구로 넘치는 현상이다",
+   "v": "ok",
+   "why": "슬로핑 자료가 폼이 노구 밖으로 넘치는 현상과 철 손실을 설명한다.",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "스피팅은 슬래그가 부족하거나 마를 때 심하고 랜스와 노구에 지금이 붙는다",
+   "v": "ok",
+   "why": "건조 슬래그에서 스피팅이 생기고 랜스와 노구에 지금이 붙는다고 쓴다.",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "슬래그 폼 높이는 취련 전반 약 35% 부근에서 가장 크다",
+   "v": "fix",
+   "why": "슬로핑 자료의 수치를 시기 칸에 보탰다.",
+   "was": "취련 초·중기(수치 없음)",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "포밍 지수는 점도에 비례하고 표면장력·밀도 곱의 제곱근에 반비례한다",
+   "v": "ok",
+   "why": "포밍 물리모델 논문이 같은 꼴의 관계식을 다룬다.",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/45/6/45_6_835/_pdf",
+   "src": "ISIJ International (무료 PDF)"
+  },
+  {
+   "claim": "이미 슬로핑이 나면 산소를 줄이고 랜스를 잠시 올린다",
+   "v": "fix",
+   "why": "특허가 완화책으로 산소 감소, 랜스 상승, 석회석 냉각재를 든다.",
+   "was": "랜스 높이·산소 유량 조절로 FeO 축적 방지",
+   "url": "https://patents.google.com/patent/US8808421B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "코크스를 뿌리면 거품이 합쳐져 터진다",
+   "v": "ok",
+   "why": "코크스 입자가 기포를 합체시켜 폼을 깨뜨린다고 설명한다.",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "초기에는 슬래그가 없어 랜스를 높여 비산을 막는다",
+   "v": "ok",
+   "why": "취련 초기에 높은 랜스로 슬래그를 만들고 입자 비산을 막는다고 쓴다.",
+   "url": "https://www.ispatguru.com/blowing-of-oxygen-in-converter-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "음향계·랜스 진동·배가스로 슬로핑을 감지한다",
+   "v": "ok",
+   "why": "소닉미터, 배가스 분석, 랜스 진동, 영상 감시를 감지 방법으로 든다.",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "127-1-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "저 a_O·고 f_S가 용선 탈황의 핵심 이유",
+   "v": "ok",
+   "why": "최적 탈황 조건과 C·Si의 f_S 증가 효과를 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture11/11_3.html",
+   "src": "NPTEL (인도 공과대학 공개강의)"
+  },
+  {
+   "claim": "전로 슬래그 FeO 상취 15~25%, 저취 5~7%",
+   "v": "fix",
+   "was": "T.Fe 통상 10~25%",
+   "why": "취련 방식별 슬래그 FeO 수준을 제시, 지표를 FeO로 통일",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_6.htm",
+   "src": "NPTEL (인도 공과대학 공개강의)"
+  },
+  {
+   "claim": "e_S^C 약 0.11, e_S^Si 약 0.063",
+   "v": "ok",
+   "why": "계산에 쓴 값 0.113, 0.063과 일치",
+   "url": "http://www.kovmat.sav.sk/full.php?rr=50&cc=3&ss=185",
+   "src": "Kovové materiály"
+  },
+  {
+   "claim": "용선 f_S 약 3.2",
+   "v": "ok",
+   "why": "C 4.2%, Si 0.5%로 계산",
+   "calc": "log f_S=0.113×4.2+0.063×0.5=0.506 → 3.2"
+  },
+  {
+   "claim": "고로에서 장입 S의 약 90%가 제거됨",
+   "v": "ok",
+   "why": "고로의 저산소·고탄소 조건과 함께 설명",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "전로에서 슬래그로 가는 S는 약 30~45%",
+   "v": "fix",
+   "was": "Ls 통상 수~10 수준",
+   "why": "분배비 대표값은 근거를 못 찾아 S 배분 비율로 바꿈",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "용선 [Si] 약 0.5~1.5%(조업에 따라 더 낮음)",
+   "v": "fix",
+   "was": "약 0.3~0.6%",
+   "why": "전로용 용선 성분 범위로 제시",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  }
+ ]
+}

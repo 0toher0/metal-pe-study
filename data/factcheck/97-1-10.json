@@ -1,0 +1,55 @@
+{
+ "id": "97-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "혼선로는 여러 용선을 섞어 Si·S 등 조성을 균일하게 한다",
+   "v": "ok",
+   "why": "원특허가 조성 균일화를 목적으로 명시",
+   "url": "https://patents.google.com/patent/US404414",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "내화물 라이닝·경동식이며 가스를 태워 보온한다",
+   "v": "ok",
+   "why": "벽돌 라이닝·덮개·가스 연소·경동 구조를 기술",
+   "url": "https://patents.google.com/patent/US404414",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "용량 약 150~800t",
+   "v": "fix",
+   "was": "수백 t급",
+   "why": "초기 150~200t에서 600~800t으로 커졌다고 서술",
+   "url": "https://www.chestofbooks.com/home-improvement/construction/Blast-Furnace/The-Mixer.html",
+   "src": "chestofbooks.com"
+  },
+  {
+   "claim": "혼선로는 품질 변동을 작고 완만하게 하는 완충 역할",
+   "v": "ok",
+   "why": "모든 고로와 전로 사이의 쿠션으로 설명",
+   "url": "https://www.chestofbooks.com/home-improvement/construction/Blast-Furnace/The-Mixer.html",
+   "src": "chestofbooks.com"
+  },
+  {
+   "claim": "토페도카 예비처리는 혼합·제재가 불리해 레이들 등으로 이동",
+   "v": "fix",
+   "was": "토페도카를 인젝션 예비처리 용기로만 서술",
+   "why": "토페도카 탈황이 레이들로 대체된 이유를 설명",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "개방 레이들 운반 시 혼선로에 부어 온도를 유지한다",
+   "v": "ok",
+   "why": "전로 원료 해설에 혼선로 사용 경우로 서술",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "혼선로 내 MnS 분리에 의한 부수 탈황",
+   "v": "open",
+   "why": "Mn이 S와 MnS를 만든다는 근거는 있으나 혼선로 내 탈황을 직접 다룬 출처는 없음"
+  }
+ ]
+}

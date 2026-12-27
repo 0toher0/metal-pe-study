@@ -1,0 +1,67 @@
+{
+ "id": "109-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "용강이 탈산될수록 혼입 슬래그에서 복린이 잘 일어남",
+   "v": "ok",
+   "why": "완전 탈산 강에서 특히 복린이 일어난다고 설명",
+   "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+   "src": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)"
+  },
+  {
+   "claim": "Δ[%P] ≈ (%P) × (슬래그량/용강량), 예: 0.3% × 1% = 0.003%",
+   "v": "ok",
+   "why": "본문의 관계식과 예시 값(답안에 추가)",
+   "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+   "src": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)",
+   "calc": "0.3×0.01=0.003"
+  },
+  {
+   "claim": "(P2O5) + 10/3[Al] = 2[P] + 5/3(Al2O3)",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "P 2=2, O 5=5/3×3, Al 10/3=5/3×2"
+  },
+  {
+   "claim": "(FeO)·(MnO)가 Al을 소모하고 Al2O3 개재물을 만듦",
+   "v": "ok",
+   "why": "3FeO + 2Al = Al2O3 + 3Fe 반응과 개재물 증가 설명",
+   "url": "https://www.ispatguru.com/steel-cleanliness-and-clean-steel-technologies/",
+   "src": "Steel Cleanliness and Clean Steel Technologies (IspatGuru)"
+  },
+  {
+   "claim": "(FeO) + 2/3[Al] = Fe + 1/3(Al2O3)",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Fe 1=1, O 1=1/3×3, Al 2/3=1/3×2"
+  },
+  {
+   "claim": "탕면이 임계 높이보다 낮아지면 와류가 슬래그를 끌어들임",
+   "v": "fix",
+   "was": "혼입량이 대부분 말기에 집중",
+   "why": "말기 와류 기구는 확인되지만 \"대부분\"이라는 비율은 근거가 없어 표현을 고침",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10145598/",
+   "src": "Numerical Simulation of Slag Entrainment by Vortex Flux during Tapping at Converter (2023, Materials)"
+  },
+  {
+   "claim": "산화성 슬래그가 섞이면 레이들 탈황이 불리",
+   "v": "ok",
+   "why": "탈황에는 FeO·MnO를 낮추는 것이 중요하다고 설명",
+   "url": "https://www.ispatguru.com/desulphurization-of-liquid-steel/",
+   "src": "Desulphurization of Liquid Steel (IspatGuru)"
+  },
+  {
+   "claim": "FeO·MnO는 레이들 벽돌을 침식",
+   "v": "ok",
+   "why": "1% 미만으로 낮춰야 하는 이유로 벽돌 침식을 듦",
+   "url": "https://www.ispatguru.com/ladle-slag-and-its-role-in-secondary-steelmaking/",
+   "src": "Ladle Slag and its Role in Secondary Steelmaking (IspatGuru)"
+  },
+  {
+   "claim": "고FeO 슬래그가 MgO-C의 탄소를 산화시킴",
+   "v": "open",
+   "why": "무료 본문으로 확인하지 못함(초록만 검색됨) — 교재 대조"
+  }
+ ]
+}

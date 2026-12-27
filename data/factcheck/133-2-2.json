@@ -1,0 +1,93 @@
+{
+ "id": "133-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "광석층과 코크스층은 융착대에 닿을 때까지 층상 구조를 유지한다",
+   "v": "ok",
+   "why": "해체조사에서 확인된 내용으로 설명",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "환원분화는 약 400~600℃에서 최대",
+   "v": "ok",
+   "why": "소결광 분화가 이 온도에서 최대라고 설명",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "융착층은 가스 불통, 코크스 슬릿이 유일한 가스 통로",
+   "v": "ok",
+   "why": "본문이 같은 내용을 명시",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795097",
+   "src": "Calculation of Coke Layers Situation in the Cohesive Zone of Blast Furnace (2021, Materials)"
+  },
+  {
+   "claim": "융착대는 약 1100℃에서 시작해 1400~1450℃에서 녹아 떨어진다",
+   "v": "ok",
+   "why": "슬래그 생성 1100℃, 용융 1400~1450℃. 해체조사 범위는 1100~1500℃",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)"
+  },
+  {
+   "claim": "열보존대는 약 900~1000℃, FeO-Fe 환원 평형에 가깝다",
+   "v": "ok",
+   "why": "장입물 약 950~1000℃ 부근의 열보존대와 평형점(W점)을 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9417.pdf",
+   "src": "Improvement of Blast Furnace Reaction Efficiency by Temperature Control of Thermal Reserve Zone (2006, Nippon Steel)"
+  },
+  {
+   "claim": "열보존대 온도는 코크스 가스화 시작 온도에 대응한다",
+   "v": "fix",
+   "was": "온도가 낮아 Boudouard 반응이 억제된다고만 적음",
+   "why": "코크스 반응 시작 온도와 같고, 반응성이 높으면 낮아진다고 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9417.pdf",
+   "src": "Improvement of Blast Furnace Reaction Efficiency by Temperature Control of Thermal Reserve Zone (2006, Nippon Steel)"
+  },
+  {
+   "claim": "적하대 슬래그는 FeO가 줄고 코크스 회분을 흡수해 변한다",
+   "v": "fix",
+   "was": "슬래그 염기도가 상승한다고 적음",
+   "why": "회분의 SiO2·Al2O3를 흡수하므로 염기도 상승이라 단정할 수 없음",
+   "url": "https://www.ispatguru.com/slag-and-its-role-in-blast-furnace-ironmaking/",
+   "src": "Slag and its Role in Blast Furnace Ironmaking (IspatGuru)"
+  },
+  {
+   "claim": "선철 탄소는 약 3.8~4.7%",
+   "v": "fix",
+   "was": "약 4~5%",
+   "why": "통상 범위가 3.8~4.7%로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Pig_iron",
+   "src": "위키백과: Pig iron"
+  },
+  {
+   "claim": "융착대는 약 1100~1450℃, 적하대는 약 1400℃ 이상",
+   "v": "fix",
+   "was": "융착대 1100~1400℃, 적하대 1400~1500℃",
+   "why": "용융이 1400~1450℃이고 슬래그는 풍구까지 약 500℃ 더 가열됨",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "직접환원은 간접환원과 솔루션 로스의 합이며 강한 흡열",
+   "v": "ok",
+   "why": "ΔH 약 +156.5 kJ/mol로 나옴",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+   "calc": "−16.1 + 172.6 = +156.5 kJ/mol"
+  },
+  {
+   "claim": "가스·액체 유량이 커지면 범람이 생긴다",
+   "v": "ok",
+   "why": "플러딩 설명과 일치",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "'간접환원대'를 열보존대와 같은 구간으로 본 것",
+   "v": "open",
+   "why": "국내 교재의 구분 방식이라 공개 자료로 확인할 수 없음"
+  }
+ ]
+}

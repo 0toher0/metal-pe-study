@@ -1,0 +1,70 @@
+{
+ "id": "136-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "걸림은 통기 저하, 무너지면 슬립",
+   "v": "ok",
+   "why": "같은 정의가 제시됨",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "걸림 원인에 알칼리 응축 추가",
+   "v": "fix",
+   "was": "분 발생·융착대 비대만 기술",
+   "why": "알칼리 증기 응축과 탄소 석출이 통기 저하 원인으로 듦",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "걸림 조치는 송풍량과 풍온의 일시 감소",
+   "v": "fix",
+   "was": "송풍량 일시 감소",
+   "why": "풍온과 풍압을 낮추는 것이 조치로 제시됨",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "노상 냉각 원인에 큰 슬립·냉각수 누수",
+   "v": "fix",
+   "was": "출선 불량 중심으로 기술",
+   "why": "연료 부족, 누수, 큰 슬립이 원인으로 열거됨",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "부착물은 벽 쪽의 약한 가스 흐름과 저온에서 자란다",
+   "v": "ok",
+   "why": "분의 벽 쪽 편석과 함께 형성 조건으로 나옴",
+   "url": "https://www.ispatguru.com/formation-of-scaffold-in-blast-furnace-shaft/",
+   "src": "Formation of Scaffold in Blast Furnace Shaft (IspatGuru)"
+  },
+  {
+   "claim": "알칼리 부하를 관리한다",
+   "v": "ok",
+   "why": "통상 용선 톤당 5 kg 미만으로 관리하고 대부분 슬래그로 배출",
+   "url": "https://www.ispatguru.com/effect-of-alkalis-on-ironmaking-process-in-a-blast-furnace/",
+   "src": "Effect of Alkalis on Ironmaking Process in a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "고로–전로 강 1톤당 CO2 약 2톤",
+   "v": "fix",
+   "was": "다량 배출(수치 없음)",
+   "why": "고로·전로 공정의 CO2 배출이 강 1톤당 약 2톤으로 제시됨",
+   "url": "https://mdpi.com/2075-4701/12/3/466",
+   "src": "Green LD (BOF) Steelmaking—Reduced CO2 Emissions via Increased Scrap Rate (2022, Metals)"
+  },
+  {
+   "claim": "반응식 SiO2 + 2C → Si + 2CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Si1 O2 C2 = Si1 + C2 O2"
+  },
+  {
+   "claim": "'취발'과 channeling의 용어 대응",
+   "v": "open",
+   "why": "한국어 교재 용어의 공개 근거를 확인하지 못함"
+  }
+ ]
+}

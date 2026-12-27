@@ -1,0 +1,68 @@
+{
+ "id": "124-1-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Cr 약 10.5% 이상에서 부동태 피막이 생기고 자기 재생한다",
+   "v": "ok",
+   "why": "본문에 10.5% 이상과 자기 치유가 나옴",
+   "url": "https://en.wikipedia.org/wiki/Stainless_steel",
+   "src": "Wikipedia — Stainless steel"
+  },
+  {
+   "claim": "조직 기준 5종으로 분류한다",
+   "v": "ok",
+   "why": "오스테나이트·마르텐사이트·페라이트·2상·석출경화 5군으로 나옴",
+   "url": "https://www.ispatguru.com/stainless-steels/",
+   "src": "Stainless Steels (IspatGuru)"
+  },
+  {
+   "claim": "Creq = Cr + Mo + 1.5Si + 0.5Nb, Nieq = Ni + 30C + 0.5Mn",
+   "v": "ok",
+   "why": "같은 계수의 식이 나옴(문헌에 따라 추가 항 있음)",
+   "url": "https://arxiv.org/pdf/1810.12534",
+   "src": "Computational methods for creation materials with required composition and structure (2018, arXiv)"
+  },
+  {
+   "claim": "듀플렉스는 약 20~25Cr-1.5~7Ni, 2205는 22Cr계",
+   "v": "fix",
+   "was": "약 22~25Cr-5~7Ni",
+   "why": "린 듀플렉스를 포함하면 Cr 20.1~25.4%, Ni 1.4~7%로 더 넓음",
+   "url": "https://www.outokumpu.com/en/expertise/2020/the-stainless-steel-family",
+   "src": "The stainless steel family (2020, Outokumpu)"
+  },
+  {
+   "claim": "듀플렉스 항복강도는 오스테나이트계의 약 2배다",
+   "v": "ok",
+   "why": "316의 약 2배라고 나옴",
+   "url": "https://www.ispatguru.com/stainless-steels/",
+   "src": "Stainless Steels (IspatGuru)"
+  },
+  {
+   "claim": "마르텐사이트계는 Cr 약 10.5~18%, C는 1.2%까지, 온화한 환경용",
+   "v": "fix",
+   "was": "약 12~18Cr, 0.1~1.0C, 내식성 가장 낮음",
+   "why": "출처의 범위가 더 넓고 '최저'라고 단정한 근거는 없음",
+   "url": "https://www.ispatguru.com/stainless-steels/",
+   "src": "Stainless Steels (IspatGuru)"
+  },
+  {
+   "claim": "페라이트를 포함한 강은 475℃ 부근에서 취화한다",
+   "v": "ok",
+   "why": "400~550℃에서 생기고 475℃에서 가장 심함",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-the-origin-of-embrittlement-in-austenitic-stainless-steel-welds-exposed-to-high-temperatures",
+   "src": "What is the origin of embrittlement in austenitic stainless steel welds exposed to high temperatures? (TWI)"
+  },
+  {
+   "claim": "2Cr + 3/2 O2 → Cr2O3",
+   "v": "ok",
+   "why": "원자 수 일치",
+   "calc": "좌 Cr2 O3 = 우 Cr2 O3"
+  },
+  {
+   "claim": "Ni당량에 30N을 더하는 보정식",
+   "v": "open",
+   "why": "검색 요약에서만 확인되고 본문을 열지 못함 — 교재 대조 필요"
+  }
+ ]
+}

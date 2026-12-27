@@ -1,0 +1,65 @@
+{
+ "id": "106-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Ar 기포는 떠오르며 용존 가스를 흡수한다",
+   "v": "ok",
+   "why": "기포가 상승하면서 용존 기체를 흡수한다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture25/25_6.htm",
+   "src": "Steelmaking Lecture 25: Fluid flow in degassing (NPTEL)"
+  },
+  {
+   "claim": "RH는 침지관 2개와 상승관 Ar으로 용강을 순환시키며, 순환량은 가스량·진공도에 좌우",
+   "v": "ok",
+   "why": "RH 구조와 운전 순서, 순환량 인자를 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture26/26_5.htm",
+   "src": "Steelmaking Lecture 26: Recirculation degassing(RH) (NPTEL)"
+  },
+  {
+   "claim": "Ar 기포는 상온에서 1,600℃로 가열만 되어도 약 6.3배 팽창",
+   "v": "fix",
+   "was": "기포 팽창에 대한 설명 없음",
+   "why": "강의 자료에 1873 K에서 부피가 6.3배가 된다고 나옴",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture25/25_6.htm",
+   "src": "Steelmaking Lecture 25: Fluid flow in degassing (NPTEL)",
+   "calc": "1873/298=6.29"
+  },
+  {
+   "claim": "Ar 환류 가스를 늘리면 순환량과 탈탄속도가 커지되 최적 유량이 있다",
+   "v": "ok",
+   "why": "320 t RH에서 유량 증가 효과와 230 Nm³/h 최적값 보고",
+   "url": "https://www.mdpi.com/1996-1944/18/21/4891",
+   "src": "Study on Decarburization and Mechanical Properties of Ultra-Low Carbon Steel by Enlarged Vacuum Chamber Volume (2025, Materials)"
+  },
+  {
+   "claim": "기포 안 수소 분압이 낮아 용강의 수소가 기포로 이동한다",
+   "v": "ok",
+   "why": "기포가 수소를 받으며 기포 내 분압이 올라가는 과정을 계산",
+   "url": "https://strathprints.strath.ac.uk/71801/1/Karouni_etal_ISIJ2018_A_parametric_study_effects_process_conditions_dehydrogenation_wall_shear_slag_entrainment.pdf",
+   "src": "A Parametric Study of the Effects of Process Conditions on Dehydrogenation, Wall Shear and Slag Entrainment (2018, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "N2를 쓰면 질소 픽업 우려, 진공 탈질은 제한적",
+   "v": "ok",
+   "why": "질소 제거율이 보통 20% 미만",
+   "url": "https://www.energy.gov/sites/prod/files/2013/11/f4/casting_ops.pdf",
+   "src": "Hydrogen and Nitrogen Control in Ladle and Casting Operations (미국 에너지부 보고서, 무료 PDF)"
+  },
+  {
+   "claim": "Al2O3 개재물은 기포에 붙어 떠오른다",
+   "v": "ok",
+   "why": "알루미나가 용강에 젖지 않아 기포에 붙어 제거된다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/1/36_1_7/_pdf",
+   "src": "Prediction of the Optimum Bubble Size for Inclusion Removal from Molten Steel by Flotation (1996, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "Ar은 진공정련의 핵심 수단이다",
+   "v": "fix",
+   "was": "가장 값싼 정련 수단이다",
+   "why": "비용이 가장 싸다는 근거를 찾지 못해 표현을 바꿈",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture25/25_6.htm",
+   "src": "Steelmaking Lecture 25: Fluid flow in degassing (NPTEL)"
+  }
+ ]
+}

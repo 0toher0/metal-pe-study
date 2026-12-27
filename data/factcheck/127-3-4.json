@@ -1,0 +1,68 @@
+{
+ "id": "127-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "압력 일정 상률은 F = C − P + 1이다",
+   "v": "ok",
+   "why": "강의노트에 같은 식이 나옴",
+   "url": "https://live.ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/8561973350a2e44d7ee4e8304272c56f_MIT3_091SCF09_aln10.pdf",
+   "src": "3.091 Lecture Notes 10: Phase Equilibria and Phase Diagrams (MIT OCW)"
+  },
+  {
+   "claim": "2성분 3상이면 F = 0이다",
+   "v": "ok",
+   "why": "상률에 대입",
+   "calc": "2 − 3 + 1 = 0"
+  },
+  {
+   "claim": "미지수 4개와 식 4개로도 자유도 0이다",
+   "v": "ok",
+   "why": "변수–식 개수를 직접 셈",
+   "calc": "T 1 + 조성 3 = 4, μFe 2 + μC 2 = 4"
+  },
+  {
+   "claim": "포정은 1495℃, L 0.53·δ 0.09·γ 0.17%C",
+   "v": "ok",
+   "why": "온도와 세 조성이 나옴",
+   "url": "https://dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "Thermodynamics of Steels: Introduction (Dierk Raabe)"
+  },
+  {
+   "claim": "공정은 약 1148℃, L 4.3%C이고 레데뷰라이트가 된다",
+   "v": "ok",
+   "why": "출처 표기는 1147℃·4.3%C",
+   "url": "https://dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "Thermodynamics of Steels: Introduction (Dierk Raabe)"
+  },
+  {
+   "claim": "공석은 727℃, γ 약 0.77%C에서 펄라이트가 된다",
+   "v": "ok",
+   "why": "727℃, 0.76~0.8%C로 나옴",
+   "url": "https://dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "Thermodynamics of Steels: Introduction (Dierk Raabe)"
+  },
+  {
+   "claim": "A3는 912℃에서 S점으로 내려가고 Acm은 S점에서 2.11%C로 올라간다",
+   "v": "fix",
+   "was": "그림에서 S점과 γ 영역의 경계가 이어지지 않았음",
+   "why": "세 불변점의 온도·조성에 맞춰 다시 그림",
+   "url": "https://dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "Thermodynamics of Steels: Introduction (Dierk Raabe)"
+  },
+  {
+   "claim": "Mn은 A1·A3와 공석 C를 낮춘다",
+   "v": "ok",
+   "why": "1.5% Mn 계산 상태도에서 낮아짐",
+   "url": "https://www.cmms.agh.edu.pl/public_repo/2015_1_0520.pdf",
+   "src": "Calculation of the Fe-Fe3C phase equilibrium diagram (Computer Methods in Materials Science)"
+  },
+  {
+   "claim": "포정강은 응고각이 불균일해 균열이 생기기 쉽다",
+   "v": "ok",
+   "why": "불균일 응고각과 균열 민감도가 설명됨",
+   "url": "https://www.mdpi.com/2079-6412/12/1/15",
+   "src": "Study of Crack Sensitivity of Peritectic Steels (2022, Coatings)"
+  }
+ ]
+}

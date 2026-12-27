@@ -1,0 +1,80 @@
+{
+ "id": "133-3-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "이론 Fe: Fe2O3 69.9, Fe3O4 72.4, FeCO3 48.2%",
+   "v": "ok",
+   "why": "광물 표와 일치",
+   "url": "https://www.ispatguru.com/iron-ores-4/",
+   "src": "Iron Ores (IspatGuru)",
+   "calc": "111.7/159.7=0.699, 167.55/231.5=0.724, 55.85/115.9=0.482"
+  },
+  {
+   "claim": "갈철광 이론 Fe는 결정수에 따라 약 52~63%",
+   "v": "fix",
+   "was": "약 60 전후",
+   "why": "침철광 62.58%, 갈철광(n=1) 52%로 제시됨",
+   "url": "https://www.ispatguru.com/iron-ores-4/",
+   "src": "Iron Ores (IspatGuru)",
+   "calc": "55.85/88.85=62.9%, 55.85/106.87=52.3%"
+  },
+  {
+   "claim": "수출용 고품위 적철광 약 62~64%, 직접 사용 광석 약 60% 이상",
+   "v": "fix",
+   "was": "상업 광석 통상 약 55~67%",
+   "why": "확인되는 품위 기준으로 바꿈",
+   "url": "https://en.wikipedia.org/wiki/Iron_ore",
+   "src": "Wikipedia — Iron ore"
+  },
+  {
+   "claim": "자철광은 자성이 강하고 치밀해 환원성이 낮다",
+   "v": "ok",
+   "why": "같은 설명이 본문에 있음",
+   "url": "https://www.ispatguru.com/iron-ores-4/",
+   "src": "Iron Ores (IspatGuru)"
+  },
+  {
+   "claim": "약 570℃ 이상에서 Fe3O4 → FeO 단계를 거친다",
+   "v": "ok",
+   "why": "570℃ 아래에서 뷔스타이트 불안정",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "P는 용선으로 이행해 탈인 부담, Cu는 산화 제거 불가",
+   "v": "fix",
+   "was": "P·Cu는 강에 남아 제거 어려움",
+   "why": "P는 탈인으로 뺄 수 있어 Cu와 구분해야 함",
+   "url": "https://mdpi.com/2075-4701/12/3/466",
+   "src": "Green LD (BOF) Steelmaking—Reduced CO2 Emissions via Increased Scrap Rate (2022, Metals)"
+  },
+  {
+   "claim": "괴광 입도 통상 약 10~30mm, −5mm 분 최소화",
+   "v": "fix",
+   "was": "괴광 통상 약 8~30mm",
+   "why": "다른 답안과 범위를 통일하고, 시험 괴광의 +10 mm 90% 이상·−5 mm 5% 미만을 반영",
+   "url": "https://www.mdpi.com/2075-4701/12/11/1805",
+   "src": "Study of Mineralogy and Metallurgical Properties of Lump Ores (2022, Metals)"
+  },
+  {
+   "claim": "DR급 펠릿은 T.Fe 약 66~67%",
+   "v": "ok",
+   "why": "DR급 펠릿 규격으로 제시됨",
+   "url": "https://www.midrex.com/tech-article/the-versatile-obm-ore-based-metallic-part-1-everything-you-ever-wanted-to-know-about-direct-reduced-iron-but-were-afraid-to-ask/",
+   "src": "The Versatile OBM: Part 1 — Direct Reduced Iron (Midrex)"
+  },
+  {
+   "claim": "고Al2O3 슬래그는 점성이 높다",
+   "v": "ok",
+   "why": "알루미나가 점도를 높인다고 설명됨",
+   "url": "https://www.ispatguru.com/slag-and-its-role-in-blast-furnace-ironmaking/",
+   "src": "Slag and its Role in Blast Furnace Ironmaking (IspatGuru)"
+  },
+  {
+   "claim": "괴광 입도 범위 약 10~30mm 자체",
+   "v": "open",
+   "why": "공개 자료에서 같은 범위를 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

@@ -8,8 +8,8 @@
  ],
  "formula": "RE ≈ P_arc·V_arc / d²",
  "numbers": [
-  "UHP 통상 약 700 kVA/t 이상",
-  "최대 아크전력 cosφ ≈ 0.7"
+  "UHP 분류상 약 700 kVA/t 이상, 최근 900~1,000 kVA/t급",
+  "최대 아크전력: R_arc ≈ X, cosφ ≈ 0.7"
  ],
  "confuse": "주용해는 스크랩이 노벽을 차폐해 장아크, 용해 말기는 노벽 노출로 단아크",
  "recall": [

@@ -1,0 +1,59 @@
+{
+ "id": "103-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Fe2O3 + 3C = 2Fe + 3CO, FeO + C = Fe + CO, Fe2O3 + 3CO = 2Fe + 3CO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Fe2O3C3 = Fe2O3C3 / FeOC = FeOC / Fe2O6C3 = Fe2O6C3"
+  },
+  {
+   "claim": "고로보다 탄소 소요가 크게 적고 소립·저강도 코크스를 쓸 수 있다",
+   "v": "ok",
+   "why": "전기제선로는 탄소 소요가 고로보다 적고, 고로에는 크고 강한 코크스가 필요하다고 비교",
+   "url": "https://downloads.unido.org/ot/46/88/4688887/00001-10000_05477.pdf",
+   "src": "UNIDO 회의 자료"
+  },
+  {
+   "claim": "환원제 비저항이 커야 전극을 깊이 넣을 수 있다",
+   "v": "ok",
+   "why": "전극 침지는 장입물의 비저항·입도·배합에 좌우된다고 설명",
+   "url": "https://patents.google.com/patent/US5882374A/en",
+   "src": "US5882374A"
+  },
+  {
+   "claim": "목탄·무연탄은 야금코크스보다 비저항이 크다",
+   "v": "ok",
+   "why": "탄소재 층의 비저항 측정 결과",
+   "url": "https://www.osti.gov/scitech/biblio/21017365",
+   "src": "OSTI"
+  },
+  {
+   "claim": "분광은 가스 흐름을 막아 슬래그 분출을 일으키므로 괴성화가 필요하다",
+   "v": "ok",
+   "why": "침지 아크로 원료 조건으로 설명",
+   "url": "https://patents.google.com/patent/US5810905",
+   "src": "US5810905A"
+  },
+  {
+   "claim": "노가스는 CO가 주성분인 고발열량 가스",
+   "v": "ok",
+   "why": "침지 아크로 배가스가 주로 CO라고 기술",
+   "url": "https://www.ispatguru.com/submerged-arc-furnaces/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "예비환원 원료를 넣는 전기제선이 실제 가동되었다",
+   "v": "ok",
+   "why": "뉴질랜드 스틸: 킬른 예비환원 후 전기로 용해",
+   "url": "https://www.pyrometallurgy.co.za/Mintek/Files/2021Geldenhuys.pdf",
+   "src": "Mintek (IMPC 2020)"
+  },
+  {
+   "claim": "원료 입도·수분의 구체적 기준값과 전력 원단위",
+   "v": "open",
+   "why": "UNIDO 자료의 글자 인식이 불명확해 숫자를 싣지 않음 — 교재 대조 필요"
+  }
+ ]
+}

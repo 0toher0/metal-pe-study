@@ -2,8 +2,8 @@
  "id": "118-1-7",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,7 +29,7 @@
   },
   {
    "h": "2. 방식별 출강 원리",
-   "body": "```\n (1) Tea Spout(출강통)\n      ＼                  ← 노체를 약 40~45° 경사\n        ＼_____           ← 출강통(spout)\n               ＼          ← 길고 퍼진 출강류(공기 접촉↑)\n                ↓\n              레이들\n\n (2) CBT(노저 중앙)               (3) EBT(편심 노저)\n   ┌───────────┐                   ┌───────────┬────┐\n   │           │                   │           │    │\n   └─────┬─────┘                   └───────────┴─┬──┘\n         ↓                                       ↓\n   중앙 출강구 → 레이들            돌출부 바닥 편심 출강구 → 레이들\n   경사 거의 없음                  경사 약 10~15°\n```\n**(1) 출강통(Tea Spout)식**: 노벽 출강구를 개공 → 노체를 크게 경사 → 출강통을 따라 용강(+슬래그) 배출. 슬래그 분리가 어렵고 출강류가 길어 공기 접촉이 크다.\n\n**(2) CBT**: 노저 중앙 출강구를 개공해 노체를 거의 기울이지 않고 수직 출강. 출강류가 짧지만 출강 말기 와류로 슬래그가 딸려 나오고, 출강구가 노 중앙 하부에 있어 보수가 어렵다.\n\n**(3) EBT**: 노체 돌출부 바닥의 출강구(충전재로 막아 둠)를 열면 자연 출강 → 약 10~15° 경사로 출강 → 소정량 출강 후 **반대 방향으로 경사 복귀** 해 슬래그와 잔탕을 노 안에 남긴다."
+   "body": "```\n (1) Tea Spout(출강통)\n      ＼                  ← 노체를 약 45° 경사\n        ＼_____           ← 출강통(spout)\n               ＼          ← 길고 퍼진 출강류(공기 접촉↑)\n                ↓\n              레이들\n\n (2) CBT(노저 중앙)               (3) EBT(편심 노저)\n   ┌───────────┐                   ┌───────────┬────┐\n   │           │                   │           │    │\n   └─────┬─────┘                   └───────────┴─┬──┘\n         ↓                                       ↓\n   중앙 출강구 → 레이들            돌출부 바닥 편심 출강구 → 레이들\n   경사 거의 없음                  경사 약 15° 안팎\n```\n**(1) 출강통(Tea Spout)식**: 노벽 출강구를 개공 → 노체를 크게 경사 → 출강통을 따라 용강(+슬래그) 배출. 슬래그 분리가 어렵고 출강류가 길어 공기 접촉이 크다.\n\n**(2) CBT**: 노저 중앙 출강구를 개공해 노체를 거의 기울이지 않고 수직 출강. 출강류가 짧지만 노를 되돌려 슬래그를 끊는 동작이 어려워 출강 말기에 슬래그가 딸려 나오기 쉽고, 출강구가 노 중앙 하부에 있어 보수가 불리하다.\n\n**(3) EBT**: 노체를 약 5° 기울인 뒤 돌출부 바닥 출강구의 개폐장치를 열면 충전재(샌드)가 떨어지고 용강 정압으로 개공 → 경사를 15° 안팎까지 늘리며 출강 → 소정량(약 95%) 출강 시 **빠르게 반대 방향으로 복귀** 해 슬래그와 잔탕을 노 안에 남긴다."
   },
   {
    "h": "3. 장단점",
@@ -37,7 +37,7 @@
   },
   {
    "h": "4. 현장 적용·결론",
-   "body": "- 출강 관리 포인트: 슬래그 유입 차단(EBT 경사 복귀 타이밍), 출강시간 관리(짧으면 합금 용해 불량, 길면 온도강하·재산화), 출강 중 합금·탈산제 투입 시점.\n- 기술사 의견: 신설 UHP 전기로는 거의 모두 EBT를 채택하며, 출강방식 개선은 LF 정련 부하와 합금 수율을 줄이는 가장 직접적인 수단이다."
+   "body": "- 출강 관리 포인트: 슬래그 유입 차단(EBT 경사 복귀 타이밍), 출강시간 관리(짧으면 합금 용해 불량, 길면 온도강하·재산화), 출강 중 합금·탈산제 투입 시점.\n- 기술사 의견: 신설 UHP 전기로는 거의 모두 EBT를 채택하며, 출강방식 개선은 LF 정련 부하를 줄이고 합금 수율을 높이는 직접적인 수단이다."
   }
  ],
  "keywords": [
@@ -50,31 +50,81 @@
  ],
  "theories": [
   {
-   "name": "전기로 설비",
-   "summary": "전기로 노체 구조와 출강 방식(EBT 등).",
+   "name": "출강 방식과 경동각",
+   "summary": "출강통식은 노를 크게 눕혀야 용강이 다 나오지만 노저출강은 조금만 기울이면 된다. 기울기가 작을수록 노벽 내화물을 낮추고 수냉 패널을 넓힐 수 있다.",
    "links": [
     {
-     "title": "Wikipedia — Electric arc furnace",
-     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Design Features of an AC Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/design-features-of-an-ac-electric-arc-furnace/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "출강통식 45°, 노저출강 15~20° 경동과 빠른 복귀"
+    },
+    {
+     "title": "Refractory Lining of the Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/refractory-lining-of-the-electric-arc-furnace/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "측면 출강과 노저출강의 구조·내화물 차이"
+    },
+    {
+     "title": "전기로의 경사형 출강구 구조 KR20020041059A (특허 전문)",
+     "url": "https://patents.google.com/patent/KR20020041059A/ko",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "중심노저출강(CBT)·편심노저출강(EBT) 정의와 충전 샌드 개공"
     }
    ]
   },
   {
-   "name": "제강 슬래그",
-   "summary": "출강 시 슬래그 유입이 복인·재산화를 일으키는 이유.",
+   "name": "EBT의 효과",
+   "summary": "편심 노저출강은 1980년대에 개발되어 출강통식을 대체했다. 출강 끝에 노를 되돌려 슬래그와 잔탕을 노 안에 남기므로 복인과 온도강하가 줄고 다음 용해가 빨라진다.",
    "links": [
     {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Development of the Technology of Electric Arc Furnace Steelmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "출강시간·온도손실·슬래그 유입 감소와 전력 절감"
+    },
+    {
+     "title": "Advantages of the EBT Electric Arc Furnace (Sanrui)",
+     "url": "https://www.srfurnace.com/advantages-of-the-electric-bottom-tapping-ebt-electric-arc-furnace.html",
+     "source": "Sanrui 전기로 제조사 기술 자료",
+     "verified": "2026-12-27",
+     "why": "경동각 축소, 수냉 면적 확대, 잔탕 10~15%"
+    },
+    {
+     "title": "Steelmaking in Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "잔탕 조업과 복인 방지"
+    }
+   ]
+  },
+  {
+   "name": "슬래그 유입과 와류",
+   "summary": "레이들로 넘어간 산화성 슬래그는 복인과 탈산제 소모, 개재물 증가를 부른다. 출강 말기에는 출강구 위에 와류가 생겨 슬래그가 빨려 들어간다.",
+   "links": [
+    {
+     "title": "Steelmaking Lecture 14: Slag free tapping (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture14/14_7.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "출강 슬래그를 막아야 하는 이유와 와류"
+    },
+    {
+     "title": "Electromagnetic Stirring and EAF (2020, Steel Times International)",
+     "url": "https://library.e.abb.com/public/f51152175d504c6aa0fb1f75e69d4079/Electromagnetic%20Stirring%20and%20EAF%20-%20(ArcSave)%20Steel%20Times%20International%20November%20December%202020.pdf",
+     "source": "ABB 기술 자료",
+     "verified": "2026-12-27",
+     "why": "EBT에서도 와류로 슬래그가 유입됨"
     }
    ]
   }
  ],
  "pitfalls": "'방식을 설명하라'이므로 이름·위치만이 아니라 각 방식의 출강 절차(경사·개공·종료)를 써야 한다. → 동일 주제 124-1-8·121-1-8·106-2-2 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "CBT의 단점(말기 와류 슬래그 혼입·보수 곤란)과 각 방식 경사각은 교재 설명과 대조할 것."
+ "review_notes": "교재의 '3가지' 분류가 Tea Spout·CBT·EBT인지, CBT의 단점(말기 슬래그 차단·보수·잔탕)을 교재와 대조할 것."
 }

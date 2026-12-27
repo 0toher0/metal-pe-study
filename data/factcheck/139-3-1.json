@@ -1,0 +1,79 @@
+{
+ "id": "139-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "칼슘페라이트계 융액은 약 1,200℃ 부근부터 생성",
+   "v": "fix",
+   "was": "2CaO·Fe2O3 융액이 약 1,200~1,300℃ 이상에서 생성",
+   "why": "고상 반응으로 생긴 페라이트가 약 1200℃에서 녹아 첫 융액이 됨. 층 온도는 1250~1350℃",
+   "url": "https://www.ispatguru.com/theory-and-practice-of-sintering-of-iron-ore/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "상층은 세립·고탄소, 하층은 조립·저탄소로 장입",
+   "v": "ok",
+   "why": "굵은 입자는 아래, 작은 입자는 위에 놓이고 하층의 코크스 농도를 낮춘다고 설명",
+   "url": "https://www.ispatguru.com/technologies-for-improvement-in-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "상층 연료를 늘리면 층 높이 방향 온도가 고르게 되고 수율이 오른다",
+   "v": "ok",
+   "why": "상층 최고온도는 오르고 하층은 내려가며 수율이 개선된 모사 결과",
+   "url": "https://www.mdpi.com/2075-4701/12/12/2126",
+   "src": "Metals (2022)"
+  },
+  {
+   "claim": "장입 밀도를 낮추고 편석시키면 통기·수율·생산성이 좋아진다",
+   "v": "ok",
+   "why": "특허 본문이 저밀도 장입과 상층 세립·하층 조립의 효과로 설명",
+   "url": "https://patents.google.com/patent/US6349833B1/en",
+   "src": "US6349833B1"
+  },
+  {
+   "claim": "상부광(약 4~5cm 깔린 소결광)은 원료 누출과 그레이트 부착을 막는다",
+   "v": "ok",
+   "why": "8~10mm 소결광을 먼저 까는 이유로 누출·부착 방지를 제시",
+   "url": "https://publications.polymtl.ca/57964/1/1991_Choudhury.pdf",
+   "src": "Polytechnique Montréal 학위논문 (1991)"
+  },
+  {
+   "claim": "ISF(Intensified Sifting Feeder)·슬릿 바 슈트·스크린·자기 제동 피더",
+   "v": "fix",
+   "was": "롤 슈트·바 슈트·다단 분급 피더(ISF 등)",
+   "why": "공개 자료에서 확인되는 장치 이름으로 바꿈",
+   "url": "https://www.ispatguru.com/technologies-for-improvement-in-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "측벽부는 가스가 많이 새므로 표층을 국부적으로 다져 편류를 막는다",
+   "v": "fix",
+   "was": "측벽부 장입 보정",
+   "why": "측벽 부근 공기 흐름이 가장 세며 상단을 다지거나 데드바를 둔다고 설명",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "수율 = 성품 소결광 / 소결 케이크 총량",
+   "v": "fix",
+   "was": "수율 = 성품 소결광 / 장입량",
+   "why": "유효 소결광은 케이크 총량에서 반광(5mm 이하)을 뺀 것으로 정의",
+   "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+   "src": "Dyna (2014)"
+  },
+  {
+   "claim": "회전(TI)·낙하(SI) 강도",
+   "v": "fix",
+   "was": "강도(TI·SI): 낙하·회전 강도",
+   "why": "TI는 텀블러(회전), SI는 섀터(낙하)인데 순서가 뒤바뀌어 있었음",
+   "url": "https://www.ispatguru.com/sinter-quality-and-process-of-sintering-iron-ores/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "상층에 CaO 미분을 다소 많게 하는 것이 바람직한 편석 조건에 든다",
+   "v": "open",
+   "why": "원리상 가능하나 직접 언급한 공개 자료를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

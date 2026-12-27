@@ -1,0 +1,66 @@
+{
+ "id": "124-1-7",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "SMP의 장점은 부원료(석회) 절감, 슬래그 감소, 금속 실수율 향상",
+   "v": "ok",
+   "why": "본문이 기존 공정 대비 장점으로 이 세 가지를 듦",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "Pre-treatment of Hot Metal (IspatGuru)"
+  },
+  {
+   "claim": "용선 Si 0.15%에서 슬래그량 약 절반, 1983년 도입",
+   "v": "ok",
+   "why": "본문에 같은 내용(답안에 추가)",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "Pre-treatment of Hot Metal (IspatGuru)"
+  },
+  {
+   "claim": "Mn광석을 전로에서 환원하면 Fe–Mn 합금철을 줄일 수 있음",
+   "v": "ok",
+   "why": "슬래그가 적어 Mn광석 손실이 줄고 합금철 투입이 감소한다고 설명",
+   "url": "https://www.totalmateria.com/articles/more-metal-less-waste-the-zero-slag-process/",
+   "src": "More Metal, Less Waste: The Zero Slag Process (Total Materia)"
+  },
+  {
+   "claim": "(MnO) + [C] = [Mn] + CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Mn 1=1, O 1=1, C 1=1"
+  },
+  {
+   "claim": "슬래그가 적으면 슬로핑 위험 감소",
+   "v": "ok",
+   "why": "고규소 용선은 고점도 슬래그가 많아 슬로핑 확률이 커진다는 초록 내용과 같은 방향",
+   "url": "https://www.cambridge.org/core/journals/metallurgical-research-and-technology/article/abs/refining-highsilicon-hot-metal-in-an-oxygen-converter-newprocess-to-decrease-slopping-and-fume-emissions/22411446B0F989A749D6ED36C2B6B52A",
+   "src": "Refining high-silicon hot metal in an oxygen converter (2010, Metallurgical Research & Technology, 초록)"
+  },
+  {
+   "claim": "탈규하면 염기성 내화물 침식이 줄어듦",
+   "v": "ok",
+   "why": "Si 제거가 내화물의 화학적 침식을 줄인다고 설명",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "Pre-treatment of Hot Metal (IspatGuru)"
+  },
+  {
+   "claim": "[Si] + 2(FeO) = (SiO2) + 2Fe",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Si 1=1, Fe 2=2, O 2=2"
+  },
+  {
+   "claim": "탈P와 탈S는 조건이 반대라 따로 처리",
+   "v": "fix",
+   "was": "탈P·탈S를 한 칸에 묶어 표시",
+   "why": "동시 처리는 산화성 분위기에서 탈황 효율이 낮아 분리하게 됨",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+   "src": "제강 정련 플럭스 효율 향상과 슬래그 저감 기술 (Nippon Steel & Sumitomo Metal Technical Report No.109, 무료 PDF)"
+  },
+  {
+   "claim": "취련 시간이 단축됨",
+   "v": "open",
+   "why": "생산성 향상은 확인했으나 취련 시간 단축 폭은 근거를 못 찾음 — 교재 대조"
+  }
+ ]
+}

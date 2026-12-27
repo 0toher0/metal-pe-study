@@ -1,0 +1,72 @@
+{
+ "id": "133-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "구동력은 ΔGv ≈ ΔHf·ΔT/Tm으로 과냉도에 비례한다",
+   "v": "ok",
+   "why": "융점에서 ΔG=0을 넣어 유도하는 과정이 나옴",
+   "url": "https://www.doitpoms.ac.uk/tlplib/solidification_alloys/driving_force.php",
+   "src": "Driving force for solidification (DoITPoMS)"
+  },
+  {
+   "claim": "임계 반경 r* = 2γ/ΔGv = 2γTm/(ΔHf·ΔT)",
+   "v": "ok",
+   "why": "강의자료의 응고 임계 반경 식과 같음",
+   "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_5/illustr/s5_3_1b.html",
+   "src": "Homogeneous Nucleation (Iron, Steel and Swords 강의)"
+  },
+  {
+   "claim": "ΔG* = 16πγ³/(3ΔGv²)",
+   "v": "ok",
+   "why": "r*를 ΔG(r)에 대입해 검산",
+   "url": "https://en.wikipedia.org/wiki/Classical_nucleation_theory",
+   "src": "Wikipedia — Classical nucleation theory",
+   "calc": "−(4/3)π(8γ³/ΔGv³)ΔGv + 4π(4γ²/ΔGv²)γ = (−32/3+16)πγ³/ΔGv² = 16πγ³/(3ΔGv²)"
+  },
+  {
+   "claim": "f(θ) = (2+cosθ)(1−cosθ)²/4",
+   "v": "ok",
+   "why": "출처의 (2−3cosθ+cos³θ)/4와 같은 식",
+   "url": "https://en.wikipedia.org/wiki/Classical_nucleation_theory",
+   "src": "Wikipedia — Classical nucleation theory",
+   "calc": "(2+c)(1−2c+c²) = 2−3c+c³"
+  },
+  {
+   "claim": "균질 핵생성 과냉은 약 0.2Tm, 액적 실험은 0.3~0.4Tm까지",
+   "v": "fix",
+   "was": "통상 약 0.2Tm이라고만 씀",
+   "why": "액적 시료에서 더 깊은 과냉이 측정됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/35/6/35_6_580/_pdf",
+   "src": "Undercooling and Nucleation during Solidification (1995, ISIJ International)"
+  },
+  {
+   "claim": "Cu의 최대 과냉 약 236 K는 약 0.17Tm이다",
+   "v": "ok",
+   "why": "강의자료 표의 값으로 계산",
+   "url": "https://physics.uwo.ca/~lgonchar/courses/p2800/Chapter4b_Growth_Handouts.pdf",
+   "src": "Chapter 4b: Nucleation and Growth 강의자료 (Western University)",
+   "calc": "236/1356 = 0.174"
+  },
+  {
+   "claim": "저온에서 고상 곡선이 액상보다 아래에 있고 Tm에서 교차한다",
+   "v": "fix",
+   "was": "G–T 그림에서 두 곡선의 상하와 교차가 분명하지 않았음",
+   "why": "기울기 −S와 T<Tm에서 고상이 안정하다는 조건에 맞춰 다시 그림",
+   "calc": "T<Tm: G액−G고 = ΔHf(Tm−T)/Tm > 0"
+  },
+  {
+   "claim": "냉각속도를 높이면 결정립과 수지상 간격이 미세해진다",
+   "v": "fix",
+   "was": "냉각속도↑ → 미세 등축정",
+   "why": "등축정이 되려면 온도구배가 낮거나 핵이 많아야 해 냉각속도만으로 단정할 수 없음",
+   "url": "https://www.mdpi.com/2073-4352/14/7/638",
+   "src": "Effect of Solid/Liquid and Eutectic Front Velocities on Microstructure Evolution in Al-20%Cu Alloys (2024, Crystals)"
+  },
+  {
+   "claim": "전자기 교반·소프트 리덕션 등 5절 동향의 세부 효과",
+   "v": "open",
+   "why": "문항 핵심이 아니어서 개별 근거를 찾지 않음 — 교재 대조 필요"
+  }
+ ]
+}

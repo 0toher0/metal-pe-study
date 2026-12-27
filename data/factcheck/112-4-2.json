@@ -1,0 +1,58 @@
+{
+ "id": "112-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Hilty식 log([%Cr]·P_CO/[%C]) = −13,800/T + 8.76, Cr 3~30%·약 1,700~1,815℃ 근사식",
+   "v": "ok",
+   "why": "P_CO 1 atm 형태의 같은 상수와 적용 범위가 본문에 있음",
+   "url": "https://www.totalmateria.com/articles/production-of-stainless-steel-1/",
+   "src": "Production of Stainless Steel: Part One (2007, Total Materia)"
+  },
+  {
+   "claim": "1,700℃·Cr 18%에서 평형 [C]는 P_CO 1 atm 약 0.31%, 0.1 atm 약 0.03%",
+   "v": "ok",
+   "why": "Hilty식에 직접 대입해 검산",
+   "calc": "−13800/1973+8.76=1.766 → 비 58.3; 18×1/58.3=0.309, 18×0.1/58.3=0.031"
+  },
+  {
+   "claim": "산소효율 η = 탈탄에 쓰인 O2 ÷ 취입 총 O2, 진공도·교반·송산량의 영향을 받는다",
+   "v": "ok",
+   "why": "특허 본문이 같은 정의와 인자를 제시",
+   "url": "https://patents.google.com/patent/US6468467",
+   "src": "US 6468467 — Vacuum decarburization refining of molten steel (2002, Nippon Steel 특허)"
+  },
+  {
+   "claim": "임계 [C]는 약 0.1~0.3%이며 Cr 함량과 조업에 따라 다르다",
+   "v": "ok",
+   "why": "감압 송산 탈탄의 임계 탄소로 같은 범위 제시",
+   "url": "https://patents.google.com/patent/US6468467",
+   "src": "US 6468467 — Vacuum decarburization refining of molten steel (2002, Nippon Steel 특허)"
+  },
+  {
+   "claim": "고C는 산소공급 율속, 저C는 C 물질이동 율속",
+   "v": "ok",
+   "why": "두 영역의 정의가 본문과 일치",
+   "url": "https://patents.google.com/patent/US6468467",
+   "src": "US 6468467 — Vacuum decarburization refining of molten steel (2002, Nippon Steel 특허)"
+  },
+  {
+   "claim": "송산 차단은 C 약 0.08% 부근, 그 아래는 탈탄이 O2 유량과 무관해지고 Cr이 산화된다",
+   "v": "ok",
+   "why": "한계 탄소 아래에서 Cr 산화가 함께 일어난다고 설명",
+   "url": "https://www.ispatguru.com/vacuum-degassing-processes-for-liquid-steel/",
+   "src": "Vacuum Degassing Processes for Liquid Steel — VOD 항목 (IspatGuru)"
+  },
+  {
+   "claim": "이론 O2량은 C 1 kg당 약 0.93 Nm³",
+   "v": "ok",
+   "why": "C + ½O2 = CO 몰 계산",
+   "calc": "11.2 Nm³ ÷ 12 kg = 0.933 Nm³/kg"
+  },
+  {
+   "claim": "랜스가 높으면 2차연소가 늘어 η가 낮아진다",
+   "v": "open",
+   "why": "2차연소 반응은 확인했으나 랜스 높이와 η의 정량 관계는 확인 못 함"
+  }
+ ]
+}

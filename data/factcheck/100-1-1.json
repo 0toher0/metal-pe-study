@@ -1,0 +1,56 @@
+{
+ "id": "100-1-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "공석 반응은 727℃에서 γ → α + Fe3C",
+   "v": "ok",
+   "why": "온도·반응이 본문과 일치(공석 조성은 0.76~0.8%로 표기)",
+   "url": "https://www.dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "D. Raabe 강의 사이트"
+  },
+  {
+   "claim": "Fe3C의 탄소는 6.67%",
+   "v": "ok",
+   "why": "본문 수치와 일치",
+   "url": "https://en.wikipedia.org/wiki/Cementite",
+   "src": "Wikipedia — Cementite",
+   "calc": "12.011/(3×55.845+12.011)=6.69%"
+  },
+  {
+   "claim": "727℃ 직하 α 약 89%, Fe3C 약 11%",
+   "v": "ok",
+   "why": "지렛대 계산 검산",
+   "calc": "(6.67−0.77)/6.65=0.887, 0.75/6.65=0.113; 0.8%C: 5.87/6.65=0.883"
+  },
+  {
+   "claim": "Fe3C가 γ 입계에서 먼저 핵생성하고 양옆에 α가 생기며 층상으로 자란다",
+   "v": "ok",
+   "why": "강의 본문에 같은 순서로 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113105023/Lecture31.pdf",
+   "src": "NPTEL Lecture 31"
+  },
+  {
+   "claim": "보통 탄소강의 베이나이트는 항온변태로 얻는다",
+   "v": "fix",
+   "was": "냉각이 빠를수록 소르바이트 → 베이나이트로 바뀜",
+   "why": "탄소강은 연속냉각으로 베이나이트를 얻을 수 없다고 명시됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113105023/Lecture35.pdf",
+   "src": "NPTEL Lecture 35"
+  },
+  {
+   "claim": "패턴팅으로 미세 펄라이트를 만든 뒤 신선한다",
+   "v": "ok",
+   "why": "공석 조성 강을 약 450℃에서 변태시켜 층간 간격 100 nm 이하로 만든 뒤 신선",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2017/patented/patented.html",
+   "src": "University of Cambridge"
+  },
+  {
+   "claim": "선재는 중심편석 저감과 초석 시멘타이트 제어가 중요",
+   "v": "ok",
+   "why": "고강도 선재 기술로 중심편석 저감, 초석상 제어를 듦",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n8818.pdf",
+   "src": "Nippon Steel Technical Report No.88"
+  }
+ ]
+}

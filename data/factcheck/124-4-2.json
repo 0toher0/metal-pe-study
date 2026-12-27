@@ -1,0 +1,84 @@
+{
+ "id": "124-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "미분탄 100 kg/t당 RAFT는 저휘발탄 약 80~120℃, 고휘발탄 약 150~220℃ 낮아진다",
+   "v": "ok",
+   "why": "본문 수치와 일치",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "RAFT 저하는 송풍온도↑·산소부화↑·송풍습분↓로 보상한다",
+   "v": "ok",
+   "why": "세 보상 수단이 본문에 명시됨",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "H/C 비가 높을수록 냉각 효과가 크다",
+   "v": "ok",
+   "why": "석탄에서 H/C 비가 높을수록 냉각 효과가 크다고 명시",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "미분탄 코크스 치환율은 약 0.8~1.0(탄종·조업에 따라 다름)",
+   "v": "fix",
+   "was": "통상 약 0.8~0.9",
+   "why": "해설 자료는 0.9~1.0, 실제 고로 보고는 약 0.87. 하한 0.8은 교재 대조 필요",
+   "url": "https://www.ispatguru.com/factors-affecting-coke-rate-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "COG는 H2 약 55~58%, CH4 약 25~27%",
+   "v": "fix",
+   "was": "H2 약 절반 이상",
+   "why": "구체 조성을 본문 수치로 보완",
+   "url": "https://www.ispatguru.com/coke-oven-gas-injection-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "치환율은 천연가스 약 0.8~0.85, COG 약 0.4~0.45 kg/Nm3",
+   "v": "fix",
+   "was": "미분탄 값만 있었음",
+   "why": "연료별 비교값을 보탬",
+   "url": "https://www.ispatguru.com/coke-oven-gas-injection-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "폐플라스틱은 PVC 등 염소 전처리가 필요",
+   "v": "ok",
+   "why": "PVC 탈염소가 필요하고 염소가 내화물·배관을 부식시킴",
+   "url": "https://www.ispatguru.com/waste-plastics-injection-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "풍구 부근 연소 시간은 수~수십 ms",
+   "v": "fix",
+   "was": "레이스웨이 체류시간 짧음",
+   "why": "송풍관에서 5~10 ms로 제시됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/55/7/55_1377/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "수소에 의한 FeO 환원은 흡열이다",
+   "v": "ok",
+   "why": "ΔG식의 엔탈피 항이 +23.4 kJ로 양수, 흡열이라고 서술",
+   "url": "https://www.mdpi.com/2075-4701/12/11/1864",
+   "src": "MDPI Metals (오픈액세스)"
+  },
+  {
+   "claim": "CH4 + 1/2O2 = CO + 2H2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 C1 H4 O1 = 우 C1 O1 H4"
+  },
+  {
+   "claim": "중유 취입이 석유 파동 이후 미분탄으로 바뀌었다",
+   "v": "open",
+   "why": "공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

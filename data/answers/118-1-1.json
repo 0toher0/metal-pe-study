@@ -2,8 +2,8 @@
  "id": "118-1-1",
  "type": "cause",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-15",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -33,11 +33,11 @@
   },
   {
    "h": "3. 방지 대책",
-   "body": "| 대책 | 내용 | 원리 |\n|---|---|---|\n| ① 저탄소화 | C 약 0.03% 이하 L강(304L, 316L) 사용 | Cr23C6 생성량 자체를 줄임 |\n| ② 안정화 원소 첨가 | Ti(321), Nb(347) 첨가 — 통상 Ti ≥ 5×C, Nb ≥ 10×C | C를 TiC·NbC로 먼저 고정 |\n| ③ 용체화 처리 | 약 1,010~1,120℃ 가열 후 **급랭(수랭)** | 석출 탄화물 재고용, 예민화 구간 통과 단축 |\n| ④ 안정화 열처리 | 321·347강을 약 850~900℃ 유지 | TiC·NbC 우선 석출로 Cr 탄화물 억제 |\n| ⑤ 용접 관리 | 저입열·층간온도 제한, 냉각 촉진 | HAZ의 예민화 구간 체류시간 단축 |\n| ⑥ 조직 제어 | δ페라이트 일부 함유·듀플렉스강 적용 | 입계 연속성 차단, Cr 확산 빠른 α상에서 결핍 회복 |"
+   "body": "| 대책 | 내용 | 원리 |\n|---|---|---|\n| ① 저탄소화 | C 약 0.03% 이하 L강(304L, 316L) 사용 | Cr23C6 생성량 자체를 줄임 |\n| ② 안정화 원소 첨가 | Ti(321), Nb(347) 첨가 — 통상 Ti ≥ 5×C, Nb ≥ 10×C(이론 화학량비 약 4, 7.7에 여유를 둔 값) | C를 TiC·NbC로 먼저 고정 |\n| ③ 용체화 처리 | 약 1,040~1,120℃ 가열 후 **급랭(수랭)** | 석출 탄화물 재고용, 예민화 구간 통과 단축 |\n| ④ 안정화 열처리 | 321·347강을 약 850~900℃(대표 870℃) 유지 | TiC·NbC 우선 석출로 Cr 탄화물 억제 |\n| ⑤ 용접 관리 | 저입열·층간온도 제한, 냉각 촉진 | HAZ의 예민화 구간 체류시간 단축 |\n| ⑥ 조직 제어 | δ페라이트 일부 함유·듀플렉스강 적용 | 입계 연속성 차단, Cr 확산 빠른 α상에서 결핍 회복 |"
   },
   {
    "h": "4. 현장 적용·결론",
-   "body": "- 평가: 옥살산 에칭 시험(스크리닝), 황산-황산동 시험(Strauss), 질산 시험(Huey) 등으로 예민화 여부를 판정한다.\n- 주의: 안정화강도 용접 시 용융선 바로 옆이 고온에서 TiC가 재고용된 뒤 재예민화되는 **나이프라인 어택**이 생길 수 있어 용접 후 안정화 열처리가 필요하다.\n- 기술사 의견: 제강 단계에서 VOD/AOD로 극저C를 확보하는 것이 가장 근본적이고 경제적인 대책이다."
+   "body": "- 평가: 옥살산 에칭 시험(스크리닝), 황산-황산동 시험(Strauss), 질산 시험(Huey) 등으로 예민화 여부를 판정한다.\n- 주의: 안정화강도 용접 시 용융선 바로 옆이 고온에서 TiC가 재고용된 뒤 재예민화되는 **나이프라인 어택**이 생길 수 있다 → 용접 후 예민화 온도역 재가열(응력제거 풀림 등)을 피하고, 필요하면 용체화 또는 안정화 처리를 다시 한다.\n- 기술사 의견: 제강 단계에서 VOD/AOD로 극저C를 확보하는 것이 가장 근본적이고 경제적인 대책이다."
   }
  ],
  "keywords": [
@@ -52,54 +52,79 @@
  "theories": [
   {
    "name": "입계부식과 예민화",
-   "summary": "Cr 탄화물 입계 석출 → Cr 결핍층 → 선택 부식. 저C·안정화·용체화가 대표 대책.",
+   "summary": "약 450~850℃에서 Cr23C6가 입계에 석출되면 옆에 Cr 결핍층이 남아 그곳만 먼저 녹는다. 저탄소화, 안정화, 용체화 급랭이 대표 대책이다.",
    "links": [
     {
      "title": "Wikipedia — Intergranular corrosion",
      "url": "https://en.wikipedia.org/wiki/Intergranular_corrosion",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "Cr 약 12% 한계, 용체화 온도, 나이프라인 어택"
+    },
+    {
+     "title": "Sensitisation of austenitic stainless steels (2005, Cambridge Phase Transformations Group)",
+     "url": "https://www.phase-trans.msm.cam.ac.uk/2005/Stainless_steels/Sensitisation/single_page/",
+     "source": "케임브리지대",
+     "verified": "2026-12-27",
+     "why": "Cr 결핍 그림과 저C·안정화 대책"
     },
     {
      "title": "Effect of The Degree of Cold Work and Sensitization Time on Intergranular Corrosion Behavior in Austenitic Stainless Steel (2019, Advances in Materials Science)",
      "url": "https://content.sciendo.com/downloadpdf/journals/adms/19/1/article-p32.pdf",
      "source": "Advances in Materials Science (오픈액세스)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "냉간가공·예민화 시간과 질산 시험 결과"
     }
    ]
   },
   {
-   "name": "예민화 정도의 결정학적 평가",
-   "summary": "입계 성격(대응 입계 등)에 따라 예민화 민감도가 달라진다 — 입계 엔지니어링 대책의 근거.",
+   "name": "안정화강과 나이프라인 어택",
+   "summary": "Ti·Nb가 C를 먼저 묶어 Cr 탄화물을 막는다. 다만 용융선 옆에서는 안정화 탄화물이 재고용되고, 이후 예민화 온도를 지나면 좁은 띠로 부식된다.",
+   "links": [
+    {
+     "title": "Stabilization of Austenitic Stainless Steel (1948, Journal of Research of the National Bureau of Standards)",
+     "url": "https://nvlpubs.nist.gov/nistpubs/jres/40/jresv40n4p321_A1b.pdf",
+     "source": "NIST (무료 PDF)",
+     "verified": "2026-12-27",
+     "why": "Ti/C·Nb/C 이론비와 안정화 열처리 온도 실험"
+    },
+    {
+     "title": "Technical Reference on Hydrogen Compatibility: Types 321 & 347 (2008, Sandia)",
+     "url": "https://www.sandia.gov/app/uploads/sites/158/2021/12/2104TechRef_321SS_347SS.pdf",
+     "source": "Sandia National Laboratories",
+     "verified": "2026-12-27",
+     "why": "321·347의 5×C·10×C 규격"
+    },
+    {
+     "title": "What Is Knife-Line Attack? (Projectmaterials)",
+     "url": "https://blog.projectmaterials.com/quick-answers/materials/what-is-knife-line-attack/",
+     "source": "Projectmaterials (배관재 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "나이프라인 어택의 온도 조건과 대책"
+    },
+    {
+     "title": "What Is Weld Decay? Sensitization (Projectmaterials)",
+     "url": "https://blog.projectmaterials.com/quick-answers/materials/what-is-weld-decay/",
+     "source": "Projectmaterials (배관재 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "용접 열영향부 예민화와 시험법"
+    }
+   ]
+  },
+  {
+   "name": "예민화 정도의 평가",
+   "summary": "옥살산 에칭으로 먼저 거르고 필요하면 산 침지 시험으로 판정한다. 입계 성격에 따라서도 민감도가 달라진다.",
    "links": [
     {
      "title": "Crystallographic Evaluation of Susceptibility to Intergranular Corrosion in Austenitic Stainless Steel (2020, Materials)",
      "url": "https://shizuoka.repo.nii.ac.jp/record/12251/files/200327001.pdf",
      "source": "Materials (기관 리포지터리)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "스테인리스강·AOD 저탄소 정련",
-   "summary": "L강 제조를 가능하게 한 저 PCO 탈탄 정련.",
-   "links": [
-    {
-     "title": "Wikipedia — Stainless steel",
-     "url": "https://en.wikipedia.org/wiki/Stainless_steel",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    },
-    {
-     "title": "Wikipedia — Argon oxygen decarburization",
-     "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "옥살산 에칭과 입계 성격별 예민화 비교"
     }
    ]
   }
  ],
  "pitfalls": "원인(예민화 기구)을 그림으로 먼저 보여야 대책표가 설득력을 갖는다. 스테인리스 분류 → 124-1-1, 오스테나이트계 일반 → 106-1-4 답안 참고.",
- "review_notes": "예민화 온도 범위, 용체화 온도, Ti·Nb 첨가 비율(5×C, 10×C)과 시험법 명칭(ASTM A262 Practice)을 교재로 확인할 것.",
  "books": "실전 금속재료 기술사"
 }

@@ -1,0 +1,55 @@
+{
+ "id": "118-1-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "'정장입·역장입' 대신 C→O, O→C 순서로 표기",
+   "v": "fix",
+   "was": "정장입(C→O), 역장입(O→C)로 단정",
+   "why": "광석→코크스를 기본으로 두고 그 반대를 'reversed sequence'라 부른 자료가 있어 명칭이 반대일 수 있음",
+   "url": "https://patents.google.com/patent/US4143777A/en",
+   "src": "US4143777A — Blast furnace charging device"
+  },
+  {
+   "claim": "코크스를 먼저 넣으면 코크스는 주변, 광석은 중심으로 간다",
+   "v": "ok",
+   "why": "순서를 뒤집어 광석을 중심, 코크스를 주변에 보낸다고 설명됨",
+   "url": "https://patents.google.com/patent/US4143777A/en",
+   "src": "US4143777A — Blast furnace charging device"
+  },
+  {
+   "claim": "광석 선장입이 과하면 가스 이용률이 떨어진다",
+   "v": "fix",
+   "was": "역장입 → 가스 이용률↑",
+   "why": "벽 쪽 광석층을 두껍게 한 중심류형 조업의 ηCO가 46.2%로 가장 낮았음",
+   "url": "https://patents.google.com/patent/GB2077298A/en",
+   "src": "GB2077298A — Control of blast furnace charging (장입 패턴별 조업 실적표 포함)"
+  },
+  {
+   "claim": "벽 쪽 코크스가 적으면 노벽 보호, 많으면 부착물 방지",
+   "v": "ok",
+   "why": "두 목표 분포가 같은 이유로 제시됨",
+   "url": "https://www.cmms.agh.edu.pl/public_repo/2013_1_0417.pdf",
+   "src": "Evolution of charging programs for optimal burden distribution in the blast furnace (2013, Computer Methods in Materials Science)"
+  },
+  {
+   "claim": "광석이 떨어지면 코크스층이 중심 쪽으로 밀린다",
+   "v": "ok",
+   "why": "광석을 코크스층에 쌓으면 코크스가 중심으로 흘러간다고 나옴",
+   "url": "https://patents.google.com/patent/GB2077298A/en",
+   "src": "GB2077298A — Control of blast furnace charging (장입 패턴별 조업 실적표 포함)"
+  },
+  {
+   "claim": "장입순서·아머 노치·슈트 각도·장입량·스톡라인이 분포 인자",
+   "v": "ok",
+   "why": "분포 결정 인자 목록과 일치",
+   "url": "https://patents.google.com/patent/GB2077298A/en",
+   "src": "GB2077298A — Control of blast furnace charging (장입 패턴별 조업 실적표 포함)"
+  },
+  {
+   "claim": "두 순서의 비율 조정이 '가장 간단한' 수단",
+   "v": "open",
+   "why": "비교 근거를 찾지 못함 — 교재 대조"
+  }
+ ]
+}

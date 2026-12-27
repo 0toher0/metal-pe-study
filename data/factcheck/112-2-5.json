@@ -1,0 +1,67 @@
+{
+ "id": "112-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Fe–FeS 공정 온도는 약 988℃",
+   "v": "ok",
+   "why": "상태도를 인용해 988℃로 명시",
+   "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/76359/ISIJ%20Int.%2049(12)_%201938-1944.pdf",
+   "src": "The Effect of S and Mn on the High-temperature Oxidation and Scale Spallation Behavior of Low-carbon Steels — Fe–FeS 공정 988℃ (2009, ISIJ International 49권 12호, 무료 PDF)"
+  },
+  {
+   "claim": "산소가 함께 있으면 삼원 공정 온도는 약 910℃",
+   "v": "fix",
+   "why": "Fe–FeO–FeS 삼원 공정 910℃로 확인",
+   "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/76359/ISIJ%20Int.%2049(12)_%201938-1944.pdf",
+   "src": "The Effect of S and Mn on the High-temperature Oxidation and Scale Spallation Behavior of Low-carbon Steels — Fe–FeS 공정 988℃ (2009, ISIJ International 49권 12호, 무료 PDF)",
+   "was": "약 900℃대로 모호하게 표기"
+  },
+  {
+   "claim": "MnS 융점 약 1610℃, FeS 융점 약 1190℃",
+   "v": "ok",
+   "why": "MnS 1610℃, FeS 1194℃로 확인(FeS는 별도 문서)",
+   "url": "https://en.wikipedia.org/wiki/Manganese(II)_sulfide",
+   "src": "Wikipedia — Manganese(II) sulfide"
+  },
+  {
+   "claim": "MnS 화학양론 Mn/S는 약 1.71",
+   "v": "ok",
+   "why": "원자량 비",
+   "calc": "54.94/32.06=1.714"
+  },
+  {
+   "claim": "Mn/S 약 20 이상으로 관리",
+   "v": "ok",
+   "why": "20 미만에서 입계 파괴 취화, 50 초과에서 억제로 보고",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/27/6/27_6_506/_pdf",
+   "src": "Influence of manganese and sulfur on hot ductility of carbon steels at high strain rate (1987, Transactions of the ISIJ, 무료 PDF)"
+  },
+  {
+   "claim": "압연 중 표면 균열·귀 터짐이 S와 관련된다",
+   "v": "ok",
+   "why": "열간 조압연에서 표면·에지 균열이 생길 수 있고 S 증가가 열간연성을 낮춤",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/9/49_9_1424/_pdf",
+   "src": "Hot Ductility of Sulfur-containing Low Manganese Mild Steels at High Strain Rate (2009, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "MnS는 응고 말기 수지상 사이에서 생기고 압연 때 길게 늘어난다",
+   "v": "ok",
+   "why": "Mn·S 농화와 연신 개재물의 피해를 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture29/29_5.htm",
+   "src": "NPTEL 제강 강의 29강 — Sulphide shape control (IIT Kanpur)"
+  },
+  {
+   "claim": "연신 MnS는 HIC 기점이 되고 Ca 처리로 구상화한다",
+   "v": "ok",
+   "why": "MnS 선단의 수소 집적과 Ca에 의한 구상화를 확인",
+   "url": "https://patents.google.com/patent/US11578376B2/en",
+   "src": "US11578376B2 — 내HIC 압력용기용 강 (2023, 특허)"
+  },
+  {
+   "claim": "실조업 Mn/S 관리 기준값",
+   "v": "open",
+   "why": "문헌마다 6 이상, 20 이상 등으로 다르고 강종별 현장 기준은 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

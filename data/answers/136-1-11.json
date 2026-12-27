@@ -2,8 +2,8 @@
  "id": "136-1-11",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 종류와 화학적 특성",
-   "body": "| 광석 | 화학식 | 이론 Fe(%) | 특징 |\n|---|---|---|---|\n| 적철광(hematite) | Fe2O3 | 약 70.0 | 주력 광석, 피환원성 양호 |\n| 자철광(magnetite) | Fe3O4 | 약 72.4 | 치밀·피환원성 낮음, 자력선별·펠렛 원료(산화 발열) |\n| 갈철광(goethite·limonite) | FeOOH(·nH2O) | 약 63 이하 | 결정수 함유 → 가열 시 다공질, 소결 수분·열 부담 |\n| 능철광(siderite) | FeCO3 | 약 48.2 | 탄산염 → 하소 필요 |\n\n- 환원 경로(고로): Fe2O3 → Fe3O4 → FeO → Fe (CO·H2 환원, 약 570℃ 이상 기준)\n  예) Fe2O3 + 3CO → 2Fe + 3CO2\n- 열분해: 2FeOOH → Fe2O3 + H2O , FeCO3 → FeO + CO2"
+   "body": "| 광석 | 화학식 | 이론 Fe(%) | 특징 |\n|---|---|---|---|\n| 적철광(hematite) | Fe2O3 | 약 70.0 | 주력 광석, 피환원성 양호 |\n| 자철광(magnetite) | Fe3O4 | 약 72.4 | 치밀·피환원성 낮음, 자력선별·펠렛 원료(산화 발열) |\n| 갈철광(goethite·limonite) | FeOOH(·nH2O) | 약 63 이하(n=1이면 약 52) | 결정수 함유 → 탈수 후 다공질로 환원 쉬움, 열균열·분 발생 많음 |\n| 능철광(siderite) | FeCO3 | 약 48.2 | 탄산염 → 하소 필요 |\n\n- 환원 경로(고로): Fe2O3 → Fe3O4 → FeO → Fe (CO·H2 환원, 약 570℃ 이상 기준)\n  예) Fe2O3 + 3CO → 2Fe + 3CO2\n- 열분해: 2FeOOH → Fe2O3 + H2O , FeCO3 → FeO + CO2"
   },
   {
    "h": "3. 물리·야금적 특성",
-   "body": "| 특성 | 내용 | 요구 방향 |\n|---|---|---|\n| 품위(T.Fe) | 철 함유율 | 높을수록 슬래그량·연료비↓ |\n| 맥석 | SiO2·Al2O3·MgO 등 | 적을수록 유리, Al2O3 과다 시 슬래그 점성↑ |\n| 유해원소 | P·S·알칼리(K·Na)·Zn·Ti·Cu 등 | 낮을수록 유리(P는 제강 부담, 알칼리·Zn은 노내 순환) |\n| 피환원성 | 환원 용이성(기공률·광물 조성) | 높을수록 간접환원↑, 연료비↓ |\n| 강도·입도 | 낙하·환원 분화(RDI), 괴광 약 10~30 mm 수준 | 분화 적고 입도 균일 → 통기 확보 |\n| 열적 성질 | 열균열(decrepitation), 결정수·LOI | 낮을수록 유리 |"
+   "body": "| 특성 | 내용 | 요구 방향 |\n|---|---|---|\n| 품위(T.Fe) | 철 함유율 | 높을수록 슬래그량·연료비↓ |\n| 맥석 | SiO2·Al2O3·MgO 등 | 적을수록 유리, Al2O3 과다 시 슬래그 점성↑ |\n| 유해원소 | P·S·알칼리(K·Na)·Zn·Ti·Cu 등 | 낮을수록 유리(P는 제강 부담, 알칼리·Zn은 노내 순환) |\n| 피환원성 | 환원 용이성(기공률·광물 조성) | 높을수록 간접환원↑, 연료비↓ |\n| 강도·입도 | 낙하·환원 분화(RDI), 괴광은 +10 mm 위주로 −5 mm 분을 최소화(통상 약 10~30 mm) | 분화 적고 입도 균일 → 통기 확보 |\n| 열적 성질 | 열균열(decrepitation), 결정수·LOI | 낮을수록 유리 |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -50,27 +50,36 @@
  ],
  "theories": [
   {
-   "name": "철광석의 종류",
-   "summary": "적철광·자철광·갈철광·능철광의 화학식·철 함량과 주요 광상.",
+   "name": "철광석의 종류와 이론 철 함량",
+   "summary": "철광석은 결합 형태에 따라 적철광·자철광·갈철광·능철광으로 나뉜다. 화학식이 정해지면 이론 철 함량이 계산되고, 치밀함·결정수·탄산염 여부가 환원성과 사전처리 방법을 결정한다.",
    "links": [
+    {
+     "title": "Iron Ores (IspatGuru)",
+     "url": "https://www.ispatguru.com/iron-ores-4/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "4대 철광석의 화학식·이론 Fe%·조직과 환원성 비교"
+    },
     {
      "title": "Wikipedia — Iron ore",
      "url": "https://en.wikipedia.org/wiki/Iron_ore",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    },
-    {
-     "title": "Wikipedia — Hematite",
-     "url": "https://en.wikipedia.org/wiki/Hematite",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "광물별 철 함량, 고품위광과 불순물(인·알루미나·수분) 설명"
     }
    ]
   },
   {
-   "name": "저품위 광석의 환원 거동",
-   "summary": "저품위 철광석의 고로 조건 환원 거동 — 피환원성 특성 이해.",
+   "name": "괴광의 야금적 성질",
+   "summary": "괴광은 열균열, 저온 환원분화, 피환원성으로 평가한다. 침철광이 많을수록 열균열이 나빠지고, 고온에서 열린 기공이 많을수록 환원이 잘 된다.",
    "links": [
+    {
+     "title": "Study of Mineralogy and Metallurgical Properties of Lump Ores (2022, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/12/11/1805",
+     "source": "MDPI Metals (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "괴광 3종의 열균열·환원분화·피환원성 시험 결과와 광물 조성의 관계"
+    },
     {
      "title": "Reduction Behavior of Low Grade Iron Ore at Reducing Conditions Simulating Different Zones of Blast Furnace (2019, Materials Research)",
      "url": "http://www.scielo.br/pdf/mr/v22n4/1516-1439-mr-22-04-e20180891.pdf",
@@ -80,19 +89,20 @@
    ]
   },
   {
-   "name": "고로 원료로서의 역할",
-   "summary": "고로 장입 원료 구성과 광석 품질이 조업에 주는 영향.",
+   "name": "고로에서의 단계 환원",
+   "summary": "산화철은 헤마타이트, 마그네타이트, 뷔스타이트, 철의 순서로 환원된다. 약 570℃ 아래에서는 뷔스타이트가 불안정해 이 단계가 생략된다.",
    "links": [
     {
-     "title": "위키백과: Blast furnace",
-     "url": "https://en.wikipedia.org/wiki/Blast_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+     "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "단계 환원식과 570℃ 기준, 간접환원 설명"
     }
    ]
   }
  ],
  "pitfalls": "'특성'은 종류 나열로 끝내지 말고 화학적·물리적·야금적(피환원성) 특성으로 나눠 쓸 것. 구비조건 → 115-1-12, 종류·구비조건 25점 → 133-3-2 답안 참고.",
  "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
- "review_notes": "갈철광의 이론 Fe 함량(결정수 양에 따라 다름)과 괴광 적정 입도 범위는 교재(제철공학 원료 장)와 대조할 것."
+ "review_notes": "괴광 적정 입도(약 10~30 mm)는 공개 자료에서 같은 범위를 직접 확인하지 못했으므로 교재(제철공학 원료 장)와 대조할 것."
 }

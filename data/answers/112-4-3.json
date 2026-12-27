@@ -2,8 +2,8 @@
  "id": "112-4-3",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,15 +37,15 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 위치(개략)**\n```\n 높이\n 샤프트     ░░░░░░░░░░░░       ← 괴상대(고체 층상)\n 벨리        ╱‾‾‾‾‾‾‾╲         ← 용융대(연화·융착→용융), 약 1100~1450℃\n 보시      ╱ · · · · · ╲       ← 적하대(코크스 충전층), 중심부 = 노심\n 풍구 ══► (   )      (   ) ◄══  ← 연소대(레이스웨이), 약 2000℃ 이상\n 노상      ~~~~~~~~~~~~~       ← 슬래그 / 용선\n```\n**(2) 연소대 반응**\n- C + O2 = CO2  (강한 발열, 풍구 입구 쪽)\n- CO2 + C = 2CO  (흡열, 코크스 과잉으로 즉시 진행 — Boudouard)\n- 종합: 2C + O2 = 2CO  (발열) / 습분: H2O + C = CO + H2 (흡열)\n- 결과: 연소대를 나온 보시 가스는 CO·N2(+H2)로 CO2가 거의 없는 강환원성 가스\n\n**(3) 이론연소온도(RAFT)**\n- 송풍 현열 + 코크스 연소열 − 습분·연료 분해열 → 연소 가스 가열에 쓰인다고 본 단열 화염온도, 통상 약 2100~2300℃ 수준으로 관리"
+   "body": "**(1) 위치(개략)**\n```\n 높이\n 샤프트     ░░░░░░░░░░░░       ← 괴상대(고체 층상)\n 벨리        ╱‾‾‾‾‾‾‾╲         ← 용융대(연화·융착→용융), 약 1100~1450℃\n 보시      ╱ · · · · · ╲       ← 적하대(코크스 충전층), 중심부 = 노심\n 풍구 ══► (   )      (   ) ◄══  ← 연소대(레이스웨이), 약 2000℃ 이상\n 노상      ~~~~~~~~~~~~~       ← 슬래그 / 용선\n```\n**(2) 연소대 반응**\n- C + O2 = CO2  (강한 발열, 풍구 입구 쪽)\n- CO2 + C = 2CO  (흡열, 코크스 과잉으로 즉시 진행 — Boudouard)\n- 종합: 2C + O2 = 2CO  (발열) / 습분: H2O + C = CO + H2 (흡열)\n- 결과: 연소대를 나온 보시 가스는 CO·N2(+H2)로 CO2가 거의 없는 강환원성 가스\n\n**(3) 이론연소온도(RAFT)**\n- 송풍 현열 + 코크스 연소열 − 습분·연료 분해열 → 연소 가스 가열에 쓰인다고 본 단열 화염온도, 흔히 약 2100~2300℃로 관리(계산 방식·노마다 다름, 교재 확인 필요)"
   },
   {
    "h": "3. 본론 ① 용융대의 반응 위치와 현상",
-   "body": "- **위치**: 벨리~보시 상부, 역V형 융착대 하면에서 적하대 상부까지(중심부가 높고 노벽 쪽이 낮음)\n- **연화·융착**: 환원된 금속철 + FeO 고함유 저융점 1차 슬래그로 광석이 연화·융착 → 통기성 낮은 층, 가스는 코크스 슬릿으로 통과\n- **용융·적하**: 약 1400℃ 전후에서 금속철·슬래그가 용융해 코크스층 사이로 적하\n- **직접환원**: FeO + C = Fe + CO (강한 흡열) — 1차 슬래그 중 FeO가 코크스와 반응해 감소\n- **침탄**: 금속철이 코크스·CO와 접촉해 C 흡수(3Fe + C = Fe3C, 2CO = [C] + CO2) → 융점 저하로 용융 촉진\n- **슬래그 형성**: FeO가 줄고 CaO·SiO2·Al2O3·MgO가 녹아들며 염기도가 높아짐\n- **영향**: 용융대가 낮고 두꺼우면 통기저항↑·직접환원↑(연료비↑), 높고 얇으면 통기 양호"
+   "body": "- **위치**: 벨리~보시 상부, 역V형 융착대 하면에서 적하대 상부까지(중심부가 높고 노벽 쪽이 낮음)\n- **연화·융착**: 환원된 금속철 + FeO 고함유 저융점 1차 슬래그로 광석이 연화·융착 → 통기성 낮은 층, 가스는 코크스 슬릿으로 통과\n- **용융·적하**: 약 1400~1450℃에서 금속철·슬래그가 용융해 코크스층 사이로 적하\n- **직접환원**: FeO + C = Fe + CO (강한 흡열) — 1차 슬래그 중 FeO가 코크스와 반응해 감소\n- **침탄**: 금속철이 코크스·CO와 접촉해 C 흡수(3Fe + C = Fe3C, 2CO = [C] + CO2) → 융점 저하로 용융 촉진\n- **슬래그 형성**: FeO가 주 용제인 1차 슬래그가 먼저 생기고, FeO가 환원되어 줄면서 CaO·SiO2·Al2O3·MgO 중심의 슬래그로 바뀜\n- **영향**: 용융대가 낮고 두꺼우면 통기저항↑·직접환원↑(연료비↑), 높고 얇으면 통기 양호"
   },
   {
    "h": "3. 본론 ② 연소대의 반응 위치와 현상",
-   "body": "- **위치**: 각 풍구 앞 수평 방향으로 형성된 공동(깊이 대략 1~2m 전후) — 노주변 환상으로 분포, 그 안쪽은 노심(deadman)\n- **코크스 연소**: 열풍(통상 약 1100~1250℃)·산소가 코크스를 고속 순환시키며 연소 → 2000℃ 이상 고온\n- **환원가스 생성**: CO2 → CO 전환으로 CO 풍부 가스 생성, 습분·취입 연료로 H2 추가\n- **장입물 하강 공간 형성**: 코크스가 소비되어 생긴 공간으로 위 장입물이 하강 → 고로 연속 조업의 원동력\n- **취입 연료 연소**: 미분탄(PCI)·가스 연료가 여기서 연소 → 코크스 대체\n- **부수 현상**: 회분 SiO2 → SiO(g) 생성(용선 Si의 근원), 알칼리 기화·순환, 코크스 세립화\n- **가스 분배**: 레이스웨이 깊이가 중심부 가스 흐름 강도를 좌우\n\n**(두 구간 비교)**\n\n| 항목 | 용융대 | 연소대 |\n|---|---|---|\n| 위치 | 벨리~보시(융착대 하면~적하대 상부) | 풍구 앞 레이스웨이 |\n| 온도(대략) | 약 1100~1450℃ | 약 2000℃ 이상 |\n| 주 반응 | 연화·융착, 직접환원, 침탄, 슬래그 생성 | C 연소, CO2 + C = 2CO, H2O + C |\n| 열 수지 | 흡열(열 소비) | 발열(열 공급) |\n| 역할 | 장입물 → 용철·슬래그 | 열·환원가스 공급, 하강 공간 형성 |\n\n**(RAFT 영향 인자)**\n\n| 인자 | RAFT | 비고 |\n|---|---|---|\n| 송풍온도↑ | ↑ | 현열 증가 |\n| 산소부화↑ | ↑ | N2 감소로 가스량↓ |\n| 습분↑ | ↓ | H2O + C 흡열 |\n| PCI 취입량↑ | ↓ | 휘발분 분해·가열 열 소비 → 산소부화로 보상 |"
+   "body": "- **위치**: 각 풍구 앞 수평 방향으로 형성된 공동(깊이 대략 1~2m 전후) — 노주변 환상으로 분포, 그 안쪽은 노심(deadman)\n- **코크스 연소**: 열풍(통상 약 1000~1300℃)·산소가 코크스를 고속 순환시키며 연소 → 2000℃ 이상 고온\n- **환원가스 생성**: CO2 → CO 전환으로 CO 풍부 가스 생성, 습분·취입 연료로 H2 추가\n- **장입물 하강 공간 형성**: 코크스가 소비되어 생긴 공간으로 위 장입물이 하강 → 고로 연속 조업의 원동력\n- **취입 연료 연소**: 미분탄(PCI)·가스 연료가 여기서 연소 → 코크스 대체\n- **부수 현상**: 회분 SiO2 → SiO(g) 생성(용선 Si의 근원), 알칼리 기화·순환, 코크스 세립화\n- **가스 분배**: 레이스웨이 깊이가 중심부 가스 흐름 강도를 좌우\n\n**(두 구간 비교)**\n\n| 항목 | 용융대 | 연소대 |\n|---|---|---|\n| 위치 | 벨리~보시(융착대 하면~적하대 상부) | 풍구 앞 레이스웨이 |\n| 온도(대략) | 약 1100~1450℃ | 약 2000℃ 이상 |\n| 주 반응 | 연화·융착, 직접환원, 침탄, 슬래그 생성 | C 연소, CO2 + C = 2CO, H2O + C |\n| 열 수지 | 흡열(열 소비) | 발열(열 공급) |\n| 역할 | 장입물 → 용철·슬래그 | 열·환원가스 공급, 하강 공간 형성 |\n\n**(RAFT 영향 인자)**\n\n| 인자 | RAFT | 비고 |\n|---|---|---|\n| 송풍온도↑ | ↑ | 현열 증가 |\n| 산소부화↑ | ↑ | N2 감소로 가스량↓ |\n| 습분↑ | ↓ | H2O + C 흡열 |\n| PCI 취입량↑ | ↓ | 휘발분 분해·가열 열 소비 → 산소부화로 보상 |"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,21 +67,50 @@
  ],
  "theories": [
   {
-   "name": "레이스웨이 수송 현상",
-   "summary": "PCI 유무에 따른 레이스웨이 주변 가스·열 수송 시뮬레이션.",
+   "name": "레이스웨이와 연소대",
+   "summary": "풍구 앞에서 고속 열풍이 코크스를 태우며 만드는 공동이다. 산소가 먼저 CO2를 만들고 과잉 코크스가 이를 CO로 바꾼다. 깊이는 보통 1~2 m, 온도는 2,000℃를 넘는다.",
    "links": [
     {
-     "title": "Simulation of Transport Phenomena around the Raceway Zone in the Blast Furnace with and without Pulverized Coal Injection (1993, ISIJ International, 무료 PDF)",
+     "title": "Simulation of Transport Phenomena around the Raceway Zone in the Blast Furnace with and without Pulverized Coal Injection (1993, ISIJ International)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/33/6/33_6_646/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "미분탄 유무에 따른 레이스웨이·코크스층 온도 분포 계산"
+    },
+    {
+     "title": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)",
+     "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "융착대 온도, 레이스웨이 깊이·온도, 노심의 설명"
+    },
+    {
+     "title": "BF Coke and its Role in Blast Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "고로 하부에서 코크스의 통기·지지 역할과 레이스웨이"
     }
    ]
   },
   {
-   "name": "층상 융착대 모델",
-   "summary": "광석·코크스 층상 융착대에서의 가스 흐름 모델.",
+   "name": "융착대(용융대)의 구조와 온도",
+   "summary": "광석이 약 1100℃부터 연화·융착하고 1400~1450℃에서 녹아 떨어지는 영역이다. 융착층은 가스가 지나기 어렵고, 사이의 코크스층이 가스 통로가 된다.",
    "links": [
+    {
+     "title": "Calculation of Coke Layers Situation in the Cohesive Zone of Blast Furnace (2021, Materials)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795097",
+     "source": "PMC (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "융착층은 가스가 못 지나고 코크스 슬릿만 통로가 되는 구조"
+    },
+    {
+     "title": "Understanding Ironmaking in Blast Furnace and Dissection studies in Japan (IspatGuru)",
+     "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "고로 해체조사로 본 층상 구조, 융착대 형상(역V·W)과 온도"
+    },
     {
      "title": "Modeling of Blast Furnace with Layered Cohesive Zone (2010, Metallurgical and Materials Transactions B)",
      "url": "https://link.springer.com/content/pdf/10.1007/s11663-009-9327-y.pdf",
@@ -91,25 +120,47 @@
    ]
   },
   {
-   "name": "열풍과 Boudouard 반응",
-   "summary": "열풍 송풍의 의의와 CO2 + C = 2CO 흡열 반응.",
+   "name": "이론연소온도(RAFT)",
+   "summary": "레이스웨이 열수지로 계산한 단열 화염온도다. 송풍온도와 산소부화를 올리면 오르고, 습분과 미분탄을 늘리면 내려간다.",
    "links": [
     {
-     "title": "Wikipedia — Hot blast",
-     "url": "https://en.wikipedia.org/wiki/Hot_blast",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Understanding Pulverized Coal Injection in Blast Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "RAFT의 뜻과 송풍온도·산소·습분·미분탄의 영향"
     },
     {
-     "title": "Wikipedia — Boudouard reaction",
-     "url": "https://en.wikipedia.org/wiki/Boudouard_reaction",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Technologies for Improving Blast Furnace Operating Performance (IspatGuru)",
+     "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "송풍온도·산소부화·연료 취입의 효과"
+    }
+   ]
+  },
+  {
+   "name": "슬래그와 용선 성분의 형성",
+   "summary": "융착대의 1차 슬래그는 FeO가 많다. 내려오며 FeO가 환원되어 줄고 코크스 회분을 흡수해 최종 슬래그가 된다. Si는 주로 SiO 가스를 거쳐 용철로 들어간다.",
+   "links": [
+    {
+     "title": "Slag and its Role in Blast Furnace Ironmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/slag-and-its-role-in-blast-furnace-ironmaking/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "융착대·적하대·풍구·노상에서 달라지는 네 가지 슬래그"
+    },
+    {
+     "title": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+     "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "고로 환원 반응식·반응열, 570℃ 경계, 탄소 석출과 슬래그 형성 설명"
     }
    ]
   }
  ],
  "pitfalls": "'반응 위치'를 묻기 때문에 단면 그림에 두 구간을 표시하고 높이(벨리·보시·풍구)를 명시해야 한다. 용융대를 연소대와 섞어 쓰지 말 것. 같은 주제 → 133-2-2(4구간), 100-4-3(적하대·연소대 기능), 124-2-2(괴상대·융착대) 답안 참고.",
  "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
- "review_notes": "교재의 '용융대' 정의 범위(융착대와 동일 취급 여부), 레이스웨이 깊이·RAFT 관리 범위·열풍 온도 수치를 교재로 대조할 것."
+ "review_notes": "교재의 '용융대' 정의 범위(융착대와 동일 취급 여부)와 RAFT 관리 범위를 교재로 대조할 것."
 }

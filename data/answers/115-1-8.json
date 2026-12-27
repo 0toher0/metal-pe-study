@@ -2,8 +2,8 @@
  "id": "115-1-8",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -25,7 +25,7 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "전기로 산소부화 작업이란 아크 전기 에너지에 더해 **산소 랜스·산소-연료(oxy-fuel) 버너·후연소용 산소**를 노 내에 공급하여, 산화 반응열(화학 에너지)과 산화정련 효과를 함께 이용하는 조업이다.\n- 현대 전기로는 투입 에너지의 상당 부분을 산소·탄소에서 얻어, 전력 원단위와 용해 시간을 줄이는 것이 일반적이다."
+   "body": "전기로 산소부화 작업이란 아크 전기 에너지에 더해 **산소 랜스·산소-연료(oxy-fuel) 버너·후연소용 산소**를 노 내에 공급하여, 산화 반응열(화학 에너지)과 산화정련 효과를 함께 이용하는 조업이다.\n- 현대 전기로는 투입 에너지의 상당 부분(화학반응 기여 최대 약 40%)을 산소·탄소에서 얻어, 전력 원단위와 용해 시간을 줄이는 것이 일반적이다."
   },
   {
    "h": "2. 원리",
@@ -33,7 +33,7 @@
   },
   {
    "h": "3. 주요 목적",
-   "body": "| 목적 | 내용 |\n|---|---|\n| ① 용해 촉진 | 산소 랜스로 스크랩 절단·국부 용해, 버너로 노벽 쪽 냉점(cold spot) 해소 |\n| ② 전력 원단위 절감 | C·Si·Fe 산화열, CO 후연소열을 보조 에너지로 이용 → kWh/t 감소 |\n| ③ 산화정련 | 탈탄(목표 [C] 조정), 탈인·탈Si·탈Mn(FeO 생성 슬래그) |\n| ④ 폼슬래그 형성 | 탄재 취입 + 산소 → CO 기포로 슬래그 발포 → 아크 차폐, 열효율↑, 노벽·천정 보호, 소음 저감 |\n| ⑤ 생산성 향상 | 통전 시간(power-on time)·tap-to-tap 단축 |\n| ⑥ 탈가스 보조 | CO 기포 발생(탄소 비등)으로 [H]·[N] 제거 촉진 |"
+   "body": "| 목적 | 내용 |\n|---|---|\n| ① 용해 촉진 | 산소 랜스로 스크랩 절단·국부 용해, 버너로 노벽 쪽 냉점(cold spot) 해소 |\n| ② 전력 원단위 절감 | C·Si·Fe 산화열, CO 후연소열을 보조 에너지로 이용 → kWh/t 감소 |\n| ③ 산화정련 | 탈탄(목표 [C] 조정), 탈인·탈Si·탈Mn(FeO 생성 슬래그) |\n| ④ 폼슬래그 형성 | 탄재 취입 + 산소 → CO 기포로 슬래그 발포 → 아크 차폐, 열효율↑, 노벽·천정 보호, 소음 저감 |\n| ⑤ 생산성 향상 | 통전 시간(power-on time)·tap-to-tap 단축(약 3~6분 단축 사례) |\n| ⑥ 탈가스 보조 | CO 기포 발생(탄소 비등)으로 [H]·[N] 제거 촉진 |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -50,43 +50,59 @@
  ],
  "theories": [
   {
-   "name": "아크 전기로 개요",
-   "summary": "흑연전극-스크랩 사이 아크로 용해, 산소 랜스·버너·폼슬래그 등 현대 전기로 조업 요소.",
+   "name": "전기로 산소부화의 목적",
+   "summary": "측벽 산소-연료 버너로 냉점을 녹이고, 용탕이 생기면 산소를 불어 탄소·규소·망가니즈·인을 산화시킨다. 이때 나오는 열이 전기를 대신해 용해가 빨라지고 제강시간이 줄어든다.",
    "links": [
     {
-     "title": "Wikipedia — Electric arc furnace",
-     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies (TERI, 무료 PDF)",
+     "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+     "source": "TERI (에너지자원연구소)",
+     "verified": "2026-12-27",
+     "why": "전기로 산소부화(버너·산소 취입)의 정의와 효과, 사이클 단축"
+    },
+    {
+     "title": "Improvement of Energy Efficiency and Productivity in an EAF through the Modification of Side-Wall Injector Systems (2020, Processes)",
+     "url": "https://www.mdpi.com/2227-9717/8/10/1202",
+     "source": "MDPI",
+     "verified": "2026-12-27",
+     "why": "측벽 버너·랜스 개조로 냉점 해소와 제강시간 단축"
     }
    ]
   },
   {
-   "name": "산소-연료 연소",
-   "summary": "공기 대신 산소로 연료를 연소 — 전기로 버너가 냉점 해소에 쓰는 원리.",
+   "name": "화학에너지와 후연소",
+   "summary": "탄소·철·규소의 산화열과 CO가 CO2로 타는 후연소열이 전기에너지를 보탠다. 전체 에너지에서 화학반응이 차지하는 몫은 최대 약 40%까지 커진다.",
    "links": [
     {
-     "title": "Wikipedia — Oxy-fuel combustion process",
-     "url": "https://en.wikipedia.org/wiki/Oxy-fuel_combustion_process",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Modeling and Validation of an Electric Arc Furnace: Part 2, Thermo-chemistry (2012, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/3/52_3_413/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "화학반응 에너지 비중, CO 후연소 모델"
+    },
+    {
+     "title": "Steelmaking in Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "산소 취입에 따른 탈탄·FeO 생성·후연소·가스 제거"
     }
    ]
   },
   {
-   "name": "산화정련(탈탄)",
-   "summary": "산소 취입 탈탄 반응 [C]+½O2=CO — 전로와 같은 원리로 전기로 산화기에 적용.",
+   "name": "폼슬래그 형성",
+   "summary": "산소와 탄재를 함께 넣으면 CO 기포가 슬래그를 부풀려 아크를 덮는다. 열효율이 오르고 노벽이 보호된다.",
    "links": [
     {
-     "title": "Wikipedia — Basic oxygen steelmaking",
-     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Foaming of Slag in Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "CO 발생과 포밍의 이점"
     }
    ]
   }
  ],
  "pitfalls": "고로의 '산소부화 송풍'(풍량 중 O2 농도 증가)과 혼동하지 말 것 — 여기서는 전기로의 산소 취입·버너 조업 목적이다. 목적을 번호 매겨 4~6개 표로 제시.",
- "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "고로 산소부화송풍과 구분되는 '전기로 산소부화 작업'의 교재 정의 범위(랜스·버너·후연소 포함 여부)는 교재에서 확인 필요."
+ "books": "제강기능장 / 제철제강공학(양훈영)"
 }

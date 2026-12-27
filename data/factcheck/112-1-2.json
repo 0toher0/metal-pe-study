@@ -1,0 +1,63 @@
+{
+ "id": "112-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "r* = 2γ/ΔGv, ΔG* = 16πγ³/(3ΔGv²)",
+   "v": "ok",
+   "why": "과냉이 커지면 둘 다 작아짐",
+   "url": "https://en.wikipedia.org/wiki/Classical_nucleation_theory",
+   "src": "Wikipedia — Classical nucleation theory"
+  },
+  {
+   "claim": "접촉각이 작을수록 불균질 핵생성 장벽이 낮다",
+   "v": "ok",
+   "why": "f(θ)에 값을 넣어 확인",
+   "url": "https://en.wikipedia.org/wiki/Classical_nucleation_theory",
+   "src": "Wikipedia — Classical nucleation theory",
+   "calc": "f(30°)=0.013, f(90°)=0.5, f(180°)=1"
+  },
+  {
+   "claim": "온도구배가 액상선 기울기보다 완만하면 평활계면이 무너진다",
+   "v": "ok",
+   "why": "조성적 과냉 조건으로 설명됨",
+   "url": "https://www.doitpoms.ac.uk/tlplib/solidification_alloys/printall.php",
+   "src": "Solidification of Alloys (DoITPoMS)"
+  },
+  {
+   "claim": "온도구배가 낮고 성장속도가 빠르면 등축정이 유리하다",
+   "v": "ok",
+   "why": "Hunt 모델과 비교해 설명됨",
+   "url": "https://www.mdpi.com/2073-4352/14/7/638",
+   "src": "Effect of Solid/Liquid and Eutectic Front Velocities on Microstructure Evolution in Al-20%Cu Alloys (2024, Crystals)"
+  },
+  {
+   "claim": "결정립 형태는 온도구배·성장속도·핵 공급이 정한다",
+   "v": "fix",
+   "was": "크기와 형태 모두 N/G 비로 결정된다고 씀",
+   "why": "주상정·등축정 천이는 G·V 조건으로 정해짐",
+   "url": "https://www.mdpi.com/2073-4352/14/7/638",
+   "src": "Effect of Solid/Liquid and Eutectic Front Velocities on Microstructure Evolution in Al-20%Cu Alloys (2024, Crystals)"
+  },
+  {
+   "claim": "EMS는 등축정률을 높이지만 지나치면 역효과가 난다",
+   "v": "fix",
+   "was": "EMS로 등축정율을 높인다고만 씀",
+   "why": "등축정률 9.7→30.3%, 전류는 150 A가 최적으로 보고",
+   "url": "https://www.mdpi.com/1996-1944/17/11/2721",
+   "src": "Numerical Simulation of Segregation in Slabs under Different Secondary Cooling Electromagnetic Stirring Modes (2024, Materials)"
+  },
+  {
+   "claim": "Al은 Ti-B, 주철은 Fe-Si로 접종한다",
+   "v": "ok",
+   "why": "접종제 예로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Grain_refinement",
+   "src": "Wikipedia — Grain refinement"
+  },
+  {
+   "claim": "N·G를 과냉도에 대해 그린 Tammann 곡선",
+   "v": "open",
+   "why": "곡선을 직접 보여 주는 공개 출처를 못 찾음 — 교재 대조 필요"
+  }
+ ]
+}

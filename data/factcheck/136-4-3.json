@@ -1,0 +1,78 @@
+{
+ "id": "136-4-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "log([ppm H]/√P_H2) = −1900/T + 2.423",
+   "v": "ok",
+   "why": "액상 철의 수소 평형식으로 같은 식이 제시됨",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "1600℃·1 atm에서 H 약 25 ppm",
+   "v": "ok",
+   "why": "위 식에 1873 K 대입",
+   "calc": "−1900/1873 + 2.423 = 1.4086 → 10^1.4086 = 25.6 ppm"
+  },
+  {
+   "claim": "1600℃·1 atm에서 N 약 0.044%",
+   "v": "ok",
+   "why": "액상 철의 최대 질소 용해도 약 450 ppm과 일치",
+   "url": "https://www.ispatguru.com/nitrogen-in-steels/",
+   "src": "Nitrogen in Steels (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "P_H2를 1 atm에서 0.001 atm으로 낮추면 평형 [H] 약 1/32",
+   "v": "ok",
+   "why": "제곱근 법칙으로 검산",
+   "calc": "√(1/1000) = 1/31.6 ≈ 1/32"
+  },
+  {
+   "claim": "탈N은 O·S가 많으면 계면 화학반응 율속",
+   "v": "ok",
+   "why": "O·S가 풍부하면 화학반응, 적으면 물질이동이 지배한다고 정리됨",
+   "url": "https://www.mdpi.com/2227-9717/13/8/2368",
+   "src": "Modeling and Optimization of the Vacuum Degassing Process in Electric Steelmaking Route (2025, Processes)"
+  },
+  {
+   "claim": "계면 화학반응 율속의 탈N은 2차 반응",
+   "v": "ok",
+   "why": "2차 반응이며 [O]가 오르면 속도상수가 줄어든다는 실험",
+   "url": "https://mdpi.com/1996-1944/16/1/33",
+   "src": "The Thermodynamics and Kinetics of a Nitrogen Reaction in an Electric Arc Furnace Smelting Process (2023, Materials)"
+  },
+  {
+   "claim": "탈산·탈황된 강일수록 탈N이 빠르다",
+   "v": "fix",
+   "was": "탈산·탈황된 강에서만 탈N이 진행된다",
+   "why": "O·S 제거는 탈질을 촉진하는 조건이며, 없으면 전혀 안 된다는 뜻은 아님",
+   "url": "https://patents.google.com/patent/US12168808B2/en",
+   "src": "US12168808B2 — 극저탄·저질소·저황강 탈가스 방법 (특허 명세서)"
+  },
+  {
+   "claim": "처리 후 [H] 약 1~2 ppm 달성 가능",
+   "v": "ok",
+   "why": "진공 처리로 1.5 ppm 수준까지 낮출 수 있다고 제시됨",
+   "url": "https://www.ispatguru.com/vacuum-degassing-processes-for-liquid-steel/",
+   "src": "Vacuum Degassing Processes for Liquid Steel (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "합금원소 C·Si는 N 용해도를 낮추고 Cr은 높인다",
+   "v": "ok",
+   "why": "상호작용계수 C +0.13, Si +0.047, Cr −0.045",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture25/25_4.htm",
+   "src": "NPTEL 제강 강의 25강 — 합금원소 상호작용계수와 진공 탈가스 계산"
+  },
+  {
+   "claim": "log([%N]/√P_N2) = −188/T − 1.25의 계수",
+   "v": "open",
+   "why": "계산값 0.0446%는 용해도 자료와 맞지만 이 계수를 적은 원문은 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "k_N ∝ 1/(1 + K_O·a_O + K_S·a_S)²의 형태",
+   "v": "open",
+   "why": "감소 경향은 확인, 식의 형태를 적은 원문은 열지 못함"
+  }
+ ]
+}

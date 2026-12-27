@@ -1,0 +1,74 @@
+{
+ "id": "124-1-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "적열 코크스 약 1,000℃ 이상을 약 200℃로 냉각",
+   "v": "ok",
+   "why": "장입 1,000~1,050℃, 배출 200℃로 나옴",
+   "url": "https://www.ispatguru.com/dry-cooling-of-coke/",
+   "src": "Dry Quenching of Hot Coke (IspatGuru)"
+  },
+  {
+   "claim": "냉각실을 나온 가스는 약 800~850℃로 보일러에 들어간다",
+   "v": "ok",
+   "why": "본문 온도와 일치. 보일러를 나오면 약 170~180℃",
+   "url": "https://www.ispatguru.com/dry-cooling-of-coke/",
+   "src": "Dry Quenching of Hot Coke (IspatGuru)"
+  },
+  {
+   "claim": "순환가스는 N2 주성분에 CO2·CO·H2가 섞인다",
+   "v": "ok",
+   "why": "N2 70~75, CO2 10~15, CO 8~10, H2 2~3%로 나옴",
+   "url": "https://www.ispatguru.com/dry-cooling-of-coke/",
+   "src": "Dry Quenching of Hot Coke (IspatGuru)"
+  },
+  {
+   "claim": "예비실은 장입 변동을 흡수하는 완충 저장소이며 냉각하지 않는다",
+   "v": "ok",
+   "why": "증기 공급 안정용 버퍼이고 여기서는 온도만 고르게 된다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/21/9/21_9_632/_pdf",
+   "src": "Improvement of the Mechanical Properties of Dry Quenched Coke (1981, Transactions ISIJ)"
+  },
+  {
+   "claim": "보일러를 나온 가스는 약 170~180℃로 재순환",
+   "v": "fix",
+   "was": "온도 없이 냉각된 가스라고만 적음",
+   "why": "냉각실 입구 170℃, 보일러 출구 약 180℃로 나옴",
+   "url": "https://www.ispatguru.com/dry-cooling-of-coke/",
+   "src": "Dry Quenching of Hot Coke (IspatGuru)"
+  },
+  {
+   "claim": "가스는 1차 집진기를 거쳐 보일러로 간다",
+   "v": "ok",
+   "why": "본문의 설비 흐름과 일치",
+   "url": "https://www.ispatguru.com/dry-cooling-of-coke/",
+   "src": "Dry Quenching of Hot Coke (IspatGuru)"
+  },
+  {
+   "claim": "건식소화는 강도(DI·CSR)를 높이고 수분은 거의 0",
+   "v": "ok",
+   "why": "DI 약 1.5%, CSR 약 2.5% 향상, 수분 거의 0으로 나옴",
+   "url": "https://www.ispatguru.com/dry-cooling-of-coke/",
+   "src": "Dry Quenching of Hot Coke (IspatGuru)"
+  },
+  {
+   "claim": "산소(공기)를 넣어 순환가스의 가연 성분을 연소시킨다",
+   "v": "ok",
+   "why": "연도에 산소 함유 가스를 넣어 가연 성분을 태우는 운전법 기재",
+   "url": "https://patents.google.com/patent/US5609730A/en",
+   "src": "US5609730A — Method of operating dry quenching apparatus for hot coke"
+  },
+  {
+   "claim": "C + H2O = CO + H2, C + O2 = CO2, CO2 + C = 2CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "C1 H2 O1 = C1 O1 + H2 / C1 O2 / C2 O2 = 2(C1 O1)"
+  },
+  {
+   "claim": "공기 도입의 목적이 폭발 방지이며 그만큼 코크스가 소손된다는 부분",
+   "v": "open",
+   "why": "가연 성분 연소는 확인했으나 폭발 한계·소손율 수치는 공개 본문에서 확인하지 못함"
+  }
+ ]
+}

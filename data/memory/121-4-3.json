@@ -9,7 +9,9 @@
  "formula": "log([%Cr]·P_CO/[%C]) ≈ −13,800/T + 8.76 (Cr3O4 평형, T[K], P_CO[atm])",
  "numbers": [
   "AOD 장입 [C] 통상 약 1.5~2.5%",
-  "VOD 장입 [C] 통상 1% 미만"
+  "VOD 장입 [C] 보통 1% 이하(일반 약 0.3%)",
+  "처리시간 AOD 약 40~60분, VOD 약 50~70분",
+  "1,700℃·Cr 18% 평형 [C]: P_CO 1 atm 약 0.31%, 0.1 atm 약 0.03%"
  ],
  "confuse": "AOD(x_CO↓)와 VOD(P_total↓)는 P_CO 저하 수단이 다르다",
  "recall": [

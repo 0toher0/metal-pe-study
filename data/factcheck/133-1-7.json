@@ -1,0 +1,69 @@
+{
+ "id": "133-1-7",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "예열 100℃당 이론상 약 14~19 kWh/t 대체",
+   "v": "ok",
+   "why": "비열 0.5~0.7 kJ/kg·K로 검산",
+   "calc": "0.5×100×1000/3600=13.9, 0.7×100×1000/3600=19.4 kWh/t"
+  },
+  {
+   "claim": "일반 예열의 전력 절감은 약 40~60 kWh/t",
+   "v": "ok",
+   "why": "강의 자료가 40~60 kWh/t로 제시",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture16/16_5.htm",
+   "src": "NPTEL"
+  },
+  {
+   "claim": "핑거 샤프트형은 최대 약 110 kWh/t 절감",
+   "v": "ok",
+   "why": "단일 샤프트 77, 핑거 샤프트 110 kWh/t까지로 제시",
+   "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "예열 방식은 버킷, 연속장입(Consteel), 샤프트로 나뉜다",
+   "v": "ok",
+   "why": "세 방식을 같은 틀로 비교 설명",
+   "url": "https://www.ctc-n.org/node/26203",
+   "src": "CTCN"
+  },
+  {
+   "claim": "다이옥신은 배가스가 약 600→200℃로 식는 구간에서 재합성될 수 있다",
+   "v": "fix",
+   "was": "저온(약 200~500℃ 구간)에서 생성",
+   "why": "재합성 온도 창은 600~200℃로 제시되고 급랭이 대표 대책",
+   "url": "https://en.wikipedia.org/wiki/Polychlorinated_dibenzodioxins",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "도료·유분이 묻은 고철은 유해물질 배출이 많다",
+   "v": "ok",
+   "why": "페인트·플라스틱·윤활유가 묻은 고철의 배출 증가를 설명",
+   "url": "https://www.ctc-n.org/node/26203",
+   "src": "CTCN"
+  },
+  {
+   "claim": "산소-연료 버너는 전극 사이 냉점을 가열한다",
+   "v": "ok",
+   "why": "노벽 버너가 냉점에 화학에너지를 준다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "CH4 + 2O2 → CO2 + 2H2O",
+   "v": "ok",
+   "why": "원자 수 일치",
+   "calc": "좌 C1 H4 O4 = 우 C1 H4 O(2+2)"
+  },
+  {
+   "claim": "CO→CO2 발열은 C→CO의 약 2.5배",
+   "v": "ok",
+   "why": "생성열 −110.5와 연소열 −283.0 kJ/mol로 계산",
+   "url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+   "src": "Wikipedia",
+   "calc": "283.0/110.5 = 2.56"
+  }
+ ]
+}

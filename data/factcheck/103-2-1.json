@@ -1,0 +1,75 @@
+{
+ "id": "103-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "O2 25% 부화 시 같은 보시가스량에서 연소 탄소 약 15%↑",
+   "v": "ok",
+   "why": "계산 검산",
+   "calc": "공기 2+79/21=5.76, 부화 2+75/25=5.0, 5.76/5.0=1.152; CO 2/5.76=34.7%, 2/5=40%"
+  },
+  {
+   "claim": "조업 경험치로 부화 1%p당 출선량 약 2~4% 증가",
+   "v": "fix",
+   "was": "부화 1%당 수 %",
+   "why": "초과 산소 1%당 생산 2~4% 증가로 나옴(다른 자료는 2~2.5%)",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "산소부화는 가스량을 줄여 노정온도를 낮추고 RAFT를 높인다",
+   "v": "ok",
+   "why": "비가스량 감소로 노정온도 저하·RAFT 상승이라고 서술",
+   "url": "https://www.ispatguru.com/factors-affecting-coke-rate-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "산소부화 단독으로는 코크스비가 줄지 않고 연료취입과 병행할 때 줄어든다",
+   "v": "fix",
+   "was": "산소부화 → 코크스비 저감 관계의 조건이 불분명",
+   "why": "산소 단독은 코크스비를 못 줄이고 생산성만 올린다고 명시",
+   "url": "https://www.ispatguru.com/factors-affecting-coke-rate-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "산소부화는 연료취입의 RAFT 저하를 보상한다",
+   "v": "ok",
+   "why": "보상 수단으로 산소부화를 듦",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "RAFT가 너무 높으면 장입물 하강이 불안정해진다",
+   "v": "ok",
+   "why": "온도가 과하면 burden descent가 불규칙해진다고 서술",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "과대 RAFT는 송풍습분과 연료취입으로 조절한다",
+   "v": "ok",
+   "why": "두 수단으로 제어해야 한다고 명시",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "산소부화는 노정가스 품질(발열량)을 높인다",
+   "v": "ok",
+   "why": "O2 부화 시 노정가스 발열량이 보통 좋아진다고 서술",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "TGR-BF는 산소를 불어 노정가스의 N2를 없앤다",
+   "v": "ok",
+   "why": "공정 정의와 일치",
+   "url": "https://www.ispatguru.com/top-gas-recycling-blast-furnace-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "가스량 감소로 노정 분진 비산이 줄어든다",
+   "v": "open",
+   "why": "공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

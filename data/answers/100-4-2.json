@@ -2,8 +2,8 @@
  "id": "100-4-2",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 승온 열수지(개념)**\n- ΔT ≈ (P·η·t) / (W·Cp)   (P: 투입 전력, η: 열효율, t: 시간, W: 용강량, Cp: 비열)\n- 열효율 η는 아크를 슬래그로 감쌀수록(서브머지드 아크) 높아지고, 노출 아크면 복사 손실·내화물 손상 증가\n\n**(2) 환원 정련(탈황)**\n- (CaO) + [S] + 2/3[Al] = (CaS) + 1/3(Al2O3)\n- Ls = (%S)/[%S] ↑ 조건: 고염기도, 낮은 산소 포텐셜(슬래그 FeO+MnO↓), 고온, 충분한 교반\n\n**(3) 교반**\n- 저취 Ar 기포의 부력 일 → 교반 에너지 → 혼합 시간 단축, 슬래그-메탈 물질이동계수 증가\n- 반응 속도: -d[S]/dt = k·(A/V)·([S] − [S]eq) → 교반(k·A↑)이 탈황 속도를 결정"
+   "body": "**(1) 승온 열수지(개념)**\n- ΔT ≈ (P·η·t) / (W·Cp)   (P: 투입 전력, η: 열효율, t: 시간, W: 용강량, Cp: 비열)\n- 열효율 η는 아크를 슬래그로 감쌀수록(서브머지드 아크) 높아지고, 노출 아크면 복사 손실·내화물 손상 증가\n\n**(2) 환원 정련(탈황)**\n- (CaO) + [S] + 2/3[Al] = (CaS) + 1/3(Al2O3)\n- Ls = (%S)/[%S] ↑ 조건: 고염기도, 낮은 산소 포텐셜(슬래그 FeO+MnO↓, 용존 [O]↓)\n- 온도: Al과 함께 일어나는 위 반응은 발열이라 평형상수는 고온에서 오히려 작아짐. 고온의 이점은 **CaO 용해·슬래그 유동성·반응속도**에 있음\n\n**(3) 교반**\n- 저취 Ar 기포의 부력 일 → 교반 에너지 ε → 혼합 시간 단축(τ ∝ ε^(−0.3~−0.4)), 슬래그-메탈 물질이동계수 증가\n- 반응 속도: -d[S]/dt = k·(A/V)·([S] − [S]eq) → 교반(k·A↑)이 탈황 속도를 결정"
   },
   {
    "h": "3. 본론 — 조업원리",
-   "body": "**(1) 원리 개념도**\n```\n   (가열)  전극 ║║║  아크 ── 슬래그로 차폐\n   (정련)  ~~~ CaO-Al2O3 환원 슬래그 ~~~   ← [S]→(S), 개재물 흡수\n   (교반)       용강 ↻  ↑ Ar 기포           ← 균질·물질이동\n   (분위기) 노개 내 CO·Ar → 비산화성 유지\n```\n\n**(2) 원리별 정리**\n\n| 원리 | 내용 | 정련 기능 |\n|---|---|---|\n| 아크 가열 | 3상 흑연전극 아크, 슬래그 속 아크로 열 전달 | 온도 보상·승온, 합금 다량 첨가 가능 |\n| 환원성 슬래그 정련 | 고염기도·저FeO 슬래그, 슬래그 탈산(Al·CaC2 등) | 탈황, 탈산, 개재물 흡수 |\n| 비산화성 분위기 | 노개 밀폐, 전극 연소 CO·Ar로 산소 차단 | 재산화 방지, 합금 실수율↑ |\n| Ar 저취 교반 | 다공 플러그로 Ar 취입, 강·약 교반 전환 | 균질화, 반응 촉진, 개재물 부상 |\n| 성분·온도 조정 | 분석 → 합금 트리밍, 목표 온도 적중 | 연주 조건 맞춤 |\n\n**(3) 조업 흐름 요약**\n- 도착·측정 → 조재·슬래그 탈산 → 가열 + 교반(탈황) → 성분 조정 → (Ca 처리) → 약교반 → 출발"
+   "body": "**(1) 원리 개념도**\n```\n   (가열)  전극 ║║║  아크 ── 슬래그로 차폐\n   (정련)  ~~~ CaO-Al2O3 환원 슬래그 ~~~   ← [S]→(S), 개재물 흡수\n   (교반)       용강 ↻  ↑ Ar 기포           ← 균질·물질이동\n   (분위기) 노개 내 CO·Ar → 비산화성 유지\n```\n\n**(2) 원리별 정리**\n\n| 원리 | 내용 | 정련 기능 |\n|---|---|---|\n| 아크 가열 | 3상 흑연전극 아크, 슬래그 속 아크로 열 전달(승온 보통 약 3~4℃/min) | 온도 보상·승온, 합금 다량 첨가 가능 |\n| 환원성 슬래그 정련 | 고염기도·저FeO 슬래그, 슬래그 탈산(Al·CaC2 등) | 탈황, 탈산, 개재물 흡수 |\n| 비산화성 분위기 | 노개 밀폐, 전극 연소 CO·Ar로 산소 차단 | 재산화 방지, 합금 실수율↑ |\n| Ar 저취 교반 | 다공 플러그로 Ar 취입, 강·약 교반 전환 | 균질화, 반응 촉진, 개재물 부상 |\n| 성분·온도 조정 | 분석 → 합금 트리밍, 목표 온도 적중 | 연주 조건 맞춤 |\n\n**(3) 조업 흐름 요약**\n- 도착·측정 → 조재·슬래그 탈산 → 가열 + 교반(탈황) → 성분 조정 → (Ca 처리) → 약교반 → 출발"
   },
   {
    "h": "4. 효과 및 문제점·대책",
@@ -68,43 +68,82 @@
  "theories": [
   {
    "name": "LF 정련 공정 체계",
-   "summary": "LF에서의 가열·탈황·탈산·합금 과정 기술.",
+   "summary": "레이들 위 흑연전극으로 다시 가열하고 슬래그와 아르곤 교반으로 정련한다. 가열, 균질화, 합금 조정, 탈황, 시간 완충을 한 설비에서 맡는다.",
    "links": [
+    {
+     "title": "Ladle Metallurgy (IspatGuru)",
+     "url": "https://www.ispatguru.com/ladle-metallurgy/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "LF의 기능 목록(재가열·균질화·합금 조정·탈황·버퍼)"
+    },
     {
      "title": "SYSTEMATIC APPROACH TO DESCRIBING STEEL REFINING PROCESSES IN A LADLE FURNACE (2026, Journal of Chemical Technology and Metallurgy)",
      "url": "https://j.uctm.edu/index.php/JCTM/article/download/899/523",
      "source": "J. Chem. Technol. Metall. (오픈액세스)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "아르곤 강도와 슬래그 염기도가 탈황에 주는 영향"
     },
     {
      "title": "Effects of Steel – Applied for Large-Dimension Castings for the Power Engineering – Refining in The Ladle-Furnace (2013, Archives of Metallurgy and Materials)",
      "url": "http://journals.pan.pl/Content/87660/PDF/10172%20Volume%2058%20Issue%203-20%20paper.pdf.pdf",
      "source": "Archives of Metallurgy and Materials (무료 PDF)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "합성 슬래그와 아르곤 교반으로 황을 약 40% 낮춘 실조업 자료"
     }
    ]
   },
   {
-   "name": "탈황 반응",
-   "summary": "슬래그 탈황 반응과 조건.",
+   "name": "탈황 반응과 환원 슬래그",
+   "summary": "슬래그의 산화철과 산화망간을 낮추고 염기도를 높여야 황이 슬래그로 간다. 알루미늄과 함께 일어나는 탈황은 발열이라 평형은 저온 쪽이 유리하다.",
    "links": [
+    {
+     "title": "Ladle Slag and its Role in Secondary Steelmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/ladle-slag-and-its-role-in-secondary-steelmaking/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "LF 슬래그 조성 범위와 승온속도 3~4℃/min"
+    },
+    {
+     "title": "Desulphurization of Liquid Steel (IspatGuru)",
+     "url": "https://www.ispatguru.com/desulphurization-of-liquid-steel/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "저산소 활동도·강교반이 탈황을 키우는 이유, 혼합시간 지수"
+    },
+    {
+     "title": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)",
+     "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "Al 탈황 평형상수의 온도식(고온에서 감소)"
+    },
     {
      "title": "Wikipedia — Desulfurization",
      "url": "https://en.wikipedia.org/wiki/Desulfurization",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "탈황 일반 개념"
     }
    ]
   },
   {
-   "name": "전기 아크",
-   "summary": "흑연전극 아크 가열의 원리.",
+   "name": "아크 가열과 질소",
+   "summary": "아크는 용강을 빠르게 데우지만 드러난 아크는 질소를 활성화해 용강에 녹인다. 그래서 전극을 슬래그에 묻고 아르곤으로 막는다.",
    "links": [
+    {
+     "title": "US4650517A — LF 아크 가열 중 질소 픽업 방지 (특허)",
+     "url": "https://patents.google.com/patent/US4650517A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "아크가 질소 픽업을 일으키는 원리와 방지 방법"
+    },
     {
      "title": "Wikipedia — Electric arc",
      "url": "https://en.wikipedia.org/wiki/Electric_arc",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "전기 아크의 기초"
     }
    ]
   }

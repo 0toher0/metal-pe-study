@@ -2,8 +2,8 @@
  "id": "97-3-1",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -11,11 +11,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "guide": "탈Si·탈P·탈S 반응식과 유리 조건(탈P: 저온·고FeO·고염기도 / 탈S: 저 a_O), 복합취련의 교반 효과"
+   "guide": "탈Si·탈P·탈S 반응식과 유리 조건(탈P: 저온·고 a_O / 탈S: 고온·저 a_O), 복합취련의 교반 효과"
   },
   {
    "h": "3. 본론: 예비처리 설비와 조업",
-   "guide": "공정 흐름도 + 설비(주상 탈Si, 토페도카·레이들 인젝션, KR, 전로형 탈인) 표 + 조업 조건(목표 성분·온도·염기도) + 복합취련 전로 조업 변화"
+   "guide": "공정 흐름도(현행: 탈S→전로형 탈P→탈C / 종래: 탈Si→탈P→탈S) + 설비(주상 탈Si, 인젝션, KR, 전로형 탈인) 표 + 복합취련 전로 조업 변화"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -41,7 +41,7 @@
   },
   {
    "h": "3. 본론 — 예비처리 설비와 조업",
-   "body": "**(1) 공정 흐름**\n```\n 고로 ─▶ 주상 탈Si ─▶ 토페도카/레이들 ─▶ 탈P(인젝션 또는 전로형) ─▶ 제재\n                                              │\n                         ┌────────────────────┘\n                         ▼\n               탈S(KR/인젝션) ─▶ 제재 ─▶ 상·하취 복합취련 전로(탈C·승온, 소량 슬래그)\n                                                    ─▶ 2차정련 ─▶ 연주\n```\n\n**(2) 설비 구성**\n\n| 처리 | 설비 | 주요 약제 | 조업 포인트 |\n|---|---|---|---|\n| 탈Si | 고로 주상(출선통) 투입 장치, 토페도카 랜스 | 산화철(소결분·밀스케일), O2 | 탈P 전 [Si] 약 0.15% 이하 목표, 포밍 관리 |\n| 탈P | 토페도카·레이들 분체 인젝션 / 전로형 탈인로 | CaO + 산화철 (+CaF2 대체재), O2 | 저온 유지, 슬래그 염기도·FeO 확보, [P] 약 0.02% 이하 |\n| 탈S | KR(기계교반), 인젝션 | CaO계, Mg, CaC2 | [S] 약 0.005% 이하, 처리 후 제재 철저 |\n| 제재 | 제재기(skimmer) | — | 처리 간 슬래그 분리로 복인·복황 방지 |\n\n**(3) 복합취련 전로 조업의 변화**\n- 석회 원단위·슬래그량 대폭 감소 → 철 수율 향상, 내화물 수명 연장\n- 전로에서 Mn 광석 투입·환원 가능(슬래그량 적어 Mn 수율 높음) → FeMn 절감\n- 탈P 부담이 없어 종점 온도·[C] 적중 위주로 취련 → 취련시간 단축\n- 저취 가스 유량을 종점 부근에서 증가시켜 과산화 억제(저 T.Fe 슬래그)"
+   "body": "**(1) 공정 흐름**\n```\n [현행 주류: 탈S 선행 + 전로형 탈P]\n 고로 ─▶ (필요 시 탈Si) ─▶ 레이들 탈S(KR/인젝션) ─▶ 제재\n      ─▶ 전로형 탈P ─▶ 탈P 슬래그 분리\n      ─▶ 상·하취 복합취련 탈탄(소량 슬래그) ─▶ 2차정련 ─▶ 연주\n\n [종래: 운반용기 인젝션형]\n 고로 ─▶ 주상 탈Si ─▶ 토페도카/레이들 탈P(탈S는 동시 또는 직후)\n      ─▶ 제재 ─▶ 상·하취 복합취련 전로\n```\n- 탈S(고온·저 a_O)와 탈P(저온·고 a_O)는 조건이 상반 → 탈S를 탈P **앞**으로 분리하는 방식으로 발전\n\n**(2) 설비 구성**\n\n| 처리 | 설비 | 주요 약제 | 조업 포인트 |\n|---|---|---|---|\n| 탈Si | 고로 주상(출선통) 투입 장치, 토페도카 랜스 | 산화철(소결분·밀스케일), O2 | 인젝션 탈P 전 [Si] 약 0.15% 이하 목표(전로형 탈P는 적정 Si면 가능), 포밍 관리 |\n| 탈P | 토페도카·레이들 분체 인젝션 / 전로형 탈인로 | CaO + 산화철 (+CaF2 대체재), O2 | 저온 유지, 염기도·FeO 확보, 강종별 목표 [P]. 전로형은 강교반·고산소퍼텐셜로 저염기도·단시간(약 10분) 처리 |\n| 탈S | KR(기계교반), 인젝션 | CaO계, Mg, CaC2 | [S] 약 0.005% 이하, 처리 후 제재 철저 |\n| 제재 | 제재기(skimmer) | — | 처리 간 슬래그 분리로 복인·복황 방지 |\n\n**(3) 복합취련 전로 조업의 변화**\n- 석회 원단위·슬래그량 대폭 감소 → 철 수율 향상, 내화물 수명 연장\n- 전로에서 Mn 광석 투입·환원 가능(슬래그량 적어 Mn 수율 높음) → FeMn 절감\n- 탈P 부담이 없어 종점 온도·[C] 적중 위주로 취련 → 취련시간 단축\n- 저취 가스 유량을 종점 부근에서 증가시켜 과산화 억제(저 T.Fe 슬래그)"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -49,7 +49,7 @@
   },
   {
    "h": "5. 최신 기술·동향",
-   "body": "- 전로 2기 분업(탈인 전로 + 탈탄 전로) 방식 확대로 토페도카 예비처리 대비 처리 능력·효율 향상\n- 형석 없는 플럭스, 탈탄 슬래그의 탈인 공정 재활용(슬래그 리사이클)\n- 탄소중립 대응: 예비처리 용선의 열여유를 고철 다배합과 절충하는 열관리 최적화"
+   "body": "- 전로형 탈인 주류화: 2기 분업(SRP·LD-ORP), 1기에서 탈P→중간 배재→탈C(MURC)로 토페도카 대비 처리 능력·고철비 향상\n- 형석 없는 플럭스, 탈탄 슬래그의 탈인 공정 재활용(슬래그 리사이클)\n- 탄소중립 대응: 예비처리 용선의 열여유를 고철 다배합과 절충하는 열관리 최적화"
   },
   {
    "h": "6. 결론(기술사 의견)",
@@ -67,42 +67,80 @@
  ],
  "theories": [
   {
-   "name": "용선 탈인 슬래그 상평형",
-   "summary": "CaO–SiO2–FeO–P2O5계에서 저온 탈인이 유리한 근거.",
+   "name": "용선 예비처리 공정의 발전",
+   "summary": "조건이 상반되는 탈S와 탈P를 나누고 탈S를 앞에 두며, 탈P는 전로형으로 옮겨 온 과정을 다룬다. SRP·LD-ORP·MURC의 차이도 여기서 확인한다.",
    "links": [
     {
-     "title": "Phase Equilibrium for the CaO–SiO2–FeO–5mass%P2O5–5mass%Al2O3 System for Dephosphorization of Hot Metal Pretreatment (ISIJ International, 2013, 무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/8/53_1381/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "title": "Improvement of Flux Reaction Efficiency in Steel Refining (2015, 신일철주금 기보 109호, 무료 PDF)",
+     "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+     "source": "Nippon Steel Technical Report",
+     "verified": "2026-12-27",
+     "why": "탈S 선행·전로형 탈P로 바뀐 이유와 연혁"
+    },
+    {
+     "title": "Progress and Future Prospects of Steelmaking Technology (2020, 일본제철 기보 124호, 무료 PDF)",
+     "url": "https://www.nipponsteel.com/en/tech/report/pdf/124-03.pdf",
+     "source": "Nippon Steel Technical Report",
+     "verified": "2026-12-27",
+     "why": "전로형 탈P 주류화, 슬래그 재활용"
     }
    ]
   },
   {
-   "name": "전로 제강(BOF)",
-   "summary": "상취·복합취련 BOF 공정과 장입 전 외부 탈황.",
+   "name": "예비처리 설비와 조업",
+   "summary": "주상·토페도카·레이들·전로 용기별 탈Si·탈P·탈S 방법을 비교한다. 소량 슬래그 취련과 Mn 광석 사용 효과도 정리되어 있다.",
    "links": [
+    {
+     "title": "Pre-treatment of Hot Metal (IspatGuru)",
+     "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "3탈 설비·약제·온도 변화와 less-slag 효과"
+    },
+    {
+     "title": "JPH03153811A — 탈인 용선·Mn 광석 용융환원 제강법",
+     "url": "https://patents.google.com/patent/JPH03153811A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "탈인 용선에서 Mn 광석을 환원하는 원리"
+    }
+   ]
+  },
+  {
+   "name": "복합취련의 교반 효과",
+   "summary": "저취 교반은 강욕을 섞어 슬래그 FeO 과잉과 강중 산소를 줄인다. 상취만 할 때와의 차이가 문제의 배경이다.",
+   "links": [
+    {
+     "title": "전로 복합취련 (NPTEL 강의 12-6)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_6.htm",
+     "source": "NPTEL (인도 공과대학 공개강의)",
+     "verified": "2026-12-27",
+     "why": "복합취련이 FeO·강중 O를 낮추는 이유"
+    },
     {
      "title": "Wikipedia — Basic oxygen steelmaking",
      "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-14",
+     "why": "전로 공정 전체 흐름 속 위치 확인"
     }
    ]
   },
   {
-   "name": "탈황 반응",
-   "summary": "용선 단계 탈황의 열역학.",
+   "name": "용선 탈인 슬래그 상평형",
+   "summary": "탈인 슬래그에서 P는 2CaO·SiO2–3CaO·P2O5 고용체에 농축된다. CaO와 FeO가 함께 필요한 이유를 보여 준다.",
    "links": [
     {
-     "title": "Wikipedia — Desulfurization",
-     "url": "https://en.wikipedia.org/wiki/Desulfurization",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Phase Equilibrium for CaO–SiO2–FeO–P2O5–Al2O3 System (2013, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/8/53_1381/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "P가 고용체로 농축되는 상평형"
     }
    ]
   }
  ],
  "pitfalls": "설비만 나열하지 말고 '복합취련과 결합했을 때 전로 조업이 어떻게 바뀌는가(소량 슬래그·Mn 광석 환원·열여유)'를 써야 문제 의도에 맞는다. 흐름도는 필수.",
- "books": "제강기능장 / 제철제강공학(양훈영)"
+ "books": "제강기능장 / 제철제강공학(양훈영)",
+ "review_notes": "용선·전로 종점 온도의 대표값(1300~1400℃, 1650℃)은 교재 표기와 대조할 것."
 }

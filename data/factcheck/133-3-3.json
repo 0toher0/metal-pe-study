@@ -1,0 +1,77 @@
+{
+ "id": "133-3-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "에르군 식의 두 항과 계수 150, 1.75",
+   "v": "ok",
+   "why": "같은 식이 제시됨",
+   "url": "https://en.wikipedia.org/wiki/Ergun_equation",
+   "src": "Wikipedia — Ergun equation"
+  },
+  {
+   "claim": "K = (Pb²−Pt²)/V^1.7, K 상승은 통기 악화",
+   "v": "ok",
+   "why": "압력 제곱 차를 풍량의 1.7제곱으로 나눈 식(단위 환산계수 포함)과 해석이 일치",
+   "url": "https://patents.google.com/patent/US12577629B2/en",
+   "src": "US12577629B2 — 노내 잔류 용융물량 검지(통기저항지수 K 식 수록)"
+  },
+  {
+   "claim": "용선 온도 통상 약 1,480~1,520℃",
+   "v": "ok",
+   "why": "실조업 평균 1508℃, 표준편차 약 12℃로 이 범위에 들어감",
+   "url": "https://www.scielo.br/j/mr/a/Vb3NRVfdDZpqsCP53YFkmsk/?lang=en&format=pdf",
+   "src": "Artificial Neural Network for Predicting Silicon Content in the Hot Metal (2022, Materials Research)"
+  },
+  {
+   "claim": "노열 적정 시 융착대 위치·형상 안정",
+   "v": "fix",
+   "was": "융착대 높고 얇음",
+   "why": "융착대가 높을수록 생산성은 오르지만 연료비도 올라 '높음=적정'은 맞지 않음",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection Studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "노열 과다: SiO·알칼리 증발·재응축과 고온역 확대로 걸림",
+   "v": "fix",
+   "was": "SiO 응축만 기술",
+   "why": "높은 화염온도가 용융대 확대와 알칼리·실리카 증발로 통기를 해친다고 나옴",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection Studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "노열 부족: 융착대 하강, 미환원 광석 하강",
+   "v": "fix",
+   "was": "융착대 하강·두꺼워짐",
+   "why": "'두꺼워짐'은 근거를 찾지 못해 확인되는 현상으로 바꿈",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "융착대가 통기저항이 가장 크다",
+   "v": "ok",
+   "why": "융착대에서 유속이 7~9에서 2~4 m/s로 떨어지고 통기성이 나쁘다고 분석됨",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection Studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "슬립은 예열 안 된 장입물을 떨어뜨려 노를 식힌다",
+   "v": "ok",
+   "why": "같은 설명이 있음",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "Blast Furnace Irregularities during Operation (IspatGuru)"
+  },
+  {
+   "claim": "[Si]는 용선 온도와 양의 상관",
+   "v": "ok",
+   "why": "열역학적으로 분명하다고 서술됨",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/123-17.pdf",
+   "src": "Behavior of Hot Metal and Slag in the Lower Part of a Blast Furnace and Its Application to Heat Indices (2020, Nippon Steel Technical Report No.123)"
+  },
+  {
+   "claim": "[Si] 예측으로 조치를 '몇 시간' 앞당긴다",
+   "v": "open",
+   "why": "앞당기는 시간의 구체 근거는 확인하지 못함"
+  }
+ ]
+}

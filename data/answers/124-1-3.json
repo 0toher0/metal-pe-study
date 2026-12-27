@@ -2,8 +2,8 @@
  "id": "124-1-3",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,7 +29,7 @@
   },
   {
    "h": "2. 원리",
-   "body": "**(1) 공정 흐름**\n```\n 수입 광석(산지 A·B·C…)\n        │ 하역\n        ▼\n 1차 원료 야드(산지별 보관) → 배합비 결정(성분 분석)\n        │ 정량 절출\n        ▼\n 블렌딩 야드: 스태커 층상 적치 → 리클레이머 단면 절취\n        │\n        ▼\n 소결 배합조(+ 석회석·코크스·반송광) → 소결기 → 고로\n```\n\n**(2) 배합 계산 기본식**\n- 혼합 광석 성분: C_mix = Σ(w_i · C_i) / Σw_i (C: T.Fe, SiO2, Al2O3 등)\n- 소결 염기도: B = CaO / SiO2 → SiO2가 흔들리면 석회석 투입량이 고정이어도 B가 흔들림\n- 적치 층수 n이 클수록 불출 성분 편차 감소(층간 독립 가정 시 σ_out ≈ σ_in/√n)"
+   "body": "**(1) 공정 흐름**\n```\n 수입 광석(산지 A·B·C…)\n        │ 하역\n        ▼\n 1차 원료 야드(산지별 보관) → 배합비 결정(성분 분석)\n        │ 정량 절출\n        ▼\n 블렌딩 야드: 스태커 층상 적치 → 리클레이머 단면 절취\n        │\n        ▼\n 소결 배합조(+ 석회석·코크스·반송광) → 소결기 → 고로\n```\n\n**(2) 배합 계산 기본식**\n- 혼합 광석 성분: C_mix = Σ(w_i · C_i) / Σw_i (C: T.Fe, SiO2, Al2O3 등)\n- 소결 염기도: B = CaO / SiO2 → SiO2가 흔들리면 석회석 투입량이 고정이어도 B가 흔들림\n- 적치 층수 n이 클수록 불출 성분 편차 감소(층간 독립 가정 시 σ_out ≈ σ_in/√n), 통상 약 300~600층이며 그 이상은 효과가 거의 늘지 않음"
   },
   {
    "h": "3. 블렌딩의 목적",
@@ -37,7 +37,7 @@
   },
   {
    "h": "4. 현장 적용·결론",
-   "body": "- 블렌딩 품질은 '불출 원료의 성분 표준편차'로 관리하며, 최근에는 배합 최적화 모델과 온라인 분석을 연계해 목표 성분·원가를 동시에 맞춘다.\n- 기술사 의견: 원료 편차는 소결 → 고로로 갈수록 증폭되어 연료비·출선 품질에 영향을 주므로, 블렌딩은 '가장 값싼 노황 안정 대책'이다."
+   "body": "- 블렌딩 품질은 '불출 원료의 성분 표준편차'로 관리하며, 최근에는 배합 최적화 모델과 온라인 분석을 연계해 목표 성분·원가를 동시에 맞춘다.\n- 기술사 의견: 원료 편차는 소결광 품질을 거쳐 고로 노황·연료비·출선 품질까지 이어지므로, 블렌딩은 '가장 값싼 노황 안정 대책'이다."
   }
  ],
  "keywords": [
@@ -50,43 +50,74 @@
  ],
  "theories": [
   {
-   "name": "철광석의 종류와 성분",
-   "summary": "산지별 철광석 특성(맥석 성분·품위)이 다르기 때문에 블렌딩이 필요함.",
+   "name": "블렌딩 야드의 원리",
+   "summary": "얇은 층을 길이 방향으로 여러 번 쌓고 단면으로 깎으면 모든 층이 한 번에 섞인다. 층수가 많을수록 성분 편차가 줄지만 어느 수준을 넘으면 효과가 거의 늘지 않는다.",
    "links": [
     {
-     "title": "Wikipedia — Iron ore",
-     "url": "https://en.wikipedia.org/wiki/Iron_ore",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "소결 공정",
-   "summary": "블렌딩된 분광이 석회석·코크스와 배합되어 소결되는 흐름.",
-   "links": [
+     "title": "Bulk Material Storage and Storage Yard Machines",
+     "url": "https://www.ispatguru.com/bulk-material-storage-and-storage-yard-machines/",
+     "source": "IspatGuru (제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "셰브론·윈드로우 적치 비교, 블렌딩의 뜻, 스태커와 리클레이머 역할"
+    },
     {
-     "title": "위키백과: Sinter plant",
-     "url": "https://en.wikipedia.org/wiki/Sinter_plant",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "야드 적치 설비",
-   "summary": "스태커에 의한 원료 파일 적치.",
-   "links": [
+     "title": "Design of blending beds",
+     "url": "https://www.at-minerals.com/en/artikel/at_Design_of_blending_beds-3658023.html",
+     "source": "AT Mineral Processing",
+     "verified": "2026-12-27",
+     "why": "블렌딩 베드의 저장·배합·균질화 기능, 통상 층수 약 300~600층"
+    },
     {
-     "title": "Wikipedia — Stacker",
+     "title": "Stacker",
      "url": "https://en.wikipedia.org/wiki/Stacker",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "스태커의 역할과 셰브론 등 적치 방식"
+    }
+   ]
+  },
+  {
+   "name": "소결광 품질과 고로 안정",
+   "summary": "고로는 강도가 높고 환원분화가 적으며 성분 변동이 작은 소결광을 요구한다. 그래야 낮은 연료비로 안정 조업할 수 있다.",
+   "links": [
+    {
+     "title": "Understanding Sinter and Sinter Plant Operations",
+     "url": "https://www.ispatguru.com/understanding-sinter-and-sinter-plant-operations/",
+     "source": "IspatGuru (제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "베이스믹스 블렌딩, 소결광 염기도·강도, 고로가 요구하는 좁은 성분 변동"
+    },
+    {
+     "title": "Iron Ore Sintering Part 2. Quality Indices and Productivity (2014, DYNA)",
+     "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+     "source": "DYNA (Redalyc 오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "RDI·텀블러 강도 등 품질 지수와 성분 변동이 작은 소결광의 필요성"
+    },
+    {
+     "title": "The Assessment of Quality of Sinter and Its Effect on the Efficiency of Blast Furnace Process (2023, Metalurgija)",
+     "url": "https://hrcak.srce.hr/file/419900",
+     "source": "Hrčak (크로아티아 학술 저장소)",
+     "verified": "2026-12-27",
+     "why": "소결광 성분의 평균·표준편차 관리와 고로 효율 분석 사례"
+    }
+   ]
+  },
+  {
+   "name": "광석 배합 계산",
+   "summary": "산지별 광석의 성분을 가중평균해 목표 품위에 맞춘다. 실제로는 원가와 운반거리 같은 제약을 함께 넣어 최적화한다.",
+   "links": [
+    {
+     "title": "Multi-Source and Multi-Target Iron Ore Blending Method in Open Pit Mine (Archives of Mining Sciences)",
+     "url": "http://journals.pan.pl/Content/125532/PDF-MASTER/Archiwum-67-4-03-Jiang%20Jao.pdf",
+     "source": "Archives of Mining Sciences (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "여러 산지 광석의 품위를 맞추는 배합 최적화 모델"
     }
    ]
   }
  ],
  "pitfalls": "목적만 나열하면 감점 위험 — 원료 흐름도와 배합식, 소결·고로까지 이어지는 효과를 표로 연결할 것. 일반 원료 예비처리 관점 → 139-1-2 답안 참고.",
  "books": "비철금속 고온제련 원리 / 제선기능장(원료 처리)",
- "review_notes": "소결광 품질 지표(TI·RDI) 명칭과 블렌딩 야드 설비 구성은 교재(제선 원료처리 장)와 대조할 것."
+ "review_notes": "야드 온라인 성분 분석의 보급 정도는 확인하지 못했으므로 교재(제선 원료처리 장)와 대조할 것."
 }

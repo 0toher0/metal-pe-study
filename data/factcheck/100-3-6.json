@@ -1,0 +1,88 @@
+{
+ "id": "100-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "다이옥신은 배가스가 식는 200~600℃ 구간에서 재합성되며 급랭으로 줄임",
+   "v": "fix",
+   "was": "약 250~450℃만 제시",
+   "why": "해설 자료의 재합성 창은 600→200℃로 더 넓음",
+   "url": "https://en.wikipedia.org/wiki/Polychlorinated_dibenzodioxins",
+   "src": "Wikipedia — PCDD"
+  },
+  {
+   "claim": "습식 석회석법은 CaSO3를 거쳐 강제 산화로 석고 회수",
+   "v": "fix",
+   "was": "SO2 + CaCO3 + ½O2 → CaSO4 + CO2 한 식만 제시",
+   "why": "세정 반응에서 먼저 CaSO3가 생기고 이를 산화해 석고를 얻음",
+   "url": "https://en.wikipedia.org/wiki/Flue-gas_desulfurization",
+   "src": "Wikipedia — FGD",
+   "calc": "좌 Ca1 C1 S1 O5 = 우 CaSO3 + CO2"
+  },
+  {
+   "claim": "Thermal NOx는 약 1,300℃ 이상에서 활발",
+   "v": "ok",
+   "why": "본문이 1300℃ 이상을 제시",
+   "url": "https://en.wikipedia.org/wiki/NOx",
+   "src": "Wikipedia — NOx"
+  },
+  {
+   "claim": "소결과 전기로가 다이옥신의 주요 발생원, 급랭·활성탄 분사로 저감",
+   "v": "ok",
+   "why": "지침의 권장 기술과 일치",
+   "url": "https://www.ifc.org/content/dam/ifc/doc/2000/2007-integrated-steel-mills-ehs-guidelines-en.pdf",
+   "src": "IFC EHS 지침 (2007)"
+  },
+  {
+   "claim": "비철의 고농도 SO2는 황산으로 회수(약 5~7% 이상)",
+   "v": "ok",
+   "why": "본문의 황산 제조 가능 농도와 일치",
+   "url": "https://www.canada.ca/en/environment-climate-change/services/canadian-environmental-protection-act-registry/publications/code-practice-base-metals-smelters/chapter-3.html",
+   "src": "캐나다 환경부"
+  },
+  {
+   "claim": "2SO2 + O2 = 2SO3, V2O5 촉매, 이중접촉·이중흡수",
+   "v": "ok",
+   "why": "접촉법 설명과 일치",
+   "url": "https://en.wikipedia.org/wiki/Contact_process",
+   "src": "Wikipedia — Contact process"
+  },
+  {
+   "claim": "4NO + 4NH3 + O2 = 4N2 + 6H2O",
+   "v": "ok",
+   "why": "원자 수 검산",
+   "calc": "좌 N8 O6 H12 = 우 N8 + H12 O6"
+  },
+  {
+   "claim": "전해조 HF는 알루미나에 흡착시켜 전해조로 재투입",
+   "v": "ok",
+   "why": "흡착 후 백필터로 분리하고 재순환한다고 설명",
+   "url": "https://library.e.abb.com/public/532a7c935edb293cc1256ddd00346d75/10-15%20ENG%209705.pdf",
+   "src": "ABB Review"
+  },
+  {
+   "claim": "전로는 연소를 억제해 CO 가스를 회수",
+   "v": "ok",
+   "why": "NOx·CO 저감책으로 전로 억제연소를 권장",
+   "url": "https://www.ifc.org/content/dam/ifc/doc/2000/2007-integrated-steel-mills-ehs-guidelines-en.pdf",
+   "src": "IFC EHS 지침 (2007)"
+  },
+  {
+   "claim": "활성탄 탈황은 SO2를 황산으로 바꿔 회수",
+   "v": "ok",
+   "why": "탈황 방식 표의 반응과 일치",
+   "url": "https://www.env.go.jp/earth/coop/coop/materials/air_poll/e_steel.pdf",
+   "src": "일본 환경성 (2005)"
+  },
+  {
+   "claim": "다이옥신 재합성이 250~450℃에서 가장 활발",
+   "v": "open",
+   "why": "공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "국내 굴뚝 TMS·배출허용기준 적용 범위",
+   "v": "open",
+   "why": "법령 본문을 확인하지 못함 — 최신 법령 대조 필요"
+  }
+ ]
+}

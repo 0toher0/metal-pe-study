@@ -1,0 +1,82 @@
+{
+ "id": "121-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "작은 정합 입자는 절단, 크거나 비정합인 입자는 우회한다",
+   "v": "ok",
+   "why": "같은 구분으로 설명하며 분산 입자는 비정합으로 기술",
+   "url": "https://en.wikipedia.org/wiki/Strengthening_mechanisms_of_materials",
+   "src": "Wikipedia — Strengthening mechanisms of materials"
+  },
+  {
+   "claim": "절단 강화량은 (f·r)^(1/2)에 비례한다",
+   "v": "ok",
+   "why": "정합 변형 항 등이 (f·r/b)^(1/2) 형태로 제시됨",
+   "url": "https://en.wikipedia.org/wiki/Precipitation_hardening",
+   "src": "Wikipedia — Precipitation hardening"
+  },
+  {
+   "claim": "우회 강화량은 Δτ ≈ Gb/L",
+   "v": "ok",
+   "why": "Gb/(L − 2r)로 제시. L ≫ 2r이면 Gb/L로 근사됨을 답안에 덧붙임",
+   "url": "https://en.wikipedia.org/wiki/Strengthening_mechanisms_of_materials",
+   "src": "Wikipedia — Strengthening mechanisms of materials"
+  },
+  {
+   "claim": "강도는 임계 입자 반경에서 최대가 된다",
+   "v": "ok",
+   "why": "임계 반경 약 5~30 nm에서 절단이 우회로 바뀐다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Precipitation_hardening",
+   "src": "Wikipedia — Precipitation hardening"
+  },
+  {
+   "claim": "Al-Cu 석출 순서는 GP대 → θ″ → θ′ → θ",
+   "v": "ok",
+   "why": "본문의 순서와 일치",
+   "url": "https://www.mdpi.com/1996-1944/18/23/5406",
+   "src": "Materials (2025)"
+  },
+  {
+   "claim": "고온에서 석출물은 커지거나 녹지만 분산 산화물은 안정하다",
+   "v": "ok",
+   "why": "약 200℃ 이상에서 SAP이 석출경화 합금보다 강한 이유로 설명",
+   "url": "https://www.dunand.northwestern.edu/pdf/Redsten1995.pdf",
+   "src": "Northwestern University (1995)"
+  },
+  {
+   "claim": "기계적 합금화로 Y2O3를 넣어 ODS 합금을 만든다",
+   "v": "ok",
+   "why": "원자 수준 혼합과 산화물 분산을 설명",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2001/MAODS.pdf",
+   "src": "University of Cambridge"
+  },
+  {
+   "claim": "TD-Ni는 Ni에 ThO2를 분산시킨 합금",
+   "v": "ok",
+   "why": "Ni에 약 1.8 vol% ThO2를 넣은 합금을 다룸",
+   "url": "https://ntrs.nasa.gov/api/citations/19760009132/downloads/19760009132.pdf",
+   "src": "NASA NTRS (1976)"
+  },
+  {
+   "claim": "Cu-Al 내부산화로 Cu 속에 Al2O3를 만든다",
+   "v": "ok",
+   "why": "내부산화로 Al만 Al2O3가 된다고 기술",
+   "url": "https://patents.google.com/patent/US5551970",
+   "src": "US5551970",
+   "calc": "2Al + 3O = Al2O3 — 양변 Al 2, O 3으로 균형"
+  },
+  {
+   "claim": "Y-Ti-O 나노클러스터 ODS강과 적층제조가 최신 동향",
+   "v": "ok",
+   "why": "리뷰에서 두 주제를 모두 다룸",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmats.2025.1690201/full",
+   "src": "Frontiers in Materials (2025)"
+  },
+  {
+   "claim": "인공시효 온도 약 100~200℃, Sc·Ag 등 미량원소의 석출 촉진",
+   "v": "open",
+   "why": "이번에 연 자료 본문에서 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "121-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "선광은 비중·자성·표면 성질 차로 맥석을 분리한다",
+   "v": "ok",
+   "why": "지그, 중액, 자력, 부유, 정전선별이 철광석 선광법으로 나옴",
+   "url": "https://www.ispatguru.com/beneficiation-of-iron-ores/",
+   "src": "Beneficiation of Iron Ores · IspatGuru (제철 기술 해설)"
+  },
+  {
+   "claim": "자철광은 저자장, 적철광은 고자장 자력선별을 쓴다",
+   "v": "ok",
+   "why": "강자성은 저강도, 약자성은 고강도 선별로 구분해 설명",
+   "url": "https://www.ispatguru.com/beneficiation-of-iron-ores/",
+   "src": "Beneficiation of Iron Ores · IspatGuru (제철 기술 해설)"
+  },
+  {
+   "claim": "자화배소는 적철광·능철광을 자철광으로 바꿔 자력선별을 쉽게 한다",
+   "v": "ok",
+   "why": "약자성 철광물을 자철광으로 바꾼 뒤 자력선별해 품위를 높임",
+   "url": "https://www.mdpi.com/2071-1050/14/20/13629",
+   "src": "Fluidization Roasting Technology of Jingtieshan Iron Ore (2022, Sustai · MDPI (오픈액세스)"
+  },
+  {
+   "claim": "FeCO3 = FeO + CO2, 이어서 3FeO + CO2 = Fe3O4 + CO",
+   "v": "ok",
+   "why": "논문의 두 식과 일치하고 원자 수도 맞음",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9142997",
+   "src": "Magnetic Properties and Washability of Roasted Suspended Siderite Ores · PMC (오픈액세스)",
+   "calc": "Fe3 O5 C1 = Fe3O4 + C1O1"
+  },
+  {
+   "claim": "4FeS2+11O2=2Fe2O3+8SO2, 3Fe2O3+CO=2Fe3O4+CO2, ZnO+H2SO4=ZnSO4+H2O",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "O: 22=6+16, 10=8+2, 5=4+1"
+  },
+  {
+   "claim": "철광석 침출은 고인 광석의 탈인 등에 검토된다",
+   "v": "fix",
+   "was": "철광석에서는 P·알칼리·Zn 등 유해 성분을 침출로 제거",
+   "why": "산·알칼리 침출 탈인은 확인, 알칼리·Zn 제거 용도는 근거를 찾지 못함",
+   "url": "https://www.mdpi.com/2071-1050/11/23/6787",
+   "src": "Technological Challenges of Phosphorus Removal in High-Phosphorus Ores · MDPI (오픈액세스)"
+  },
+  {
+   "claim": "고로용 괴광 입도는 약 10~30mm",
+   "v": "fix",
+   "was": "대략 8~30mm 전후",
+   "why": "고로 장입물 입도 표에 정립 괴광 10~30mm로 나옴",
+   "url": "https://www.ispatguru.com/preparation-and-charging-of-blast-furnace-burden/",
+   "src": "Preparation and Charging of Blast Furnace Burden · IspatGuru (제철 기술 해설)"
+  },
+  {
+   "claim": "괴광은 약 10~40mm, 분광은 약 0.15~10mm로 분류한다",
+   "v": "ok",
+   "why": "광석 입도 분류 설명과 일치",
+   "url": "https://www.ispatguru.com/beneficiation-of-iron-ores/",
+   "src": "Beneficiation of Iron Ores · IspatGuru (제철 기술 해설)"
+  },
+  {
+   "claim": "분광이 섞이면 가스 흐름을 방해해 통기성이 나빠진다",
+   "v": "ok",
+   "why": "분이 환원가스 흐름을 방해해 효율을 떨어뜨린다고 설명",
+   "url": "https://www.ispatguru.com/preparation-and-charging-of-blast-furnace-burden/",
+   "src": "Preparation and Charging of Blast Furnace Burden · IspatGuru (제철 기술 해설)"
+  },
+  {
+   "claim": "균광은 스태커로 층층이 쌓고 단면으로 깎는다. 통상 약 300~600층",
+   "v": "ok",
+   "why": "층수 범위와 단면 절취 원리가 나옴",
+   "url": "https://www.at-minerals.com/en/artikel/at_Design_of_blending_beds-3658023.html",
+   "src": "Design of blending beds · AT Mineral Processing"
+  },
+  {
+   "claim": "층간 독립이면 σ_out ≈ σ_in/√n",
+   "v": "ok",
+   "why": "독립인 n개 층 평균의 분산으로 유도",
+   "calc": "Var=nσ²/n²=σ²/n"
+  },
+  {
+   "claim": "배소로 광석이 다공질이 되어 피환원성이 좋아진다",
+   "v": "open",
+   "why": "이번에 본 자료에서 직접 확인하지 못함"
+  },
+  {
+   "claim": "원료 야드 밀폐화와 온라인 성분 분석 기반 균광이 확대되고 있다",
+   "v": "open",
+   "why": "확대 추세를 보여 주는 자료를 확인하지 못함"
+  }
+ ]
+}

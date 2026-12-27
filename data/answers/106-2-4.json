@@ -2,8 +2,8 @@
  "id": "106-2-4",
  "type": "factor",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -41,11 +41,11 @@
   },
   {
    "h": "3. 본론 — 조업조건과 효과",
-   "body": "```\n   랜스 높음 / 유량 낮음                 랜스 낮음 / 유량 높음\n   (소프트 블로우)                       (하드 블로우)\n\n        ||                                    ||\n        ||                                    ||\n        \\/                                    ||\n      /    \\    제트 확산                       \\/\n  ~~~~\\____/~~~~  탕면: 얕고 넓은 오목       ~~~~\\  /~~~~  탕면: 깊고 좁은 침투\n                                               \\/\n   → FeO 생성↑, 재화·탈인 유리            → 교반↑, 탈탄 우선, FeO↓\n```\n\n**(1) 조업조건**\n| 조건 | 소프트 블로우 설정 | 이유 |\n|---|---|---|\n| 랜스 높이 | 표준보다 높게 | 충돌 동압↓, 충돌 면적↑ |\n| 산소 유량 | 표준~다소 낮게 | 제트 운동량↓ |\n| 노즐 | 다공·경사 노즐에서 효과 큼 | 제트 분산 |\n| 적용 시기 | 취련 초기(재화기), 중기 슬래그 고화 시 일시 | 저온 초기에 탈인 유리 |\n| 부원료 | 생석회·경소 돌로마이트·매용제 조기 투입 | FeO와 함께 저융점 슬래그 형성 |\n| 탕면 레벨 | 노저 레벨 측정값으로 랜스 높이 보정 | 실효 랜스 높이 유지 |\n\n**(2) 효과**\n| 구분 | 효과 | 비고 |\n|---|---|---|\n| 재화 촉진 | (FeO)↑로 CaO 용해 가속, 조기 슬래그 형성 | 핵심 효과 |\n| 탈인 촉진 | 고FeO·저온 조건 확보 | 고P 용선·저P강에 유효 |\n| 고C 출강 대응 | 탈탄을 늦추며 탈인 완료 | high carbon catch |\n| 스피팅 억제 | 슬래그 유동성 회복 | 중기 dry slag 시 |\n| 부(負)효과 | Fe 산화 손실, 슬로핑, 노구 지금·열부하, 내화물 침식 | 적용 시간 제한 필요 |"
+   "body": "```\n   랜스 높음 / 유량 낮음                 랜스 낮음 / 유량 높음\n   (소프트 블로우)                       (하드 블로우)\n\n        ||                                    ||\n        ||                                    ||\n        \\/                                    ||\n      /    \\    제트 확산                       \\/\n  ~~~~\\____/~~~~  탕면: 얕고 넓은 오목       ~~~~\\  /~~~~  탕면: 깊고 좁은 침투\n                                               \\/\n   → FeO 생성↑, 재화·탈인 유리            → 교반↑, 탈탄 우선, FeO↓\n```\n\n**(1) 조업조건**\n| 조건 | 소프트 블로우 설정 | 이유 |\n|---|---|---|\n| 랜스 높이 | 표준보다 높게 | 충돌 동압↓, 충돌 면적↑ |\n| 산소 유량 | 표준~다소 낮게 | 제트 운동량↓ |\n| 노즐 | 다공·경사 노즐에서 효과 큼 | 제트 분산 |\n| 적용 시기 | 취련 초기 약 3~4분(재화기), 중기 슬래그 고화 시 일시 | 저온 초기에 탈인 유리 |\n| 부원료 | 생석회·경소 돌로마이트·매용제 조기 투입 | FeO와 함께 저융점 슬래그 형성 |\n| 탕면 레벨 | 노저 레벨 측정값으로 랜스 높이 보정 | 실효 랜스 높이 유지 |\n\n**(2) 효과**\n| 구분 | 효과 | 비고 |\n|---|---|---|\n| 재화 촉진 | (FeO)↑(약 25~35%)로 CaO 표면의 2CaO·SiO2 막을 깨뜨려 용해 가속, 조기 슬래그 형성 | 핵심 효과 |\n| 탈인 촉진 | 고FeO·저온 조건 확보 | 고P 용선·저P강에 유효 |\n| 고C 출강 대응 | 탈탄을 늦추며 탈인 완료 | high carbon catch |\n| 스피팅 억제 | 슬래그 유동성 회복 | 중기 dry slag 시 |\n| 부(負)효과 | Fe 산화 손실, 슬로핑, 노구 지금·열부하, 내화물 침식 | 적용 시간 제한 필요 |"
   },
   {
    "h": "4. 문제점 및 대책",
-   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 슬로핑 | FeO 과다 + 포밍 + CO 급발생 | 하드 전환 시점 표준화, 진정제, 슬래그량 축소 |\n| 철 손실 | (T.Fe)↑ | 말기 교반(저취)로 FeO 환원, 적용 구간 최소화 |\n| 내화물 침식 | 고FeO 슬래그의 MgO 용해·탄소 산화 | MgO 포화 슬래그 운용, 슬래그 코팅·스플래싱 |\n| 노구 지금 부착 | 비산 증가 | 랜스 높이 상한, 정기 제거 |\n| 효과 편차 | 탕면 레벨·노즐 마모로 실효 조건 변화 | 레벨 측정·노즐 교체 기준 관리 |"
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 슬로핑 | FeO 과다 + 포밍 + CO 급발생 | 하드 전환 시점 표준화, 진정제, 슬래그량 축소 |\n| 철 손실 | (T.Fe)↑ | 말기 교반(저취)로 FeO 환원, 적용 구간 최소화 |\n| 내화물 침식 | 고FeO 슬래그의 MgO 용해·탄소 산화 | MgO 포화 슬래그 운용, 슬래그 코팅·스플래싱 |\n| 노구 지금·열부하 | 슬로핑으로 넘친 슬래그·메탈 부착, 2차 연소 증가 | 슬로핑 억제, 랜스 높이 상한, 지금 정기 제거 |\n| 효과 편차 | 탕면 레벨·노즐 마모로 실효 조건 변화 | 레벨 측정·노즐 교체 기준 관리 |"
   },
   {
    "h": "5. 최신 기술·동향",
@@ -67,42 +67,80 @@
  ],
  "theories": [
   {
-   "name": "상취 산소 전로 취련",
-   "summary": "랜스 높이·유량 조절과 취련 단계별 운용.",
+   "name": "소프트 블로우와 하드 블로우",
+   "summary": "랜스를 높이면 산소 제트가 약하고 넓게 닿아 철이 산화되고 슬래그 FeO가 늘어난다(소프트). 랜스를 낮추면 제트가 깊이 파고들어 교반과 탈탄이 강해진다(하드). 취련은 소프트로 시작해 점차 하드로 옮겨 간다.",
    "links": [
     {
-     "title": "Wikipedia — Basic oxygen steelmaking",
-     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Converter Steelmaking Practice — 소프트·하드 블로우 (NPTEL Lecture 12)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_7.htm",
+     "source": "NPTEL · IIT Kanpur",
+     "verified": "2026-12-27",
+     "why": "소프트로 FeO가 많은 슬래그를 만들고 점차 하드로 바꾸는 원칙"
+    },
+    {
+     "title": "Slopping of Slag in Basic Oxygen Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "하드·소프트의 정의, 랜스가 너무 낮거나 높을 때의 문제"
+    },
+    {
+     "title": "Blowing of Oxygen in Converter Steelmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/blowing-of-oxygen-in-converter-steelmaking/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "랜스 높이와 제트 침투, 다공 노즐 3~6공"
     }
    ]
   },
   {
-   "name": "슬래그와 탈인",
-   "summary": "FeO·CaO가 인을 슬래그로 고정하는 원리와 슬래그 성질.",
+   "name": "생석회 재화와 FeO",
+   "summary": "녹던 생석회 표면에 고융점 2CaO·SiO2 막이 생기면 용해가 멈춘다. 취련 초기에 랜스를 높여 FeO를 늘리면 이 막이 깨져 재화가 계속된다.",
    "links": [
     {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Chemistry of Steelmaking by Basic Oxygen Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "2CaO·SiO2 막, 초기 3~4분 소프트 블로우와 FeO 25~35%"
+    },
+    {
+     "title": "Converter Steelmaking Practice — 랜스 프로파일과 반응 (NPTEL Lecture 12)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_4.htm",
+     "source": "NPTEL · IIT Kanpur",
+     "verified": "2026-12-27",
+     "why": "초기 랜스를 높여 CaO 용해와 탈인을 시작하는 이유"
     }
    ]
   },
   {
-   "name": "생석회(CaO) 재화",
-   "summary": "CaO 용해 속도와 FeO의 역할.",
+   "name": "탈인 조건",
+   "summary": "탈인은 발열 반응이라 온도가 낮고 슬래그의 FeO와 염기도가 높을수록 잘 된다. 소프트 블로우는 온도가 낮은 취련 초기에 FeO를 공급해 이 조건을 만든다.",
    "links": [
     {
-     "title": "Wikipedia — Calcium oxide",
-     "url": "https://en.wikipedia.org/wiki/Calcium_oxide",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Dephosphorization of Steels (IspatGuru)",
+     "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "저온·고FeO·고염기도가 탈인에 유리하다는 정리"
+    }
+   ]
+  },
+  {
+   "name": "2차 연소",
+   "summary": "랜스를 높이면 CO가 노 안에서 CO2로 타는 비율이 늘어 노 상부가 뜨거워진다. 용탕으로 가는 열전달 효율은 떨어져 내화물 용손이 커질 수 있다.",
+   "links": [
+    {
+     "title": "US6017380A — Top-blown refining method in converter (특허)",
+     "url": "https://patents.google.com/patent/US6017380A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "랜스 높이↑ → 2차 연소율↑, 열전달 효율↓, 내화물 용손↑"
     }
    ]
   }
  ],
  "pitfalls": "문제가 '조업조건'과 '효과' 두 가지를 물었으므로 각각 독립된 표로 쓰고, 효과에는 부작용도 함께 적는다. → 동일 주제 115-3-6, 121-2-4 답안 참고.",
- "books": "제강기능장 / 제철제강공학(양훈영)"
+ "books": "제강기능장 / 제철제강공학(양훈영)",
+ "review_notes": "고C 출강(high carbon catch) 시 소프트 블로우를 적용한다는 서술은 교재와 대조할 것."
 }

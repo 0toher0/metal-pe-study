@@ -1,0 +1,67 @@
+{
+ "id": "100-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "1600℃, 1 atm에서 [%C][%O]는 약 0.0020이고 1.2 atm이면 약 0.0024이다",
+   "v": "fix",
+   "why": "공개강의의 압력별 값에 맞춰 대표값과 조건을 고쳤다.",
+   "was": "[%C][%O] ≈ 0.0025 (1600℃, P_CO = 1 atm 부근)",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_5.htm",
+   "src": "NPTEL"
+  },
+  {
+   "claim": "0.05%C와 평형인 산소는 1600℃, 1 atm에서 약 0.04%이다",
+   "v": "ok",
+   "why": "곱 0.0020을 탄소 0.05로 나누면 맞는다.",
+   "calc": "0.0020 ÷ 0.05 = 0.040% (강의 값 0.0405%)"
+  },
+  {
+   "claim": "복합취련은 상취보다 슬래그 FeO와 강중 산소를 낮춘다",
+   "v": "ok",
+   "why": "공개강의가 복합취련에서 슬래그 FeO와 용강 산소가 줄어든다고 쓴다.",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_6.htm",
+   "src": "NPTEL"
+  },
+  {
+   "claim": "저탄소 영역의 탈탄은 물질이동이 지배한다",
+   "v": "ok",
+   "why": "탄소가 낮은 말기에는 물질이동이 율속이라 교반이 필요하다고 설명한다.",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_5.htm",
+   "src": "NPTEL"
+  },
+  {
+   "claim": "말기 저취를 강화하면 탄소·산소 곱과 T.Fe가 낮아진다",
+   "v": "ok",
+   "why": "논문이 말기 저취 강도와 두 지표의 감소를 보고한다.",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/63/5/63_ISIJINT-2022-466/_html/-char/en",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "저취 가스는 전반 질소, 후반 아르곤으로 바꾼다",
+   "v": "ok",
+   "why": "전로 원료 자료가 아르곤을 취련 후반 20~40%에 쓴다고 적는다.",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "슬래그 스플래싱은 저취 노즐을 막을 수 있다",
+   "v": "ok",
+   "why": "특허가 스플래싱을 저취 노즐 막힘의 원인으로 든다.",
+   "url": "https://patents.google.com/patent/US10781499B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "복합취련을 하면 종점 잔류 망간이 높아진다",
+   "v": "ok",
+   "why": "전로 화학 자료가 복합취련에서 잔류 망간이 높다고 설명한다.",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "교반 에너지 식의 계수와 저취 방식의 분류 명칭이 교재와 같다",
+   "v": "open",
+   "why": "식의 꼴은 일반적이나 교재의 계수와 명칭은 확인하지 못했다."
+  }
+ ]
+}

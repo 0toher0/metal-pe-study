@@ -1,0 +1,75 @@
+{
+ "id": "106-2-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "소프트 블로우는 랜스를 높여 얕게 침투, 슬래그 FeO를 늘린다",
+   "v": "ok",
+   "why": "랜스가 멀면 슬래그로 가는 산소가 늘어 과산화 슬래그가 되고 탈탄이 느려진다고 설명",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "Slopping of Slag in Basic Oxygen Furnace"
+  },
+  {
+   "claim": "소프트 블로우는 보통 취련 초기 3~4분, 이때 (FeO)는 약 25~35%",
+   "v": "fix",
+   "was": "시기·FeO 수치가 없었음",
+   "why": "초기 소프트 블로우 3~4분, FeO 25~35% 이상으로 올린다고 나옴",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "Chemistry of Steelmaking by Basic Oxygen Furnace"
+  },
+  {
+   "claim": "FeO가 2CaO·SiO2 막을 깨뜨려 생석회 재화를 돕는다",
+   "v": "ok",
+   "why": "생석회 표면의 막이 용해를 막고, 높은 FeO가 이를 깨뜨린다고 설명",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "Chemistry of Steelmaking by Basic Oxygen Furnace"
+  },
+  {
+   "claim": "탈인은 발열 반응이며 저온·고FeO·고염기도에서 유리하다",
+   "v": "ok",
+   "why": "세 조건과 발열 반응임을 명시",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels"
+  },
+  {
+   "claim": "2[P] + 5(FeO) + 4(CaO) = (4CaO·P2O5) + 5[Fe]",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 P2 Fe5 Ca4 O(5+4)=9 = 우 Ca4 P2 O(4+5)=9 Fe5"
+  },
+  {
+   "claim": "랜스가 너무 낮으면 슬래그가 말라 스피팅이 심해진다",
+   "v": "ok",
+   "why": "FeO 부족으로 에멀전이 줄고 스피팅과 지금 부착이 늘어난다고 설명",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "Slopping of Slag in Basic Oxygen Furnace"
+  },
+  {
+   "claim": "소프트가 지나치면 과산화 슬래그가 쌓여 슬로핑 위험이 커진다",
+   "v": "ok",
+   "why": "탈탄 저하와 과산화 슬래그의 조합을 시한폭탄에 비유",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "Slopping of Slag in Basic Oxygen Furnace"
+  },
+  {
+   "claim": "랜스를 높이면 2차 연소가 늘고 내화물 부담이 커진다",
+   "v": "ok",
+   "why": "랜스 상승으로 2차 연소율이 늘고 열전달 효율이 떨어져 내화물 용손이 커진다고 설명",
+   "url": "https://patents.google.com/patent/US6017380A/en",
+   "src": "US6017380A — Top-blown refining method in converter"
+  },
+  {
+   "claim": "노구 지금은 슬로핑으로 넘친 슬래그·메탈이 붙어 생긴다",
+   "v": "fix",
+   "was": "소프트 블로우의 비산 증가로 노구 지금이 붙는다",
+   "why": "슬래그가 마른 하드 블로우에서 스피팅으로 랜스·노구 지금이 생긴다고 나와 원인을 고침",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "Slopping of Slag in Basic Oxygen Furnace"
+  },
+  {
+   "claim": "고C 출강(high carbon catch)에 소프트 블로우를 쓴다",
+   "v": "open",
+   "why": "원리상 맞지만 이 용도를 직접 다룬 공개 자료를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

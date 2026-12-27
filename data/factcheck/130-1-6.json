@@ -1,0 +1,61 @@
+{
+ "id": "130-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "V_c 1.5배면 셸 두께 약 0.82배(약 18% 감소)",
+   "v": "ok",
+   "why": "제곱근 법칙 검산",
+   "calc": "1/√1.5=0.816 → 18.4% 감소"
+  },
+  {
+   "claim": "액심 길이 L_M = V_c·(D/2)²/k²",
+   "v": "ok",
+   "why": "D/2=k√t에서 유도",
+   "calc": "t=(D/2)²/k², L=Vc·t"
+  },
+  {
+   "claim": "고속용 파우더는 점도가 낮다",
+   "v": "ok",
+   "why": "고속에서는 필요 소모량에 맞춰 저점도를 쓴다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/56/1/56_ISIJINT-2015-355/_pdf",
+   "src": "Structure and Properties of Slags Used in the Continuous Casting of Steel: Part 2 Specialist Mould Powders (2016, ISIJ International)"
+  },
+  {
+   "claim": "윤활 대책으로 비사인 오실레이션(포지티브 스트립 시간을 늘려 파우더 소모 증가)",
+   "v": "fix",
+   "was": "오실레이션 고주파·단스트로크",
+   "why": "고주파·단스트로크는 마크를 얕게 하는 대책. 소모량을 늘리는 것은 비사인 파형",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/31/3/31_3_254/_pdf",
+   "src": "비사인 몰드 오실레이션과 고속 주조 윤활 (1991, ISIJ International)"
+  },
+  {
+   "claim": "EMBR은 토출류를 늦춰 품질 저하 없이 속도를 올리게 한다",
+   "v": "ok",
+   "why": "본문 설명과 일치",
+   "url": "https://library.e.abb.com/public/3800d818dfc774f2c1256ddd00346f1a/04-10m176.pdf",
+   "src": "Electromagnetic brake (1996, ABB Review)"
+  },
+  {
+   "claim": "기계 길이 연장은 주조속도를 올리는 유효한 수단",
+   "v": "ok",
+   "why": "나고야 등 연장 사례가 본문에 있음",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-04.pdf",
+   "src": "일본제철 연속주조 기술의 역사와 현황 (2013, Nippon Steel Technical Report No.104)"
+  },
+  {
+   "claim": "다단 테이퍼 몰드로 불균일 응고와 브레이크아웃을 줄인다",
+   "v": "ok",
+   "why": "단변 다단 테이퍼 몰드 적용 설명과 일치",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-04.pdf",
+   "src": "일본제철 연속주조 기술의 역사와 현황 (2013, Nippon Steel Technical Report No.104)"
+  },
+  {
+   "claim": "내부크랙 대책은 작은 롤 피치와 롤 정렬 관리",
+   "v": "ok",
+   "why": "고속·고온 주조의 내부크랙 대책으로 본문에 나옴",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/27/2/27_2_81/_pdf",
+   "src": "NKK 연주-직송압연과 주편 결함 대책 해설 (1987, Trans. ISIJ)"
+  }
+ ]
+}

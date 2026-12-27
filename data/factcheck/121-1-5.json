@@ -1,0 +1,75 @@
+{
+ "id": "121-1-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "행잉은 장입물이 다리를 이뤄 연속 하강하지 못하는 현상이다",
+   "v": "ok",
+   "why": "정의와 일치(bridging)",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "상부 행잉은 샤프트 상부, 하부 행잉은 하부 샤프트·노복·보시에서 생긴다",
+   "v": "ok",
+   "why": "두 종류의 위치 구분이 본문과 일치",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "상부 행잉의 주원인은 탄소 석출과 알칼리 증기 응축",
+   "v": "fix",
+   "was": "탄소 석출만 있고 알칼리 증기 응축이 빠짐",
+   "why": "두 가지를 상부 행잉의 주원인으로 명시",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탄소 석출에 의한 공극 막힘은 약 500℃에서 가장 심하다",
+   "v": "ok",
+   "why": "실험에서 500℃일 때 통기성 저하가 가장 컸음",
+   "url": "https://www.jstage.jst.go.jp/article/isijintoverseas/4/1/4_26/_pdf",
+   "src": "Tetsu-to-Hagané Overseas (J-STAGE)"
+  },
+  {
+   "claim": "상부는 송풍압 상승이 작고 상부 차압↑, 하부는 송풍압 급상승·풍량 크게 감소·하부 차압↑",
+   "v": "fix",
+   "was": "상부: 노체압 차·존데 정지",
+   "why": "상·하부의 풍압·풍량 차이가 본문에 구분됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-350/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "노열·RAFT 과대는 융착대를 높여 행잉을 부른다",
+   "v": "ok",
+   "why": "노열 상승 시 융착대가 높아져 행잉에 이른다고 서술",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-350/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "높은 화염온도에서 미환원 광석이 녹았다 재응고해 장입물을 막는다",
+   "v": "ok",
+   "why": "고온역 확대에 따른 행잉 기구로 서술",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "송풍온도·풍압을 낮춰 행잉을 푼다",
+   "v": "ok",
+   "why": "복구 조치와 일치",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "SiO2 + C = SiO + CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Si1 O2 C1 = 우 Si1 O1 + C1 O1"
+  },
+  {
+   "claim": "SiO 재응축이 하부 행잉의 원인이 된다",
+   "v": "open",
+   "why": "공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

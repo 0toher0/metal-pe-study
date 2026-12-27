@@ -1,0 +1,70 @@
+{
+ "id": "121-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "LF의 목적은 승온, 균질화, 합금 조정, 탈황, 시간 완충이다",
+   "v": "ok",
+   "why": "레이들 야금 자료가 LF 기능으로 같은 항목을 든다.",
+   "url": "https://www.ispatguru.com/ladle-metallurgy/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "승온속도는 보통 약 3~4℃/min이다",
+   "v": "fix",
+   "why": "레이들 슬래그 자료가 통상 최대 승온속도로 3~4℃/min을 제시한다.",
+   "was": "통상 약 3~5℃/min",
+   "url": "https://www.ispatguru.com/ladle-slag-and-its-role-in-secondary-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "온도가 높을수록 황 분배비가 커진다는 단정은 틀리다",
+   "v": "fix",
+   "why": "Al 탈황의 평형상수는 온도가 오르면 작아진다. 고온 이점은 속도와 유동성으로 고쳤다.",
+   "was": "Ls는 온도↑일수록 커진다",
+   "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "Al 탈황 평형상수는 1550℃보다 1650℃에서 작다",
+   "v": "ok",
+   "why": "온도식에 넣으면 약 3분의 1로 줄어든다.",
+   "calc": "log K = 16680/T - 5.813 → 1823K: 3.34(K≈2170), 1923K: 2.86(K≈727). 온도가 오르면 K가 약 1/3로 준다"
+  },
+  {
+   "claim": "슬래그 FeO+MnO는 약 1% 이하가 목표다",
+   "v": "ok",
+   "why": "탈황용 레이들 슬래그 조건으로 1% 미만을 제시한다.",
+   "url": "https://www.ispatguru.com/ladle-slag-and-its-role-in-secondary-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "LF 슬래그는 CaO 45~55, Al2O3 25~30, SiO2 10% 미만이다",
+   "v": "fix",
+   "why": "레이들 슬래그 자료의 목표 조성을 예시로 보탰다.",
+   "was": "조성 수치 없음",
+   "url": "https://www.ispatguru.com/ladle-slag-and-its-role-in-secondary-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "산소 활동도가 낮고 교반이 강할수록 탈황이 잘 된다",
+   "v": "ok",
+   "why": "저산소, 낮은 FeO·MnO, 강교반을 탈황 조건으로 든다.",
+   "url": "https://www.ispatguru.com/desulphurization-of-liquid-steel/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "드러난 아크는 질소 픽업을 일으킨다",
+   "v": "ok",
+   "why": "아크가 질소를 활성화해 흡수시킨다고 설명한다.",
+   "url": "https://patents.google.com/patent/US4650517A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "3CaO+3[S]+2[Al]=3CaS+Al2O3의 계수가 맞다",
+   "v": "ok",
+   "why": "좌우 원자 수를 세면 같다.",
+   "calc": "왼쪽 Ca 3, O 3, S 3, Al 2 / 오른쪽 Ca 3, S 3, Al 2, O 3"
+  }
+ ]
+}

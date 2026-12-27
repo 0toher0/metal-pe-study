@@ -2,8 +2,8 @@
  "id": "139-1-2",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,7 +29,7 @@
   },
   {
    "h": "2. 원리",
-   "body": "**(1) 적치·불출 방식**\n- 스태커(stacker)가 파일 길이 방향으로 왕복하며 수십~수백 층을 쌓음(셰브론·윈드로우 방식)\n- 리클레이머(reclaimer)가 파일 **단면 전체를 동시에 깎아** 불출 → 모든 층이 한 번에 섞임\n\n```\n  스태커 왕복 적치(층 1, 2, 3 … n)        리클레이머 단면 절취\n      ┌───────────────────────┐              ◀━━ 절취 방향\n     ╱ ═══════════════════════ ╲            ┃\n    ╱ ═════════════════════════ ╲           ┃ 단면 = n개 층의 평균\n   ╱ ═══════════════════════════ ╲          ┃\n  └─────────────────────────────────┘\n```\n\n**(2) 균일화 효과(근사)**\n- 각 층의 성분 변동이 서로 무관(랜덤)하다고 보면, 불출 원료의 표준편차 σ_out ≈ σ_in / √n (n: 적치 층수)\n- 배합 평균 품위: Fe_avg = Σ(w_i · Fe_i) / Σw_i (w_i: 원료 i 배합량)\n- 실제로는 원료 간 상관·편석·끝단 효과(end cone) 때문에 이론보다 효과가 작다."
+   "body": "**(1) 적치·불출 방식**\n- 스태커(stacker)가 파일 길이 방향으로 왕복하며 얇은 층을 통상 약 300~600층 쌓음\n- 셰브론: 중심선을 따라 적치, 가장 흔하지만 굵은 입자가 바깥·바닥으로 몰림 / 윈드로우: 폭 방향 여러 위치에 나눠 적치, 편석이 적음\n- 리클레이머(reclaimer)가 파일 **단면 전체를 동시에 깎아** 불출 → 모든 층이 한 번에 섞임\n\n```\n  스태커 왕복 적치(층 1, 2, 3 … n)        리클레이머 단면 절취\n      ┌───────────────────────┐              ◀━━ 절취 방향\n     ╱ ═══════════════════════ ╲            ┃\n    ╱ ═════════════════════════ ╲           ┃ 단면 = n개 층의 평균\n   ╱ ═══════════════════════════ ╲          ┃\n  └─────────────────────────────────┘\n```\n\n**(2) 균일화 효과(근사)**\n- 각 층의 성분 변동이 서로 무관(랜덤)하다고 보면, 불출 원료의 표준편차 σ_out ≈ σ_in / √n (n: 적치 층수)\n- 배합 평균 품위: Fe_avg = Σ(w_i · Fe_i) / Σw_i (w_i: 원료 i 배합량)\n- 실제 효과는 원료 간 상관·편석·끝단(end cone)과 적치·절취 방식에 따라 달라지므로 불출 시료의 표준편차로 확인한다."
   },
   {
    "h": "3. 균광의 목적",
@@ -50,49 +50,67 @@
  ],
  "theories": [
   {
-   "name": "광석 배합 최적화",
-   "summary": "철광 분광의 기본 특성(성분·입도)을 반영한 배합 최적화 — 균광 목적의 정량적 근거.",
+   "name": "적치·불출 방식",
+   "summary": "스태커가 얇은 층을 길이 방향으로 쌓고 리클레이머가 단면으로 깎는다. 셰브론은 설비가 단순하지만 입도 편석이 생기고, 윈드로우는 편석을 줄인다.",
    "links": [
     {
-     "title": "Research on Ore Blending Optimization based on the Basic Characteristics of Iron Ore Powder (2023, Journal of Engineering System)",
-     "url": "http://www.stemmpress.com/uploadfile/202311/c8831f8f01f5e69.pdf",
-     "source": "STEMM Press",
-     "verified": "2026-10-03"
+     "title": "Bulk Material Storage and Storage Yard Machines",
+     "url": "https://www.ispatguru.com/bulk-material-storage-and-storage-yard-machines/",
+     "source": "IspatGuru (제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "셰브론·윈드로우 적치 비교, 블렌딩의 뜻, 스태커와 리클레이머 역할"
     },
     {
-     "title": "Multi-Source and Multi-Target Iron Ore Blending Method in Open Pit Mine (2023, Archives of Mining Sciences)",
-     "url": "http://journals.pan.pl/Content/125532/PDF-MASTER/Archiwum-67-4-03-Jiang%20Jao.pdf",
-     "source": "Archives of Mining Sciences (오픈액세스)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "야드 적치 설비",
-   "summary": "스태커의 기능과 원료 파일 적치 방식.",
-   "links": [
-    {
-     "title": "Wikipedia — Stacker",
+     "title": "Stacker",
      "url": "https://en.wikipedia.org/wiki/Stacker",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "스태커의 역할과 셰브론 등 적치 방식"
     }
    ]
   },
   {
-   "name": "소결 원료로서의 철광석",
-   "summary": "균광 원료가 투입되는 소결 공정의 흐름.",
+   "name": "균질화 효과",
+   "summary": "단면을 깎으면 여러 층의 평균이 한꺼번에 나오므로 표준편차가 작아진다. 들어온 편차를 나간 편차로 나눈 값이 균질화 효과다.",
    "links": [
     {
-     "title": "위키백과: Sinter plant",
-     "url": "https://en.wikipedia.org/wiki/Sinter_plant",
+     "title": "Design of blending beds",
+     "url": "https://www.at-minerals.com/en/artikel/at_Design_of_blending_beds-3658023.html",
+     "source": "AT Mineral Processing",
+     "verified": "2026-12-27",
+     "why": "블렌딩 베드의 저장·배합·균질화 기능, 통상 층수 약 300~600층"
+    },
+    {
+     "title": "Coal homogenization",
+     "url": "https://en.wikipedia.org/wiki/Coal_homogenization",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "층상 적치·단면 절취로 표준편차가 줄어드는 원리와 균질화 효과의 정의"
+    }
+   ]
+  },
+  {
+   "name": "배합 최적화와 후공정 효과",
+   "summary": "성분·원가 제약을 넣어 배합비를 정한다. 성분이 고른 소결광은 고로의 안정 조업과 낮은 연료비로 이어진다.",
+   "links": [
+    {
+     "title": "Multi-Source and Multi-Target Iron Ore Blending Method in Open Pit Mine (Archives of Mining Sciences)",
+     "url": "http://journals.pan.pl/Content/125532/PDF-MASTER/Archiwum-67-4-03-Jiang%20Jao.pdf",
+     "source": "Archives of Mining Sciences (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "여러 산지 광석의 품위를 맞추는 배합 최적화 모델"
+    },
+    {
+     "title": "Iron Ore Sintering Part 2. Quality Indices and Productivity (2014, DYNA)",
+     "url": "https://www.redalyc.org/pdf/496/49630072020.pdf",
+     "source": "DYNA (Redalyc 오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "RDI·텀블러 강도 등 품질 지수와 성분 변동이 작은 소결광의 필요성"
     }
    ]
   }
  ],
  "pitfalls": "'잘 섞는다'에서 끝내지 말고 적치·불출 그림과 편차 감소 원리, 목적 표를 넣어야 한다. 철광석 중심 서술 → 124-1-3 답안 참고.",
  "books": "비철금속 고온제련 원리 / 제선기능장(원료 처리)",
- "review_notes": "σ_out ≈ σ_in/√n 근사의 적용 조건(층간 독립 가정)과 적치 방식 명칭(셰브론·윈드로우)은 교재(제선 원료처리 장)와 대조할 것."
+ "review_notes": "야드 온라인 성분 분석의 보급 정도는 확인하지 못했으므로 교재(제선 원료처리 장)와 대조할 것."
 }

@@ -1,0 +1,77 @@
+{
+ "id": "130-1-7",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "스타크랙은 매우 가늘고 스케일이 없는 표면에서만 보인다",
+   "v": "ok",
+   "why": "본문 설명과 일치",
+   "url": "https://www.ispatguru.com/defects-in-continuous-cast-steels/",
+   "src": "Defects in Continuous Cast Steels (IspatGuru)"
+  },
+  {
+   "claim": "균열은 γ 입계를 따라가며 경로에 Cu 입자가 있다",
+   "v": "ok",
+   "why": "슬래브 관찰 결과와 일치",
+   "url": "https://comimsa.repositorioinstitucional.mx/jspui/bitstream/1022/364/1/5-2010-STAR-HERRERA.pdf",
+   "src": "Star cracks in continuously cast peritectic steel slabs (2010, M. Herrera-Trejo 외)"
+  },
+  {
+   "claim": "단열한 몰드에서 굳힌 시편에는 입계 Cu가 없어 몰드 Cu가 원인으로 본다",
+   "v": "ok",
+   "why": "비교 실험 결과와 일치",
+   "url": "https://comimsa.repositorioinstitucional.mx/jspui/bitstream/1022/364/1/5-2010-STAR-HERRERA.pdf",
+   "src": "Star cracks in continuously cast peritectic steel slabs (2010, M. Herrera-Trejo 외)"
+  },
+  {
+   "claim": "슬래브·블룸·빌릿의 표면에 생긴다",
+   "v": "fix",
+   "was": "주로 빌릿·블룸",
+   "why": "슬래브의 스타크랙을 다룬 연구가 있어 범위를 고침",
+   "url": "https://comimsa.repositorioinstitucional.mx/jspui/bitstream/1022/364/1/5-2010-STAR-HERRERA.pdf",
+   "src": "Star cracks in continuously cast peritectic steel slabs (2010, M. Herrera-Trejo 외)"
+  },
+  {
+   "claim": "Cu 융점은 약 1083℃",
+   "v": "ok",
+   "why": "본문 수치와 일치",
+   "url": "https://mdpi.com/2227-9717/10/4/797",
+   "src": "Formation Mechanism of Surface Cracks of Continuous Casting Slabs Caused by Mold Wear (2022, Processes)"
+  },
+  {
+   "claim": "잔류 Cu가 높으면 Fe만 산화되고 Cu가 계면에 농화된다",
+   "v": "fix",
+   "was": "선택 산화로 Cu가 계면에 농화",
+   "why": "산화되는 것이 Fe임을 분명히 함",
+   "url": "https://openaccess.city.ac.uk/30175/1/metals-12-01671-v2.pdf",
+   "src": "Influence of Cu and Ni on the Hot Ductility of Low C Steels (2022, Metals)"
+  },
+  {
+   "claim": "Ni를 흔히 Ni:Cu=1:2로 넣어 γ의 Cu 고용도를 높인다",
+   "v": "ok",
+   "why": "본문 비율과 일치(답안에 추가)",
+   "url": "https://openaccess.city.ac.uk/30175/1/metals-12-01671-v2.pdf",
+   "src": "Influence of Cu and Ni on the Hot Ductility of Low C Steels (2022, Metals)"
+  },
+  {
+   "claim": "대책: 살수량과 주조속도의 균형, 균일한 파우더층, 완만한 2차냉각",
+   "v": "ok",
+   "why": "예방 항목과 일치",
+   "url": "https://www.ispatguru.com/defects-in-continuous-cast-steels/",
+   "src": "Defects in Continuous Cast Steels (IspatGuru)"
+  },
+  {
+   "claim": "깊이는 대개 얕다(수치 삭제)",
+   "v": "fix",
+   "was": "통상 수 mm 이하",
+   "why": "깊이 수치를 뒷받침하는 공개 자료를 찾지 못해 숫자를 뺌",
+   "url": "https://www.ispatguru.com/defects-in-continuous-cast-steels/",
+   "src": "Defects in Continuous Cast Steels (IspatGuru)"
+  },
+  {
+   "claim": "단면 중심의 방사상 균열도 star crack으로 부른다",
+   "v": "open",
+   "why": "이번 자료에서 확인하지 못함 — 교재의 정의 대조 필요"
+  }
+ ]
+}

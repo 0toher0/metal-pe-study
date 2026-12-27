@@ -1,0 +1,73 @@
+{
+ "id": "97-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "현행 주류는 탈S를 탈P 앞에 두고 탈P는 전로형으로 처리",
+   "v": "fix",
+   "was": "탈Si→탈P→제재→탈S→전로 한 가지 흐름만 제시",
+   "why": "탈S(고온·저산소)와 탈P(저온·고산소) 조건이 상반되어 탈S를 앞으로 분리했다고 서술",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "[Si] 0.15% 이하는 인젝션 탈P의 전제이고 전로형은 적정 Si면 가능",
+   "v": "fix",
+   "was": "모든 탈P 전에 0.15% 이하 필요한 것처럼 표기",
+   "why": "효과적 탈P의 [Si] 조건 확인, 전로형은 적정 수준 초과 시만 탈Si(신일철 기보 109호)",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탈P 반응 2[P]+5(FeO)+3(CaO)=(3CaO·P2O5)+5Fe",
+   "v": "ok",
+   "why": "양변 원자수가 일치",
+   "calc": "P 2=2, Fe 5=5, O 5+3=8=3+5, Ca 3=3"
+  },
+  {
+   "claim": "탈S는 환원 반응이라 저 a_O에서 유리하고 탈P와 분리해야 함",
+   "v": "ok",
+   "why": "탈황이 환원 반응이어서 탈인과 나눈다고 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/124-03.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "저취 교반은 슬래그 FeO와 강중 산소를 낮춘다",
+   "v": "ok",
+   "why": "복합취련 강의에서 상취 대비 FeO·O 감소를 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_6.htm",
+   "src": "NPTEL (인도 공과대학 공개강의)"
+  },
+  {
+   "claim": "탈인 용선을 쓰면 전로에서 Mn 광석을 환원해 합금철을 줄인다",
+   "v": "ok",
+   "why": "탈인 용선 탈탄 중 Mn 광석 용융환원으로 종점 Mn을 높이는 공정",
+   "url": "https://patents.google.com/patent/JPH03153811A/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "소량 슬래그 취련으로 슬래그량이 줄고 철 수율·종점 제어가 좋아진다",
+   "v": "ok",
+   "why": "표준 슬래그의 3분의 1 미만으로 줄이고 수율·종점 제어가 좋아진다고 서술",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "용선 탈S로 0.005% 이하 도달 가능",
+   "v": "ok",
+   "why": "KR·공동취입으로 0.001% 미만까지 보고",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "탈P 후 [P] 0.02% 이하 목표",
+   "v": "open",
+   "why": "대표값 근거를 찾지 못해 답안에서 숫자를 빼고 강종별 목표로 바꿈"
+  },
+  {
+   "claim": "용선 1300~1400℃, 전로 종점 약 1650℃",
+   "v": "open",
+   "why": "용선 온도 범위는 문헌 범위 안이나 종점 온도의 대표값은 교재 대조 필요"
+  }
+ ]
+}

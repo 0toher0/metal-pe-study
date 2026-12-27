@@ -1,0 +1,77 @@
+{
+ "id": "103-4-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "원소별 산화열 근사(C→CO 9, C→CO2 33, Si 32, Mn 7, P 24, Fe 5 MJ/kg)",
+   "v": "ok",
+   "why": "표준생성엔탈피로 검산",
+   "calc": "110.5/12.01=9.2; 393.5/12.01=32.8; 910.7/28.09=32.4; 385.2/54.94=7.0; 1492/61.95=24.1; 272/55.85=4.9"
+  },
+  {
+   "claim": "용선 Mn 약 0.2~0.7%, P 약 0.08~0.18%, Si 약 0.3~0.8%",
+   "v": "fix",
+   "why": "대표 조성이 더 넓음(P 상한 0.18%, Si 상한 0.8%는 위키백과, Mn 0.2~0.7%는 IspatGuru)",
+   "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
+   "src": "Wikipedia — Basic oxygen steelmaking",
+   "was": "Mn 0.2~0.5, P 0.08~0.12, Si 0.3~0.6%"
+  },
+  {
+   "claim": "용선 C 약 4.0~4.7%, S 약 0.02~0.04%",
+   "v": "ok",
+   "why": "대표값 C 4.5%, S 0.02~0.03%로 범위 안",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "Chemistry of Steelmaking by Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "탈인을 위해 피할 것은 종점 고온이다",
+   "v": "fix",
+   "why": "탈인은 고FeO에서 유리하므로 과산화를 탈인 저해 요인으로 적은 것은 인과가 반대",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels (IspatGuru)",
+   "was": "종점 고온·과산화 회피가 필요하다고 표기"
+  },
+  {
+   "claim": "초기에는 Si·Mn이 빠르게, C도 함께 산화된다",
+   "v": "fix",
+   "why": "C·Si·Mn이 동시에 시작하되 Si·Mn이 더 빠르다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_3.htm",
+   "src": "NPTEL 제강 강의 12강 — 취련 중 성분·온도 변화 (IIT Kanpur)",
+   "was": "초기에 Si·Mn만 산화하는 것처럼 표기"
+  },
+  {
+   "claim": "중·후반 Mn이 다시 오르는 복망간이 있다",
+   "v": "ok",
+   "why": "온도 상승과 슬래그 FeO 감소를 원인으로 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_3.htm",
+   "src": "NPTEL 제강 강의 12강 — 취련 중 성분·온도 변화 (IIT Kanpur)"
+  },
+  {
+   "claim": "Si가 높으면 고철을 더 쓸 수 있고 석회·슬래그가 늘어난다",
+   "v": "ok",
+   "why": "열과 슬래그량 양쪽 영향을 확인",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "Materials needed for Steel Production in Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "Si는 높아도, 너무 낮아도 슬로핑이 늘 수 있다",
+   "v": "fix",
+   "why": "저Si에서도 초기 슬로핑이 심해질 수 있다고 설명",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "Slopping of Slag in Basic Oxygen Furnace (IspatGuru)",
+   "was": "고Si만 슬로핑 원인으로 제시"
+  },
+  {
+   "claim": "전로는 탈황에 불리하다",
+   "v": "ok",
+   "why": "산화성 조건이라 황 분배비가 약 4~8에 그침",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "Chemistry of Steelmaking by Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "용선 성분 범위는 제철소·교재마다 다르다",
+   "v": "open",
+   "why": "출처 간 범위 차이가 커서(예: Si 0.5~1.5%로 적은 자료도 있음) 교재 표로 대조 필요"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "127-1-2",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -33,7 +33,7 @@
   },
   {
    "h": "3. 철강·비철금속의 용융제련법",
-   "body": "| 구분 | 방법 | 원리·특징 |\n|---|---|---|\n| 철강 ① | 고로법 | 소결광·펠릿·괴광 + 코크스를 상부 장입, 열풍으로 CO 생성 → 간접·직접 환원, 용선·슬래그 분리 출선. 대량·고효율, 코크스 의존 |\n| 철강 ② | 용융환원법(COREX·FINEX) | 예비환원(샤프트·유동층) + 용융가스화로에서 일반탄으로 용융·최종 환원. 코크스로·소결 생략 가능 |\n| 비철 ① | 동 자용(flash) 제련 | 건조 황화동 정광을 산소부화 공기와 반응탑에 분사, 산화열로 자열 용융 → 매트(Cu2S·FeS) + 슬래그, 고농도 SO2 → 황산 회수 |\n| 비철 ② | 연 용광로(용광로 제련) | 소결 배소한 PbO 소결괴를 코크스와 용광로에서 환원 → 조연(粗鉛) + 슬래그 |\n\n- 그 밖에 아연·연 동시 제련의 ISP(Imperial Smelting Process), 니켈·합금철의 전기로 용융제련도 해당한다."
+   "body": "| 구분 | 방법 | 원리·특징 |\n|---|---|---|\n| 철강 ① | 고로법 | 소결광·펠릿·괴광 + 코크스를 상부 장입, 열풍으로 CO 생성 → 간접·직접 환원, 용선·슬래그 분리 출선. 대량·고효율, 코크스 의존 |\n| 철강 ② | 용융환원법(COREX·FINEX) | 예비환원(COREX=샤프트로, FINEX=유동층) + 용융가스화로에서 일반탄으로 용융·최종 환원. 코크스로 생략, FINEX는 분광을 직접 써 소결도 생략 |\n| 비철 ① | 동 자용(flash) 제련 | 건조 황화동 정광을 산소부화 공기와 반응탑에 분사, 산화열로 자열 용융 → 매트(Cu2S·FeS) + 슬래그, 고농도 SO2 → 황산 회수 |\n| 비철 ② | 연 용광로(용광로 제련) | 소결 배소한 PbO 소결괴를 코크스와 용광로에서 환원 → 조연(粗鉛) + 슬래그 |\n\n- 그 밖에 아연·연 동시 제련의 ISP(Imperial Smelting Process), 니켈·합금철의 전기로 용융제련도 해당한다."
   },
   {
    "h": "4. 현장 적용·결론",
@@ -52,48 +52,85 @@
  "theories": [
   {
    "name": "용융제련 일반",
-   "summary": "환원재·용제를 이용한 광석 용융제련의 원리.",
+   "summary": "광석을 용제·환원재와 함께 녹여 금속(또는 매트)과 슬래그로 나누는 건식제련이다. 황화광은 매트와 산화물 슬래그의 두 액체로 갈라 분리한다.",
    "links": [
     {
      "title": "Wikipedia — Smelting",
      "url": "https://en.wikipedia.org/wiki/Smelting",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "용융제련 정의, 용제의 역할, 매트와 슬래그 두 액상의 분리"
     },
     {
-     "title": "위키백과: Pyrometallurgy",
+     "title": "Wikipedia — Pyrometallurgy",
      "url": "https://en.wikipedia.org/wiki/Pyrometallurgy",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "건식제련 단계(하소·배소·용련·정련) 분류"
     }
    ]
   },
   {
-   "name": "고로 제련",
-   "summary": "철강 용융제련의 대표인 고로의 구조와 반응.",
+   "name": "철강의 용융제련",
+   "summary": "고로는 코크스와 열풍으로 CO를 만들어 산화철을 환원하고 용선과 슬래그를 얻는다. FINEX는 분광을 유동층에서 예비환원한 뒤 용융가스화로에서 일반탄으로 녹인다.",
    "links": [
     {
-     "title": "위키백과: Blast furnace",
+     "title": "Wikipedia — Blast furnace",
      "url": "https://en.wikipedia.org/wiki/Blast_furnace",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "고로 반응식과 슬래그 생성, 연 용광로·ISP 설명"
+    },
+    {
+     "title": "Finex Process for Liquid Iron Production (IspatGuru)",
+     "url": "https://www.ispatguru.com/finex-process-for-liquid-iron-production/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "3단 유동층 예비환원과 용융가스화로, 코크스·괴성화가 필요 없는 이유"
+    },
+    {
+     "title": "The FINEX Process (Total Materia)",
+     "url": "https://www.totalmateria.com/en-us/articles/the-finex-process/",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "COREX와 FINEX의 차이(FINEX는 분광 직접 사용)"
     }
    ]
   },
   {
-   "name": "자용로 제련",
-   "summary": "황화동 정광의 자열 용융(flash smelting)과 매트 생성.",
+   "name": "동 자용로 제련",
+   "summary": "건조한 황화 정광을 산소부화 공기와 함께 불어 넣어 산화열로 녹인다. 연료가 적게 들고 배가스 SO2 농도가 높아 황산 회수에 유리하다.",
    "links": [
     {
      "title": "Wikipedia — Flash smelting",
      "url": "https://en.wikipedia.org/wiki/Flash_smelting",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "산소부화 공기와 정광의 반응, 매트·슬래그 생성"
+    },
+    {
+     "title": "Environmental Code of Practice for base metals smelters and refineries, Chapter 3 (캐나다 환경부)",
+     "url": "https://www.canada.ca/en/environment-climate-change/services/canadian-environmental-protection-act-registry/publications/code-practice-base-metals-smelters/chapter-3.html",
+     "source": "Government of Canada",
+     "verified": "2026-12-27",
+     "why": "배소·용련 단계의 SO2·분진 발생과 황산공장 회수, 자용로의 에너지·SO2 농도 이점"
+    }
+   ]
+  },
+  {
+   "name": "연 용광로 제련",
+   "summary": "연 정광을 소결해 산화물 소결괴로 만든 뒤 용광로에서 코크스로 환원해 조연을 얻는다.",
+   "links": [
+    {
+     "title": "Wikipedia — Lead smelting",
+     "url": "https://en.wikipedia.org/wiki/Lead_smelting",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "소결 → 용광로 → 조연(bullion) 공정 흐름과 층 분리"
     }
    ]
   }
  ],
  "pitfalls": "'설명'과 '철강 2·비철 2' 두 요구를 모두 채워야 한다 — 정의·원리 그림 후 4가지를 표로. 전기로 '용해'(스크랩 재용해)는 광석 제련이 아니므로 예시로 쓰지 않는 편이 안전하다.",
- "books": "비철금속 고온제련 원리",
- "review_notes": "연 용광로 원료(소결 배소 PbO) 공정과 FINEX 예비환원 방식(유동층)은 교재(비철금속 고온제련 원리·제선 신공정 장)와 대조할 것."
+ "books": "비철금속 고온제련 원리"
 }

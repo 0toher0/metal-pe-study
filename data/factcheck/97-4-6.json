@@ -1,0 +1,79 @@
+{
+ "id": "97-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "산화 슬래그를 버린 뒤 탈산하고 환원 슬래그를 만드는 순서",
+   "v": "ok",
+   "why": "이중 슬래그 조업 설명과 일치",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture15/15_7.htm",
+   "src": "NPTEL 제강 강의 15 — 전기로 단일·이중 슬래그 조업"
+  },
+  {
+   "claim": "탈인은 고염기도·고FeO·저온에서 유리",
+   "v": "ok",
+   "why": "발열 반응이며 세 조건이 유리하다고 설명",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels (IspatGuru)"
+  },
+  {
+   "claim": "탈황은 저FeO·저산소 조건에서 유리",
+   "v": "ok",
+   "why": "FeO·MnO를 낮추고 산소 활동도가 낮을수록 유리하다고 설명",
+   "url": "https://www.ispatguru.com/desulphurization-of-liquid-steel/",
+   "src": "Desulphurization of Liquid Steel (IspatGuru)"
+  },
+  {
+   "claim": "(FeO) + C = Fe + CO로 포밍이 일어남",
+   "v": "ok",
+   "why": "같은 반응식이 나옴",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/10/49_10_1530/_pdf",
+   "src": "Slag Foaming in an Electric Arc Furnace (2009, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "포밍 높이는 FeO 약 25%에서 최대이고 과다하면 감소",
+   "v": "ok",
+   "why": "실험 결과로 나옴(답안에 추가)",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/10/49_10_1530/_pdf",
+   "src": "Slag Foaming in an Electric Arc Furnace (2009, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "형석은 규산염 망목을 끊어 점도를 낮춤",
+   "v": "ok",
+   "why": "CaF2 첨가로 망목이 해중합되어 점도가 낮아진다고 결론",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/6/53_958/_pdf",
+   "src": "CaF2가 CaO–SiO2–MnO계 슬래그 점도와 구조에 미치는 영향 (2013, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "형석이 과다하면 내화물이 침식됨",
+   "v": "ok",
+   "why": "형석 함유 슬래그의 내화물 용해 문제를 다룸",
+   "url": "https://patents.google.com/patent/US5279639A/en",
+   "src": "US5279639A — 레이들 슬래그 조성물 (특허)"
+  },
+  {
+   "claim": "불소 규제로 형석 사용이 제한됨",
+   "v": "ok",
+   "why": "토양 환경 기준 때문에 불소 사용을 없앴다고 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+   "src": "제강 정련 플럭스 효율 향상과 슬래그 저감 기술 (Nippon Steel & Sumitomo Metal Technical Report No.109, 무료 PDF)"
+  },
+  {
+   "claim": "CaO + 3C = CaC2 + CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Ca 1=1, C 3=2+1, O 1=1"
+  },
+  {
+   "claim": "2[P] + 5(FeO) + 4(CaO) = (4CaO·P2O5) + 5[Fe]",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "O 5+4=9=4+5, P 2=2, Ca 4=4"
+  },
+  {
+   "claim": "환원기 카바이드 슬래그의 배합과 조건",
+   "v": "open",
+   "why": "공개 자료 본문에서 조건을 확인하지 못함 — 교재 대조"
+  }
+ ]
+}

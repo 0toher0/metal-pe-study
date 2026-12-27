@@ -7,7 +7,9 @@
   "CaC2는 물과 반응해 아세틸렌 발생 → 폭발 위험"
  ],
  "formula": "CaC2(s) + [S] = CaS(s) + 2[C]",
- "numbers": [],
+ "numbers": [
+  "1350℃ ΔG°: CaO 약 +60kJ, CaC2 약 −180kJ"
+ ],
  "confuse": "CaO는 입자 표면 2CaO·SiO2·CaS 피막으로 이용률 저하, CaC2는 생성 C의 흑연 층 가능",
  "recall": [
   "CaO 탈황의 기본 반응식은?",

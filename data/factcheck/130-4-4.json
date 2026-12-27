@@ -1,0 +1,68 @@
+{
+ "id": "130-4-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "레이들 복인은 탈산제와 슬래그 반응으로 평형이 P 증가 쪽으로 이동해 생긴다",
+   "v": "ok",
+   "why": "출강·탈산·주조 중 P가 슬래그에서 환원되어 점차 오를 수 있다고 설명",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels (IspatGuru)"
+  },
+  {
+   "claim": "레이들에서 온도가 내려가도 산소 포텐셜 급감 때문에 복인이 일어난다",
+   "v": "fix",
+   "why": "출처는 온도가 크게 떨어지는데도 P 평형이 용강 쪽으로 이동한다고 설명",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels (IspatGuru)",
+   "was": "그림에 \"온도 유지\"로 표기"
+  },
+  {
+   "claim": "탈인은 발열 반응으로 저온·고FeO·고염기도에서 유리",
+   "v": "ok",
+   "why": "평형 연구 요약에서 세 조건을 모두 확인",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels (IspatGuru)"
+  },
+  {
+   "claim": "L_P는 (FeO) 증가로 커지지만 일정 수준까지만",
+   "v": "fix",
+   "why": "FeO가 일정 수준을 넘으면 분배비가 다시 감소한다고 나옴",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels (IspatGuru)",
+   "was": "(FeO)↑이면 계속 커지는 것으로 표기"
+  },
+  {
+   "claim": "슬래그 유입은 초기·말기에 더해 복귀 경동 때도 생긴다",
+   "v": "fix",
+   "why": "강의 자료가 세 시점을 모두 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture14/14_7.htm",
+   "src": "NPTEL 제강 강의 14강 — Slag free tapping (IIT Kanpur)",
+   "was": "초기·말기 두 시점만 제시"
+  },
+  {
+   "claim": "P2O5를 포함한 산화성 슬래그의 유입이 복인을 일으킨다",
+   "v": "ok",
+   "why": "후속 공정에서 P가 강으로 되돌아온다고 명시",
+   "url": "https://www.ispatguru.com/phosphorus-in-steels/",
+   "src": "Phosphorus in Steels (IspatGuru)"
+  },
+  {
+   "claim": "3(P2O5) + 10[Al] = 6[P] + 5(Al2O3)",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 P6 O15 Al10 = 우 P6 + Al10 O15"
+  },
+  {
+   "claim": "슬래그 5 kg/t, P2O5 2%가 전량 환원되면 Δ[P] 약 0.0044%",
+   "v": "ok",
+   "why": "P2O5 중 P 비율 62/142로 검산",
+   "calc": "5×0.02×62/142=0.0437 kg/t → 0.0437/1000×100=0.0044%"
+  },
+  {
+   "claim": "여러 대책 중 슬래그 컷의 효과가 가장 크다",
+   "v": "open",
+   "why": "방향은 자료와 맞으나 대책별 효과를 수치로 비교한 공개 자료는 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

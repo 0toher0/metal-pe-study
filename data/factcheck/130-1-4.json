@@ -1,0 +1,56 @@
+{
+ "id": "130-1-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "철광석 냉각능은 고철의 약 3배",
+   "v": "fix",
+   "why": "고철의 약 세 배로 확인",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "Materials needed for Steel Production in Basic Oxygen Furnace (IspatGuru)",
+   "was": "약 3~4배"
+  },
+  {
+   "claim": "철광석 냉각은 산화철 환원 흡열이 주된 원리다",
+   "v": "ok",
+   "why": "표준생성엔탈피 근사로도 흡열",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "Materials needed for Steel Production in Basic Oxygen Furnace (IspatGuru)",
+   "calc": "Fe2O3+3C→2Fe+3CO: -331.5+824.2=+493 kJ/mol ≈ 3.1 MJ/kg-Fe2O3"
+  },
+  {
+   "claim": "철광석은 취련 전반부에 분산 투입한다",
+   "v": "ok",
+   "why": "취련 전반부에 나누어 넣는 조업으로 설명",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "Chemistry of Steelmaking by Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "말기 다량 투입은 피한다",
+   "v": "fix",
+   "why": "말기 투입은 철 실수율·종점 슬래그 악화와 급격한 온도 하강을 일으킨다고 설명",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "Materials needed for Steel Production in Basic Oxygen Furnace (IspatGuru)",
+   "was": "초기·중기 투입만 설명"
+  },
+  {
+   "claim": "산화철 냉각재가 몰리면 슬로핑이 커진다",
+   "v": "ok",
+   "why": "철산화물 냉각재를 슬로핑 요인으로 제시",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "Slopping of Slag in Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "초기 FeO는 생석회 피막을 깨뜨려 용해를 촉진한다",
+   "v": "ok",
+   "why": "2CaO·SiO2 층이 고FeO에서 깨진다고 설명",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "Chemistry of Steelmaking by Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "1회 투입량과 투입 간격의 표준값",
+   "v": "open",
+   "why": "제철소별 조업 기준이라 공개 자료에서 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

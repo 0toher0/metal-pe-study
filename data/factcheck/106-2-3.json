@@ -1,0 +1,79 @@
+{
+ "id": "106-2-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "C + CO2 → 2CO, ΔH 약 +172 kJ/mol 흡열",
+   "v": "ok",
+   "why": "본문에 172.4 kJ로 나옴",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "1기압 평형 CO: 700℃ 약 60%, 900℃ 약 97%, 1000℃ 약 99%",
+   "v": "ok",
+   "why": "평형상수에서 직접 계산",
+   "calc": "ΔG°=170,700−174.5T; K=0.89, 32.6, 129; x²/(1−x)=K → 0.60, 0.97, 0.99"
+  },
+  {
+   "claim": "열보존대는 약 900~1000℃",
+   "v": "ok",
+   "why": "장입물 온도 950~1,000℃ 구간으로 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9417.pdf",
+   "src": "Improvement of Blast Furnace Reaction Efficiency by Temperature Control of Thermal Reserve Zone (2006, Nippon Steel Technical Report No.94)"
+  },
+  {
+   "claim": "보통 코크스의 가스화 개시 온도는 약 900~950℃",
+   "v": "fix",
+   "why": "코크스 개시 온도와 광석 환원성이 열보존대 온도를 정한다고 나옴",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)",
+   "was": "열보존대 온도가 개시 온도를 결정"
+  },
+  {
+   "claim": "CRI: 200 g, 1100℃, CO2, 2 h / CSR: 600회, +10 mm",
+   "v": "ok",
+   "why": "두 시험 조건이 모두 일치",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "CO2 유량 약 5 L/min",
+   "v": "ok",
+   "why": "논문 시험 조건에 5 L/min으로 나옴",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8510098/",
+   "src": "A Simple Method of Evaluating the Thermal Properties of Metallurgical Cokes under High Temperature (PMC)"
+  },
+  {
+   "claim": "고로용 CRI 약 30% 이하(대형 20~23% 예), CSR 약 60% 이상(65~68% 예)",
+   "v": "fix",
+   "why": "회사 관리 예시를 덧붙여 범위를 분명히 함",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "Technologies for Improving Blast Furnace Operating Performance (IspatGuru 기술 해설)",
+   "was": "30% 이하, 60% 이상"
+  },
+  {
+   "claim": "JIS 반응성지수는 약 950℃의 초기 반응속도로 평가",
+   "v": "fix",
+   "why": "보고서가 950℃ 초기 반응속도 지수로 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9418.pdf",
+   "src": "Improvement in Blast Furnace Reaction Efficiency Through the Use of Catalyst-doped Highly Reactive Coke (2006, Nippon Steel Technical Report No.94)",
+   "was": "생성 가스 조성으로 평가"
+  },
+  {
+   "claim": "고반응성 코크스로 환원재비 약 25~33 kg/t 저감 보고",
+   "v": "fix",
+   "why": "보고서 요약의 수치를 추가",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9417.pdf",
+   "src": "Improvement of Blast Furnace Reaction Efficiency by Temperature Control of Thermal Reserve Zone (2006, Nippon Steel Technical Report No.94)",
+   "was": "연구되고 있으나(수치 없음)"
+  },
+  {
+   "claim": "알칼리·Fe·Ca는 가스화 촉매",
+   "v": "ok",
+   "why": "Fe, Ca, Na, K의 촉매 작용을 설명",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)"
+  }
+ ]
+}

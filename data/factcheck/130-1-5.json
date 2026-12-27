@@ -1,0 +1,68 @@
+{
+ "id": "130-1-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "편석은 평균 조성과의 차이이며 정편석·부편석으로 나눈다",
+   "v": "ok",
+   "why": "강괴 내 조성이 평균 조성에서 벗어난 정도로 정의함",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_6.htm",
+   "src": "Lecture 32: Ingot defects — Segregation"
+  },
+  {
+   "claim": "Scheil 식 CL=C0·fL^(k−1), Cs=k·C0·(1−fs)^(k−1)",
+   "v": "ok",
+   "why": "두 식은 Cs=k·CL, fL=1−fs로 서로 일치",
+   "calc": "Cs=k·CL=k·C0·fL^(k−1)=k·C0·(1−fs)^(k−1)"
+  },
+  {
+   "claim": "k가 작은 S·C·P의 편석 경향이 크고 Si·Mn은 작다",
+   "v": "ok",
+   "why": "평균 k: S 0.033, C 0.2, P 0.273, Si 0.615, Mn 0.696",
+   "url": "https://www.mdpi.com/2075-4701/7/8/288",
+   "src": "Phase Transition of Peritectic Steel Q345 and Its Effect on the Equilibrium Partition Coefficients (2017, Metals)"
+  },
+  {
+   "claim": "표층 칠층은 레이들 조성과 거의 같다",
+   "v": "ok",
+   "why": "초기 칠층의 조성이 용강과 사실상 같다고 서술됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_6.htm",
+   "src": "Lecture 32: Ingot defects — Segregation"
+  },
+  {
+   "claim": "상부 정편석, 하부 원뿔 부편석, 중심축 V편석, 중간 반경 A편석이 나타난다",
+   "v": "ok",
+   "why": "강괴의 전형적 편석 패턴으로 같은 배치를 제시함",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3990445/",
+   "src": "Simulation of macrosegregation in a 2.45-ton steel ingot (2014, PMC)"
+  },
+  {
+   "claim": "36톤 강괴에서도 압탕부 정편석과 하부 부편석 원뿔이 나타난다",
+   "v": "ok",
+   "why": "해석과 실측에서 확인되고 원뿔은 등축정 침강 때문이라고 설명함",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmats.2020.577290/pdf",
+   "src": "Shrinkage Cavity, Inclusion and Macrosegregation in a 36-Ton Steel Ingot (2020, Frontiers in Materials)"
+  },
+  {
+   "claim": "V편석은 등축정 골격이 갈라진 틈에 농화액이 채워져 생긴다",
+   "v": "fix",
+   "was": "수축 흡인으로 농화액 유입이라고만 서술",
+   "why": "정압과 수축으로 등축정 망이 갈라져 생긴 전단면을 잔액이 채운다고 설명됨",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2013/macro.pdf",
+   "src": "Macrosegregation in Steel Ingots (2013, ISIJ International, Pickering)"
+  },
+  {
+   "claim": "강괴가 클수록 편석이 심하다",
+   "v": "ok",
+   "why": "큰 강괴는 응고 시간이 길어 편석되기 쉽다고 서술됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_6.htm",
+   "src": "Lecture 32: Ingot defects — Segregation"
+  },
+  {
+   "claim": "응고 시간 t ∝ (V/A)²",
+   "v": "ok",
+   "why": "닮은꼴 강괴의 치수가 2배면 V/A도 2배",
+   "calc": "t비=2²=4배"
+  }
+ ]
+}

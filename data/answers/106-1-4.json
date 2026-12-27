@@ -2,8 +2,8 @@
  "id": "106-1-4",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-15",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -25,15 +25,15 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "오스테나이트계 스테인리스강은 **18Cr-8Ni(STS 304)**을 기본으로, Ni·Mn·N 등 오스테나이트 안정화 원소를 첨가해 **상온에서도 FCC 오스테나이트 단상**을 유지하는 스테인리스강이다. 비자성이며 내식성·인성·성형성·용접성이 우수해 스테인리스강 생산량의 대부분을 차지한다."
+   "body": "오스테나이트계 스테인리스강은 **18Cr-8Ni(STS 304)**을 기본으로, Ni·Mn·N 등 오스테나이트 안정화 원소를 첨가해 **상온에서도 FCC 오스테나이트 단상**을 유지하는 스테인리스강이다. 풀림 상태에서 비자성이며 내식성·인성·성형성·용접성이 우수해 스테인리스강 생산량의 약 2/3를 차지한다."
   },
   {
    "h": "2. 원리",
-   "body": "**(1) 조직 안정화**\n- Cr(페라이트 안정화)만으로는 BCC → Ni(약 8% 이상)·Mn·N·C가 γ 영역을 넓혀 상온까지 FCC 유지\n- Cr2O3 부동태 피막 + FCC의 높은 인성 → 내식성과 가공성 겸비\n\n**(2) 제조(정련) — AOD**\n- 탈탄 반응: Cr2O3 + 3[C] = 2[Cr] + 3CO(g)\n- Ar 희석으로 PCO를 낮추면 평형이 오른쪽으로 → **Cr 손실 없이 저C** 달성\n\n```\n EAF(Fe-Cr·Ni·스크랩 용해) → AOD/VOD(O2+Ar 탈탄, 환원) → 연주 → 열연 → 냉연·소둔·산세\n```"
+   "body": "**(1) 조직 안정화**\n- Cr(페라이트 안정화)만으로는 BCC → Ni(약 8% 이상)·Mn·N·C가 γ 영역을 넓혀 상온까지 FCC 유지\n- Cr2O3 부동태 피막 + FCC의 높은 인성 → 내식성과 가공성 겸비\n\n**(2) 제조(정련) — AOD**\n- 탈탄 반응: Cr2O3 + 3[C] = 2[Cr] + 3CO(g)\n- Ar 희석으로 PCO를 낮추면 평형이 오른쪽으로 → **Cr 산화 손실을 억제하며 저C** 달성(산화된 Cr은 환원기에 Fe-Si 등으로 회수)\n\n```\n EAF(Fe-Cr·Ni·스크랩 용해) → AOD/VOD(O2+Ar 탈탄, 환원) → 연주 → 열연 → 냉연·소둔·산세\n```"
   },
   {
    "h": "3. 대표 강종과 특징",
-   "body": "| 강종 | 조성 특징 | 목적·용도 |\n|---|---|---|\n| 304 | 18Cr-8Ni | 범용(주방·건축·식품 설비) |\n| 304L / 316L | C 약 0.03% 이하 | 용접부 입계부식 방지 |\n| 316 | Mo 약 2~3% 첨가 | 내공식·해수·화학 설비 |\n| 321 / 347 | Ti / Nb 안정화 | 고온 사용 시 예민화 방지 |\n| 310S | 25Cr-20Ni | 내열·내산화(로 부품) |\n| 201 | Ni 일부를 Mn·N으로 치환 | 저가형 |\n\n- 장점: 비자성, 극저온 인성 우수(LNG 설비), 성형·용접성 양호, 내식성 우수\n- 단점: 열처리 경화 불가(**가공경화**로만 강화, 304는 가공 시 변형유기 마르텐사이트로 일부 자성 발생), 열팽창 크고 열전도 낮아 용접 변형, **입계부식·Cl⁻ 응력부식균열(SCC)** 취약, Ni 가격 영향 큼"
+   "body": "| 강종 | 조성 특징 | 목적·용도 |\n|---|---|---|\n| 304 | 18Cr-8Ni | 범용(주방·건축·식품 설비) |\n| 304L / 316L | C 약 0.03% 이하 | 용접부 입계부식 방지 |\n| 316 | Mo 약 2~3% 첨가 | 내공식·해수·화학 설비 |\n| 321 / 347 | Ti / Nb 안정화 | 고온 사용 시 예민화 방지 |\n| 310S | 25Cr-20Ni | 내열·내산화(로 부품) |\n| 201 | Ni 일부를 Mn·N으로 치환 | 저가형 |\n\n- 장점: 비자성(풀림 상태), 극저온 인성 우수(LNG 설비), 성형·용접성 양호, 내식성 우수\n- 단점: 열처리 경화 불가(**가공경화**로만 강화, 304는 가공 시 변형유기 마르텐사이트로 일부 자성 발생), 열팽창 크고 열전도 낮아 용접 변형, **입계부식·Cl⁻ 응력부식균열(SCC)** 취약, Ni 가격 영향 큼"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -50,32 +50,56 @@
  ],
  "theories": [
   {
-   "name": "스테인리스강 분류·강종",
-   "summary": "오스테나이트계 대표 강종과 조성·특성.",
+   "name": "오스테나이트계의 조직과 강종",
+   "summary": "Ni·Mn·N이 FCC를 상온까지 안정하게 해 열처리로는 경화되지 않고 가공경화만 된다. 304를 바탕으로 저탄소(L), Mo 첨가(316), Ti·Nb 안정화(321·347) 강종이 갈라진다.",
    "links": [
     {
      "title": "Wikipedia — Stainless steel",
      "url": "https://en.wikipedia.org/wiki/Stainless_steel",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "생산 비중 약 2/3, FCC, 200·300계 구분"
     },
     {
-     "title": "Wikipedia — Austenite",
-     "url": "https://en.wikipedia.org/wiki/Austenite",
+     "title": "Practical guide to using high performance austenitic stainless steels 2판 (IMOA·Nickel Institute, worldstainless)",
+     "url": "https://worldstainless.org/wp-content/uploads/2025/03/Austenitics.pdf",
+     "source": "worldstainless (협회 기술자료 PDF)",
+     "verified": "2026-12-27",
+     "why": "304L·316·321·347의 규격 조성 표와 물성"
+    },
+    {
+     "title": "Wikipedia — Austenitic stainless steel",
+     "url": "https://en.wikipedia.org/wiki/Austenitic_stainless_steel",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-15"
+     "verified": "2026-12-27",
+     "why": "강종별 조성과 310S 25Cr-20Ni"
+    },
+    {
+     "title": "The stainless steel family (2020, Outokumpu)",
+     "url": "https://www.outokumpu.com/en/expertise/2020/the-stainless-steel-family",
+     "source": "Outokumpu (스테인리스 제조사)",
+     "verified": "2026-12-27",
+     "why": "가공 시 마르텐사이트가 생겨 자성이 나타나는 설명"
     }
    ]
   },
   {
    "name": "AOD 정련",
-   "summary": "Ar-O2 혼합 취입으로 CO 분압을 낮춰 Cr 산화를 억제하며 탈탄하는 스테인리스 정련법.",
+   "summary": "산소에 아르곤을 섞어 CO 분압을 낮추면 Cr2O3 + 3C = 2Cr + 3CO 반응이 오른쪽으로 진행한다. 크롬을 지키면서 탄소를 낮출 수 있어 L강 대량생산이 가능하다.",
    "links": [
     {
      "title": "Wikipedia — Argon oxygen decarburization",
      "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "탈탄·환원·탈황 단계와 반응식"
+    },
+    {
+     "title": "Argon Oxygen Decarburization Process (IspatGuru)",
+     "url": "https://www.ispatguru.com/argon-oxygen-decarburization-process/",
+     "source": "IspatGuru (제철 해설)",
+     "verified": "2026-12-27",
+     "why": "CO 분압과 Cr–C 평형, 환원기 조업"
     }
    ]
   }

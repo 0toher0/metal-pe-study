@@ -1,0 +1,81 @@
+{
+ "id": "136-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "SiC는 녹지 않고 약 2,830℃에서 분해",
+   "v": "fix",
+   "was": "약 2,700℃ 부근 승화·분해",
+   "why": "물성표에 2,830℃(분해)로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Silicon_carbide",
+   "src": "Wikipedia — Silicon carbide"
+  },
+  {
+   "claim": "수동 산화 대표식은 SiC + 3/2 O2 = SiO2 + CO",
+   "v": "fix",
+   "was": "SiC + 2O2 = SiO2 + CO2만 제시",
+   "why": "리뷰 논문이 CO가 생기는 식을 수동 산화식으로 씀(둘 다 계수는 맞음)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8161094",
+   "src": "Nanomaterials (2021)",
+   "calc": "좌 Si1 C1 O3 = 우 Si1 O2 + C1 O1"
+  },
+  {
+   "claim": "능동 산화는 SiC + O2 = SiO(g) + CO로 보호막 없이 소모",
+   "v": "ok",
+   "why": "논문 식 (2)와 같음",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8161094",
+   "src": "Nanomaterials (2021)"
+  },
+  {
+   "claim": "수증기는 산화를 빠르게 하고 크리스토발라이트 핵생성을 촉진",
+   "v": "ok",
+   "why": "실험 연구들을 인용해 같은 내용으로 정리",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8161094",
+   "src": "Nanomaterials (2021)"
+  },
+  {
+   "claim": "SiC + 3H2O = SiO2 + CO + 3H2",
+   "v": "ok",
+   "why": "원자 수 검산",
+   "calc": "좌 Si1 C1 H6 O3 = 우 Si1 O2 + C1 O1 + H6"
+  },
+  {
+   "claim": "모스 경도 9~9.5, 열팽창이 작음",
+   "v": "ok",
+   "why": "물성 설명과 일치",
+   "url": "https://en.wikipedia.org/wiki/Silicon_carbide",
+   "src": "Wikipedia — Silicon carbide"
+  },
+  {
+   "claim": "질화규소 결합 SiC는 고로 보시·노복·샤프트에 쓰이며 강도·내열충격이 좋음",
+   "v": "ok",
+   "why": "특허 본문이 고로 라이닝 용도로 설명",
+   "url": "https://patents.google.com/patent/US4578363A/en",
+   "src": "US4578363"
+  },
+  {
+   "claim": "결합상의 유리 SiO2가 내알칼리성을 떨어뜨리고 SiAlON이 이를 개선",
+   "v": "ok",
+   "why": "본문에 같은 내용이 있음",
+   "url": "https://patents.google.com/patent/US5521129A/en",
+   "src": "US5521129"
+  },
+  {
+   "claim": "SiC는 용철에 녹으므로 용강 접촉부에 부적합",
+   "v": "ok",
+   "why": "물성표에 용철·용융 알칼리에 녹는다고 나옴",
+   "url": "https://en.wikipedia.org/wiki/Silicon_carbide",
+   "src": "Wikipedia — Silicon carbide"
+  },
+  {
+   "claim": "용융 Al·Zn·산성 슬래그에 잘 젖지 않음",
+   "v": "open",
+   "why": "공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "점토·산화물·재결정 결합별 특성 비교",
+   "v": "open",
+   "why": "질화규소·SiAlON 외 결합의 비교 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

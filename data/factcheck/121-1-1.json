@@ -1,0 +1,69 @@
+{
+ "id": "121-1-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "MnS + H2SO4 → MnSO4 + H2S, H2S + 2AgBr → Ag2S + 2HBr",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Mn1 S2 O4 H2 = 동일, H2 S1 Ag2 Br2 = 동일"
+  },
+  {
+   "claim": "H2S가 할로겐화은을 황화은으로 바꿔 S 분포를 찍는다",
+   "v": "ok",
+   "why": "원리 절에 같은 설명이 나옴",
+   "url": "https://cdn.standards.iteh.ai/samples/74322/2817541adeb74522b20fdfaf68b7a71d/ISO-FDIS-4968.pdf",
+   "src": "ISO/FDIS 4968 Steel — Macrographic examination by sulfur print (Baumann method) 미리보기본 (2021)"
+  },
+  {
+   "claim": "황산은 S 0.015~0.035% 강에서 약 2 vol%, 더 낮으면 5~10 vol%",
+   "v": "fix",
+   "was": "통상 수 % 농도",
+   "why": "표준은 강의 S 함량에 따라 농도를 다르게 정함",
+   "url": "https://cdn.standards.iteh.ai/samples/74322/2817541adeb74522b20fdfaf68b7a71d/ISO-FDIS-4968.pdf",
+   "src": "ISO/FDIS 4968 Steel — Macrographic examination by sulfur print (Baumann method) 미리보기본 (2021)"
+  },
+  {
+   "claim": "인화지 약 5분 침지, 접촉 30초~10분, 정착 10분 이상",
+   "v": "fix",
+   "was": "수 분 담금, 수 분 유지",
+   "why": "표준 절차의 시간으로 구체화",
+   "url": "https://cdn.standards.iteh.ai/samples/74322/2817541adeb74522b20fdfaf68b7a71d/ISO-FDIS-4968.pdf",
+   "src": "ISO/FDIS 4968 Steel — Macrographic examination by sulfur print (Baumann method) 미리보기본 (2021)"
+  },
+  {
+   "claim": "ISO의 편석 분류는 정·역·중심·분산·선상 5종이다",
+   "v": "fix",
+   "was": "주상 편석까지 같은 줄에 섞어 표기",
+   "why": "ISO 목록에 주상은 없음을 표시",
+   "url": "https://cdn.standards.iteh.ai/samples/74322/2817541adeb74522b20fdfaf68b7a71d/ISO-FDIS-4968.pdf",
+   "src": "ISO/FDIS 4968 Steel — Macrographic examination by sulfur print (Baumann method) 미리보기본 (2021)"
+  },
+  {
+   "claim": "S 0.005% 미만 강에서는 시약 선택을 시험자에게 맡긴다",
+   "v": "ok",
+   "why": "표의 각주에 나옴",
+   "url": "https://cdn.standards.iteh.ai/samples/74322/2817541adeb74522b20fdfaf68b7a71d/ISO-FDIS-4968.pdf",
+   "src": "ISO/FDIS 4968 Steel — Macrographic examination by sulfur print (Baumann method) 미리보기본 (2021)"
+  },
+  {
+   "claim": "극저S강은 설퍼프린트로 편석을 보기 어렵다",
+   "v": "ok",
+   "why": "P 편석 검출법을 개발한 이유로 설명됨",
+   "url": "https://patents.google.com/patent/US4643979",
+   "src": "US4643979A — Method for detecting phosphorus segregates in steel"
+  },
+  {
+   "claim": "연주 슬래브 중심부에는 MnS가 모인다",
+   "v": "ok",
+   "why": "중심편석부 관찰 결과로 나옴",
+   "url": "https://www.jmmm.material.chula.ac.th/index.php/jmmm/article/download/1340/966",
+   "src": "Centerline Segregation of Continuously Cast Slabs: Influence on Microstructure and Fracture Morphology (2005, J. Metals, Materials and Minerals)"
+  },
+  {
+   "claim": "KS·JIS의 황산 농도와 분류 기호",
+   "v": "open",
+   "why": "규격 원문을 열지 못함"
+  }
+ ]
+}

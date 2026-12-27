@@ -1,0 +1,62 @@
+{
+ "id": "106-1-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "동 제련 슬래그 비중 약 3.15, 매트 약 5.1",
+   "v": "ok",
+   "why": "물성표에 슬래그 3,150, 매트 5,100 kg/m³로 나옴",
+   "url": "https://www.mdpi.com/2227-9717/10/4/784/html",
+   "src": "Processes (2022)"
+  },
+  {
+   "claim": "슬래그 비중 약 2.7~3.5",
+   "v": "fix",
+   "was": "약 2.8~3.5",
+   "why": "용융 고로 슬래그는 2.68~2.84, 파이얄라이트계는 최대 약 3.4로 하한을 조정",
+   "url": "https://www.ispatguru.com/properties-and-uses-of-ironmaking-slag/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "동 매트 비중은 약 5, 용철은 약 7",
+   "v": "fix",
+   "was": "메탈/매트를 묶어 약 4.5~7",
+   "why": "매트 5.1로 확인되어 매트와 용철을 나누어 적음",
+   "url": "https://www.mdpi.com/2227-9717/8/4/485",
+   "src": "Processes (2020)"
+  },
+  {
+   "claim": "비중 차가 크고 점도가 낮을수록 매트 침강이 빠르다",
+   "v": "ok",
+   "why": "밀도 차는 크게, 점도는 낮게, 방울은 크게 해야 한다고 설명",
+   "url": "https://www.mdpi.com/2227-9717/8/4/485",
+   "src": "Processes (2020)"
+  },
+  {
+   "claim": "금속 손실은 화학적 용해와 기계적 혼입 두 가지",
+   "v": "fix",
+   "was": "화학적 용해만 기재",
+   "why": "본문이 슬래그 중 구리를 용해분과 기계적 혼입분으로 구분",
+   "url": "https://www.mdpi.com/2075-4701/11/6/992/html",
+   "src": "Metals (2021)"
+  },
+  {
+   "claim": "슬래그는 점도가 낮고 황을 흡수하며 양이 적어야 한다",
+   "v": "ok",
+   "why": "고로 슬래그 요구조건 목록에 포함됨",
+   "url": "https://www.ispatguru.com/blast-furnace-slag-and-its-role-in-furnace-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "2FeO + SiO2 = 2FeO·SiO2, CaO + SiO2 = CaO·SiO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Fe2 Si1 O4 = Fe2 Si1 O4; Ca1 Si1 O3 = Ca1 Si1 O3"
+  },
+  {
+   "claim": "용철의 고온 비중 약 7",
+   "v": "open",
+   "why": "상온 강 7.85는 확인했으나 용융 온도의 값은 이번에 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

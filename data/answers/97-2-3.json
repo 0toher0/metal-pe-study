@@ -2,38 +2,172 @@
  "id": "97-2-3",
  "type": "factor",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
-  {"h": "1. 개요", "guide": "FeO-CaO-SiO2계 = 제강·동/연 제련 대표 슬래그. 점도가 반응속도·메탈 분리·내화물에 영향"},
-  {"h": "2. 관련 이론(점도와 규산염 망목)", "guide": "Arrhenius 식, SiO4 망목 중합도, 망목 절단(O²⁻·F⁻), 액상선 온도와 '외관 점도'"},
-  {"h": "3. 첨가물별 영향(본론)", "guide": "CaF2·MgO·ZnO 각각 기구·반응식·첨가량에 따른 경향 + 비교표·그래프"},
-  {"h": "4. 문제점 및 대책", "guide": "CaF2 불소 배출·내화물 침식, MgO 과포화, ZnO 고융점상 → 대책 표"},
-  {"h": "5. 최신 동향", "guide": "형석 대체(무불소 플럭스), 점도 모델"},
-  {"h": "6. 결론(기술사 의견)", "guide": "망목 절단 vs 고융점상 정출의 균형"}
+  {
+   "h": "1. 개요",
+   "guide": "FeO-CaO-SiO2계 = 제강·동/연 제련 대표 슬래그. 점도가 반응속도·메탈 분리·내화물에 영향"
+  },
+  {
+   "h": "2. 관련 이론(점도와 규산염 망목)",
+   "guide": "Arrhenius 식, SiO4 망목 중합도, 망목 절단(O²⁻·F⁻), 액상선 온도와 '외관 점도'"
+  },
+  {
+   "h": "3. 첨가물별 영향(본론)",
+   "guide": "CaF2·MgO·ZnO 각각 기구·반응식·첨가량에 따른 경향 + 비교표·그래프"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "guide": "CaF2 불소 배출·내화물 침식, MgO 과포화, ZnO 고융점상 → 대책 표"
+  },
+  {
+   "h": "5. 최신 동향",
+   "guide": "형석 대체(무불소 플럭스), 점도 모델"
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "guide": "망목 절단 vs 고융점상 정출의 균형"
+  }
  ],
  "answer": [
-  {"h": "1. 개요", "body": "FeO-CaO-SiO2계 슬래그는 제강(전로·전기로) 슬래그와 동·연 제련의 파이얄라이트계 슬래그를 대표하는 계이다.\n- 슬래그 점도는 **슬래그-메탈 반응 속도(물질이동), 메탈 입자 분리(메탈 손실), 가스 통과·포밍, 내화물 침식** 에 직접 영향을 주므로 첨가물로 조정한다.\n- [보기]의 CaF2·MgO·ZnO는 모두 점도에 영향을 주지만 **기구와 첨가량에 따른 경향이 다르다.**"},
-  {"h": "2. 관련 이론 — 점도 지배 인자", "body": "**(1) 온도 의존성(Arrhenius형)**\n- η = A·exp(Eη / RT)  (Eη: 점성 유동 활성화에너지)\n- 망목이 클수록 Eη↑ → 점도↑\n\n**(2) 구조 인자 — 규산염 망목의 중합도**\n- SiO2는 SiO4 사면체가 다리 산소로 연결된 망목을 형성 → 점도↑\n- 염기성 산화물의 O²⁻가 다리 산소를 끊음: Si-O-Si + O²⁻ → 2 Si-O⁻ → 점도↓\n\n**(3) 상(相) 인자 — 액상선 온도**\n- 첨가물이 액상선 온도를 높여 조업 온도에서 고상이 정출되면, 고체 입자가 섞인 슬래그의 **외관 점도가 급격히 상승**\n\n**(4) 첨가량-점도 경향(개략 그래프)**\n```\n 점도 η\n  ↑            ZnO(다량) /\n  │  MgO(과포화) ____/\n  │ ─────────────╲─/───  기준 슬래그\n  │               ╲_____ MgO·ZnO 소량\n  │                ╲\n  │                 ╲____ CaF2\n  └───────────────────────→ 첨가량\n```"},
-  {"h": "3. 첨가물별 영향", "body": "**(1) CaF2(형석) — 점도 크게 감소**\n- F⁻가 다리 산소를 대신해 망목을 끊음: Si-O-Si + F⁻ → Si-F + Si-O⁻\n- Ca²⁺가 함께 들어와 망목 수식 → 중합도↓\n- 공정점을 낮춰 액상선 온도↓ → 고상 정출 억제\n- 소량으로도 효과가 커 대표적인 **유동화제(fluxing agent)** 로 사용\n- 단, SiF4 등 불소 휘발로 효과가 시간에 따라 감소\n\n**(2) MgO — 소량 시 감소, 과량 시 증가**\n- 염기성 산화물: MgO → Mg²⁺ + O²⁻ 로 망목 절단 → 소량 첨가 시 점도↓\n- 그러나 MgO는 액상선 온도를 높여, 포화 농도를 넘으면 MgO·마그네시오뷔스타이트·올리빈(감람석) 등 고상 정출 → **외관 점도 급증**\n- 제강에서는 MgO 포화 근처로 맞춰 MgO계 내화물 침식을 막지만, 과포화는 피함\n\n**(3) ZnO — 소량 시 약간 감소 또는 영향 작음, 다량 시 증가**\n- 비교적 염기적으로 작용해 소량은 망목 수식 → 점도 약간↓\n- 함량이 많아지면 고융점 스피넬(ZnO·Fe2O3)이나 규산아연(Zn2SiO4) 등이 정출 → 액상선 온도·점도↑\n- 주로 연·동 제련 슬래그(아연 함유 원료)에서 문제가 되며 슬래그 퓨밍으로 회수\n\n**(4) 비교표**\n| 항목 | CaF2 | MgO | ZnO |\n|---|---|---|---|\n| 작용 이온 | F⁻, Ca²⁺ | O²⁻, Mg²⁺ | O²⁻, Zn²⁺ |\n| 망목 영향 | 강한 절단 | 절단 | 약한 절단 |\n| 액상선 온도 | 낮춤 | 높임 | 다량 시 높임 |\n| 소량 첨가 | 점도 크게↓ | 점도↓ | 점도 약간↓ |\n| 다량 첨가 | 점도↓ 유지(휘발 주의) | 고상 정출로 점도↑ | 고융점상 정출로 점도↑ |\n| 주 용도·출처 | 유동화제(제강·ESR) | 내화물 보호, 백운석 | 아연 함유 원료에서 유입 |"},
-  {"h": "4. 문제점 및 대책", "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 불소 배출·환경 규제 | CaF2 휘발(SiF4·HF) | 형석 사용량 최소화, Al2O3·B2O3·Na2O 등 대체 플럭스 |\n| 내화물 침식 가속 | CaF2에 의한 저점도·고침식성 | 사용량 제한, MgO 포화 유지 |\n| 슬래그 고점도(MgO 과다) | 내화물 용손·돌로마이트 과투입 | MgO 포화 농도 관리, 온도·염기도 조정 |\n| 메탈 손실·탕도 막힘 | ZnO 다량 → 고융점상 정출 | 슬래그 퓨밍으로 Zn 회수, FeO/SiO2 비 조정, 온도 확보 |\n| 측정·예측 어려움 | 다성분계 | 점도 모델·온라인 점도 추정 활용 |"},
-  {"h": "5. 최신 동향", "body": "- 환경 규제로 형석을 줄이거나 없애는 무불소 플럭스(Al2O3·B2O3·Na2O계 등) 연구가 진행 중이다.\n- 구조 정보(NBO/T)와 열역학 계산을 결합한 점도 모델로 첨가물 영향을 사전에 예측하는 방식이 늘고 있다."},
-  {"h": "6. 결론(기술사 의견)", "body": "- 첨가물의 점도 영향은 '망목을 끊어 낮추는 효과'와 '액상선 온도를 올려 고상을 정출시키는 효과'의 균형으로 설명해야 하며, CaF2는 전자, MgO·ZnO는 첨가량에 따라 두 효과가 바뀐다.\n- 현장에서는 MgO 포화 농도와 ZnO 함량을 관리하고, CaF2는 환경·내화물 부담을 고려해 최소량만 쓰는 것이 바람직하다."}
+  {
+   "h": "1. 개요",
+   "body": "FeO-CaO-SiO2계 슬래그는 제강(전로·전기로) 슬래그와 동·연 제련의 파이얄라이트계 슬래그를 대표하는 계이다.\n- 슬래그 점도는 **슬래그-메탈 반응 속도(물질이동), 메탈 입자 분리(메탈 손실), 가스 통과·포밍, 내화물 침식** 에 직접 영향을 주므로 첨가물로 조정한다.\n- [보기]의 CaF2·MgO·ZnO는 모두 점도에 영향을 주지만 **기구와 첨가량에 따른 경향이 다르다.**"
+  },
+  {
+   "h": "2. 관련 이론 — 점도 지배 인자",
+   "body": "**(1) 온도 의존성(Arrhenius형)**\n- η = A·exp(Eη / RT)  (Eη: 점성 유동 활성화에너지)\n- 망목이 클수록 Eη↑ → 점도↑\n\n**(2) 구조 인자 — 규산염 망목의 중합도**\n- SiO2는 SiO4 사면체가 다리 산소로 연결된 망목을 형성 → 점도↑\n- 염기성 산화물의 O²⁻가 다리 산소를 끊음: Si-O-Si + O²⁻ → 2 Si-O⁻ → 점도↓\n\n**(3) 상(相) 인자 — 액상선 온도**\n- 첨가물이 액상선 온도를 높여 조업 온도에서 고상이 정출되면, 고체 입자가 섞인 슬래그의 **외관 점도가 급격히 상승**\n\n**(4) 첨가량-점도 경향(개략 그래프)**\n```\n 점도 η\n  ↑            ZnO(다량) /\n  │  MgO(과포화) ____/\n  │ ─────────────╲─/───  기준 슬래그\n  │               ╲_____ MgO·ZnO 소량\n  │                ╲\n  │                 ╲____ CaF2\n  └───────────────────────→ 첨가량\n```"
+  },
+  {
+   "h": "3. 첨가물별 영향",
+   "body": "**(1) CaF2(형석) — 점도 감소(SiO2가 많을수록 효과 큼)**\n- F⁻가 다리 산소를 대신해 망목을 끊음: Si-O-Si + F⁻ → Si-F + Si-O⁻\n- Ca²⁺가 함께 들어와 망목 수식 → 중합도↓\n- 공정점을 낮춰 액상선 온도↓ → 고상 정출 억제\n- 소량으로도 효과가 커 대표적인 **유동화제(fluxing agent)** 로 사용\n- FeO가 많은 슬래그는 이미 망목이 많이 끊겨 있어 CaF2의 점도 저하 폭이 CaO-SiO2계보다 작다\n- 단, SiF4 등 불소 휘발로 효과가 시간에 따라 감소\n\n**(2) MgO — 소량 시 감소 또는 영향 작음, 과량 시 증가**\n- 염기성 산화물: MgO → Mg²⁺ + O²⁻ 로 망목 절단 → 소량 첨가 시 점도↓\n- 그러나 MgO는 액상선 온도를 높여, 포화 농도를 넘으면 MgO·마그네시오뷔스타이트·올리빈(감람석) 등 고상 정출 → **외관 점도 급증**(예: 30% FeO·염기도 1.5·1,500℃ 슬래그에서 MgO 7.4% 이하 약 0.04~0.05 Pa·s → 13.6%에서 약 1.1 Pa·s)\n- 제강에서는 MgO 포화 근처로 맞춰 MgO계 내화물 침식을 막지만, 과포화는 피함\n\n**(3) ZnO — 완전 용융 상태에서는 감소, 고상이 정출되면 증가**\n- 비교적 염기적으로 작용해 소량은 망목 수식 → 점도 약간↓\n- 액상선 온도를 높이므로 함량이 많거나 온도가 낮으면 스피넬(ZnxFe3−xO4)·홍아연석(ZnO) 등이 정출 → 외관 점도↑\n- 주로 연·동 제련 슬래그(아연 함유 원료)에서 문제가 되며 슬래그 퓨밍으로 회수\n\n**(4) 비교표**\n| 항목 | CaF2 | MgO | ZnO |\n|---|---|---|---|\n| 작용 이온 | F⁻, Ca²⁺ | O²⁻, Mg²⁺ | O²⁻, Zn²⁺ |\n| 망목 영향 | 강한 절단 | 절단 | 약한 절단 |\n| 액상선 온도 | 낮춤 | 높임 | 높임 |\n| 소량 첨가 | 점도↓(고SiO2계에서 큼) | 점도↓ 또는 영향 작음 | 점도↓(완전 용융 시) |\n| 다량 첨가 | 점도↓ 유지(휘발 주의) | 고상 정출로 점도↑ | 고융점상 정출로 점도↑ |\n| 주 용도·출처 | 유동화제(제강·ESR) | 내화물 보호, 백운석 | 아연 함유 원료에서 유입 |"
+  },
+  {
+   "h": "4. 문제점 및 대책",
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 불소 배출·환경 규제 | CaF2 휘발(SiF4·HF) | 형석 사용량 최소화, B2O3·Na2O 등 대체 플럭스 |\n| 내화물 침식 가속 | CaF2에 의한 저점도·고침식성 | 사용량 제한, MgO 포화 유지 |\n| 슬래그 고점도(MgO 과다) | 내화물 용손·돌로마이트 과투입 | MgO 포화 농도 관리, 온도·염기도 조정 |\n| 메탈 손실·탕도 막힘 | ZnO 다량 → 고융점상 정출 | 슬래그 퓨밍으로 Zn 회수, FeO/SiO2 비 조정, 온도 확보 |\n| 측정·예측 어려움 | 다성분계 | 점도 모델·온라인 점도 추정 활용 |"
+  },
+  {
+   "h": "5. 최신 동향",
+   "body": "- 환경 규제로 형석을 줄이거나 없애는 무불소 플럭스(B2O3계 등) 연구가 진행 중이다.\n- 구조 정보(NBO/T)와 열역학 계산을 결합한 점도 모델로 첨가물 영향을 사전에 예측하는 방식이 늘고 있다."
+  },
+  {
+   "h": "6. 결론(기술사 의견)",
+   "body": "- 첨가물의 점도 영향은 '망목을 끊어 낮추는 효과'와 '액상선 온도를 올려 고상을 정출시키는 효과'의 균형으로 설명해야 하며, CaF2는 전자, MgO·ZnO는 첨가량에 따라 두 효과가 바뀐다.\n- 현장에서는 MgO 포화 농도와 ZnO 함량을 관리하고, CaF2는 환경·내화물 부담을 고려해 최소량만 쓰는 것이 바람직하다."
+  }
  ],
- "keywords": ["슬래그 점도", "규산염 망목", "망목 절단", "CaF2 유동화", "MgO 포화", "액상선 온도", "ZnO"],
+ "keywords": [
+  "슬래그 점도",
+  "규산염 망목",
+  "망목 절단",
+  "CaF2 유동화",
+  "MgO 포화",
+  "액상선 온도",
+  "ZnO"
+ ],
  "theories": [
-  {"name": "슬래그 구조와 점도", "summary": "슬래그의 구성과 역할, 점도에 영향을 주는 성분 개요.", "links": [
-   {"title": "위키백과: Slag", "url": "https://en.wikipedia.org/wiki/Slag", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
-  ]},
-  {"name": "CaF2의 점도 저하 효과", "summary": "CaF2 첨가가 규산염 슬래그 점도와 구조에 미치는 영향 실험 — F⁻에 의한 망목 절단.", "links": [
-   {"title": "Effect of CaF2 Addition on the Viscosity and Structure of CaO–SiO2–MnO Slags (2013, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/6/53_958/_pdf", "source": "J-STAGE (ISIJ)", "verified": "2026-10-03"},
-   {"title": "Viscosities of Some Fayalitic Slags Containing CaF2. (1999, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/39/7/39_7_687/_pdf", "source": "J-STAGE (ISIJ)", "verified": "2026-10-03"}
-  ]},
-  {"name": "CaO-FeO-SiO2-CaF2계 점도", "summary": "FeO 함유 슬래그에서 CaF2·Al2O3 조합에 따른 점도 변화.", "links": [
-   {"title": "The Effect of Addition of Al2O3 on the Viscosity of CaO-\"FeO\"-SiO2-CaF2 Slags. (2002, ISIJ International)", "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/42/2/42_2_155/_pdf", "source": "J-STAGE (ISIJ)", "verified": "2026-10-03"}
-  ]}
+  {
+   "name": "슬래그 구조와 점도",
+   "summary": "슬래그 점도는 규산염 망목이 얼마나 이어져 있는지와 고상이 얼마나 섞였는지로 정해진다. 염기성 산화물은 망목을 끊어 점도를 낮추지만, 고융점 산화물이 많으면 액상선 온도가 올라 점도가 다시 커진다.",
+   "links": [
+    {
+     "title": "위키백과: Slag",
+     "url": "https://en.wikipedia.org/wiki/Slag",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "제강·비철 슬래그의 구성과 역할"
+    },
+    {
+     "title": "Viscosities of Lead Slags (2000, Molten Slags Conference)",
+     "url": "https://pyrometallurgy.co.za/MoltenSlags2000/pdfs/060.pdf",
+     "source": "Pyrometallurgy.co.za",
+     "verified": "2026-12-27",
+     "why": "MgO·CaO·FeO·ZnO의 망목 수식 작용과 액상선 상승 효과"
+    }
+   ]
+  },
+  {
+   "name": "CaF2의 점도 저하 효과",
+   "summary": "F⁻가 망목을 끊고 액상선 온도를 낮춰 점도를 떨어뜨린다. 효과는 SiO2가 많은 슬래그에서 크고, FeO·MnO처럼 망목을 끊는 성분이 이미 많으면 작아진다.",
+   "links": [
+    {
+     "title": "Effect of CaF2 Addition on the Viscosity and Structure of CaO–SiO2–MnO Slags (2013, ISIJ International)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/6/53_958/_pdf",
+     "source": "J-STAGE (ISIJ)",
+     "verified": "2026-12-27",
+     "why": "CaF2 첨가에 따른 점도·중합도 변화와 MnO 함량의 영향"
+    },
+    {
+     "title": "Viscosities of Some Fayalitic Slags Containing CaF2. (1999, ISIJ International)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/39/7/39_7_687/_pdf",
+     "source": "J-STAGE (ISIJ)",
+     "verified": "2026-12-27",
+     "why": "FeO-SiO2계에서 CaF2 효과가 CaO-SiO2계보다 작다는 측정 결과"
+    },
+    {
+     "title": "The Effect of Addition of Al2O3 on the Viscosity of CaO-\"FeO\"-SiO2-CaF2 Slags. (2002, ISIJ International)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/42/2/42_2_155/_pdf",
+     "source": "J-STAGE (ISIJ)",
+     "verified": "2026-12-27",
+     "why": "Al2O3를 넣으면 점도가 올라간다는 측정 결과"
+    }
+   ]
+  },
+  {
+   "name": "MgO와 고상 정출",
+   "summary": "MgO가 포화 농도를 넘으면 고체 입자가 나와 외관 점도가 급증한다. 내화물 보호를 위해 포화 근처로 맞추되 넘치지 않게 관리한다.",
+   "links": [
+    {
+     "title": "Effect of MgO Content on the Viscosity, Foaming Life, and Bonding in CaO-SiO2-MgO-5Al2O3-30FeO Slags (2021, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/11/2/249/htm",
+     "source": "MDPI (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "MgO 함량별 점도와 고상 정출 시점의 측정값"
+    }
+   ]
+  },
+  {
+   "name": "ZnO와 비철 슬래그",
+   "summary": "연 제련 슬래그에는 ZnO가 많이 들어온다. 완전 용융 상태에서는 점도를 낮추지만 액상선을 높여 스피넬·홍아연석이 나오면 유동성이 나빠지므로, 퓨밍으로 아연을 회수한다.",
+   "links": [
+    {
+     "title": "Effect of ZnO/PbO and FeOx/SiO2 Ratio on the Viscosity of Lead Smelting Slags (2020, J. Min. Metall. Sect. B)",
+     "url": "https://aseestant.ceon.rs/index.php/jmm/article/download/22282/14989",
+     "source": "J. Min. Metall. B (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "ZnO가 고온 점도·액상선·결정화에 주는 영향"
+    },
+    {
+     "title": "Recycling and Environmental Issues of Metallurgical Slags and Salt Fluxes (2004, Molten Slags Conference)",
+     "url": "https://www.saimm.co.za/Conferences/Slags2004/050_Reuter.pdf",
+     "source": "SAIMM",
+     "verified": "2026-12-27",
+     "why": "CaO-SiO2-FeO-ZnO계 연 슬래그의 아연 함량과 퓨밍"
+    }
+   ]
+  },
+  {
+   "name": "형석 대체 플럭스",
+   "summary": "형석은 불소 배출과 내화물 침식 문제가 있어 사용을 줄이는 추세다. B2O3계 플럭스가 액상선 온도를 낮추는 대체재로 연구된다.",
+   "links": [
+    {
+     "title": "Effects of B2O3 on Melting Characteristics and Temperature-Dependent Viscosity of High-Basicity CaO–SiO2–FeOx–MgO Slag",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7085049",
+     "source": "PMC (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "형석의 환경·내화물 문제와 B2O3의 액상선 저하 효과"
+    },
+    {
+     "title": "Sustainable slag fluxing in the AOD converter (KTH)",
+     "url": "https://www.mse.kth.se/process/projects/current-projects/sustainable-slag-fluxing-in-the-aod-converter-1.1464664",
+     "source": "KTH 왕립공과대학",
+     "verified": "2026-12-27",
+     "why": "AOD 형석 대체 연구 과제 소개"
+    }
+   ]
+  }
  ],
- "review_notes": "ZnO가 FeO-CaO-SiO2계 점도에 주는 영향(소량 감소·다량 증가 전환점)과 MgO 포화 농도는 문헌마다 다르므로 비철 슬래그 교재와 대조할 것.",
+ "review_notes": "FeO-CaO-SiO2계의 MgO 포화 농도와 ZnO가 점도를 높이기 시작하는 함량은 조성·온도마다 달라, 비철 슬래그 교재와 대조할 것.",
  "pitfalls": "세 첨가물을 모두 '점도 감소'로 쓰면 틀린다 — MgO·ZnO는 과량 시 고상 정출로 증가함을 구분한다. 산화물 산·염기 구조는 130-2-3 답안 참고.",
  "books": "제철제강공학(양훈영) / 비철금속 고온제련 원리(슬래그)"
 }

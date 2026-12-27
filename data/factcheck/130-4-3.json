@@ -1,0 +1,81 @@
+{
+ "id": "130-4-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "1,600℃·1 atm에서 수소 용해도는 약 25 ppm",
+   "v": "ok",
+   "why": "본문의 액상 철 용해도 식으로 검산",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)",
+   "calc": "10^(−1900/1873+2.423)=25.6 ppm"
+  },
+  {
+   "claim": "[H] = K·√P_H2",
+   "v": "ok",
+   "why": "Sieverts 법칙의 정의와 일치",
+   "url": "https://en.wikipedia.org/wiki/Sieverts%27_law",
+   "src": "위키백과: Sieverts's law"
+  },
+  {
+   "claim": "H2O(g) = 2[H] + [O], 탈산된 강일수록 수소를 더 흡수",
+   "v": "ok",
+   "why": "같은 반응식과 [O]가 낮을 때 흡수가 심하다는 설명이 나옴",
+   "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+   "src": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)"
+  },
+  {
+   "claim": "CO 보일이 수소를 제거하고, 1%/h 탈탄이면 10분에 8 → 2 ppm",
+   "v": "ok",
+   "why": "본문에 같은 수치가 나옴(답안에 추가)",
+   "url": "https://www.ispatguru.com/understanding-electric-arc-furnace-steel-making-operations/",
+   "src": "Understanding Electric Arc Furnace Steel Making Operations (IspatGuru)"
+  },
+  {
+   "claim": "CO 기포의 부상이 탈수소를 촉진",
+   "v": "ok",
+   "why": "용강 실험 초록의 결론",
+   "url": "https://wydawnictwo.pan.pl/index.php/afe/article/view/3639",
+   "src": "Study on Decarburization and Dehydrogenation of Molten Steel under CO2/Ar Mixed Blowing (2026, Archives of Foundry Engineering, 초록)"
+  },
+  {
+   "claim": "율속은 용강 측 수소 물질이동",
+   "v": "ok",
+   "why": "탈가스 속도가 용강 내 물질이동에 지배된다고 설명",
+   "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+   "src": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)"
+  },
+  {
+   "claim": "[H] 2 ppm에 대응하는 P_H2는 약 0.006 atm",
+   "v": "ok",
+   "why": "용해도 식으로 역산(답안에 추가)",
+   "calc": "(2/25.6)²=0.0061 atm"
+  },
+  {
+   "claim": "진공 처리 후 약 2 ppm 이하",
+   "v": "ok",
+   "why": "VD의 목표가 2 ppm 미만으로 나옴",
+   "url": "https://www.ispatguru.com/vacuum-degassing-processes-for-liquid-steel/",
+   "src": "Vacuum Degassing Processes for Liquid Steel (IspatGuru)"
+  },
+  {
+   "claim": "수소 공급원은 젖은 고철·조재제·합금철·미건조 내화물",
+   "v": "ok",
+   "why": "본문의 공급원 목록과 일치",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)"
+  },
+  {
+   "claim": "질소 제거는 표면활성원소 O·S의 방해를 받음",
+   "v": "ok",
+   "why": "O·S가 많으면 계면 반응이 율속이 된다고 설명",
+   "url": "https://www.mdpi.com/2227-9717/13/8/2368",
+   "src": "진공 탈가스 중 질소 제거 모델 연구 (2025, Processes)"
+  },
+  {
+   "claim": "수소는 확산이 빨라 질소보다 훨씬 쉽게 제거됨",
+   "v": "open",
+   "why": "두 원소를 직접 비교한 무료 자료를 찾지 못함 — 교재 대조"
+  }
+ ]
+}

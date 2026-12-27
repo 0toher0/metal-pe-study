@@ -2,8 +2,8 @@
  "id": "130-2-1",
  "type": "factor",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,7 +37,7 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 탄소 산화**: C(연와) + (FeO) = Fe + CO(g),  C + ½O2 = CO\n- 탈탄층이 생기면 기공↑·슬래그 젖음성↑ → 침투 가속\n\n**(2) MgO 용해 속도(물질이동 율속 개념)**\n- 용해속도 J = k·((%MgO)sat − (%MgO)slag)\n- (%MgO)sat은 FeO↑·염기도↓·온도↑일수록 커짐 → 구동력↑\n- k(물질이동계수)는 온도↑·슬래그 점도↓·유동↑일수록 커짐\n\n**(3) 온도 의존**\n- 반응속도 상수 k = A·exp(−E/RT) → 온도 상승 시 침식속도 급증"
+   "body": "**(1) 탄소 산화**: C(연와) + (FeO) = Fe + CO(g),  C + ½O2 = CO\n- 탈탄층이 생기면 기공↑·슬래그 젖음성↑ → 침투 가속\n\n**(2) MgO 용해 속도(물질이동 율속 개념)**\n- 용해속도 J = k·((%MgO)sat − (%MgO)slag)\n- (%MgO)sat은 염기도↓·온도↑일수록 커지고, 염기도 2 이상에서는 FeO↑일 때도 커짐 → 구동력↑\n- k(물질이동계수)는 온도↑·슬래그 점도↓·유동↑일수록 커짐\n\n**(3) 온도 의존**\n- 반응속도 상수 k = A·exp(−E/RT) → 온도 상승 시 침식속도 급증"
   },
   {
    "h": "3. 본론 — 주요 인자 3가지",
@@ -66,49 +66,74 @@
  ],
  "theories": [
   {
-   "name": "염기성 내화물(MgO)",
-   "summary": "MgO의 내화성과 슬래그에 대한 용해 거동.",
+   "name": "슬래그의 MgO 포화",
+   "summary": "슬래그가 MgO로 포화되면 연와에서 녹아 나갈 구동력이 거의 없어진다. 포화 농도는 염기도가 낮고 온도가 높을수록 커진다.",
    "links": [
     {
-     "title": "Wikipedia — Magnesium oxide",
-     "url": "https://en.wikipedia.org/wiki/Magnesium_oxide",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Role of MgO in prevention of lining corrosion in BOF (IspatGuru)",
+     "url": "https://www.ispatguru.com/89-2/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "수명 영향 인자 표와 MgO 포화 약 8%"
     },
     {
-     "title": "Wikipedia — Refractory",
-     "url": "https://en.wikipedia.org/wiki/Refractory",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "MgO Saturation Analysis of CaO-SiO2-FeO-MgO-Al2O3 Slag System (Materials Research)",
+     "url": "https://www.scielo.br/j/mr/a/mMcNkJs4fMBmV3c4xYDdRrk/?lang=en",
+     "source": "SciELO Brasil",
+     "verified": "2026-12-27",
+     "why": "염기도·FeO·온도에 따른 MgO 포화 농도 계산"
     }
    ]
   },
   {
-   "name": "전로 슬래그",
-   "summary": "염기도·FeO·MgO가 슬래그 성질(융점·점도)을 바꾸는 원리.",
+   "name": "MgO–C 연와의 손상기구",
+   "summary": "MgO–C 연와는 슬래그 침식, 탄소 산화, MgO–C 반응, 스폴링, 마모로 닳는다. 탄소는 슬래그 침투를 막지만 스스로 산화되는 약점이 있다.",
    "links": [
     {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)",
+     "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+     "source": "Nippon Steel 기술 보고서",
+     "verified": "2026-12-27",
+     "why": "다섯 가지 손상기구와 부위별 주된 원인 표"
+    },
+    {
+     "title": "Evaluation of Factors Affecting the MgO–C Refractory Lining Degradation in a BOF (2023, Applied Sciences)",
+     "url": "https://mdpi.com/2076-3417/13/22/12473",
+     "source": "MDPI Applied Sciences",
+     "verified": "2026-12-27",
+     "why": "직접·간접 산화, MgO 용해, 재산화 치밀층"
     }
    ]
   },
   {
-   "name": "물질이동 율속 용해",
-   "summary": "용해속도 = k·(포화 농도 − 현 농도) 개념.",
+   "name": "보수와 노체 수명",
+   "summary": "출강 뒤 남은 슬래그를 질소로 노벽에 뿌려 붙이고, 얇아진 곳은 내화재를 분사해 메운다. 트러니언부는 회전축 위라 슬래그 코팅이 닿기 어려워 분사 보수에 의존한다.",
    "links": [
     {
-     "title": "Wikipedia — Mass transfer",
-     "url": "https://en.wikipedia.org/wiki/Mass_transfer",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Refractory lining of a Basic Oxygen Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "스플래싱·코팅·분사 보수와 트러니언부 설명"
+    },
+    {
+     "title": "Oxygen Lance Copper Tip Position and Corrosion of MgO–C Lining in BOF (2025, Applied Sciences)",
+     "url": "https://www.mdpi.com/2076-3417/15/9/5109/html",
+     "source": "MDPI Applied Sciences",
+     "verified": "2026-12-27",
+     "why": "17,669회 조업의 두께 측정과 보수 사례"
+    },
+    {
+     "title": "US6197086B1 Minimizing slag carryover during the production of steel (특허 전문)",
+     "url": "https://patents.google.com/patent/US6197086B1/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "스플래싱 시 최대 약 3만 회 조업 언급"
     }
    ]
   }
  ],
  "pitfalls": "'3가지'를 명확히 번호로 제시하고 각각 '기구 → 원인 → 관리'로 같은 틀로 쓴다. 인자 선정은 교재마다 다를 수 있으므로 보조 인자를 한 줄 덧붙여 둔다. → 동일 주제 133-3-4, 100-4-5 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "교재가 꼽는 '주요 인자 3가지'(FeO·염기도·온도 외에 용선 Si 또는 MgO를 꼽는지)와 전로 슬래그 MgO 포화 농도 범위를 교재와 대조할 것."
+ "review_notes": "교재가 꼽는 '주요 인자 3가지'가 FeO·염기도(MgO)·온도인지 대조할 것."
 }

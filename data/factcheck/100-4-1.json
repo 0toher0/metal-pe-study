@@ -1,0 +1,76 @@
+{
+ "id": "100-4-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "직접 산화는 발열, [C]+[O]는 약한 발열, [C]+(FeO)는 흡열이다",
+   "v": "fix",
+   "was": "모두 발열 또는 CO 생성으로 엔트로피 증가",
+   "why": "산화철 분해에 드는 열이 [C]+[O]의 발열보다 커서 전체는 흡열",
+   "calc": "−22 kJ + 121 kJ(FeO→Fe+[O]) ≈ +99 kJ/mol"
+  },
+  {
+   "claim": "임계 [C]는 약 0.2~0.6%이며 조업 조건에 따라 변한다",
+   "v": "fix",
+   "was": "임계 [C] 약 0.3~0.5%",
+   "why": "0.2~0.6% 범위이고 용탕 교반 강도에 좌우된다고 설명",
+   "url": "https://www.mdpi.com/2075-4701/12/1/151",
+   "src": "Continuous Prediction Model of Carbon Content in 120 t Converter Blowing Process (2022, Metals)"
+  },
+  {
+   "claim": "전기는 시간에 비례, 중기는 일정, 후기는 [C]에 비례하는 속도식",
+   "v": "ok",
+   "why": "고전 3단계 이론식 (12)~(14)와 일치",
+   "url": "https://www.mdpi.com/2075-4701/12/1/151",
+   "src": "Continuous Prediction Model of Carbon Content in 120 t Converter Blowing Process (2022, Metals)"
+  },
+  {
+   "claim": "초기에는 Si·Mn이 먼저 산화되어 탈탄이 늦다",
+   "v": "ok",
+   "why": "초기 Si·Mn 산화와 이후 최대 탈탄 단계가 설명됨",
+   "url": "https://www.mdpi.com/2075-4701/12/1/151",
+   "src": "Continuous Prediction Model of Carbon Content in 120 t Converter Blowing Process (2022, Metals)"
+  },
+  {
+   "claim": "후기에는 용강 중 C 물질이동이 율속이고 교반이 이를 돕는다",
+   "v": "ok",
+   "why": "저탄소에서 탄소 이동이 산소 공급보다 느려진다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_5.htm",
+   "src": "Steelmaking Lecture 12: Concept of bottom stirring (NPTEL)"
+  },
+  {
+   "claim": "교반을 강하게 하면 임계 [C]가 낮아진다",
+   "v": "ok",
+   "why": "저취 교반력이 커질수록 임계 탄소가 감소",
+   "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/86/10/86_10_654/_article",
+   "src": "Effect of Top and Bottom Blowing Conditions on Metallurgical Characteristics in Converter (2000, 철과강)"
+  },
+  {
+   "claim": "1,600℃에서 [%C][%O] = m·P_CO, m ≈ 0.002~0.0025",
+   "v": "ok",
+   "why": "평형상수 494에서 m = 0.0020",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_5.htm",
+   "src": "Steelmaking Lecture 7: C–O 평형 계산표 (NPTEL)",
+   "calc": "1/494 = 0.00202"
+  },
+  {
+   "claim": "O2 1 Nm³가 모두 CO가 되면 C 약 1.07 kg이 제거된다",
+   "v": "ok",
+   "why": "½O2당 C 1 mol",
+   "calc": "2×12 kg ÷ 22.4 Nm³ = 1.071 kg/Nm³"
+  },
+  {
+   "claim": "CO 생성선은 온도가 오를수록 내려간다(우하향)",
+   "v": "ok",
+   "why": "기체 몰수가 늘어 엔트로피가 증가하므로 기울기가 음",
+   "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+   "src": "Wikipedia — Ellingham diagram"
+  },
+  {
+   "claim": "[C]+½O2=CO, [C]+[O]=CO, [C]+(FeO)=[Fe]+CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "C1O1=C1O1 / C1O1=C1O1 / C1Fe1O1=Fe1C1O1"
+  }
+ ]
+}

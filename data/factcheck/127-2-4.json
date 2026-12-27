@@ -1,0 +1,107 @@
+{
+ "id": "127-2-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "고로-전로 CO2 배출은 조강 1톤당 약 2.3톤",
+   "v": "fix",
+   "was": "약 2톤 안팎",
+   "why": "경로별 통계 2.34톤을 반영",
+   "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+   "src": "worldsteel (2026)"
+  },
+  {
+   "claim": "Fe2O3 + 3H2 = 2Fe + 3H2O의 ΔH°는 약 +99 kJ",
+   "v": "fix",
+   "was": "약 +96~99 kJ",
+   "why": "수증기 기준 생성열로 계산한 값으로 통일",
+   "calc": "3(−241.83) + 824.2 = +98.7 kJ"
+  },
+  {
+   "claim": "Fe2O3 + 3CO = 2Fe + 3CO2는 약 −25 kJ로 발열",
+   "v": "ok",
+   "why": "생성열로 계산",
+   "calc": "3(−393.51 + 110.53) + 824.2 = −24.7 kJ"
+  },
+  {
+   "claim": "약 570℃ 이상에서는 Fe3O4 → FeO → Fe 순서로 환원된다",
+   "v": "ok",
+   "why": "570℃ 위에서 FeO를 거치는 순서로 설명",
+   "url": "https://mdpi.com/2075-4701/14/5/589",
+   "src": "Metals (2024)"
+  },
+  {
+   "claim": "약 820℃ 이상에서 H2의 환원력이 CO보다 크다",
+   "v": "fix",
+   "was": "약 800℃ 이상",
+   "why": "전이 반응 K = 1인 온도를 구해 구체화, 문헌은 800℃로 표기",
+   "url": "https://arxiv.org/pdf/0803.2831",
+   "src": "arXiv 0803.2831",
+   "calc": "JANAF 값으로 K = 1 → 약 1,097 K(824℃)"
+  },
+  {
+   "claim": "H2는 확산이 빨라 CO보다 환원 속도가 빠르다",
+   "v": "ok",
+   "why": "분자가 작고 확산성이 커서 빠르다고 설명",
+   "url": "https://mdpi.com/2075-4701/14/5/589",
+   "src": "Metals (2024)"
+  },
+  {
+   "claim": "이론 수소 원단위 약 54 kg-H2/t-Fe",
+   "v": "ok",
+   "why": "양론으로 재계산",
+   "calc": "3×2.016 / (2×55.85) × 1000 = 54.1"
+  },
+  {
+   "claim": "HyREX는 DRI를 전기용융로(ESF)에서 녹여 용선을 만든다",
+   "v": "fix",
+   "was": "모든 방식이 DRI → 전기로 → 용강",
+   "why": "공정 설명에 ESF에서 용선을 만드는 흐름으로 나옴",
+   "url": "https://www.posco.com/homepage/docs/eng7/jsp/hyrex/",
+   "src": "POSCO"
+  },
+  {
+   "claim": "HyREX 실증설비 연 30만 톤, 2028년 완공 목표",
+   "v": "fix",
+   "was": "실증을 진행 중",
+   "why": "보도된 규모와 일정으로 구체화",
+   "url": "https://mbiz.heraldcorp.com/article/10861161",
+   "src": "Herald Business"
+  },
+  {
+   "claim": "Stegra 보덴 공장 가동은 2027년 초로 연기, 일정 재검토",
+   "v": "fix",
+   "was": "실증·상용화를 추진",
+   "why": "2026년 6월 보도의 최신 상황 반영",
+   "url": "https://en.highnorthnews.com/business/stegra-secures-eur-14-billion-to-complete-green-steel-plant-in-northern-sweden/1114775",
+   "src": "High North News (2026)"
+  },
+  {
+   "claim": "HYBRIT 파일럿은 5,000톤 이상 생산, 금속화율 98~99%",
+   "v": "fix",
+   "was": "수치 없음",
+   "why": "사업 결과 보고서의 수치를 추가",
+   "url": "https://www.hybritdevelopment.se/wp-content/uploads/2024/08/hybrit-fossil-free-steel-production-ready-for-industrialisation.pdf",
+   "src": "HYBRIT (2024)"
+  },
+  {
+   "claim": "DRI에는 맥석이 남고 재산화·발화 위험이 있어 HBI로 운반한다",
+   "v": "ok",
+   "why": "맥석 잔류, 자연 발화성, HBI 성형을 설명",
+   "url": "https://en.wikipedia.org/wiki/Direct_reduced_iron",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "수소의 가연 범위는 공기 중 4~75%",
+   "v": "ok",
+   "why": "안전 자료의 가연 한계",
+   "url": "https://en.wikipedia.org/wiki/Hydrogen_safety",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "환원가스 예열 온도 약 800~1,000℃",
+   "v": "open",
+   "why": "정확한 범위를 적은 본문을 찾지 못함"
+  }
+ ]
+}

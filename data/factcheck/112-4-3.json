@@ -1,0 +1,90 @@
+{
+ "id": "112-4-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "용융대는 약 1100℃에서 시작해 1400~1450℃에서 녹아 떨어진다",
+   "v": "ok",
+   "why": "슬래그 생성 약 1100℃, 용융 1400~1450℃로 설명",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)"
+  },
+  {
+   "claim": "연소 가스 온도는 2,000℃ 이상",
+   "v": "ok",
+   "why": "연소 구역이 2000℃를 넘고 최고 2200℃까지로 설명",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)"
+  },
+  {
+   "claim": "연소대에서 C + O2 = CO2 뒤 CO2 + C = 2CO, 종합 2C + O2 = 2CO",
+   "v": "ok",
+   "why": "본문의 반응 순서와 일치",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+   "calc": "C + O2 + CO2 + C = CO2 + 2CO → 2C + O2 = 2CO"
+  },
+  {
+   "claim": "레이스웨이 깊이는 보통 1~2 m",
+   "v": "ok",
+   "why": "본문 범위와 일치",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)"
+  },
+  {
+   "claim": "FeO + C = Fe + CO는 강한 흡열",
+   "v": "ok",
+   "why": "ΔH 약 +156.5 kJ/mol. 간접환원과 솔루션 로스의 합",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+   "calc": "−16.1 + 172.6 = +156.5 kJ/mol"
+  },
+  {
+   "claim": "RAFT는 송풍온도·산소부화로 오르고 습분·미분탄으로 내린다",
+   "v": "ok",
+   "why": "본문의 인자별 방향과 일치",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "Understanding Pulverized Coal Injection in Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "회분 SiO2가 SiO 가스가 되고, 이것이 용철에 Si로 들어간다",
+   "v": "ok",
+   "why": "SiO2 + C = SiO + CO, SiO + C = Si + CO로 설명",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)"
+  },
+  {
+   "claim": "열풍 온도는 약 1000~1300℃",
+   "v": "fix",
+   "was": "약 1100~1250℃",
+   "why": "송풍온도 범위가 1000~1300℃로 더 넓게 나옴",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "Technologies for Improving Blast Furnace Operating Performance (IspatGuru)"
+  },
+  {
+   "claim": "1차 슬래그는 FeO가 주 용제이고, FeO가 줄며 조성이 바뀐다",
+   "v": "fix",
+   "was": "용융대에서 염기도가 높아진다고 적음",
+   "why": "1차 슬래그는 FeO가 용제라고 설명. 염기도 상승이라 단정할 근거는 없음",
+   "url": "https://www.ispatguru.com/slag-and-its-role-in-blast-furnace-ironmaking/",
+   "src": "Slag and its Role in Blast Furnace Ironmaking (IspatGuru)"
+  },
+  {
+   "claim": "융착층은 가스가 통과하지 못하고 코크스 슬릿으로만 흐른다",
+   "v": "ok",
+   "why": "본문 설명과 일치",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795097",
+   "src": "Calculation of Coke Layers Situation in the Cohesive Zone of Blast Furnace (2021, Materials)"
+  },
+  {
+   "claim": "RAFT의 통상 관리 범위 약 2,100~2,300℃",
+   "v": "open",
+   "why": "계산법에 따라 값이 달라 본문도 노마다 최적값이 다르다고만 설명 — 교재 대조 필요"
+  },
+  {
+   "claim": "용융대를 융착대와 적하 영역을 함께 가리키는 말로 쓴 정의",
+   "v": "open",
+   "why": "국내 교재 용어라 공개 자료로 확인할 수 없음"
+  }
+ ]
+}

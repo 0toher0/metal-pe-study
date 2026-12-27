@@ -1,0 +1,88 @@
+{
+ "id": "127-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Healy 식: log L_P = 22350/T + 0.08(%CaO) + 2.5 log(%T.Fe) − 16.0",
+   "v": "ok",
+   "why": "논문 식 (4)와 계수가 모두 일치",
+   "url": "https://scielo.br/j/remi/a/p6mMMXn6dBnqJB4nTLTqD9M/?lang=en",
+   "src": "용선 탈인용 합성 슬래그의 인 분배비·인산 용량 평가 (REM: International Engineering Journal, SciELO)"
+  },
+  {
+   "claim": "Healy 식의 적용 온도는 약 1,580~1,669℃",
+   "v": "ok",
+   "why": "비교표에 적용 조건으로 나옴(답안에 추가)",
+   "url": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2020.602522/pdf",
+   "src": "탈인 슬래그의 인 분배 연구 총설 (2020, Frontiers in Materials, 무료 PDF)"
+  },
+  {
+   "claim": "1,600 → 1,650℃에서 L_P가 약 절반",
+   "v": "ok",
+   "why": "Healy 식의 온도 항으로 계산(답안에 추가)",
+   "calc": "10^{22350×(1/1873−1/1923)}=2.04배"
+  },
+  {
+   "claim": "탈인은 발열이며 저온·고FeO·고염기도에서 촉진",
+   "v": "ok",
+   "why": "연구 요약에 같은 결론이 나옴",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels (IspatGuru)"
+  },
+  {
+   "claim": "염기도는 약 2.5를 넘으면 효과가 둔화",
+   "v": "fix",
+   "was": "염기도가 높을수록 계속 유리한 것으로만 서술",
+   "why": "2.0까지 강하게, 2.5 이상은 훨씬 약하게 증가한다고 나옴",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels (IspatGuru)"
+  },
+  {
+   "claim": "FeO가 과다하면 효과가 포화·감소",
+   "v": "fix",
+   "was": "FeO가 높을수록 계속 유리한 것으로만 서술",
+   "why": "분배비가 어느 수준까지 오르다 다시 줄어든다고 나옴",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels (IspatGuru)"
+  },
+  {
+   "claim": "P2O5 단독은 약 1,110℃ 위에서 불안정",
+   "v": "ok",
+   "why": "본문의 ΔG° 식으로 검산(답안에 추가)",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "Dephosphorization of Steels (IspatGuru)",
+   "calc": "740375/535.365=1383 K=1110℃"
+  },
+  {
+   "claim": "2[P] + 5(FeO) + 4(CaO) = (4CaO·P2O5) + 5[Fe]",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "O 5+4=9=4+5, Ca 4=4, P 2=2"
+  },
+  {
+   "claim": "2[P] + 5[O] + 3(O²⁻) = 2(PO4³⁻)",
+   "v": "ok",
+   "why": "원자 수와 전하 일치",
+   "calc": "O 5+3=8, 전하 −6=−6"
+  },
+  {
+   "claim": "복인은 탈산된 용강과 염기도·FeO가 낮은 혼입 슬래그에서 잘 일어남",
+   "v": "ok",
+   "why": "조건과 관계식이 나옴",
+   "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+   "src": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)"
+  },
+  {
+   "claim": "형석은 환경 규제로 사용이 제한됨",
+   "v": "ok",
+   "why": "토양 환경 기준 때문에 불소 사용을 없앴다고 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+   "src": "제강 정련 플럭스 효율 향상과 슬래그 저감 기술 (Nippon Steel & Sumitomo Metal Technical Report No.109, 무료 PDF)"
+  },
+  {
+   "claim": "탈인 적정 염기도는 약 3~4",
+   "v": "open",
+   "why": "현장 슬래그 3~3.9 사례는 있으나 권장 범위로 명시한 자료를 못 찾음 — 교재 대조"
+  }
+ ]
+}

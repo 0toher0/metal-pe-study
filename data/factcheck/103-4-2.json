@@ -1,0 +1,74 @@
+{
+ "id": "103-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "노내를 5구역으로 나눈다",
+   "v": "ok",
+   "why": "괴상대·융착대·활성 코크스대·레이스웨이·노심(노상)의 5구역으로 구분됨",
+   "url": "https://www.ispatguru.com/preparation-and-charging-of-blast-furnace-burden/",
+   "src": "Preparation and Charging of Blast Furnace Burden (IspatGuru)"
+  },
+  {
+   "claim": "급랭·해체 조사로 층상 구조와 융착대가 확인됐다",
+   "v": "ok",
+   "why": "광석·코크스층이 융착대까지 유지된다고 정리됨",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection Studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "융착대는 약 1100℃에서 연화 시작, 약 1400~1450℃에서 용락",
+   "v": "fix",
+   "was": "1100~1200℃ 연화, 표 1100~1400℃",
+   "why": "1100℃ 부근 슬래그 생성, 1400~1450℃ 용융으로 설명됨(해체 조사는 1100~1500℃)",
+   "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+   "src": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)"
+  },
+  {
+   "claim": "역V형·W형 융착대가 있다",
+   "v": "ok",
+   "why": "히로하타 1호는 역V형, 구키오카 4호는 W형으로 관찰됨",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection Studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "저온 환원분화는 약 400~600℃에서 심하다",
+   "v": "ok",
+   "why": "소결광 분화가 400~600℃에서 최대라고 나옴",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection Studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "융착대에서 통기가 가장 나쁘다",
+   "v": "ok",
+   "why": "가스 유속이 하부 7~9에서 융착층 2~4 m/s로 떨어짐",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "Understanding Ironmaking in Blast Furnace and Dissection Studies in Japan (IspatGuru)"
+  },
+  {
+   "claim": "이론 연소온도 약 2000~2300℃",
+   "v": "ok",
+   "why": "실조업 화염온도 평균 2178℃, 표준편차를 감안해도 이 범위 안팎",
+   "url": "https://www.scielo.br/j/mr/a/Vb3NRVfdDZpqsCP53YFkmsk/?lang=en&format=pdf",
+   "src": "Artificial Neural Network for Predicting Silicon Content in the Hot Metal (2022, Materials Research)"
+  },
+  {
+   "claim": "노심은 용선에 뜨거나 가라앉는다",
+   "v": "ok",
+   "why": "부력에 따라 침지·부분 부유·완전 부유로 분류됨",
+   "url": "https://www.ispatguru.com/importance-of-hearth-dead-man-and-tapping-in-blast-furnace-operation/",
+   "src": "Importance of Hearth, Dead man and Tapping in Blast Furnace Operation (IspatGuru)"
+  },
+  {
+   "claim": "C + CO2 = 2CO와 FeO + CO의 합은 FeO + C = Fe + CO",
+   "v": "ok",
+   "why": "두 식을 더하면 CO2가 지워지고 직접환원식이 됨",
+   "calc": "FeO+CO+C+CO2 → Fe+CO2+2CO, 양변의 CO2·CO 소거 → FeO+C → Fe+CO"
+  },
+  {
+   "claim": "각 구역의 온도 경계값(적하대 1400~1500, 노상 1450~1550℃)",
+   "v": "open",
+   "why": "고로·조업마다 달라 하나의 기준값을 확인하지 못함"
+  }
+ ]
+}

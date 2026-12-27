@@ -1,0 +1,79 @@
+{
+ "id": "121-4-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "RDI는 약 550℃ 저온 환원 후 분화율이며 낮을수록 좋다",
+   "v": "ok",
+   "why": "550℃ 시험이며 낮은 값이 바람직하다고 나옴",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "2차(골격형) 적철광이 RDI 악화의 주원인이다",
+   "v": "ok",
+   "why": "골격형 2차 적철광이 나쁜 RDI의 주원인이라고 설명",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "FeO↑ → RDI 개선, 피환원성 저하",
+   "v": "ok",
+   "why": "FeO 증가 시 RDI는 개선되고 피환원성은 준다고 명시",
+   "url": "https://www.ispatguru.com/sinter-quality-and-process-of-sintering-iron-ores/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "소결광 FeO는 통상 약 7~8% 수준에서 일정하게 관리",
+   "v": "fix",
+   "was": "통상 약 6~9% 수준",
+   "why": "고로용 소결광의 권장 범위가 7~8% 일정으로 제시됨",
+   "url": "https://www.ispatguru.com/factors-affecting-coke-rate-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "소결광 입도는 대략 5~30 mm, 상한 최대 50 mm",
+   "v": "fix",
+   "was": "대략 5~50 mm",
+   "why": "체질한 제품 입도가 보통 5~30 mm, 상한 50 mm까지로 나옴",
+   "url": "https://www.ispatguru.com/theory-and-practice-of-sintering-of-iron-ore/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "고Al2O3 광석은 RDI를 악화시킨다",
+   "v": "ok",
+   "why": "Al2O3의 가장 해로운 영향이 RDI 악화라고 나옴",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "RDI는 통상 약 30~35% 수준",
+   "v": "ok",
+   "why": "소결 온도별 RDI가 30~36%로 제시됨(시험 규격에 따라 다름)",
+   "url": "https://www.ispatguru.com/theory-and-practice-of-sintering-of-iron-ore/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "Ergun 식: 입경·공극률이 작아지면 ΔP↑",
+   "v": "ok",
+   "why": "d 절반이면 점성항 4배·관성항 2배, ε↓이면 분모 ε³ 감소로 ΔP↑",
+   "calc": "점성항 ∝1/d² → (1/0.5)²=4배, 관성항 ∝1/d → 2배"
+  },
+  {
+   "claim": "환원식 3Fe2O3+CO=2Fe3O4+CO2, Fe3O4+CO=3FeO+CO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Fe6 O10 C1 = Fe6 O8 + C1 O2; Fe3 O5 C1 = Fe3 O3 + C1 O2"
+  },
+  {
+   "claim": "낙하강도(SI) 85~90% 이상, 염기도 1.8~2.2의 목표 범위",
+   "v": "open",
+   "why": "사례값(SI 93~95%, 염기도 1.8~2.0)은 있으나 표준 목표로 확인 못 함"
+  },
+  {
+   "claim": "소결광 사용 비율과 CaCl2 살포의 RDI 억제 효과",
+   "v": "open",
+   "why": "사용 비율은 답안에서 수치를 뺐고, CaCl2는 공개 본문을 확인하지 못함"
+  }
+ ]
+}

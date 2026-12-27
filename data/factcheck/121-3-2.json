@@ -1,0 +1,81 @@
+{
+ "id": "121-3-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Koppers식은 연소실을 별도 셸로 둔 외연식",
+   "v": "ok",
+   "why": "특허가 외연식의 대표 연결 구조로 Koppers type을 설명",
+   "url": "https://patents.google.com/patent/US5494026A/en",
+   "src": "US5494026A Dome connecting structure of external combustion hot stove (특허 전문)"
+  },
+  {
+   "claim": "Koppers식 특징은 돔 측벽을 잇는 곧은 연결관과 신축 이음",
+   "v": "fix",
+   "why": "본문은 straight connecting pipe와 expansion joint를 특징으로 설명",
+   "url": "https://patents.google.com/patent/US5494026A/en",
+   "src": "US5494026A Dome connecting structure of external combustion hot stove (특허 전문)",
+   "was": "축열실 돔 형상(Koppers dome)에 특징"
+  },
+  {
+   "claim": "외연식은 단락과 격벽 휨을 없애지만 설비비·부지가 커짐",
+   "v": "ok",
+   "why": "본문의 외연식 장단점과 일치",
+   "url": "https://www.ispatguru.com/hot-blast-stoves/",
+   "src": "Hot Blast Stoves (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "외연식은 약 1,250℃ 송풍을 장기 유지",
+   "v": "fix",
+   "why": "장기 기준 1,250℃로 나옴",
+   "url": "https://www.ispatguru.com/hot-blast-stoves/",
+   "src": "Hot Blast Stoves (IspatGuru 기술 해설)",
+   "was": "약 1,250℃ 이상에 유리"
+  },
+  {
+   "claim": "송풍온도는 돔 온도보다 통상 약 100~150℃ 낮음",
+   "v": "fix",
+   "why": "제어 송풍온도와 돔 온도 차 100~150℃로 나옴",
+   "url": "https://www.ispatguru.com/hot-blast-stoves/",
+   "src": "Hot Blast Stoves (IspatGuru 기술 해설)",
+   "was": "약 100~200℃"
+  },
+  {
+   "claim": "연소 맥동은 긴 연소실의 음향 공진에서 생김",
+   "v": "ok",
+   "why": "오르간 파이프와 같은 음향 여기로 강한 진동·벽돌 붕괴를 설명",
+   "url": "https://www.ispatguru.com/hot-blast-stoves/",
+   "src": "Hot Blast Stoves (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "공기·가스 혼합 불량이 맥동을 일으킴",
+   "v": "ok",
+   "why": "혼합이 부족하면 폭발성 착화가 반복된다고 나옴",
+   "url": "https://patents.google.com/patent/US4086052A/en",
+   "src": "US4086052A Ceramic burner for combustion chamber for hot-blast stove (특허 전문)"
+  },
+  {
+   "claim": "교체 충압 중 풍압이 약 4~5 psi 떨어질 수 있음",
+   "v": "fix",
+   "why": "충압용 공기를 냉풍관에서 빼는 동안의 강하 폭이 본문에 있음",
+   "url": "https://patents.google.com/patent/US3951586A/en",
+   "src": "US3951586A Method of operating the heating stoves (특허 전문)",
+   "was": "송풍 압력이 급강하·급변"
+  },
+  {
+   "claim": "교체 시 밸브 순서 오류가 송풍기 서징으로 이어질 수 있음",
+   "v": "open",
+   "why": "풍압 강하는 확인했으나 송풍기 서징까지 이어진다는 공개 자료는 못 찾음"
+  },
+  {
+   "claim": "교재가 말하는 '서징 현상'의 정의",
+   "v": "open",
+   "why": "공개 자료에서 열풍로 서징이라는 용어의 표준 정의를 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "같은 외연식으로 M&P식, 신일철식이 있음",
+   "v": "open",
+   "why": "이번에 연 자료에서 이 이름을 직접 확인하지 못함"
+  }
+ ]
+}

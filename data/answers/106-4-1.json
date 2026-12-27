@@ -2,8 +2,8 @@
  "id": "106-4-1",
  "type": "cause",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -33,7 +33,7 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "고로 본체의 내형(profile)은 노구(throat) – 샤프트(shaft) – 보시 상부(belly) – 보시(bosh) – 노상(hearth)으로 구성된다.\n- **샤프트각**: 샤프트 벽과 수평선이 이루는 각. 샤프트는 아래로 갈수록 넓어진다.\n- **보시각**: 보시 벽과 수평선이 이루는 각. 보시는 아래로 갈수록 좁아진다.\n- 이유의 핵심: 장입물은 하강하면서 **가열 팽창(샤프트) → 연화·용융·코크스 소모에 의한 급격한 수축(보시)** 을 겪으므로, 단면을 이 체적 변화에 맞춰야 **장입물 강하가 원활하고 가스 흐름이 균일**해진다."
+   "body": "고로 본체의 내형(profile)은 노구(throat) – 샤프트(shaft) – 노복(belly) – 보시(bosh) – 노상(hearth)으로 구성된다.\n- **샤프트각**: 샤프트 벽과 수평선이 이루는 각. 샤프트는 아래로 갈수록 넓어진다.\n- **보시각**: 보시 벽과 수평선이 이루는 각. 보시는 아래로 갈수록 좁아진다.\n- 이유의 핵심: 장입물은 하강하면서 **가열 팽창(샤프트) → 연화·용융·코크스 소모에 의한 급격한 수축(보시)** 을 겪으므로, 단면을 이 체적 변화에 맞춰야 **장입물 강하가 원활하고 가스 흐름이 균일**해진다."
   },
   {
    "h": "2. 관련 이론",
@@ -41,7 +41,7 @@
   },
   {
    "h": "3. 샤프트각·보시각 설정 이유",
-   "body": "```\n            노구(throat)\n          ┌────────┐\n         ╱          ╲        ← 샤프트: 아래로 갈수록 넓어짐\n        ╱            ╲         (샤프트각 α, 수평 기준 통상 약 80~85°)\n       ╱              ╲\n      │                │     ← 보시 상부(belly, 최대 직경)\n       ╲              ╱\n        ╲            ╱       ← 보시: 아래로 갈수록 좁아짐\n         ╲          ╱          (보시각 β, 수평 기준 통상 약 75~83°)\n    ═>    │        │   <═    ← 풍구(tuyere)\n          │        │         ← 노상(hearth)\n          └────────┘\n```\n\n**(1) 샤프트각을 두는 이유**\n- 장입물의 가열 팽창·입도 변화를 흡수해 노벽에 끼임 방지\n- 벽면 압력·마찰 감소 → 걸림(hanging)·슬립 방지, 균일 강하\n- 상승 가스 냉각(체적 감소)에 맞춘 단면 → 가스 유속·분포 적정화\n- 노벽부 과잉 주변류 억제 → 노벽 열부하·내화물 손모 감소\n\n**(2) 보시각을 두는 이유**\n- 연화·용융 및 코크스 연소·solution loss(CO2 + C → 2CO)에 의한 체적 감소에 맞춰 단면 축소 → 코크스 충전층이 노벽에 밀착\n- 노벽측 공극 발생 방지 → 가스 편류·노벽 국부 과열 방지\n- 노상 직경 축소로 풍구 송풍이 노심까지 도달(레이스웨이·노심 활성화)\n- 융착대 뿌리(root) 위치 안정 → 통기·통액성 확보\n\n**(3) 각도 부적정 시 영향**\n\n| 구분 | 각도 과대(수직에 가까움) | 각도 과소(경사 완만) |\n|---|---|---|\n| 샤프트 | 벽마찰↑ → 걸림·슬립, 장입물 하강 불균일 | 노벽부 공극 → 주변류·노벽 열부하↑, 연료비↑ |\n| 보시 | 수축 대응 부족 → 노벽 공극·편류 | 장입물 정체, 부착물(scaffold) 형성, 노상 축소 과다 |"
+   "body": "```\n            노구(throat)\n          ┌────────┐\n         ╱          ╲        ← 샤프트: 아래로 갈수록 넓어짐\n        ╱            ╲         (샤프트각 α, 수평 기준 통상 약 80~85°)\n       ╱              ╲\n      │                │     ← 노복(belly, 최대 직경)\n       ╲              ╱\n        ╲            ╱       ← 보시: 아래로 갈수록 좁아짐\n         ╲          ╱          (보시각 β, 수평 기준 통상 약 75~83°)\n    ═>    │        │   <═    ← 풍구(tuyere)\n          │        │         ← 노상(hearth)\n          └────────┘\n```\n\n**(1) 샤프트각을 두는 이유**\n- 장입물의 가열 팽창·입도 변화를 흡수해 노벽에 끼임 방지\n- 벽면 압력·마찰 감소 → 걸림(hanging)·슬립 방지, 균일 강하\n- 상승 가스 냉각(체적 감소)에 맞춘 단면 → 가스 유속·분포 적정화\n- 노벽부 과잉 주변류 억제 → 노벽 열부하·내화물 손모 감소\n\n**(2) 보시각을 두는 이유**\n- 연화·용융 및 코크스 연소·solution loss(CO2 + C → 2CO)에 의한 체적 감소에 맞춰 단면 축소 → 장입물을 받쳐 빈틈 없이 강하\n- 하부 노벽을 레이스웨이에서 나온 고온 가스로부터 보호 → 노벽 국부 과열 방지\n- 보시가스를 노 중심부까지 충분히 확산(레이스웨이·노심 활성화)\n- 융착대 뿌리(root) 위치 안정 → 통기·통액성 확보\n\n**(3) 각도 부적정 시 영향**\n\n| 구분 | 각도 과대(수직에 가까움) | 각도 과소(경사 완만) |\n|---|---|---|\n| 샤프트 | 벽마찰↑ → 걸림·슬립, 장입물 하강 불균일 | 노벽이 하중을 떠받쳐 주변부 수직응력↓ → 채널링·주변류↑, 노벽 열부하↑ (80° 이상 권장) |\n| 보시 | 노벽 쪽 유사정체층 부족 → 융착대 뿌리 불안정, 강하 불량·슬립 | 노벽 정체층 과대 → 강하 불안정, 부착물(scaffold) 형성 |"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,49 +67,87 @@
  ],
  "theories": [
   {
-   "name": "고로 구조와 내형",
-   "summary": "고로 각 부위의 구성과 기능, 노내 반응 대(帶) 개요.",
-   "links": [
-    {
-     "title": "위키백과: Blast furnace",
-     "url": "https://en.wikipedia.org/wiki/Blast_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
    "name": "내형(프로필)이 노내 상태에 주는 영향",
-   "summary": "샤프트·보시 형상 변경 시 장입물 강하·융착대·가스 흐름 변화를 해석한 연구.",
+   "summary": "보시는 용융에 따른 체적 감소를 받아 주고, 보시가스를 중심까지 보내며, 하부 노벽을 고온 가스에서 보호한다. 샤프트각이 작으면 노벽이 하중을 떠받쳐 주변부 채널링 위험이 커진다.",
    "links": [
     {
      "title": "Effect of Blast Furnace Profile on Inner Furnace States (2003, ISIJ International)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/43/7/43_7_1003/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "보시가 필요한 이유 3가지, 샤프트각 80° 이상 권장, 각도와 채널링의 관계"
     },
     {
      "title": "Influence of inner wall profile on descending and melting behavior of burden in blast furnace. (1991, ISIJ International)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/31/5/31_5_515/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "노벽 돌출부 위에 정체층이 생겨 강하가 나빠지는 모형 실험"
+    }
+   ]
+  },
+  {
+   "name": "보시각의 적정 범위와 프로필 유지",
+   "summary": "보시각이 너무 가파르면 노벽 쪽 유사정체층이 부족해 융착대 뿌리가 흔들리고, 너무 완만하면 정체층이 커져 강하가 불안정해진다. 냉각반·동 스테이브로 설계 프로필을 유지한다.",
+   "links": [
+    {
+     "title": "Latest Plant Engineering of Blast Furnaces (2020, Nippon Steel Technical Report)",
+     "url": "https://www.nipponsteel.com/en/tech/report/pdf/123-19.pdf",
+     "source": "Nippon Steel",
+     "verified": "2026-12-27",
+     "why": "보시각이 너무 가파르거나 완만할 때의 영향, 동 스테이브와 프로필 유지"
+    },
+    {
+     "title": "Evolution of Blast Furnace Iron Making (IspatGuru)",
+     "url": "https://www.ispatguru.com/evolution-of-blast-furnace-iron-making/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "보시각을 가파르게 했다가 강하 불량·슬립을 겪은 역사"
+    }
+   ]
+  },
+  {
+   "name": "고로 각 부위와 설계 각도",
+   "summary": "샤프트는 아래가 넓고 보시는 아래가 좁다. 각도는 모두 수평선을 기준으로 재며, 노복이 두 구간을 잇는다.",
+   "links": [
+    {
+     "title": "Important aspects of design of Blast Furnace and associated ancillary equipments (IspatGuru)",
+     "url": "https://www.ispatguru.com/important-aspects-of-design-of-blast-furnace-and-associated-ancillary-equipments/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "수평 기준 샤프트각 약 85°, 보시각 약 80°와 각 부위 역할"
+    },
+    {
+     "title": "Glossary of Terms used for a Blast Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/glossary-of-terms-used-for-a-blast-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "보시각(수평선 기준 예각)과 노복의 정의"
+    },
+    {
+     "title": "Wikipedia — Blast furnace",
+     "url": "https://en.wikipedia.org/wiki/Blast_furnace",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "고로 구조, 보시의 위치와 뒤집힌 원뿔대 형상"
     }
    ]
   },
   {
    "name": "충전층 압력손실",
-   "summary": "Ergun식으로 공극률·입경·유속이 압력손실에 미치는 영향 — 걸림·통기 해석의 기초.",
+   "summary": "Ergun식은 공극률·입경·유속이 압력손실에 주는 영향을 나타낸다. 공극률이 조금만 줄어도 압력손실이 크게 늘어 장입물 강하를 막는다.",
    "links": [
     {
      "title": "Wikipedia — Ergun equation",
      "url": "https://en.wikipedia.org/wiki/Ergun_equation",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "충전층 압력손실식의 150·1.75 두 항"
     }
    ]
   }
  ],
  "pitfalls": "샤프트(아래로 넓어짐)·보시(아래로 좁아짐)의 방향과 각 이유를 '체적 변화'로 일관되게 설명할 것. 10점 버전 → 124-1-4 답안 참고, 걸림·슬립 → 115-2-3 답안 참고.",
  "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
- "review_notes": "샤프트각(약 80~85°)·보시각(약 75~83°)의 통상 범위와 각도 기준(수평선 기준 여부)은 교재(제철공학 고로 본체 장)의 수치와 대조할 것."
+ "review_notes": "샤프트각의 이유로 드는 \"열팽창 흡수·벽마찰 감소\" 설명과 샤프트각(약 80~85°)·보시각(약 75~83°) 범위를 교재(제철공학 고로 본체 장)와 대조할 것."
 }

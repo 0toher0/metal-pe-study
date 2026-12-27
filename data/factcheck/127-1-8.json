@@ -1,0 +1,74 @@
+{
+ "id": "127-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "적정 용존 B는 약 5~20 ppm, 총 B로는 약 5~30 ppm",
+   "v": "fix",
+   "was": "적정 용존 B 약 10~30 ppm",
+   "why": "총 B 범위를 용존 B로 적었던 것. 산가용 B 5~20 ppm이면 충분하다고 나옴",
+   "url": "https://patents.google.com/patent/US4491476A/en",
+   "src": "US4491476A — Boron-containing steel and a process for producing the same"
+  },
+  {
+   "claim": "B 첨가량은 통상 약 0.0005~0.003%",
+   "v": "ok",
+   "why": "목표 0.0015~0.0030%, 규격 하한 0.0005%로 나옴",
+   "url": "https://www.ispatguru.com/boron-in-steels/",
+   "src": "Boron in Steels"
+  },
+  {
+   "claim": "B가 약 30 ppm을 넘으면 입계 편석으로 경화능·인성이 떨어지고 열간 취성이 생긴다",
+   "v": "ok",
+   "why": "30 ppm 초과 시 경화능 저하·취화·열간 취성을 명시",
+   "url": "https://www.totalmateria.com/articles/boron-in-steel-2",
+   "src": "Boron in Steel: Part Two"
+  },
+  {
+   "claim": "과잉 B의 석출상은 Fe23(C,B)6 등 붕탄화물",
+   "v": "fix",
+   "was": "Fe2B 등 붕화물",
+   "why": "경화능 저하의 원인으로 Fe23(CB)6 붕탄화물을 듦",
+   "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_9/illustr/i9_2_2.html",
+   "src": "Adding Boron to a Heat of Steel"
+  },
+  {
+   "claim": "B는 O와 B2O3, N과 BN을 만들어 유효 B가 준다",
+   "v": "ok",
+   "why": "두 반응으로 B가 손실되며 킬드강에 첨가해 막는다고 설명",
+   "url": "https://www.ispatguru.com/boron-in-steels/",
+   "src": "Boron in Steels"
+  },
+  {
+   "claim": "Ti를 B보다 먼저 넣어 N을 고정한다",
+   "v": "ok",
+   "why": "질소가 높은 강에서 B 첨가 전에 Ti를 넣으라고 청구항에 명시",
+   "url": "https://patents.google.com/patent/US2528867",
+   "src": "US2528867A — Production of thermally hardenable boron-titanium steels"
+  },
+  {
+   "claim": "Ti/N 화학양론은 약 3.42, BN의 B/N은 약 0.77",
+   "v": "ok",
+   "why": "원자량 비 검산",
+   "calc": "47.867/14.007=3.417, 10.81/14.007=0.772"
+  },
+  {
+   "claim": "2[B] + 3[O] = (B2O3), [B] + [N] = BN, [Ti] + [N] = TiN",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "B2 O3 = B2O3; B1 N1; Ti1 N1"
+  },
+  {
+   "claim": "입계 BN 석출은 열간 연성을 낮춰 주편 크랙을 유발한다",
+   "v": "ok",
+   "why": "BN 대신 TiN이 생기면 연성이 좋아졌다고 보고",
+   "url": "https://mdpi.com/2075-4701/12/11/1808",
+   "src": "Influence of B- and Ti-Content on the Hot Ductility Behavior of Microalloyed Steels"
+  },
+  {
+   "claim": "조대 TiN은 피로 균열의 기점이 된다",
+   "v": "open",
+   "why": "이번에 연 자료에서 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

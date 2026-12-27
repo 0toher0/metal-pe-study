@@ -1,0 +1,60 @@
+{
+ "id": "112-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "d = √(4I/πC) ≈ 1.13√(I/C)",
+   "v": "ok",
+   "why": "식 전개 일치",
+   "calc": "C=4I/(πd²) → d²=4I/(πC), √(4/π)=1.128"
+  },
+  {
+   "claim": "12,000 A, 16 A/cm²이면 d ≈ 30.9 cm",
+   "v": "ok",
+   "why": "손계산 일치",
+   "calc": "12,000/16=750 cm², √(4×750/π)=30.90 cm"
+  },
+  {
+   "claim": "전류÷허용 전류밀도는 단면적이며 여기서 직경을 구한다",
+   "v": "fix",
+   "was": "직경은 '필요 전류 ÷ 허용 전류밀도'로 결정",
+   "why": "단위가 A÷(A/cm²)=cm²이므로 직경이 아니라 단면적",
+   "calc": "12,000 A ÷ 16 A/cm² = 750 cm²"
+  },
+  {
+   "claim": "300 mm급 허용 전류밀도는 RP 14~18, HP 17~24, UHP 20~30 A/cm²",
+   "v": "fix",
+   "was": "RP 약 12~18 A/cm², HP·UHP 값 없음",
+   "why": "제원표의 등급별 수치로 보완",
+   "url": "https://lyyanjun.en.made-in-china.com/product/EvwnLNoZkyRk/China-RP-Graphite-Electrode-300mm.html",
+   "src": "RP·HP·UHP 흑연전극 지름별 허용 전류·전류밀도 표 (제조사)"
+  },
+  {
+   "claim": "대경일수록 허용 전류밀도가 낮다",
+   "v": "ok",
+   "why": "RP 300 mm 14~18, 600 mm 13~16. UHP도 20~30에서 18~27로 감소",
+   "url": "https://lyyanjun.en.made-in-china.com/product/EvwnLNoZkyRk/China-RP-Graphite-Electrode-300mm.html",
+   "src": "RP·HP·UHP 흑연전극 지름별 허용 전류·전류밀도 표 (제조사)"
+  },
+  {
+   "claim": "표피효과는 유효 단면을 줄이고 저항을 키운다",
+   "v": "ok",
+   "why": "교류가 표면에 몰려 유효 단면적이 준다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Skin_effect",
+   "src": "Wikipedia — Skin effect"
+  },
+  {
+   "claim": "전류밀도가 지나치면 전극이 과열되어 심하게 산화한다",
+   "v": "ok",
+   "why": "지름은 공급 전류에 맞춰야 하며 과대 전류밀도에서 가열·산화가 심해진다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture15/15_4.htm",
+   "src": "Steelmaking Lecture 15: Electrode of electric arc furnace (NPTEL)"
+  },
+  {
+   "claim": "3상에서 I = P/(√3·V)",
+   "v": "ok",
+   "why": "피상전력 P = √3·V·I의 변형",
+   "calc": "P=√3VI → I=P/(√3V), P는 kVA 기준"
+  }
+ ]
+}

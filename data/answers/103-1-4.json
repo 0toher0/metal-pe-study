@@ -2,8 +2,8 @@
  "id": "103-1-4",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-15",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 열팽창 곡선",
-   "body": "```\n ΔL/L\n  ↑                                δ\n  │                           ┌──╱\n  │                    γ   ╱  │\n  │                     ╱     │ ← A4 1,394℃: 팽창\n  │          α  ┐    ╱\n  │          ╱  │ ╱\n  │       ╱     └ ← A3 912℃: 수축\n  │    ╱  (770℃ A2: 꺾임 없음)\n  │ ╱\n  └──────────────────────────────────→ 온도(℃)\n   상온      770   912        1394  1500\n```\n- 원자 충전율: BCC 약 0.68, FCC 약 0.74 → BCC→FCC 시 체적 감소(체적 약 1% 수준 수축), FCC→BCC 시 팽창\n- 가열 시 Ac3·Ac4, 냉각 시 Ar3·Ar4로 표기하며 Ac > Ar(열이력, hysteresis)"
+   "body": "```\n ΔL/L\n  ↑                                δ\n  │                           ┌──╱\n  │                    γ   ╱  │\n  │                     ╱     │ ← A4 1,394℃: 팽창\n  │          α  ┐    ╱\n  │          ╱  │ ╱\n  │       ╱     └ ← A3 912℃: 수축\n  │    ╱  (770℃ A2: 급변 없음)\n  │ ╱\n  └──────────────────────────────────→ 온도(℃)\n   상온      770   912        1394  1500\n```\n- 원자 충전율: BCC 약 0.68, FCC 약 0.74 → BCC→FCC 시 체적 약 1% 수축(길이로 약 0.3%), FCC→BCC 시 팽창\n- 가열 시 Ac3·Ac4, 냉각 시 Ar3·Ar4로 표기하며 Ac > Ar(열이력, hysteresis)"
   },
   {
    "h": "3. 구간별 설명",
-   "body": "| 구간 | 상(결정구조) | 길이 변화 |\n|---|---|---|\n| 상온~770℃ | α철(BCC, 강자성) | 온도에 비례해 열팽창 |\n| 770℃(A2) | α 강자성 → 상자성(큐리점) | 결정구조 변화 없음 → 길이 급변 없음(곡선 기울기만 미세 변화) |\n| 770~912℃ | α철(BCC, 상자성) | 열팽창 계속 |\n| 912℃(A3) | α(BCC) → γ(FCC) | **급격한 수축**(충전율 증가) |\n| 912~1,394℃ | γ철(FCC) | 열팽창계수가 α보다 커서 기울기가 가파름 |\n| 1,394℃(A4) | γ(FCC) → δ(BCC) | **급격한 팽창**(충전율 감소) |\n| 1,394~1,500℃ | δ철(BCC) | 열팽창 계속(1,538℃에서 용융) |"
+   "body": "| 구간 | 상(결정구조) | 길이 변화 |\n|---|---|---|\n| 상온~770℃ | α철(BCC, 강자성) | 온도에 비례해 열팽창 |\n| 770℃(A2) | α 강자성 → 상자성(큐리점) | 결정구조 변화 없음 → 길이 급변 없음(곡선 기울기만 미세 변화) |\n| 770~912℃ | α철(BCC, 상자성) | 열팽창 계속 |\n| 912℃(A3) | α(BCC) → γ(FCC) | **급격한 수축**(충전율 증가) |\n| 912~1,394℃ | γ철(FCC) | 열팽창계수가 α보다 커서(α 약 15, γ 약 23 ×10⁻⁶/K) 기울기가 가파름 |\n| 1,394℃(A4) | γ(FCC) → δ(BCC) | **급격한 팽창**(충전율 감소) |\n| 1,394~1,500℃ | δ철(BCC) | 열팽창 계속(1,538℃에서 용융) |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -51,42 +51,58 @@
  "theories": [
   {
    "name": "철의 동소체",
-   "summary": "α·γ·δ철의 결정구조와 변태 온도(912℃, 1,394℃), 큐리점 770℃.",
+   "summary": "순철은 912℃와 1,394℃에서 결정구조가 바뀌고 770℃에서는 자성만 바뀐다. 구조가 바뀌는 두 온도에서만 길이가 불연속으로 변한다.",
    "links": [
     {
      "title": "Wikipedia — Allotropes of iron",
      "url": "https://en.wikipedia.org/wiki/Allotropes_of_iron",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "α·γ·δ철의 안정 온도와 A2의 의미"
     },
     {
-     "title": "Wikipedia — Curie temperature",
-     "url": "https://en.wikipedia.org/wiki/Curie_temperature",
+     "title": "Wikipedia — Atomic packing factor",
+     "url": "https://en.wikipedia.org/wiki/Atomic_packing_factor",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "BCC 0.68, FCC 0.74의 계산"
     }
    ]
   },
   {
-   "name": "오스테나이트·페라이트 결정구조",
-   "summary": "FCC 오스테나이트와 BCC 페라이트의 구조·고용도 차이 — 길이 변화의 원인.",
+   "name": "철의 밀도와 열팽창",
+   "summary": "α철과 γ철은 열팽창계수가 다르고, 912℃에서 γ철의 밀도가 약 1% 더 크다. 이 두 가지가 팽창 곡선의 기울기와 A3 수축을 정한다.",
    "links": [
     {
-     "title": "Wikipedia — Austenite",
-     "url": "https://en.wikipedia.org/wiki/Austenite",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-15"
+     "title": "Generalized estimates for the density of oxide scale in the range from 0 °C to 1300 °C (2021, arXiv)",
+     "url": "https://arxiv.org/pdf/2110.09791",
+     "source": "arXiv",
+     "verified": "2026-12-27",
+     "why": "912℃에서 γ철 밀도가 1% 큼, α·γ철 평균 선팽창계수"
+    }
+   ]
+  },
+  {
+   "name": "팽창계(dilatometry) 측정",
+   "summary": "시편 길이를 온도에 따라 재면 변태에 따른 체적 변화가 길이 변화로 나타난다. 길이 변화율은 체적 변화율의 약 1/3이다.",
+   "links": [
+    {
+     "title": "Dilatometry (H. K. D. H. Bhadeshia, 2002)",
+     "url": "https://www.phase-trans.msm.cam.ac.uk/2002/Thermal3.pdf",
+     "source": "University of Cambridge",
+     "verified": "2026-12-27",
+     "why": "팽창계 원리, 큐리점에서의 선팽창계수 이상, 변태량 계산식"
     },
     {
-     "title": "Wikipedia — Ferrite (iron)",
-     "url": "https://en.wikipedia.org/wiki/Ferrite_(iron)",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-15"
+     "title": "Study Guide: Dilatometric Data for Steel Transformations",
+     "url": "https://www.phase-trans.msm.cam.ac.uk/2026/dilatometer.html",
+     "source": "University of Cambridge",
+     "verified": "2026-12-27",
+     "why": "길이 변화와 체적 변화의 관계, 페라이트·오스테나이트 선팽창계수"
     }
    ]
   }
  ],
  "pitfalls": "A2(770℃)에서 길이가 급변하는 것으로 그리면 오답 — 자기변태는 결정구조 변화가 없다. A3는 수축, A4는 팽창으로 방향이 반대임을 그림에 분명히 표시한다.",
- "review_notes": "A3 변태 시 체적(길이) 변화율과 α·γ 열팽창계수 수치를 교재로 확인할 것.",
  "books": "실전 금속재료 기술사"
 }

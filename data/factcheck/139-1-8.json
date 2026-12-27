@@ -1,0 +1,71 @@
+{
+ "id": "139-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "제선은 CaO–SiO2–Al2O3–MgO계, 제강은 CaO–SiO2–FeO–MgO계",
+   "v": "ok",
+   "why": "조성표와 본문 설명이 일치",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-03.pdf",
+   "src": "일본제철 기술보고 109호"
+  },
+  {
+   "claim": "free CaO 수화로 고체 부피가 약 2배가 된다",
+   "v": "ok",
+   "why": "본문도 부피가 두 배가 된다고 설명, 몰부피로 검산",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-03.pdf",
+   "src": "일본제철 기술보고 109호",
+   "calc": "(74.09/2.21)/(56.08/3.34) = 33.5/16.8 = 2.0"
+  },
+  {
+   "claim": "free MgO도 수화되어 부피가 늘어난다",
+   "v": "ok",
+   "why": "MgO가 수산화마그네슘이 되며 약 77% 팽창한다고 나옴",
+   "url": "https://www.mdpi.com/2075-4701/15/5/537",
+   "src": "Metals (2025)"
+  },
+  {
+   "claim": "C2S β→γ 변태의 부피 팽창은 약 10~12%",
+   "v": "fix",
+   "was": "부피 팽창(수치 없음)",
+   "why": "두 논문에서 각각 10%, 12%로 나와 범위로 추가",
+   "url": "https://www.czasopisma.pan.pl//Content/85205/PDF/10172%20Volume55%20Issue1-20%20paper.pdf",
+   "src": "Archives of Metallurgy and Materials"
+  },
+  {
+   "claim": "제강 슬래그는 저부가 용도에 치우치고, 활용률은 일본 98.4%·중국 29.5% 등 나라마다 다르다",
+   "v": "fix",
+   "was": "재사용률이 낮다고만 기재",
+   "why": "총 활용률이 높은 나라도 있어 용도의 질과 국가 차이를 함께 적음",
+   "url": "https://www.mdpi.com/2075-4701/15/5/537",
+   "src": "Metals (2025)"
+  },
+  {
+   "claim": "국내 2009년 제강 슬래그의 시멘트 원료 사용은 약 0.2%",
+   "v": "ok",
+   "why": "용도별 표에서 780만 톤 중 1만 6천 톤",
+   "url": "https://koreascience.kr/article/JAKO201424566495654.pdf",
+   "src": "한국건설순환자원학회지 (2014)",
+   "calc": "16/7,800 = 0.2%"
+  },
+  {
+   "claim": "에이징(대기·증기)으로 수화 팽창을 미리 끝낸다",
+   "v": "ok",
+   "why": "대기·증기·온수·가압 에이징 방법이 설명됨",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-03.pdf",
+   "src": "일본제철 기술보고 109호"
+  },
+  {
+   "claim": "급랭 처리로 free CaO를 줄일 수 있다",
+   "v": "ok",
+   "why": "아토마이징 급랭 슬래그의 free CaO가 1% 미만이라고 나옴",
+   "url": "https://koreascience.kr/article/JAKO201424566495654.pdf",
+   "src": "한국건설순환자원학회지 (2014)"
+  },
+  {
+   "claim": "용융 슬래그에 SiO2계 개질재를 넣어 free CaO를 줄인다",
+   "v": "open",
+   "why": "이번에 연 자료에서 직접 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

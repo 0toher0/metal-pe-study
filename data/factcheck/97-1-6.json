@@ -1,0 +1,70 @@
+{
+ "id": "97-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "직렬 단계는 경막 확산 → 생성물층 확산 → 계면 반응 → 생성가스 역확산이다",
+   "v": "ok",
+   "why": "미반응핵 모델의 다섯 단계와 일치",
+   "url": "https://gyansanchay.csjmu.ac.in/wp-content/uploads/2021/11/CHE-S402-Chapter10-Fluid-particle-reaction-kinetics-Part1.pdf",
+   "src": "Chapter 10 Fluid-particle Reaction Kinetics, Part 1 (강의 자료 PDF) · CSJM University"
+  },
+  {
+   "claim": "저항이 가장 큰 단계가 율속단계다",
+   "v": "ok",
+   "why": "본문에 같은 정의가 있음",
+   "url": "https://gyansanchay.csjmu.ac.in/wp-content/uploads/2021/11/CHE-S402-Chapter10-Fluid-particle-reaction-kinetics-Part1.pdf",
+   "src": "Chapter 10 Fluid-particle Reaction Kinetics, Part 1 (강의 자료 PDF) · CSJM University"
+  },
+  {
+   "claim": "같은 반응률 도달 시간은 경막 R^1.5~2, 생성물층 R², 화학반응 R에 비례",
+   "v": "ok",
+   "why": "입경 지수가 그대로 나옴",
+   "url": "https://gyansanchay.csjmu.ac.in/wp-content/uploads/2021/11/CHE-S402-Chapter10-Fluid-particle-reaction-kinetics-Part2.pdf",
+   "src": "Chapter 10 Fluid-particle Reaction Kinetics, Part 2 (강의 자료 PDF) · CSJM University"
+  },
+  {
+   "claim": "입자가 작을수록 화학반응 율속이 되기 쉽다",
+   "v": "fix",
+   "was": "가스경막 율속의 우세 조건에 '미분'을 적음",
+   "why": "확산 시간은 R^1.5~2, 반응 시간은 R에 비례해 R이 줄면 확산 저항이 먼저 작아짐",
+   "url": "https://gyansanchay.csjmu.ac.in/wp-content/uploads/2021/11/CHE-S402-Chapter10-Fluid-particle-reaction-kinetics-Part2.pdf",
+   "src": "Chapter 10 Fluid-particle Reaction Kinetics, Part 2 (강의 자료 PDF) · CSJM University",
+   "calc": "R을 1/2로: 확산 1/4(R²), 반응 1/2 → 반응이 상대적으로 느린 단계"
+  },
+  {
+   "claim": "생성물층이 단단히 남으면 경막 저항은 보통 무시할 수 있다",
+   "v": "fix",
+   "was": "온도가 오르면 생성물층 확산 → 가스경막 순으로 옮겨감",
+   "why": "재(생성물)층 저항이 경막보다 대개 커서 경막을 무시할 수 있다고 설명",
+   "url": "https://gyansanchay.csjmu.ac.in/wp-content/uploads/2021/11/CHE-S402-Chapter10-Fluid-particle-reaction-kinetics-Part2.pdf",
+   "src": "Chapter 10 Fluid-particle Reaction Kinetics, Part 2 (강의 자료 PDF) · CSJM University"
+  },
+  {
+   "claim": "화학반응 단계가 확산보다 온도에 훨씬 민감하다",
+   "v": "ok",
+   "why": "온도를 바꾼 실험으로 확산과 반응을 구분한다고 설명",
+   "url": "https://gyansanchay.csjmu.ac.in/wp-content/uploads/2021/11/CHE-S402-Chapter10-Fluid-particle-reaction-kinetics-Part2.pdf",
+   "src": "Chapter 10 Fluid-particle Reaction Kinetics, Part 2 (강의 자료 PDF) · CSJM University"
+  },
+  {
+   "claim": "t/τ: 경막 X, 생성물층 1−3(1−X)^(2/3)+2(1−X), 화학반응 1−(1−X)^(1/3)",
+   "v": "ok",
+   "why": "X=0에서 0, X=1에서 1이 되는지 검산",
+   "calc": "X=0: 0, 1−3+2=0, 1−1=0 / X=1: 1, 1, 1"
+  },
+  {
+   "claim": "2ZnS+3O2→2ZnO+2SO2, 4FeS2+11O2→2Fe2O3+8SO2, ZnO+SO2+½O2→ZnSO4",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "O: 6=2+4, 22=6+16, 1+2+1=4"
+  },
+  {
+   "claim": "온도가 지나치면 소결되므로 과잉 열을 빼며 조업한다",
+   "v": "ok",
+   "why": "온도 제어 이유로 소결 방지와 페라이트 억제를 듦",
+   "url": "https://eprints.nmlindia.org/3907/1/49-53.PDF",
+   "src": "First fluo-solid roaster in India — design and operation (PDF) · 인도 국립야금연구소(NML)"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "118-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "연소대 약 2,000℃에서 SiO2 + C = SiO + CO로 SiO 발생",
+   "v": "ok",
+   "why": "본문의 종합 반응식과 온도가 일치",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "SiO(g) + [C] = [Si] + CO로 용철 방울이 Si 흡수",
+   "v": "ok",
+   "why": "같은 반응식이 본문에 있음",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "노상에서 FeO·MnO가 [Si]를 재산화",
+   "v": "ok",
+   "why": "2FeO + Si, 2MnO + Si 반응이 본문에 있음",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "순수 Si 기준 SiO2 + 2C 평형은 약 1,670℃",
+   "v": "fix",
+   "why": "온도 근거가 불분명해 계산값과 용해 효과로 바꿔 씀",
+   "calc": "ΔG° ≈ 724,276 − 372.1T (J) = 0 → T ≈ 1,946 K ≈ 1,673℃",
+   "was": "약 1500℃ 이상에서만 의미 있게 환원"
+  },
+  {
+   "claim": "황 유입의 최대 공급원은 코크스, 취입 조업에서 약 70%",
+   "v": "fix",
+   "why": "미분탄 취입 고로 실측에서 코크스 70%, 석탄 15%",
+   "url": "https://hrcak.srce.hr/file/372110",
+   "src": "Study on Distribution of Sulfur Element in BF Process with Different Pellet Proportions (2021, Metalurgija)",
+   "was": "약 80% 이상"
+  },
+  {
+   "claim": "취입 이전 조업에서는 코크스 황 비율이 약 90% 안팎",
+   "v": "ok",
+   "why": "옛 미국 고로 수지에서 87~95%",
+   "url": "https://onemine.org/documents/iron-and-steel-division-a-survey-of-the-sulphur-problem-through-the-various-operations-in-the-steel-plant",
+   "src": "A Survey of the Sulphur Problem Through the Various Operations in the Steel Plant (AIME, 초록)"
+  },
+  {
+   "claim": "연소대에서 황은 주로 SiS, 일부 CS로 기화",
+   "v": "fix",
+   "why": "CaS + SiO = CaO + SiS와 소량의 CS 생성을 설명",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru 기술 해설)",
+   "was": "SiS·COS·H2S 등"
+  },
+  {
+   "claim": "고Si 대책은 융착대 위치 하향",
+   "v": "fix",
+   "why": "융착대가 높고 적하대가 길수록 [Si]가 오른다고 나와 방향이 반대였음",
+   "url": "https://www.ispatguru.com/operation-practices-and-campaign-life-of-a-blast-furnace/",
+   "src": "Operation practices and Campaign Life of a Blast Furnace (IspatGuru 기술 해설)",
+   "was": "융착대 위치 상향 관리"
+  },
+  {
+   "claim": "염기도↑ → [S]↓·[Si]↓, 산소 포텐셜↑ → 탈황 불리",
+   "v": "ok",
+   "why": "슬래그 설계 표와 탈황 식 설명이 일치",
+   "url": "https://www.ispatguru.com/blast-furnace-slag-and-its-role-in-furnace-operation/",
+   "src": "Blast Furnace Slag and its Role in Furnace Operation (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "노정압↑ → SiO 발생 억제 → [Si]↓",
+   "v": "ok",
+   "why": "본문에 노정압 상승 효과로 나옴",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "Technologies for Improving Blast Furnace Operating Performance (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "[Si] + 2(CaO) + 2[S] = (SiO2) + 2(CaS)",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Si1 Ca2 O2 S2 = Si1 O2 + Ca2 S2"
+  },
+  {
+   "claim": "저Si 용선은 약 0.2% 수준 사례가 있음",
+   "v": "ok",
+   "why": "고로 용선 Si를 0.2%까지 낮춘 뒤 탈규 처리하는 공정을 소개",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "Pre-treatment of Hot Metal (IspatGuru 기술 해설)"
+  }
+ ]
+}

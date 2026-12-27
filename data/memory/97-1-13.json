@@ -9,6 +9,7 @@
  "formula": "CaCO3(s) = CaO(s) + CO2(g), log K = −8800/T + 7.52",
  "numbers": [
   "1,170 K(약 897℃)에서 p_CO2 = 1 atm",
+  "1,273 K(1,000℃)에서 약 4 atm",
   "ΔH° ≈ 168 kJ/mol (흡열)"
  ],
  "confuse": "p_CO2 < 해리압이면 분해, p_CO2 > 해리압이면 재탄산화",

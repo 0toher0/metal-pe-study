@@ -1,0 +1,83 @@
+{
+ "id": "97-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "ΔG°(Ⅰ) ≈ 134,300 − 142.5T, ΔG°(Ⅱ) ≈ 170,700 − 174.5T",
+   "v": "ok",
+   "why": "JANAF 생성 Gibbs 에너지로 구한 K와 약 10% 이내로 일치",
+   "url": "https://janaf.nist.gov/tables/C-093.html",
+   "src": "NIST-JANAF",
+   "calc": "1000 K: K1 2.52(식 2.68), K2 1.75(식 1.58)"
+  },
+  {
+   "claim": "C + H2O → CO + H2는 흡열이다",
+   "v": "ok",
+   "why": "반응열 +131 kJ/mol로 소개",
+   "url": "https://en.wikipedia.org/wiki/Water_gas",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "C + CO2 → 2CO도 흡열이다",
+   "v": "ok",
+   "why": "생성열로 직접 계산",
+   "calc": "2(−110.53) − (−393.51) = +172.45 kJ"
+  },
+  {
+   "claim": "전이 반응 (Ⅲ) = (Ⅰ) − (Ⅱ), K3 = K1/K2라서 독립이 아니다",
+   "v": "ok",
+   "why": "반응식을 빼면 C가 지워지고 전이 반응이 남음",
+   "calc": "(C+H2O) − (C+CO2) = CO+H2−2CO → CO+H2O = CO2+H2"
+  },
+  {
+   "claim": "상률 F = 3 − 2 + 2 = 3",
+   "v": "ok",
+   "why": "화학종 5개에서 독립반응 2개를 빼면 성분 3",
+   "url": "https://en.wikipedia.org/wiki/Phase_rule",
+   "src": "Wikipedia",
+   "calc": "5 − 2 = 3, F = 3 − 2 + 2 = 3"
+  },
+  {
+   "claim": "p_H2 = p_CO + 2p_CO2",
+   "v": "ok",
+   "why": "H/O = 2인 원자수지를 정리한 결과",
+   "calc": "p_H2 + p_H2O = p_CO + 2p_CO2 + p_H2O에서 p_H2O 소거"
+  },
+  {
+   "claim": "3차식 (2/K2)x³ + (1+3K1/K2)x² + 2K1x − K1 = 0",
+   "v": "ok",
+   "why": "분압식을 K1 식에 넣어 다시 전개해 일치",
+   "calc": "K1(1−2x−3x²/K2) = x² + 2x³/K2"
+  },
+  {
+   "claim": "900 K: K1 0.45, p_CO2 0.165, p_H2O 0.180",
+   "v": "fix",
+   "was": "K1 0.44, p_CO2 0.164, p_H2O 0.181",
+   "why": "3차식을 다시 풀어 끝자리를 바로잡음",
+   "calc": "K1 = exp(−6050/(8.314×900)) = 0.446, 3차식의 해 x = 0.163"
+  },
+  {
+   "claim": "1,200 K: K1 약 40",
+   "v": "fix",
+   "was": "약 39",
+   "why": "근사식으로 재계산하면 39.6",
+   "calc": "exp(36700/(8.314×1200)) = 39.6"
+  },
+  {
+   "claim": "CH4 무시는 약 1,000 K 이상에서 타당",
+   "v": "fix",
+   "was": "1 atm·고온이면 무시(온도 기준 없음)",
+   "why": "JANAF K로 p_CH4를 어림하면 900 K에서는 작지 않음",
+   "url": "https://janaf.nist.gov/tables/C-067.html",
+   "src": "NIST-JANAF",
+   "calc": "K: 900 K 0.316, 1000 K 0.096 → p_CH4 약 0.077, 0.025 atm"
+  },
+  {
+   "claim": "고체 탄소의 활동도는 1로 둔다",
+   "v": "ok",
+   "why": "응축 탄소의 양은 기상 평형 조성에 영향을 주지 않는다고 설명",
+   "url": "https://seitzman.gatech.edu/classes/ae6765/MixedPhaseEquilibria.pdf",
+   "src": "Georgia Tech"
+  }
+ ]
+}

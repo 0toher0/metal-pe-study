@@ -9,7 +9,7 @@
  "formula": "[%N] = K_N·√P_N2 (Sieverts 법칙)",
  "numbers": [
   "1600℃·1 atm 순철 중 [N] 약 0.044%",
-  "1 torr에서 평형 [N] 약 1/27로 감소"
+  "1 torr에서 평형 [N] 약 1/28로 감소"
  ],
  "confuse": "Cr·Mn·V·Ti는 탈질 불리(N 활동계수↓), C·Si는 유리. 화학반응 율속은 2차, 물질이동 율속은 1차.",
  "recall": [

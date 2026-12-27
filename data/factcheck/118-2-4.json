@@ -1,0 +1,69 @@
+{
+ "id": "118-2-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "UHP는 약 700 kVA/t 이상, HP는 약 400~700 kVA/t",
+   "v": "ok",
+   "why": "변압기 출력 구분 그림에서 400·700 kVA/t가 경계, 700 초과를 UHP로 부름",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies"
+  },
+  {
+   "claim": "초기 UHP는 약 520~600, 현대 UHP는 약 900~1000 kVA/t",
+   "v": "fix",
+   "was": "UHP를 700 kVA/t 이상으로만 적어 시대에 따른 값 차이가 빠져 있었음",
+   "why": "1963년 첫 UHP는 520~600, 이후 1000 kVA/t까지 커졌다고 나옴",
+   "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+   "src": "Development of the Technology of Electric Arc Furnace Steelmaking"
+  },
+  {
+   "claim": "노벽 손모지수 RE = 아크전력 × 아크전압 / (전극~노벽 거리)²",
+   "v": "ok",
+   "why": "특허 본문이 같은 변수(1상 아크전력 MW, 아크전압 V, 전극 측면~노벽 최단거리 m)와 단위 MWV/m²로 정의",
+   "url": "https://patents.google.com/patent/US6689182B2/en",
+   "src": "US6689182B2 — Method and device for producing molten iron",
+   "calc": "MW·V/m² = P·V/L² (단위로 확인)"
+  },
+  {
+   "claim": "단아크(저전압·대전류)는 UHP 초기의 기본 운전이고 포밍 정착 뒤 장아크로 옮겨 갔다",
+   "v": "ok",
+   "why": "전통적으로 단아크·대전류였으나 포밍슬래그로 장아크·저전류가 가능해졌다고 설명",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies"
+  },
+  {
+   "claim": "UHP는 열부하·내화물 마모가 커 수냉 패널이 필요하다",
+   "v": "ok",
+   "why": "UHP 운전이 열유속과 내화물 마모를 키워 패널 냉각이 필요하다고 명시",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies"
+  },
+  {
+   "claim": "전기로는 용해 전용, 정련은 LF로 분업",
+   "v": "ok",
+   "why": "전기로가 용해 전용으로 바뀌고 정련은 레이들 퍼니스로 넘어갔다고 설명",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "Steelmaking in Electric Arc Furnace"
+  },
+  {
+   "claim": "대전류 운전은 전극 소모를 늘리고 역률을 낮춘다",
+   "v": "ok",
+   "why": "단아크 복귀의 두 단점으로 전극 손실 증가와 낮은 역률을 듦",
+   "url": "https://hrcak.srce.hr/file/226431",
+   "src": "Iron Loss in High-Power Arc Steelmaking Furnaces"
+  },
+  {
+   "claim": "플리커·고조파가 커서 SVC로 보상한다",
+   "v": "ok",
+   "why": "전기로의 단점으로 고조파·전압 플리커를 들고 SVC 적용을 다룸",
+   "url": "https://www.mdpi.com/2079-9292/10/9/1125",
+   "src": "Power Quality Enhancement in Electric Arc Furnace Using Matrix Converter and Static VAR Compensator"
+  },
+  {
+   "claim": "설비상 조건 4가지 = 변압기·전극·수냉 노체·2차 회로",
+   "v": "open",
+   "why": "각 설비의 필요성은 확인되나 이 네 가지로 묶은 공개 자료는 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

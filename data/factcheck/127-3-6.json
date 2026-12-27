@@ -1,0 +1,84 @@
+{
+ "id": "127-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "1,600℃·1 atm에서 수소 용해도는 약 25 ppm",
+   "v": "ok",
+   "why": "본문의 액상 철 용해도 식으로 검산",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)",
+   "calc": "10^(−1900/1873+2.423)=25.6 ppm"
+  },
+  {
+   "claim": "[H] = K·√P_H2",
+   "v": "ok",
+   "why": "Sieverts 법칙의 정의와 일치",
+   "url": "https://en.wikipedia.org/wiki/Sieverts%27_law",
+   "src": "위키백과: Sieverts's law"
+  },
+  {
+   "claim": "H2O(g) = 2[H] + [O], 탈산된 강일수록 수소를 더 흡수",
+   "v": "ok",
+   "why": "같은 반응식과 [O]가 낮을 때 흡수가 심하다는 설명이 나옴",
+   "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+   "src": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)"
+  },
+  {
+   "claim": "log[%H] = −1900/T − 1.58 + ½·log P_H2",
+   "v": "ok",
+   "why": "본문 식(ppm 기준 2.423)을 %로 환산하면 일치",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)",
+   "calc": "2.423−4=−1.577"
+  },
+  {
+   "claim": "충분한 탈탄(1%/h)이면 10분에 8 → 2 ppm",
+   "v": "ok",
+   "why": "본문 수치와 일치(답안에 추가)",
+   "url": "https://www.ispatguru.com/understanding-electric-arc-furnace-steel-making-operations/",
+   "src": "Understanding Electric Arc Furnace Steel Making Operations (IspatGuru)"
+  },
+  {
+   "claim": "수소 공급원: 고철·조재제·합금철·내화물·대기·연료 연소",
+   "v": "ok",
+   "why": "본문의 공급원 설명과 일치",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)"
+  },
+  {
+   "claim": "탈수소 속도는 용강 측 물질이동 지배, 1차 식",
+   "v": "ok",
+   "why": "같은 형태의 속도식과 설명이 나옴",
+   "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+   "src": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)"
+  },
+  {
+   "claim": "탈가스 후에는 슬래그로 덮어 대기 수분을 막음",
+   "v": "fix",
+   "was": "슬래그는 얇을수록 좋다고만 서술",
+   "why": "진공 처리 후에는 액상 슬래그로 완전히 덮어 흡수를 막는다고 나옴",
+   "url": "https://library.e.abb.com/public/8374eb181aba4555a95811a82c6a568a/Hydrogen%20Control%20of%20Large%20Bottom-Poured%20Forging%20Ingots%20at%20Ellwood%20Quality%20Steels%20with%20LF-EMS.pdf",
+   "src": "Hydrogen Control of Large Bottom-Poured Forging Ingots at Ellwood Quality Steels (2020, Iron & Steel Technology, 무료 PDF)"
+  },
+  {
+   "claim": "진공 처리로 2 ppm 미만, RH는 1 ppm 미만도 가능",
+   "v": "ok",
+   "why": "VD·RH 도달 수준이 나옴",
+   "url": "https://www.ispatguru.com/rh-vacuum-degassing-technology/",
+   "src": "RH Vacuum Degassing Technology (IspatGuru)"
+  },
+  {
+   "claim": "습한 날씨에 대기 수분 흡수가 커짐",
+   "v": "ok",
+   "why": "덥고 습할 때 보호 주입 효과가 더 크다고 설명",
+   "url": "https://library.e.abb.com/public/8374eb181aba4555a95811a82c6a568a/Hydrogen%20Control%20of%20Large%20Bottom-Poured%20Forging%20Ingots%20at%20Ellwood%20Quality%20Steels%20with%20LF-EMS.pdf",
+   "src": "Hydrogen Control of Large Bottom-Poured Forging Ingots at Ellwood Quality Steels (2020, Iron & Steel Technology, 무료 PDF)"
+  },
+  {
+   "claim": "강욕 온도의 적정 범위(확산↑와 용해도↑의 균형)",
+   "v": "open",
+   "why": "전기로 산화기의 최적 온도를 제시한 자료를 확인하지 못함 — 교재 대조"
+  }
+ ]
+}

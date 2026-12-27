@@ -2,8 +2,8 @@
  "id": "118-2-1",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,23 +37,23 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) SiO2 환원의 열역학**\n- 전체 반응: (SiO2) + 2[C] = [Si] + 2CO(g)   (강한 흡열)\n- 엘링감 도표에서 SiO2는 FeO보다 훨씬 안정 → 약 1500℃ 이상의 고온·저산소 포텐셜에서만 의미 있게 환원\n- 평형 관점: [%Si] ∝ a(SiO2)·a(C)² / p(CO)² → 고온↑, a(SiO2)↑(저염기도), p(CO)↓일수록 Si↑\n\n**(2) 탈황 반응(이온론)**\n- [S] + (O²⁻) = (S²⁻) + [O]\n- 고로 내에서는 [O]를 C가 소비: [S] + (CaO) + [C] = (CaS) + CO(g)\n- 황 분배비 Ls = (%S)/[%S] → 염기도↑(O²⁻↑), 온도↑, 산소 포텐셜↓(고[C]·고[Si])일수록 커짐"
+   "body": "**(1) SiO2 환원의 열역학**\n- 전체 반응: (SiO2) + 2[C] = [Si] + 2CO(g)   (강한 흡열)\n- 엘링감 도표에서 SiO2는 FeO보다 훨씬 안정 → 순수 Si 생성 기준 평형은 약 1,670℃(p(CO)=1기압). 용철에 [Si]로 녹으면 활동도가 낮아져 더 낮은 온도에서도 진행하지만, 고로에서는 고온·저산소 포텐셜인 하부에서만 의미 있게 환원\n- 평형 관점: [%Si] ∝ a(SiO2)·a(C)² / p(CO)² → 고온↑, a(SiO2)↑(저염기도), p(CO)↓일수록 Si↑\n\n**(2) 탈황 반응(이온론)**\n- [S] + (O²⁻) = (S²⁻) + [O]\n- 고로 내에서는 [O]를 C가 소비: [S] + (CaO) + [C] = (CaS) + CO(g)\n- 황 분배비 Ls = (%S)/[%S] → 염기도↑(O²⁻↑), 온도↑, 산소 포텐셜↓(고[C]·고[Si])일수록 커짐"
   },
   {
    "h": "3. 본론 ① 실리카(SiO2)의 환원반응",
-   "body": "**(1) 반응 기구 — SiO 가스 경유가 주경로**\n- ① 연소대 부근 고온(약 2000℃ 전후)에서 코크스 회분·슬래그 중 SiO2가 기화성 SiO 생성\n  SiO2 + C = SiO(g) + CO(g)\n- ② SiO(g)가 고온 가스와 함께 상승\n- ③ 적하대에서 떨어지는 용철 방울·코크스 표면의 [C]와 반응해 흡수\n  SiO(g) + [C] = [Si] + CO(g)\n- ④ 노상에서는 슬래그-메탈 반응으로 일부 재산화: [Si] + 2(FeO) = (SiO2) + 2Fe,  [Si] + 2(MnO) = (SiO2) + 2[Mn]\n\n**(2) 반응 위치(그림)**\n```\n          ↑ 가스(CO·SiO)\n  ─────────────────   ← 융착대: Si 흡수 시작\n   · · · · · · ·      ← 적하대: 용철 방울이 SiO(g) 흡수 → [Si] 최대\n ══► (   )  (   ) ◄══ ← 풍구 앞 연소대: SiO2 + C = SiO(g) + CO (SiO 발생원)\n  ~~~~~~~~~~~~~~~~~   ← 노상 슬래그/용선: (FeO)(MnO)에 의해 [Si] 일부 재산화\n```\n**(3) [Si] 영향 인자**\n\n| 인자 | [Si] 영향 | 이유 |\n|---|---|---|\n| 노열(풍구 앞 온도) ↑ | ↑ | 흡열 반응, SiO 발생 증가 |\n| 코크스비·코크스 회분 SiO2 ↑ | ↑ | SiO 공급원 증가 |\n| 슬래그 염기도 ↑ | ↓ | a(SiO2) 저하 |\n| 융착대 위치 ↓(낮음) | ↓ | 적하 거리·접촉 시간 감소 |\n| 노상 슬래그 FeO·MnO ↑ | ↓ | 재산화 |"
+   "body": "**(1) 반응 기구 — SiO 가스 경유가 주경로**\n- ① 연소대 부근 고온(약 2000℃ 전후)에서 코크스 회분·슬래그 중 SiO2가 기화성 SiO 생성\n  SiO2 + C = SiO(g) + CO(g)\n- ② SiO(g)가 고온 가스와 함께 상승\n- ③ 적하대에서 떨어지는 용철 방울·코크스 표면의 [C]와 반응해 흡수\n  SiO(g) + [C] = [Si] + CO(g)\n- ④ 노상에서는 슬래그-메탈 반응으로 일부 재산화: [Si] + 2(FeO) = (SiO2) + 2Fe,  [Si] + 2(MnO) = (SiO2) + 2[Mn]\n\n**(2) 반응 위치(그림)**\n```\n          ↑ 가스(CO·SiO)\n  ─────────────────   ← 융착대: Si 흡수 시작\n   · · · · · · ·      ← 적하대: 용철 방울이 SiO(g) 흡수 → [Si] 최대\n ══► (   )  (   ) ◄══ ← 풍구 앞 연소대: SiO2 + C = SiO(g) + CO (SiO 발생원)\n  ~~~~~~~~~~~~~~~~~   ← 노상 슬래그/용선: (FeO)(MnO)에 의해 [Si] 일부 재산화\n```\n**(3) [Si] 영향 인자**\n\n| 인자 | [Si] 영향 | 이유 |\n|---|---|---|\n| 노열(풍구 앞 온도) ↑ | ↑ | 흡열 반응, SiO 발생 증가 |\n| 코크스비·코크스 회분 SiO2 ↑ | ↑ | SiO 공급원 증가 |\n| 슬래그 염기도 ↑ | ↓ | a(SiO2) 저하 |\n| 융착대 위치 ↓(낮음) | ↓ | 적하 거리·접촉 시간 감소 |\n| 노상 슬래그 FeO·MnO ↑ | ↓ | 재산화 |\n| 노정압 ↑ | ↓ | p(CO)↑ → SiO 발생 억제 |"
   },
   {
    "h": "3. 본론 ② 탈황반응",
-   "body": "**(1) 황의 거동**\n- 유입: 대부분 코크스(통상 약 80% 이상)·미분탄에서 유입\n- 연소대에서 코크스 S가 기상(SiS·COS·H2S 등)으로 이행 → 상승 중 일부는 장입물·용철·슬래그에 흡수, 일부 노정가스로 배출\n- 최종 분배는 노상(湯溜) 슬래그-메탈 반응이 결정: [S] + (CaO) + [C] = (CaS) + CO\n\n**(2) Si 환원과 탈황의 연동**\n- 결합 반응 예: [Si] + 2(CaO) + 2[S] = (SiO2) + 2(CaS)\n- 고온·저산소 포텐셜에서 Si 환원과 탈황이 동시에 촉진 → 현장에서 **고Si 용선일수록 저S** 경향\n\n**(3) 탈황 영향 인자**\n\n| 인자 | Ls(탈황) | 비고 |\n|---|---|---|\n| 염기도(CaO/SiO2)↑ | ↑ | 단, 과도하면 슬래그 점도·융점↑ |\n| MgO 적정 | ↑ | 슬래그 유동성 개선 |\n| 노상 온도↑ | ↑ | 반응속도·평형 모두 유리 |\n| 슬래그량↑ | 탈황량↑ | 원가·열량 부담 |\n| 슬래그 (FeO)↑ | ↓ | 산소 포텐셜 증가 |"
+   "body": "**(1) 황의 거동**\n- 유입: 코크스가 최대 공급원(미분탄 취입 조업 약 70%, 취입 이전 조업은 약 90% 안팎), 다음이 미분탄\n- 연소대에서 코크스 회분의 S가 SiO와 반응해 기상(SiS, 일부 CS)으로 이행: CaS + SiO(g) = CaO + SiS(g) → 상승 중 일부는 장입물·용철·슬래그에 흡수, 일부 노정가스로 배출\n- 최종 분배는 노상(湯溜) 슬래그-메탈 반응이 결정: [S] + (CaO) + [C] = (CaS) + CO\n\n**(2) Si 환원과 탈황의 연동**\n- 결합 반응 예: [Si] + 2(CaO) + 2[S] = (SiO2) + 2(CaS)\n- 고온·저산소 포텐셜에서 Si 환원과 탈황이 동시에 촉진 → 현장에서 **고Si 용선일수록 저S** 경향\n\n**(3) 탈황 영향 인자**\n\n| 인자 | Ls(탈황) | 비고 |\n|---|---|---|\n| 염기도(CaO/SiO2)↑ | ↑ | 단, 과도하면 융점↑로 유동성 악화 |\n| MgO 적정 | ↑ | 슬래그 유동성 개선 |\n| 노상 온도↑ | ↑ | 반응속도·평형 모두 유리 |\n| 슬래그량↑ | 탈황량↑ | 원가·열량 부담 |\n| 슬래그 (FeO)↑ | ↓ | 산소 포텐셜 증가 |"
   },
   {
    "h": "4. 문제점 및 대책",
-   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 저Si 조업 시 용선 S 상승 | 저온·저산소포텐셜 약화로 Ls 저하 | 염기도·MgO 최적화, 탈황은 노외(KR·인젝션)로 분담 |\n| 고Si(노열 과다) | 코크스비 과다, 송풍온도 과다 | 연료비 저감, 융착대 위치 상향 관리 |\n| 고S 용선 | 고S 코크스·미분탄, 저염기도 | 저S 원료 선택, 슬래그 조성 관리 |\n| 슬래그 유동성 불량 | 고염기도·저온 | MgO·Al2O3 조정, 노열 확보 |"
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 저Si 조업 시 용선 S 상승 | 노열 저하·산소 포텐셜 상승으로 Ls 저하 | 염기도·MgO 최적화, 탈황은 노외(KR·인젝션)로 분담 |\n| 고Si(노열 과다) | 코크스비 과다, 송풍온도 과다 | 연료비 저감, 융착대 위치 하향 관리(적하 거리 단축), 노정압 상승 |\n| 고S 용선 | 고S 코크스·미분탄, 저염기도 | 저S 원료 선택, 슬래그 조성 관리 |\n| 슬래그 유동성 불량 | 고염기도·저온 | MgO·Al2O3 조정, 노열 확보 |"
   },
   {
    "h": "5~6. 최신 동향 및 결론(기술사 의견)",
-   "body": "- 동향: 전로 부하·원가 절감을 위해 **저Si 조업**(약 0.3% 이하 지향)과 **노외 탈황 분담**이 일반화되고, PCI 확대에 따른 회분·S 관리가 중요해졌다.\n- 결론: SiO2 환원은 SiO 가스를 매개로 고온에서, 탈황은 노상 슬래그-메탈 반응으로 결정되며 둘은 온도·염기도로 연동된다. 고로는 노열·통기 안정에 집중하고, 극저S는 노외 탈황으로 맡기는 공정 간 분담이 가장 경제적이다."
+   "body": "- 동향: 전로 부하·원가 절감을 위해 **저Si 조업**(약 0.3% 이하 지향, 0.2% 수준 사례)과 **노외 탈황 분담**이 일반화되고, PCI 확대에 따른 회분·S 관리가 중요해졌다.\n- 결론: SiO2 환원은 SiO 가스를 매개로 고온에서, 탈황은 노상 슬래그-메탈 반응으로 결정되며 둘은 온도·염기도로 연동된다. 고로는 노열·통기 안정에 집중하고, 극저S는 노외 탈황으로 맡기는 공정 간 분담이 가장 경제적이다."
   }
  ],
  "keywords": [
@@ -67,49 +67,87 @@
  ],
  "theories": [
   {
-   "name": "SiO 가스",
-   "summary": "SiO2가 고온 환원 분위기에서 SiO 가스로 되는 거동 — Si 이행 기구의 핵심.",
+   "name": "SiO 가스 경유 Si 이행",
+   "summary": "코크스 회분의 SiO2가 연소대에서 SiO 가스가 되고, 올라가다 떨어지는 용철 방울의 탄소와 반응해 Si로 흡수된다. 노상에서는 FeO·MnO가 Si 일부를 다시 산화한다.",
    "links": [
     {
-     "title": "Wikipedia — Silicon monoxide",
-     "url": "https://en.wikipedia.org/wiki/Silicon_monoxide",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru 기술 해설)",
+     "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "SiO·SiS 생성, 용철 흡수, 노상 재산화의 순서"
+    },
+    {
+     "title": "Understanding Ironmaking in Blast Furnace and Dissection Studies in Japan (IspatGuru 기술 해설)",
+     "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "해체 조사에서 풍구 높이 [Si]가 출선 [Si]보다 높은 이유"
     }
    ]
   },
   {
    "name": "산화물 안정도(엘링감 도표)",
-   "summary": "SiO2가 FeO보다 안정해 고온에서만 환원되는 이유.",
+   "summary": "선이 아래에 있을수록 산화물이 안정하다. SiO2 선은 FeO보다 훨씬 아래라 탄소로 환원하려면 고온이 필요하다.",
    "links": [
     {
-     "title": "Wikipedia — Ellingham diagram",
+     "title": "위키백과: Ellingham diagram",
      "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "산화물 안정도와 탄소 환원 온도 읽는 법"
     }
    ]
   },
   {
-   "name": "고로와 탈황",
-   "summary": "고로 반응 개요와 황 제거 반응.",
+   "name": "황의 수지와 분배",
+   "summary": "황은 대부분 코크스와 미분탄으로 들어와 슬래그로 나간다. 분배비는 염기도와 온도가 높고 산소 포텐셜이 낮을수록 커진다.",
    "links": [
     {
-     "title": "위키백과: Blast furnace",
-     "url": "https://en.wikipedia.org/wiki/Blast_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Study on Distribution of Sulfur Element in BF Process with Different Pellet Proportions (2021, Metalurgija)",
+     "url": "https://hrcak.srce.hr/file/372110",
+     "source": "Metalurgija (Hrčak, 무료 PDF)",
+     "verified": "2026-12-27",
+     "why": "코크스 약 70%, 미분탄 약 15%의 황 유입 비율"
     },
     {
-     "title": "위키백과: Desulfurization",
-     "url": "https://en.wikipedia.org/wiki/Desulfurization",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "A Survey of the Sulphur Problem Through the Various Operations in the Steel Plant (AIME, 초록)",
+     "url": "https://onemine.org/documents/iron-and-steel-division-a-survey-of-the-sulphur-problem-through-the-various-operations-in-the-steel-plant",
+     "source": "OneMine",
+     "verified": "2026-12-27",
+     "why": "옛 조업의 코크스 황 비율 87~95%"
+    },
+    {
+     "title": "Blast Furnace Slag and its Role in Furnace Operation (IspatGuru 기술 해설)",
+     "url": "https://www.ispatguru.com/blast-furnace-slag-and-its-role-in-furnace-operation/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "염기도에 따른 [S]·[Si]·점도의 상충 관계"
+    }
+   ]
+  },
+  {
+   "name": "저Si 조업",
+   "summary": "융착대를 낮춰 적하 거리를 줄이고 노정압을 높이면 Si 흡수가 준다. 남는 황은 노외 탈황이 맡는다.",
+   "links": [
+    {
+     "title": "Operation practices and Campaign Life of a Blast Furnace (IspatGuru 기술 해설)",
+     "url": "https://www.ispatguru.com/operation-practices-and-campaign-life-of-a-blast-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "융착대가 높고 적하대가 길면 [Si]가 오르는 관계"
+    },
+    {
+     "title": "Technologies for Improving Blast Furnace Operating Performance (IspatGuru 기술 해설)",
+     "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "노정압 상승이 SiO 생성을 억제"
     }
    ]
   }
  ],
  "pitfalls": "Si 환원을 (SiO2)+2[C] 한 줄로만 쓰면 부족 — SiO 가스 경유 기구와 반응 위치 그림, Si-S 연동을 함께 써야 한다. 저Si 조업 → 103-1-7, 고로 슬래그-메탈 반응 → 139-4-2, 제선 탈황이 유리한 이유 → 127-1-5·109-1-11 답안 참고.",
  "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
- "review_notes": "황의 코크스 유입 비율(약 80% 이상)과 연소대에서 황이 기상으로 이행하는 화학종(SiS·COS 등), 저Si 목표치를 교재로 대조할 것."
+ "review_notes": "저Si 조업 목표치와 황 유입 비율은 제철소·취입량에 따라 다르므로 교재 수치와 대조할 것."
 }

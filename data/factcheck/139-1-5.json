@@ -1,0 +1,71 @@
+{
+ "id": "139-1-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "스폴링은 열적·기계적·구조적 세 가지로 나눈다",
+   "v": "ok",
+   "why": "세 종류의 이름과 원인을 그대로 구분해 설명",
+   "url": "https://www.ispatguru.com/introduction-to-the-characteristics-of-refractories-and-refractory-materials/",
+   "src": "Introduction to the Properties of Refractories and Refractory Material · IspatGuru (제철 기술 해설)"
+  },
+  {
+   "claim": "σ_th ≈ E·α·ΔT/(1−ν)는 평면 구속 조건의 식이다",
+   "v": "ok",
+   "why": "이축 구속에서 계수 (1−ν), 일축에서는 1로 구분됨",
+   "url": "https://en.wikipedia.org/wiki/Thermal_shock",
+   "src": "Thermal shock · Wikipedia (영문)",
+   "calc": "R식을 ΔT에 대해 정리하면 σ=EαΔT/(1−ν)"
+  },
+  {
+   "claim": "R = σ_f(1−ν)/(E·α), 열전도도를 곱한 R' = k·R",
+   "v": "ok",
+   "why": "이축 구속 계수 (1−ν)와 R' 정의가 본문 식과 일치",
+   "url": "https://en.wikipedia.org/wiki/Thermal_shock",
+   "src": "Thermal shock · Wikipedia (영문)"
+  },
+  {
+   "claim": "구조적 스폴링은 슬래그 흡수로 생긴 변질층과 원질부의 성질 차이로 생긴다",
+   "v": "ok",
+   "why": "층 구조가 생긴 뒤 열팽창 차이·균열로 떨어진다고 설명",
+   "url": "https://www.ispatguru.com/introduction-to-the-characteristics-of-refractories-and-refractory-materials/",
+   "src": "Introduction to the Properties of Refractories and Refractory Material · IspatGuru (제철 기술 해설)"
+  },
+  {
+   "claim": "레이들 내화물의 구조적 스폴링은 슬래그 침투층이 벗겨지는 현상이다",
+   "v": "ok",
+   "why": "구조적 스폴링을 슬래그 침투층 박리로 풀이함",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-10.pdf",
+   "src": "Refractory Technology of Ladle (2020, Nippon Steel Technical Report No · Nippon Steel"
+  },
+  {
+   "claim": "기계적 스폴링은 충격·압력, 팽창 여유 부족, 고온면 끝단 눌림(pinch)으로 생긴다",
+   "v": "ok",
+   "why": "세 원인이 모두 기계적 스폴링 설명에 나옴",
+   "url": "https://www.ispatguru.com/introduction-to-the-characteristics-of-refractories-and-refractory-materials/",
+   "src": "Introduction to the Properties of Refractories and Refractory Material · IspatGuru (제철 기술 해설)"
+  },
+  {
+   "claim": "열적 스폴링의 박리 두께는 조건에 따라 다르다(전로 승온 시 약 50~130mm 사례)",
+   "v": "fix",
+   "was": "열적은 얇게 반복 박리",
+   "why": "전로 초기 승온 때 2~5인치가 떨어졌다는 사례와 어긋남",
+   "calc": "2~5 in × 25.4 = 51~127 mm",
+   "url": "https://patents.google.com/patent/US3994676A/en",
+   "src": "US3994676A · Google Patents"
+  },
+  {
+   "claim": "탄소는 열전도도를 높이고 열팽창을 낮추며 슬래그 침투를 막는다",
+   "v": "fix",
+   "was": "탄소 함유 내화물은 열전도↑·탄성률↓",
+   "why": "탄소 결합의 효과로 열전도 증가, 열팽창 감소, 침투 억제를 듦",
+   "url": "https://tpm.ust.edu.ua/article/download/369098/353883",
+   "src": "Increasing the service life of basic converter refractory lining at Po · Theory and Practice of Metallurgy (무료 PDF)"
+  },
+  {
+   "claim": "열적 스폴링 균열은 표면과 평행하게 생긴다",
+   "v": "open",
+   "why": "슬래그 침투층의 평행 균열은 확인했으나 순수 열충격의 균열 방향은 자료마다 달라 답안에서 단정을 뺌"
+  }
+ ]
+}

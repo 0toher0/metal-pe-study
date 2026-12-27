@@ -1,0 +1,69 @@
+{
+ "id": "106-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "오스테나이트는 페라이트보다 수소 용해도가 크다",
+   "v": "ok",
+   "why": "결정구조에 따른 용해도 차이를 명시",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)"
+  },
+  {
+   "claim": "용해도: 액상 약 26 ppm(1600℃), γ 약 8 ppm(1400℃)",
+   "v": "ok",
+   "why": "출처의 log K 식에 온도를 넣어 계산",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)",
+   "calc": "액상 10^(-1900/1873+2.423)=25.6, γ 10^(-1182/1673+1.628)=8.3 ppm"
+  },
+  {
+   "claim": "Mn은 증기압이 높아 진공에서 증발 손실이 크다",
+   "v": "ok",
+   "why": "1873 K 포화증기압 약 5370 Pa, 진공 용해 때 휘발 손실이 심하다고 보고",
+   "url": "https://czasopisma.pan.pl/Content/131630",
+   "src": "Study on Mn Volatilization Behavior During Vacuum Melting of High-manganese Steel (2024, Archives of Foundry Engineering, 무료 PDF)"
+  },
+  {
+   "claim": "전해 Mn에는 제조 과정에서 수소가 갇힌다",
+   "v": "ok",
+   "why": "음극 수소 발생으로 상당량이 Mn 판에 갇힐 수 있어 사전 탈수소 처리를 한다고 설명",
+   "url": "https://onemine.org/documents/hydrogen-content-of-electrolytic-manganese-and-its-removal",
+   "src": "Hydrogen Content of Electrolytic Manganese and Its Removal (1945, AIME 초록)"
+  },
+  {
+   "claim": "고철·부원료·합금철·내화물의 수분이 수소원이고 합금 투입 때 수소가 다시 는다",
+   "v": "ok",
+   "why": "유입원과 탄소 비등 뒤 재증가를 확인",
+   "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+   "src": "Hydrogen in Steels (IspatGuru)"
+  },
+  {
+   "claim": "TWIP강은 컵 성형 뒤 지연파괴가 생기고 Al 첨가로 줄어든다",
+   "v": "ok",
+   "why": "22Mn-0.6C강은 균열, 18Mn-1.2Al-0.6C강은 균열 없음으로 정리",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2012/Ryu_Thesis.pdf",
+   "src": "Hydrogen Embrittlement in TRIP and TWIP Steels (2012, POSTECH 박사논문, 무료 PDF)"
+  },
+  {
+   "claim": "H는 쌍정 계면·ε 마르텐사이트에 모이고 Al은 적층결함에너지를 높인다",
+   "v": "ok",
+   "why": "초록에서 기구를 확인",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2013/hydrogen.html",
+   "src": "Effect of aluminium on hydrogen-induced fracture behavior in austenitic Fe-Mn-C steel (2013, Proc. R. Soc. A 초록)"
+  },
+  {
+   "claim": "용접에서는 저온균열보다 기공이 문제",
+   "v": "fix",
+   "why": "오스테나이트계 고Mn강은 수소취화 저항이 크다고 나와 페라이트강식 저온균열을 대표로 들 수 없음",
+   "url": "https://www.totalmateria.com/articles/austenitic-manganese-steels",
+   "src": "Austenitic Manganese Steels (Total Materia)",
+   "was": "용접부 저온균열을 대표 결함으로 제시"
+  },
+  {
+   "claim": "e_H^Mn이 음수여서 Mn이 용강의 H 용해도를 높인다",
+   "v": "open",
+   "why": "Lob 등(2011) 초록 요약에 −0.0012~−0.004로 나오지만 원문 페이지를 직접 열지 못함 — 교재 대조 필요"
+  }
+ ]
+}

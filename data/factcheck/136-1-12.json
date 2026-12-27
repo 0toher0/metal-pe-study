@@ -1,0 +1,68 @@
+{
+ "id": "136-1-12",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "건식 온도는 약 300~2,000℃",
+   "v": "fix",
+   "was": "수백~1,600℃ 이상",
+   "why": "비교표의 온도 범위가 300~2000℃",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/basics-of-extractive-metallurgy-processes/",
+   "src": "Basics of Extractive Metallurgy Processes — Aqueous Pathways · BCcampus 공개 교재"
+  },
+  {
+   "claim": "습식 온도는 상온~약 270℃",
+   "v": "fix",
+   "was": "상온~약 250℃",
+   "why": "비교표에 5~270℃로 나옴(100℃ 이상은 가압 조건)",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/basics-of-extractive-metallurgy-processes/",
+   "src": "Basics of Extractive Metallurgy Processes — Aqueous Pathways · BCcampus 공개 교재"
+  },
+  {
+   "claim": "건식은 분 단위, 습식은 시간~년 단위",
+   "v": "ok",
+   "why": "비교표의 반응속도 항목과 일치",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/basics-of-extractive-metallurgy-processes/",
+   "src": "Basics of Extractive Metallurgy Processes — Aqueous Pathways · BCcampus 공개 교재"
+  },
+  {
+   "claim": "습식은 저품위·복합 원료와 2차 자원까지 처리할 수 있다",
+   "v": "ok",
+   "why": "복합광과 재활용 원료를 처리하는 유연성이 있다고 정리됨",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/basics-of-extractive-metallurgy-processes/",
+   "src": "Basics of Extractive Metallurgy Processes — Aqueous Pathways · BCcampus 공개 교재"
+  },
+  {
+   "claim": "아연은 배소 → 황산 침출 → 전해채취의 복합 공정이다",
+   "v": "ok",
+   "why": "ZnS를 배소해 ZnO로 만든 뒤 황산으로 침출하고 전해한다고 나옴",
+   "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+   "src": "Zinc smelting · Wikipedia (영문)"
+  },
+  {
+   "claim": "Al·Cu·Zn·U·Au는 습식이 중요한 금속이다",
+   "v": "ok",
+   "why": "습식이 두드러지는 금속 목록에 모두 포함됨",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/basics-of-extractive-metallurgy-processes/",
+   "src": "Basics of Extractive Metallurgy Processes — Aqueous Pathways · BCcampus 공개 교재"
+  },
+  {
+   "claim": "2FeS + 3O2 + SiO2 → 2FeO·SiO2 + 2SO2, Cu2S + O2 → 2Cu + SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "첫 식 O: 6+2=4+4, 둘째 식 Cu2 S1 O2 = Cu2 + S1 O2"
+  },
+  {
+   "claim": "건식은 SO2·분진·슬래그, 습식은 폐액·침출 잔재가 문제다",
+   "v": "ok",
+   "why": "비교표 오염 항목과 같음",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/basics-of-extractive-metallurgy-processes/",
+   "src": "Basics of Extractive Metallurgy Processes — Aqueous Pathways · BCcampus 공개 교재"
+  },
+  {
+   "claim": "최근 탄소중립·이차전지 재활용으로 습식 비중이 커지는 추세다",
+   "v": "open",
+   "why": "비중 변화를 보여 주는 통계를 이번에 확인하지 못함"
+  }
+ ]
+}

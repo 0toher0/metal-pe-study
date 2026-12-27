@@ -1,0 +1,76 @@
+{
+ "id": "136-3-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "중간 수리는 TLC 사례에서 100~160회마다 한다",
+   "v": "fix",
+   "was": "작업층 손상 진행 시(주기 없음)",
+   "why": "실제 제철소 사례로 100~160회 주기를 제시해 수치를 보탬",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9810.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "대수리는 중간 수리 10~25회 뒤, 약 1,000~4,000회",
+   "v": "ok",
+   "why": "중간 수리 횟수로 제시된 값을 곱해 환산",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9810.pdf",
+   "src": "Nippon Steel Technical Report",
+   "calc": "100×10 = 1,000회, 160×25 = 4,000회"
+  },
+  {
+   "claim": "분사 보수재는 Al2O3-SiO2계에서 Al2O3-SiC-C계로 발전",
+   "v": "fix",
+   "was": "MgO·Al2O3계 분사재",
+   "why": "토페도카 보수재 사례는 Al2O3-SiO2계와 연와와 같은 Al2O3-SiC-C계",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9810.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "Al2O3-SiC-C 연와의 C는 스폴링·침투 저항, SiC는 탄소 산화 방지",
+   "v": "ok",
+   "why": "각 성분을 넣은 이유로 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9810.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "차중 예비처리는 연와 수명을 크게 줄인다",
+   "v": "ok",
+   "why": "도입 후 수리 간격이 약 절반으로 줄었다고 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9810.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "탈황을 용선 래들(KR)로 옮기면 TLC 슬래그 라인·충돌부 손상이 준다",
+   "v": "ok",
+   "why": "공정 이관 뒤 해당 부위 마모가 크게 줄었다고 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9810.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "건식 분사는 주로 열간, 건식·습식 분사는 냉간 보수에 쓴다",
+   "v": "ok",
+   "why": "보수 부위 온도에 따른 구분과 공법을 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-16.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "레이저로 잔존 두께를 재어 보수를 결정한다",
+   "v": "ok",
+   "why": "래들 라이닝의 레이저 형상 측정을 소개",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-10.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "C + (FeO) = Fe + CO, SiC + 3/2 O2 = SiO2 + CO",
+   "v": "ok",
+   "why": "원자 수 일치",
+   "calc": "좌 Si1 C1 O3 = 우 Si1 O2 + C1 O1"
+  },
+  {
+   "claim": "장입 래들의 수리 주기와 수리 패턴의 교재 분류명",
+   "v": "open",
+   "why": "공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "133-1-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "CTOD는 KIC가 성립하지 않는 인성 강재의 탄소성 파괴인성을 평가한다",
+   "v": "ok",
+   "why": "중강도 강에는 선형탄성 파괴역학이 부족해 CTOD가 나왔다고 설명",
+   "url": "https://www.twi-global.com/technical-knowledge/published-papers/ctod-and-pipelines-the-past-present-and-future",
+   "src": "TWI"
+  },
+  {
+   "claim": "3점 굽힘 시험편에 피로 예균열을 내고 클립게이지로 잰다",
+   "v": "ok",
+   "why": "시험 절차가 본문과 일치",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ctod-testing-076",
+   "src": "TWI Job Knowledge 76"
+  },
+  {
+   "claim": "δ 계산식은 탄성항과 소성 힌지항의 합",
+   "v": "ok",
+   "why": "NPL 식 0.4(W−a)Vp/(0.4W+0.6a+z)와 같은 식",
+   "url": "https://www.npl.co.uk/getmedia/a340267c-88c2-40b9-be63-198c9566c227/cop04.pdf",
+   "src": "NPL Code of Practice",
+   "calc": "rp(W−a)+a+z = 0.4W+0.6a+z (rp=0.4)"
+  },
+  {
+   "claim": "예균열 깊이 a/W는 약 0.45~0.55",
+   "v": "ok",
+   "why": "시험 유효성 조건으로 같은 범위를 제시",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/16198/1/FulltextThesis.pdf",
+   "src": "Brunel University"
+  },
+  {
+   "claim": "m은 평면응력에서 약 1, 평면변형에서 약 2",
+   "v": "fix",
+   "was": "m ≈ 1~2(조건 설명 없음)",
+   "why": "응력 상태에 따른 값으로 구분해 적음",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/16198/1/FulltextThesis.pdf",
+   "src": "Brunel University"
+  },
+  {
+   "claim": "δc는 취성파괴, δu는 안정성장 후 불안정 파괴, δm은 최대하중점",
+   "v": "ok",
+   "why": "같은 기호 구분으로 설명",
+   "url": "https://bura.brunel.ac.uk/bitstream/2438/16198/1/FulltextThesis.pdf",
+   "src": "Brunel University"
+  },
+  {
+   "claim": "국부취화역(LBZ)은 주변보다 CTOD가 크게 낮다",
+   "v": "ok",
+   "why": "LBZ 약 0.01 mm, 인접부 0.1 mm 초과로 비교",
+   "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-the-significance-of-local-brittle-zones-lbzs",
+   "src": "TWI FAQ"
+  },
+  {
+   "claim": "CTOD는 결함 허용 평가에 쓰이고 샤르피는 그렇지 못하다",
+   "v": "ok",
+   "why": "임계 결함 크기·사용적합성 평가에 쓴다고 설명",
+   "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/ctod-testing-076",
+   "src": "TWI Job Knowledge 76"
+  },
+  {
+   "claim": "미세 산화물(TiO 등)로 HAZ 조직을 미세화해 CTOD를 높인다",
+   "v": "open",
+   "why": "이번에 연 자료에서 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

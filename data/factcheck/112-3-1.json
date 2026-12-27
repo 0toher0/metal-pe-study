@@ -1,0 +1,84 @@
+{
+ "id": "112-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "골격 역할은 다른 재료로 대체할 수 없음",
+   "v": "ok",
+   "why": "노 하부 골격은 다른 재료가 대신할 수 없다고 나옴",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "융착대에서는 코크스 슬릿만 가스 통로",
+   "v": "ok",
+   "why": "연화된 광석층은 가스가 통하지 않는다고 나옴",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795097",
+   "src": "Calculation of Coke Layers Situation in the Cohesive Zone of Blast Furnace (PMC)"
+  },
+  {
+   "claim": "CRI·CSR 시험: 200 g, 1,100℃, 2 h, 600회, +10 mm",
+   "v": "ok",
+   "why": "시험 조건이 일치(답안에 시료량·시간·회전수 추가)",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "솔루션 로스는 약 900~1,000℃ 이상에서 활발",
+   "v": "ok",
+   "why": "개시 온도 900~950℃, 온도 상승 시 가속으로 나옴",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "CRI 약 30% 이하·CSR 약 60% 이상(대형 고로 20~23%, 65~68% 예)",
+   "v": "fix",
+   "why": "실제 관리 예를 덧붙임",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "Technologies for Improving Blast Furnace Operating Performance (IspatGuru 기술 해설)",
+   "was": "30% 이하, 60% 이상"
+  },
+  {
+   "claim": "CDQ는 습식보다 DI 약 1.5, CSR 약 2%p 높음",
+   "v": "fix",
+   "why": "비교표: DI 83.5→85, CSR 58→60",
+   "url": "https://www.ispatguru.com/technologies-for-improvement-in-coking-process-in-byproduct-coke-ovens/",
+   "src": "Technologies for Improvement in Coking Process (IspatGuru 기술 해설)",
+   "was": "습식보다 강도 유리(수치 없음)"
+  },
+  {
+   "claim": "회분 약 12% 이하, 휘발분 약 1% 이하",
+   "v": "ok",
+   "why": "예: 회분 11.4%, 휘발분 0.4~0.5%",
+   "url": "https://www.ispatguru.com/technologies-for-improvement-in-coking-process-in-byproduct-coke-ovens/",
+   "src": "Technologies for Improvement in Coking Process (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "입도 평균 약 45~60 mm, 40~80 mm 위주",
+   "v": "fix",
+   "why": "40~80 mm 선호로 나와 범위를 넓힘",
+   "url": "https://wiredspace.wits.ac.za/bitstreams/37a4da28-ea8f-4e0d-80ae-dbedb9a38983/download",
+   "src": "Borate quenching to improve coke CSR/CRI (2018, Univ. of the Witwatersrand 석사 보고서)",
+   "was": "평균 약 45~55 mm"
+  },
+  {
+   "claim": "침탄으로 융점이 1,538℃에서 공정 약 1,147℃까지 강하",
+   "v": "ok",
+   "why": "액상선 온도로 확인",
+   "url": "https://www.dierk-raabe.com/steels/thermodynamics-of-steels-introduction/",
+   "src": "Thermodynamics of Steels: The Iron-Carbon Phase Diagram (Dierk Raabe)"
+  },
+  {
+   "claim": "고PCI일수록 고강도·저반응성·큰 입도 요구",
+   "v": "ok",
+   "why": "본문에 그대로 나옴",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "황 약 0.6~0.7% 이하",
+   "v": "open",
+   "why": "열어 본 자료에서 규격 수치를 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

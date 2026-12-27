@@ -1,0 +1,75 @@
+{
+ "id": "115-3-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "습분·보조연료는 RAFT를 낮추고 산소부화는 RAFT를 올린다",
+   "v": "ok",
+   "why": "증기와 보조연료는 화염온도를 낮추고 산소는 올린다고 설명됨",
+   "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "PCI로 떨어진 RAFT는 송풍 습분을 낮춰(탈습) 보상한다",
+   "v": "ok",
+   "why": "습분을 낮추면 PCI의 냉각 효과를 보상한다고 나옴",
+   "url": "https://www.ispatguru.com/understanding-pulverized-coal-injection-in-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "산소부화는 가스량·노정온도를 낮추고 RAFT를 올리며, 연료 취입이 이를 보상한다",
+   "v": "ok",
+   "why": "산소와 연료를 함께 넣으면 코크스비가 낮아진다고 설명",
+   "url": "https://www.ispatguru.com/factors-affecting-coke-rate-in-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "RAFT 적정 범위는 통상 약 2000~2200℃, 고로·취입물에 따라 다름",
+   "v": "fix",
+   "was": "통상 약 2000~2300℃ 전후",
+   "why": "확인한 조업 범위 연구는 2000~2200℃를 제약조건으로 사용",
+   "url": "https://www.mdpi.com/1996-1944/15/17/6078",
+   "src": "Materials, MDPI (2022)"
+  },
+  {
+   "claim": "탈습은 생산성을 소폭 올린다",
+   "v": "fix",
+   "was": "탈습의 생산성 영향 없음(−)",
+   "why": "송풍 습분 1 g/m³ 감소마다 생산성이 약 0.06~0.14% 오른다고 나옴",
+   "url": "https://www.ispatguru.com/blast-furnace-productivity-and-the-influencing-parameters/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "H2O + C = H2 + CO, 흡열 약 131 kJ/mol",
+   "v": "ok",
+   "why": "같은 식과 반응열 +131,378 kJ/kmol이 제시됨",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "IspatGuru",
+   "calc": "좌 H2 O1 C1 = 우 H2 + C1 O1"
+  },
+  {
+   "claim": "송풍온도는 통상 약 1100~1250℃, 신형 열풍로는 1300℃ 안팎",
+   "v": "ok",
+   "why": "외연식 열풍로는 장기 1250℃, 최신 고로는 1300℃ 초과 운전도 있음",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "고PCI는 약 150~200 kg/t 이상",
+   "v": "ok",
+   "why": "이론상 최대 취입량을 약 190~210 kg/t으로 예측",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/7/51_7_1033/_pdf",
+   "src": "ISIJ International (2011)"
+  },
+  {
+   "claim": "과거 조습+중유에서 탈습+미분탄+산소부화로 바뀌어 왔다",
+   "v": "open",
+   "why": "연대별 변화를 직접 적은 공개 자료를 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "'복합송풍'에 조습·탈습·고온송풍까지 포함하는 정의 범위",
+   "v": "open",
+   "why": "교재마다 범위가 다를 수 있어 확인 못 함"
+  }
+ ]
+}

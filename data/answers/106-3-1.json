@@ -2,8 +2,8 @@
  "id": "106-3-1",
  "type": "factor",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,7 +37,7 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) CO 가스 발생**\n- (FeO) + [C] = [Fe] + CO(g)  … 슬래그 중 FeO와 용강 C\n- (FeO) + C(분탄) = Fe + CO(g)  … 취입 탄재와 슬래그 FeO\n- [C] + ½O2 = CO(g)  … 산소 취입 탈탄\n→ 발생한 CO 기포가 점성 있는 슬래그에 갇혀 슬래그 부피가 수 배로 부풀어 오른다.\n\n**(2) 포밍 지수**\n- 포밍 지수(foaming index): **Σ = ΔH / V_g** (ΔH: 포밍 높이, V_g: 공탑 가스 속도) → 같은 가스량에서 Σ가 클수록 잘 부푼다.\n- 액상 슬래그에서 Σ ∝ μ / √(σ·ρ) (μ: 점도, σ: 표면장력, ρ: 밀도) — 점도가 높고 표면장력이 낮을수록 포밍이 안정.\n- 포밍 높이 ΔH = Σ·V_g → '가스를 얼마나 만들고(V_g)', '얼마나 오래 붙잡나(Σ)'\n\n**(3) 염기도와 포밍 지수**\n```\n Σ(포밍 지수)\n   │ ╲                         ╱\n   │   ╲                    ╱   고상(2CaO·SiO2 등) 석출\n   │     ╲               ╱      → 겉보기 점도↑ → Σ↑\n   │       ╲          ╱\n   │         ╲____╱\n   │   액상 영역: 염기도↑ → 점도↓ → Σ↓\n   └───────────────┼──────────────── 염기도(CaO/SiO2)\n               약 1.2 부근(포화 경계)\n```"
+   "body": "**(1) CO 가스 발생**\n- (FeO) + [C] = [Fe] + CO(g)  … 슬래그 중 FeO와 용강 C\n- (FeO) + C(분탄) = Fe + CO(g)  … 취입 탄재와 슬래그 FeO\n- [C] + ½O2 = CO(g)  … 산소 취입 탈탄\n→ 발생한 CO 기포가 점성 있는 슬래그에 갇혀 슬래그 부피가 수 배로 부풀어 오른다.\n\n**(2) 포밍 지수**\n- 포밍 지수(foaming index): **Σ = ΔH / V_g** (ΔH: 포밍 높이, V_g: 공탑 가스 속도) → 같은 가스량에서 Σ가 클수록 잘 부푼다.\n- 액상 슬래그에서 Σ ∝ μ / √(σ·ρ) (μ: 점도, σ: 표면장력, ρ: 밀도. 예: Jiang·Fruehan 식 Σ = 115·μ/√(σ·ρ)) — 점도가 높고 표면장력이 낮을수록 포밍이 안정.\n- 포밍 높이 ΔH = Σ·V_g → '가스를 얼마나 만들고(V_g)', '얼마나 오래 붙잡나(Σ)'\n\n**(3) 염기도와 포밍 지수**\n```\n Σ(포밍 지수)\n   │ ╲                         ╱\n   │   ╲                    ╱   고상(2CaO·SiO2 등) 석출\n   │     ╲               ╱      → 겉보기 점도↑ → Σ↑\n   │       ╲          ╱\n   │         ╲____╱\n   │   액상 영역: 염기도↑ → 점도↓ → Σ↓\n   └───────────────┼──────────────── 염기도(CaO/SiO2)\n               약 1.2 부근(포화 경계, 온도·FeO에 따라 이동)\n```"
   },
   {
    "h": "3. 본론 ① 포밍 조업의 목적",
@@ -45,7 +45,7 @@
   },
   {
    "h": "3. 본론 ② 주요 영향인자(염기도 1.2 이하)",
-   "body": "**(1) 가스 발생 측(V_g)**\n- 탄재 취입량·입도·반응성: 많고 미세·반응성이 클수록 CO 발생↑(과하면 미반응 손실)\n- 산소 취입량: 탈탄 CO와 FeO 공급원\n- 슬래그 FeO: CO 생성 반응의 반응물 — 부족하면 가스가 안 생긴다\n\n**(2) 슬래그 물성 측(Σ)**\n- **점도 μ**: 높을수록 기포 배출(배액)이 늦어 포밍 안정 → 가장 지배적\n- **표면장력 σ**: 낮을수록 기포막이 안정 → Σ↑\n- **밀도 ρ**: 낮을수록 Σ↑\n- **기포 크기**: 작을수록 포밍 안정(탄재 입도·취입 방식이 영향)\n\n**(3) 조성·온도 인자**\n\n| 인자 | 변화 | 포밍 | 이유(1.2 이하 액상 영역) |\n|---|---|---|---|\n| 염기도(CaO/SiO2) | ↑ | 감소 | CaO가 실리케이트 망목을 끊어 점도↓ |\n| SiO2 | ↑ | 증가 | 망목 구조 발달 → 점도↑ |\n| FeO | 과다 | 감소 | 점도↓(망목 절단), 단 적정량은 CO 발생에 필요 |\n| 온도 | ↑ | 감소 | 점도↓ |\n| P2O5 등 표면활성 성분 | ↑ | 증가 | 표면장력↓ |\n| CaF2 | ↑ | 감소 | 점도↓ |\n| 탄재·산소 취입 속도 | ↑ | 증가 | V_g↑ (과하면 넘침) |\n\n- 참고: 염기도가 포화 경계(약 1.2 부근)를 넘으면 2CaO·SiO2 등 고상 입자가 겉보기 점도를 높여 오히려 포밍이 증가하므로, **문제의 단서는 '액상 영역에서의 경향'을 묻는 것** 이다."
+   "body": "**(1) 가스 발생 측(V_g)**\n- 탄재 취입량·입도·반응성: 많고 미세·반응성이 클수록 CO 발생↑(과하면 미반응 손실)\n- 산소 취입량: 탈탄 CO와 FeO 공급원\n- 슬래그 FeO: CO 생성 반응의 반응물 — 부족하면 가스가 안 생긴다\n\n**(2) 슬래그 물성 측(Σ)**\n- **점도 μ**: 높을수록 기포 배출(배액)이 늦어 포밍 안정 → 가장 지배적\n- **표면장력 σ**: 낮을수록 기포막이 안정 → Σ↑\n- **밀도 ρ**: 낮을수록 Σ↑\n- **기포 크기**: 작을수록 포밍 안정(탄재 입도·취입 방식이 영향)\n\n**(3) 조성·온도 인자**\n\n| 인자 | 변화 | 포밍 | 이유(1.2 이하 액상 영역) |\n|---|---|---|---|\n| 염기도(CaO/SiO2) | ↑ | 감소 | CaO가 실리케이트 망목을 끊어 점도↓ |\n| SiO2 | ↑ | 증가 | 망목 구조 발달 → 점도↑ |\n| FeO | ↑ | 증가 후 감소 | 적으면 CO 발생이 부족하고, 임계값(약 20~40%, 조건에 따라 다름)을 넘으면 점도↓·밀도↑ |\n| 온도 | ↑ | 감소 | 점도↓ |\n| P2O5 등 표면활성 성분 | ↑ | 소폭 증가 | 표면장력↓ |\n| CaF2 | ↑ | 감소 | 점도↓ |\n| 탄재·산소 취입 속도 | ↑ | 증가 | V_g↑ (과하면 넘침) |\n\n- 참고: 염기도가 포화 경계(약 1.2 부근)를 넘으면 2CaO·SiO2 등 고상 입자가 겉보기 점도를 높여 오히려 포밍이 증가하므로, **문제의 단서는 '액상 영역에서의 경향'을 묻는 것** 이다."
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,32 +67,62 @@
  ],
  "theories": [
   {
-   "name": "전기로 조업과 슬래그",
-   "summary": "전기로 포밍 조업과 슬래그 구조.",
+   "name": "포밍 조업의 효과",
+   "summary": "거품 슬래그가 아크를 덮으면 노벽으로 새던 복사열이 용강과 슬래그로 가고 노벽·수냉 패널이 보호된다. 아크가 안정되고 소음과 질소 흡수도 줄어든다.",
    "links": [
     {
-     "title": "Wikipedia — Electric arc furnace",
-     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Foaming of Slag in Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "포밍의 네 가지 이점, 장아크 운전, 임계 FeO, 고상 입자의 역할"
     },
     {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Energy Saving Effect of Slag Foaming by Carbonate Additions in EAF Process (2010, 무료 PDF)",
+     "url": "http://journals.pan.pl/Content/85171/PDF/10172%20Volume55%20Issue1-11%20paper.pdf",
+     "source": "Archives of Metallurgy and Materials",
+     "verified": "2026-12-27",
+     "why": "아크가 슬래그에 잠긴 정도와 에너지 이용률, 절감 전력량"
+    },
+    {
+     "title": "Slag Foaming in an Electric Arc Furnace (2009, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/10/49_10_1530/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "CO 발생 속도와 포밍 높이, 노 내 슬래그양의 한계"
     }
    ]
   },
   {
-   "name": "포밍과 염기도",
-   "summary": "염기도 제어·대체 탄재로 포밍을 개선한 국내 연구, 염기도·FeO가 탄재-슬래그 반응에 주는 영향.",
+   "name": "포밍 지수와 슬래그 물성",
+   "summary": "포밍 지수는 포밍 높이를 가스 속도로 나눈 값으로, 가스가 슬래그 안에 머무는 시간이다. 점도가 높고 표면장력·밀도가 낮으며 기포가 작을수록 크다.",
    "links": [
     {
-     "title": "Enhancement of Slag Foaming in EAF Steelmaking through Spent Tire Utilization and Basicity Control (2025, Korean Journal of Materials Research, 무료 PDF)",
+     "title": "Slag Foaming Fundamentals — A Critical Assessment (2017, Materials Research)",
+     "url": "https://scielo.br/j/mr/a/BsbxKzfwjJb9VqcNvzXjHSG/?lang=en",
+     "source": "SciELO",
+     "verified": "2026-12-27",
+     "why": "포밍 지수 식들, 염기도·FeO·고상 입자의 영향"
+    },
+    {
+     "title": "A compilation of slag foaming phenomenon research — VTT Technology 63 (2012, 무료 PDF)",
+     "url": "https://sarjaweb.vtt.fi/pdf/technology/2012/T63.pdf",
+     "source": "VTT (핀란드 기술연구센터)",
+     "verified": "2026-12-27",
+     "why": "Ito·Fruehan 실험 — 염기도, CaF2, P2O5, 온도의 영향"
+    }
+   ]
+  },
+  {
+   "name": "염기도와 탄재 연구",
+   "summary": "염기도를 낮추면 점도가 높아져 거품이 오래가고, 높이면 빨리 꺼진다. 탄재의 종류와 FeO 농도는 가스 발생 속도를 바꾼다.",
+   "links": [
+    {
+     "title": "Enhancement of Slag Foaming in EAF Steelmaking through Spent Tire Utilization and Basicity Control (2025, 무료 PDF)",
      "url": "https://journal.mrs-k.or.kr/articles/pdf/ew8O/mrsk-2025-035-12-6.pdf",
-     "source": "Korean Journal of Materials Research",
-     "verified": "2026-10-03"
+     "source": "한국재료학회지",
+     "verified": "2026-12-27",
+     "why": "염기도·폐타이어 탄재에 따른 포밍 안정성 실험"
     },
     {
      "title": "Effect of slag basicity and FeO concentration on slag–carbonaceous material interaction in DRI-based EAF (2026, J. Iron Steel Res. Int., PDF)",
@@ -101,27 +131,9 @@
      "verified": "2026-10-03"
     }
    ]
-  },
-  {
-   "name": "전기로 포밍 거동",
-   "summary": "전기로 조건의 포밍 실험 — 가스 속도·조성 영향.",
-   "links": [
-    {
-     "title": "Slag Foaming in an Electric Arc Furnace (2009, ISIJ International) (무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/10/49_10_1530/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
-    },
-    {
-     "title": "Rheological Behavior and Empirical Model of Simulated Foaming Slag (2014, ISIJ International) (무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/54/9/54_2064/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
-    }
-   ]
   }
  ],
  "pitfalls": "단서 '염기도 1.2 이하'를 무시하고 '염기도↑ → 포밍↑'로 쓰면 오답 — 액상 영역에서는 염기도↑가 점도를 낮춰 포밍이 약해지고, 고상 석출 이후에만 반대 경향이다. → 동일 주제 121-2-5·115-1-13·109-1-7 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "염기도-포밍 지수 곡선의 최소점(포화 경계)이 약 1.2 부근이라는 점과 FeO의 영향 방향은 교재(또는 Fruehan 계열 실험) 그래프와 대조할 것."
+ "review_notes": "염기도-포밍 지수 곡선의 최소점(포화 경계)이 약 1.2라는 값은 온도·조성에 따라 달라지므로 교재 그래프와 대조할 것."
 }

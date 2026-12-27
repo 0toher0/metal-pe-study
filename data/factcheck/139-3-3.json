@@ -1,0 +1,67 @@
+{
+ "id": "139-3-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "산화 순서는 규소, 망간이 먼저이고 탄소가 나중이다",
+   "v": "ok",
+   "why": "전기로 자료가 규소·황·인·알루미늄·망간을 먼저, 탄소를 그 뒤에 제거한다고 쓴다.",
+   "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "탈인은 승온과 탄소 보일이 시작되기 전에 끝내야 한다",
+   "v": "ok",
+   "why": "공개강의가 인 제거를 온도 상승과 탄소 보일 전에 마쳐야 한다고 설명한다.",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture15/15_7.htm",
+   "src": "NPTEL"
+  },
+  {
+   "claim": "탈인은 저온·고염기도·고산화 슬래그에서 유리하다",
+   "v": "ok",
+   "why": "전기로 제강 자료가 같은 세 조건을 든다.",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "인이 든 슬래그를 버리지 않으면 복인이 일어난다",
+   "v": "ok",
+   "why": "슬래그를 배재하지 않으면 탄소 취입 때 인이 강으로 돌아온다고 설명한다.",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "인은 CaO로 붙잡아야 제거된다",
+   "v": "fix",
+   "why": "순수 P2O5 생성의 ΔG°가 1382 K 위에서 양이 되어 분해된다는 근거로 한 줄을 보탰다.",
+   "was": "엘링감 순서만 설명하고 인의 고정 조건이 빠짐",
+   "url": "https://www.ispatguru.com/dephosphorization-of-steels/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "2P+5FeO+4CaO=4CaO·P2O5+5Fe의 계수가 맞다",
+   "v": "ok",
+   "why": "좌우 원자 수를 세면 같다.",
+   "calc": "왼쪽 P 2, Fe 5, Ca 4, O 5+4=9 / 오른쪽 Ca 4, P 2, O 4+5=9, Fe 5"
+  },
+  {
+   "claim": "일산화탄소 생성선은 기울기가 음이라 고온일수록 탄소 산화가 유리하다",
+   "v": "ok",
+   "why": "엘링감 도표 설명이 CO 선의 음의 기울기와 고온 안정성을 적는다.",
+   "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "탄소 보일의 CO 기포가 질소와 수소를 끌고 나간다",
+   "v": "ok",
+   "why": "CO가 욕에서 질소와 수소를 제거하고 개재물 부상을 돕는다고 쓴다.",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "망간과 인의 선후, 크롬의 위치는 교재 서술과 같다",
+   "v": "open",
+   "why": "자료마다 묶는 방식이 달라 교재의 정해진 순서는 확인하지 못했다."
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "121-2-3",
  "type": "factor",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,7 +37,7 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 반응과 열수지**\n- 소화(혼합 드럼, 발열): CaO + H2O → Ca(OH)2  (ΔH 약 −65 kJ/mol)\n- 층 내 탈수: Ca(OH)2 → CaO + H2O (약 500℃ 전후, 흡열이지만 석회석 분해보다 작음)\n- 석회석 분해(흡열): CaCO3 → CaO + CO2 (ΔH 약 +178 kJ/mol, 약 800℃ 이상)\n- 칼슘페라이트 생성: CaO + Fe2O3 → CaO·Fe2O3 (약 1200℃ 전후 융액화)\n\n**(2) 통기와 의사입자**\n- 소결층 압력손실은 공극률(ε)에 매우 민감(Ergun식: ΔP ∝ (1−ε)²/ε³) → 의사입자를 크고 강하게 만들어 ε를 유지하는 것이 통기 확보의 핵심.\n- 습윤대에서 수증기 응축으로 의사입자가 붕괴하면 ε가 급감 → 생석회가 이 붕괴를 막는다."
+   "body": "**(1) 반응과 열수지**\n- 소화(혼합 드럼, 발열): CaO + H2O → Ca(OH)2  (ΔH 약 −65 kJ/mol)\n- 층 내 탈수: Ca(OH)2 → CaO + H2O (약 500℃ 전후, 흡열이지만 석회석 분해보다 작음)\n- 석회석 분해(흡열): CaCO3 → CaO + CO2 (ΔH 약 +178 kJ/mol, 1기압 CO2 기준 약 840℃ 이상)\n- 칼슘페라이트 생성: CaO + Fe2O3 → CaO·Fe2O3 (CaO·Fe2O3 융점 약 1216℃)\n\n**(2) 통기와 의사입자**\n- 소결층 압력손실은 공극률(ε)에 매우 민감(Ergun식: ΔP ∝ (1−ε)²/ε³) → 의사입자를 크고 강하게 만들어 ε를 유지하는 것이 통기 확보의 핵심.\n- 습윤대에서 수증기 응축으로 의사입자가 붕괴하면 ε가 급감 → 생석회가 이 붕괴를 막는다."
   },
   {
    "h": "3. 생석회의 역할과 효과",
@@ -45,7 +45,7 @@
   },
   {
    "h": "4. 문제점 및 대책",
-   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 원가 상승 | 생석회 단가(소성비 포함) | 미분광 비율에 맞춘 최소 첨가량 설정, 효과-비용 평가 |\n| 소화 불충분 | 혼합 시간·수분 부족, 조대 CaO | 사전 살수 소화, 혼합 드럼 체류시간 확보, CaO 입도 관리 |\n| 층 내 팽창·붕괴 | 미소화 CaO가 층 내에서 소화·팽창 | 소화 완료 후 조립, 수분 제어 |\n| 분진·작업환경 | 미분 CaO 비산, 피부 자극 | 밀폐 이송·집진, 보호구 |\n| 과잉 첨가 시 통기 저하 | 과도한 점착·수분 요구량↑ | 적정 수분·첨가량 시험(조립 시험·소결 냄비시험) |\n| 흡습·저장 열화 | 저장 중 공기 중 수분 흡수 | 밀폐 사일로, 재고 회전 관리 |"
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| 원가 상승 | 생석회 단가(소성비 포함) | 미분광 비율에 맞춘 최소 첨가량 설정, 효과-비용 평가 |\n| 소화 불충분 | 혼합 시간·수분 부족, 조대 CaO | 사전 살수 소화, 혼합 드럼 체류시간 확보, CaO 입도 관리 |\n| 층 내 팽창·붕괴 | 미소화 CaO가 층 내에서 소화·팽창 | 소화 완료 후 조립, 수분 제어 |\n| 분진·작업환경 | 미분 CaO 비산, 피부 자극 | 밀폐 이송·집진, 보호구 |\n| 과잉 첨가 | 염기도 과다(고로 슬래그 유동성 영향)·수분 요구량↑ | 염기도 관리, 적정 첨가량 시험(조립 시험·소결 냄비시험) |\n| 흡습·저장 열화 | 저장 중 공기 중 수분 흡수 | 밀폐 사일로, 재고 회전 관리 |"
   },
   {
    "h": "5. 최신 동향",
@@ -67,55 +67,87 @@
  ],
  "theories": [
   {
-   "name": "소결 공정",
-   "summary": "배합·조립·장입·점화·소결 흐름과 소결기 구조.",
+   "name": "생석회의 바인더 작용",
+   "summary": "생석회는 물과 만나 소석회가 되며 점착력으로 미분을 핵입자에 붙인다. 소화열은 원료 온도를 올려 수분 응축을 줄이고, 소결 중에는 칼슘페라이트 생성을 돕는다.",
    "links": [
     {
-     "title": "위키백과: Sinter plant",
-     "url": "https://en.wikipedia.org/wiki/Sinter_plant",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Recent Advances in Sintering Granulation Technology for Efficient Utilization of Refractory Ores in China (2026, Minerals)",
+     "url": "https://www.mdpi.com/2075-163X/16/6/630",
+     "source": "MDPI Minerals (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "생석회 바인더의 작용, 소화열에 의한 응축 감소, 과잉 첨가·흡습 문제, 고속 믹서"
+    },
+    {
+     "title": "Effect of burnt lime addition on sintering of iron ore fines (2010, NML)",
+     "url": "https://eprints.nmlindia.org/2486",
+     "source": "인도 국립야금연구소(NML)",
+     "verified": "2026-12-27",
+     "why": "생석회 첨가로 소결 생산성이 뚜렷이 늘었다는 시험 초록"
     }
    ]
   },
   {
-   "name": "생석회의 성질",
-   "summary": "CaO의 소화 반응(발열)과 소석회 생성, 석회석 소성(탈탄산).",
+   "name": "생석회·소석회·석회석의 열수지",
+   "summary": "소화는 약 64~65 kJ/mol 발열, 석회석 분해는 약 178 kJ/mol 흡열이다. 석회석을 생석회로 바꾸면 소결층 안의 분해열 부담이 줄어든다.",
    "links": [
     {
      "title": "Wikipedia — Calcium oxide",
      "url": "https://en.wikipedia.org/wiki/Calcium_oxide",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "생석회의 소화 반응과 발열량"
+    },
+    {
+     "title": "Wikipedia — Calcium carbonate",
+     "url": "https://en.wikipedia.org/wiki/Calcium_carbonate",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "석회석 분해 흡열 178 kJ/mol"
+    },
+    {
+     "title": "Wikipedia — Calcium hydroxide",
+     "url": "https://en.wikipedia.org/wiki/Calcium_hydroxide",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "소석회가 약 512℃에서 분해되는 조건"
     }
    ]
   },
   {
-   "name": "원료 입도와 조립성",
-   "summary": "분광 입도가 의사입자 형성·생산성·소결광 품질에 주는 영향.",
+   "name": "입도·통기성과 소결 생산성",
+   "summary": "원료 입도와 조립 상태가 층의 통기성을 정하고, 통기성이 화염 전진 속도와 생산성을 정한다. 층 아래쪽에는 수분이 응축되는 구간이 생긴다.",
    "links": [
     {
      "title": "Influence of Iron Ore Fines Feed Size on Microstructure, Productivity and Quality of Iron Ore Sinter (2011, ISIJ International)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/51/6/51_6_922/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "입도·통기성과 소결 속도·생산성의 관계, 생석회 1% 배합 예"
+    },
+    {
+     "title": "Theory and Practice of Sintering of Iron ore (IspatGuru)",
+     "url": "https://www.ispatguru.com/theory-and-practice-of-sintering-of-iron-ore/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "조립·수분 응축대·칼슘페라이트(SFCA) 생성 원리"
     }
    ]
   },
   {
    "name": "칼슘페라이트 결합",
-   "summary": "CaO 공급이 SFCA 생성과 강도·피환원성에 주는 영향.",
+   "summary": "CaO와 Fe2O3가 반응해 만든 칼슘페라이트가 녹아 광석 알갱이를 잇는다. CaO·Fe2O3의 융점은 약 1216℃이다.",
    "links": [
     {
-     "title": "Fundamentals of Silico-Ferrite of Calcium and Aluminium (SFCA) and SFCA-I Iron Ore Sinter Bonding Phase Formation: Effects of MgO Source on Phase Formation during Heating (2022, ISIJ International)",
-     "url": "https://apo.ansto.gov.au/bitstreams/dfcba4a4-685f-45e2-8dc0-23a181848b53/download",
-     "source": "ANSTO",
-     "verified": "2026-10-03"
+     "title": "Iron Ore Pellets (IspatGuru)",
+     "url": "https://www.ispatguru.com/iron-ore-pellets/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "칼슘페라이트의 융점 1216℃"
     }
    ]
   }
  ],
  "pitfalls": "'역할'(바인더·열원·CaO원)과 '효과'(통기·생산성·연료비·품질)를 구분해 쓰라는 문제다. 10점 버전 → 118-1-3, 통기도 향상 방법 → 121-1-2 답안 참고.",
  "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
- "review_notes": "생석회 소화열(약 65 kJ/mol)·석회석 분해열(약 178 kJ/mol)과 통상 첨가량(약 1~3%) 및 생산성 향상 정도는 교재(제철공학 소결 장) 수치와 대조할 것."
+ "review_notes": "통상 첨가량(약 1~3%), 미소화 CaO의 층 내 팽창 문제, 생산성 향상 정도를 교재(제철공학 소결 장)와 대조할 것."
 }

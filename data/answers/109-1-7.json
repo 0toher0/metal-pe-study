@@ -2,8 +2,8 @@
  "id": "109-1-7",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -33,7 +33,7 @@
   },
   {
    "h": "3. 포밍 유무 비교",
-   "body": "| 항목 | 포밍 없음(평탕·노벽 노출) | 포밍 있음 |\n|---|---|---|\n| 아크 길이 | 짧게(단아크) | 길게(장아크) |\n| 탭 전압 / 전류 | 낮음 / 큼 | 높음 / 작음 |\n| 역률 cosφ | 낮음(통상 약 0.7 내외) | 높음(통상 약 0.8 이상 가능) |\n| 무효전력·보상설비 부담 | 큼 | 작음 |\n| 아크 안정·플리커 | 불안정·큼 | 안정·작음 |\n| 전극 소모(전류 의존) | 큼 | 작음 |\n| 열효율 | 낮음(노벽 방사 손실) | 높음 |"
+   "body": "| 항목 | 포밍 없음(평탕·노벽 노출) | 포밍 있음 |\n|---|---|---|\n| 아크 길이 | 짧게(단아크) | 길게(장아크) |\n| 탭 전압 / 전류 | 낮음 / 큼 | 높음 / 작음 |\n| 역률 cosφ | 낮음(단아크 약 0.6대) | 높음(장아크 약 0.8 안팎, 이론상 최적 약 0.87) |\n| 무효전력·보상설비 부담 | 큼 | 작음 |\n| 아크 안정·플리커 | 불안정·큼 | 안정·작음 |\n| 전극 소모(전류 의존) | 큼 | 작음 |\n| 열효율 | 낮음(노벽 방사 손실) | 높음 |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -50,49 +50,67 @@
  ],
  "theories": [
   {
-   "name": "역률",
-   "summary": "cosφ = 유효전력/피상전력, 무효전력과 보상의 정의.",
+   "name": "장아크 운전과 역률",
+   "summary": "아크가 길면 아크저항이 커져 역률이 높아진다. 포밍슬래그가 아크를 덮어 주어야 노벽 손상 없이 높은 전압·작은 전류의 장아크를 쓸 수 있다.",
+   "links": [
+    {
+     "title": "Iron Loss in High-Power Arc Steelmaking Furnaces (2016, Metalurgija, 무료 PDF)",
+     "url": "https://hrcak.srce.hr/file/226431",
+     "source": "Metalurgija (Hrčak)",
+     "verified": "2026-12-27",
+     "why": "장아크 역률 이론 0.87·실제 0.76~0.81, 단아크 0.63~0.65"
+    },
+    {
+     "title": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies (TERI, 무료 PDF)",
+     "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+     "source": "TERI (에너지자원연구소)",
+     "verified": "2026-12-27",
+     "why": "포밍으로 장아크·저전류 전환, 전극 소모 감소"
+    },
+    {
+     "title": "US4514218A — Reduced iron melting method using electric arc furnace (특허)",
+     "url": "https://patents.google.com/patent/US4514218A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "아크가 길수록 역률이 높다는 관계"
+    },
+    {
+     "title": "Foaming of Slag in Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "포밍 유지 실패 시 2차 전압을 낮추는 원칙"
+    }
+   ]
+  },
+  {
+   "name": "역률의 정의",
+   "summary": "역률은 유효전력을 피상전력으로 나눈 값이다. 리액턴스가 일정할 때 저항 성분이 클수록 1에 가까워지고 무효전력이 줄어든다.",
    "links": [
     {
      "title": "Wikipedia — Power factor",
      "url": "https://en.wikipedia.org/wiki/Power_factor",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "유효·무효·피상전력과 역률의 정의"
     }
    ]
   },
   {
-   "name": "전기로와 포밍 조업",
-   "summary": "전기로 아크 조업과 거품 슬래그의 역할.",
+   "name": "포밍과 아크 안정",
+   "summary": "포밍슬래그는 아크를 감싸 불규칙한 거동을 줄인다. 그만큼 아크 길이와 전류의 급변이 줄어 역률도 안정된다.",
    "links": [
     {
-     "title": "Wikipedia — Electric arc furnace",
-     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    },
-    {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "포밍 슬래그 측정·모델",
-   "summary": "포밍 슬래그의 기상 분율을 임피던스로 평가한 연구 — 포밍 상태 감시 개념.",
-   "links": [
-    {
-     "title": "Impedance Measurement of Simulated Foaming Slag for Evaluation of Gas Phase Fraction (2017, ISIJ International) (무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/57/10/57_ISIJINT-2017-265/_pdf",
+     "title": "Modeling and Validation of an Electric Arc Furnace: Part 2, Thermo-chemistry (2012, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/3/52_3_413/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "포밍의 아크 안정화 효과를 모델에 반영한 설명"
     }
    ]
   }
  ],
  "pitfalls": "'포밍 → 열효율↑'만 쓰면 질문(역률)을 비켜 간다 — 반드시 등가회로식으로 '장아크 가능 → R_arc↑ → cosφ↑' 논리를 보여야 한다. → 동일 주제 115-1-13·121-2-5·106-3-1 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "포밍 유무에 따른 역률 수치(약 0.7 → 0.8 이상)는 설비마다 다르므로 교재 예시값과 대조할 것."
+ "review_notes": "역률 수치(단아크 약 0.6대, 장아크 약 0.8 안팎)는 설비마다 다르므로 교재 예시값과 대조할 것."
 }

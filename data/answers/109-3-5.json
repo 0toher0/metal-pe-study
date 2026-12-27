@@ -2,8 +2,8 @@
  "id": "109-3-5",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -41,11 +41,11 @@
   },
   {
    "h": "3. 본론 ① — Ls의 활동도·활동도계수 표현",
-   "body": "- 평형상수: K = (a_S²⁻ · a_O) / (a_S · a_O²⁻)\n- 메탈(1 mass% 기준 헨리): a_S = f_S·[%S],  a_O = f_O·[%O]\n- 슬래그: a_S²⁻ = γ_S²⁻·(%S)\n- 대입·정리:\n  - K = γ_S²⁻·(%S)·a_O / (f_S·[%S]·a_O²⁻)\n  - **Ls = (%S)/[%S] = K · a_O²⁻ · f_S / (γ_S²⁻ · a_O)**\n- 황화물 용량 C_S = (%S)(P_O2/P_S2)^½ 로 쓰면\n  - log Ls = log C_S + log f_S − log a_O + (온도 항, 문헌식 예: −935/T + 1.375)\n  - C_S는 슬래그 조성(염기도·광학염기도)과 온도만의 함수\n- f_S: log f_S = e_S^C[%C] + e_S^Si[%Si] + e_S^S[%S] + … (C·Si는 양의 상호작용 → f_S↑)"
+   "body": "- 평형상수: K = (a_S²⁻ · a_O) / (a_S · a_O²⁻)\n- 메탈(1 mass% 기준 헨리): a_S = f_S·[%S],  a_O = f_O·[%O]\n- 슬래그: a_S²⁻ = γ_S²⁻·(%S)\n- 대입·정리:\n  - K = γ_S²⁻·(%S)·a_O / (f_S·[%S]·a_O²⁻)\n  - **Ls = (%S)/[%S] = K · a_O²⁻ · f_S / (γ_S²⁻ · a_O)**\n- 황화물 용량 C_S = (%S)(P_O2/P_S2)^½ 로 쓰면\n  - log Ls = log C_S + log f_S − log a_O + (온도 항, 문헌식: −935/T + 1.375)\n  - C_S는 슬래그 조성(염기도·광학염기도)과 온도만의 함수\n- f_S: log f_S = e_S^C[%C] + e_S^Si[%Si] + e_S^S[%S] + … (C·Si는 양의 상호작용 → f_S↑)"
   },
   {
    "h": "3. 본론 ② — 탈황 촉진 조건",
-   "body": "| 촉진 조건 | Ls 식·속도식과의 연결 | 실무 수단 |\n|---|---|---|\n| ① 고염기도 | a_O²⁻↑, C_S↑ | CaO 증가, CaO/SiO2↑ (MgO 포화 고려) |\n| ② 저 산소 포텐셜 | a_O↓ | 슬래그 FeO·MnO 저감, Al 강탈산, 환원성 분위기 |\n| ③ 고 f_S | f_S↑ | 용선 단계(고C·고Si)에서 처리 |\n| ④ 고온 | K↑(흡열), 슬래그 점도↓ | 적정 처리 온도 확보 |\n| ⑤ 슬래그 유동성 | 물질이동계수↑ | Al2O3·CaF2(대체재)로 융점·점도 조정 |\n| ⑥ 강교반·계면적 | -d[S]/dt = k(A/V)([S]−[S]e) | Ar 교반, KR, 분체 인젝션 |\n| ⑦ 슬래그량 | 물질수지: 같은 Ls에서 슬래그량↑ → [S]↓ | 적정 슬래그량(원가와 절충) |\n\n- 물질수지로 본 도달 [S]: [S]f = [S]0 / (1 + Ls·W_slag/W_metal) → Ls와 슬래그 비가 클수록 낮아진다."
+   "body": "| 촉진 조건 | Ls 식·속도식과의 연결 | 실무 수단 |\n|---|---|---|\n| ① 고염기도 | a_O²⁻↑, C_S↑ | CaO 증가, CaO/SiO2↑ (MgO 포화 고려) |\n| ② 저 산소 포텐셜 | a_O↓ | 슬래그 FeO·MnO 저감, Al 강탈산, 환원성 분위기 |\n| ③ 고 f_S | f_S↑ | 용선 단계(고C·고Si)에서 처리 |\n| ④ 고온 | K↑(흡열), 슬래그 점도↓ | 적정 처리 온도 확보 |\n| ⑤ 슬래그 유동성 | 물질이동계수↑ | Al2O3·CaF2(대체재)로 융점·점도 조정 |\n| ⑥ 강교반·계면적 | -d[S]/dt = k(A/V)([S]−[S]e) | Ar 교반, KR, 분체 인젝션 |\n| ⑦ 슬래그량 | 물질수지: 같은 Ls에서 슬래그량↑ → [S]↓ | 적정 슬래그량(원가와 절충) |\n\n- 물질수지로 본 도달 [S]: [S]f = [S]0 / (1 + Ls·W_slag/W_metal) → Ls와 슬래그 비가 클수록 낮아진다. (예: Ls=100, 슬래그 10kg/t이면 [S]가 절반)"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -71,67 +71,72 @@
  ],
  "theories": [
   {
-   "name": "슬래그의 이온 구조와 탈황",
-   "summary": "슬래그는 이온성 융체 — O²⁻ 공급 능력(염기도)이 탈황을 지배.",
+   "name": "이온론 탈황 반응과 분배비",
+   "summary": "이온 반응식에서 평형상수를 세우고 분배비를 활동도계수로 나타내는 과정을 따라갈 수 있다. 고염기도·고온·환원 조건도 정리되어 있다.",
    "links": [
     {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    },
-    {
-     "title": "Wikipedia — Desulfurization",
-     "url": "https://en.wikipedia.org/wiki/Desulfurization",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Control of Sulfur in Melts (Total Materia)",
+     "url": "https://www.totalmateria.com/articles/control-of-sulfur-in-melts/",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "Ls 유도와 C_S 관계식"
     }
    ]
   },
   {
-   "name": "활동도·활동도계수",
-   "summary": "a_S = f_S·[%S], a_S²⁻ = γ_S²⁻·(%S) 표현의 근거.",
+   "name": "황화물 용량과 광학염기도",
+   "summary": "C_S는 슬래그 조성과 온도만으로 정해지는 탈황 능력이다. 광학염기도로 예측하는 식을 비교한다.",
    "links": [
     {
-     "title": "Wikipedia — Activity coefficient",
-     "url": "https://en.wikipedia.org/wiki/Activity_coefficient",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "고체 CaO·슬래그 탈황 실험",
-   "summary": "고체 CaO와 액상 슬래그가 용선 탈황에 미치는 영향, CaO–SiO2–CaF2–Na2O계 등.",
-   "links": [
-    {
-     "title": "Influence of Solid CaO and Liquid Slag on Hot Metal Desulfurization (ISIJ International, 2012, 무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/1/52_1_10/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "title": "Optical basicity models and sulphide capacities of CaO-Al2O3-SiO2-MgO slag (2012, Kovové materiály)",
+     "url": "http://www.kovmat.sav.sk/full.php?rr=50&cc=3&ss=185",
+     "source": "Kovové materiály",
+     "verified": "2026-12-27",
+     "why": "C_S의 정의와 광학염기도 식"
     }
    ]
   },
   {
    "name": "탈황 속도론",
-   "summary": "슬래그 조성과 교반이 탈황 속도에 미치는 영향 — 가스교반 레이들 수치해석.",
+   "summary": "교반과 슬래그 조성이 탈황 속도에 주는 영향을 다룬다. 분배비 온도 식도 확인할 수 있다.",
    "links": [
     {
-     "title": "Hot Metal Desulfurization Kinetics by CaO–Al2O3–SiO2–MgO–TiO2–Na2O Slags (ISIJ International, 2016, 무료 PDF)",
-     "url": "https://www.jstage.jst.go.jp/article/isijinternational/57/2/57_ISIJINT-2016-414/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
-    },
-    {
-     "title": "Numerical Simulation of Slag-metal Reactions and Desulfurization Efficiency in Gas-stirred Ladles (ISIJ International, 2015, 무료 PDF)",
+     "title": "Slag-metal Reactions and Desulfurization in Gas-stirred Ladles (2015, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/55/5/55_961/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "lg Ls 식과 가스교반 레이들 해석"
+    },
+    {
+     "title": "Hot Metal Desulfurization Kinetics by CaO–Al2O3–SiO2–MgO–TiO2–Na2O Slags (2017, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/57/2/57_ISIJINT-2016-414/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "염기도·온도 영향, 슬래그상 물질이동 율속"
+    }
+   ]
+  },
+  {
+   "name": "탈황 촉진 조건",
+   "summary": "저산소·고염기도·고온과 C·Si의 f_S 증가 효과를 간단히 정리한 강의다. 고체 CaO와 액상 슬래그의 역할은 논문으로 보충한다.",
+   "links": [
+    {
+     "title": "용선 예비처리 — 탈황·탈인 조건 (NPTEL 강의 11-3)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture11/11_3.html",
+     "source": "NPTEL (인도 공과대학 공개강의)",
+     "verified": "2026-12-27",
+     "why": "최적 탈황 조건 요약"
+    },
+    {
+     "title": "Influence of Solid CaO and Liquid Slag on Hot Metal Desulfurization (2012, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/1/52_1_10/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "액상 슬래그가 탈황을 맡는 이유"
     }
    ]
   }
  ],
  "pitfalls": "이온식에서 Ca²⁺를 남겨 두거나 전하 균형이 안 맞으면 감점. Ls 식 유도 과정(K → 대입 → 정리)을 단계별로 쓰고, 촉진 조건은 식의 각 항과 1:1로 연결해야 한다. → 유사 주제 115회 2-6 답안 참고.",
- "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "황 분배비 온도항·Sosinsky–Sommerville 식 상수는 기억에 의존한 문헌식(예) — 교재 수치 대조 필요."
+ "books": "제강기능장 / 제철제강공학(양훈영)"
 }

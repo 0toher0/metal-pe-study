@@ -1,0 +1,68 @@
+{
+ "id": "139-1-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "성분 금속과 다른 결정구조를 갖고 단단하며 취약하다",
+   "v": "ok",
+   "why": "정의·성질이 본문에 나옴",
+   "url": "https://en.wikipedia.org/wiki/Intermetallic",
+   "src": "Wikipedia — Intermetallic"
+  },
+  {
+   "claim": "규칙 구조 합금은 상온에서 취성 파괴와 낮은 연성이 문제다",
+   "v": "ok",
+   "why": "니켈·철 알루미나이드 논문의 공통 결론",
+   "url": "https://www.osti.gov/servlets/purl/6884155",
+   "src": "Brittle Fracture and Ductility Improvement in Nickel and Iron Aluminides (1990, Oak Ridge National Laboratory)"
+  },
+  {
+   "claim": "CuZn e/a 3/2, Cu5Zn8 21/13",
+   "v": "ok",
+   "why": "논문에 두 값이 그대로 나옴",
+   "url": "https://www.mdpi.com/2073-4352/7/1/9",
+   "src": "The Physics of the Hume-Rothery Electron Concentration Rule (2017, Crystals)"
+  },
+  {
+   "claim": "전자화합물 e/a: CuZn 3/2, Cu5Zn8 21/13, CuZn3 7/4",
+   "v": "ok",
+   "why": "Cu 1개, Zn 2개 가전자로 직접 계산",
+   "calc": "(1+2)/2=3/2, (5×1+8×2)/13=21/13, (1+3×2)/4=7/4"
+  },
+  {
+   "claim": "θ′은 반정합, γ′은 정합 석출상이며 미세 석출로 강화한다",
+   "v": "fix",
+   "was": "θ′·γ′ 모두 '미세·정합 석출'",
+   "why": "θ′은 원판상 반정합상이라 정합으로 묶으면 틀림",
+   "url": "https://www.mdpi.com/1996-1944/15/22/8163",
+   "src": "Effect of Aging Treatment on the Precipitation Behavior of a Novel Al-Cu-Zr Cast Alloy (2022, Materials)"
+  },
+  {
+   "claim": "MgZn2는 크기 인자 화합물인 Laves상이다",
+   "v": "ok",
+   "why": "두 크기의 원자가 AB2로 채워지는 구조로 설명됨",
+   "url": "https://en.wikipedia.org/wiki/Laves_phase",
+   "src": "Wikipedia — Laves phase"
+  },
+  {
+   "claim": "솔더의 Cu6Sn5·Cu3Sn이 자라면 접합부가 약해진다",
+   "v": "ok",
+   "why": "입자가 커지면 접합 건전성이 떨어진다고 나옴",
+   "url": "https://en.wikipedia.org/wiki/Intermetallic",
+   "src": "Wikipedia — Intermetallic"
+  },
+  {
+   "claim": "Fe3C는 넓은 의미의 금속간화합물(침입형 화합물)로 포함한다",
+   "v": "fix",
+   "was": "Fe3C를 설명 없이 금속간화합물 대표 예로 듦",
+   "why": "금속끼리의 화합물은 아니며 정의를 넓힐 때 포함됨",
+   "url": "https://en.wikipedia.org/wiki/Intermetallic",
+   "src": "Wikipedia — Intermetallic"
+  },
+  {
+   "claim": "Mg2Si는 정조성 용융 화합물이다",
+   "v": "open",
+   "why": "열린 자료에서는 융점만 확인됨 — 교재 상태도로 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "106-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "규소는 취련 초기 3~5분에 거의 산화되고 주요 열원이다",
+   "v": "ok",
+   "why": "전로 화학 자료가 첫 3~5분에 0.005% 미만으로 줄고 주 열원이라고 쓴다.",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "용선 Si가 높으면 고철을 더 넣을 수 있다",
+   "v": "ok",
+   "why": "논문이 용선 Si나 온도가 높으면 고철비를 올릴 수 있다고 쓴다.",
+   "url": "https://mdpi.com/2075-4701/12/3/466",
+   "src": "MDPI"
+  },
+  {
+   "claim": "용선 Si 통상 범위는 제철소와 자료에 따라 다르다",
+   "v": "fix",
+   "why": "전로 원료 자료는 0.5~1.5%로 적는다. 근거 없는 좁은 범위를 풀었다.",
+   "was": "통상 약 0.3~0.6% 범위로 관리",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탈규 예비처리로 Si를 0.1~0.2% 수준까지 낮춘다",
+   "v": "fix",
+   "why": "예비처리 자료가 고로 0.2%에서 탈규 후 0.1% 미만까지 낮춘 사례를 든다.",
+   "was": "예비처리 시 그보다 낮춘다(수치 없음)",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "Si 1kg이 타면 SiO2 약 2.1kg, 산소 약 0.8Nm³가 필요하다",
+   "v": "ok",
+   "why": "분자량 비로 계산한 값과 같다.",
+   "calc": "60/28=2.14 kg, 32/28=1.14 kg O2 × 22.4/32 = 0.80 Nm³"
+  },
+  {
+   "claim": "Si 0.1% 증가 시 염기도 3.5를 지키려면 CaO가 약 7.5kg/t 더 든다",
+   "v": "ok",
+   "why": "이산화규소 증가량에 염기도를 곱한 값이다.",
+   "calc": "용선 1t×0.1%=1kg Si → SiO2 2.14kg × 3.5 = 7.5kg CaO"
+  },
+  {
+   "claim": "용선 Si가 낮으면 슬래그가 줄고 철 실수율이 오른다",
+   "v": "ok",
+   "why": "예비처리 자료가 저Si에서 슬래그 감소, 실수율 향상, 빠른 탈인을 든다.",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "용선 Si가 높으면 슬래그가 늘어 슬로핑 위험이 커진다",
+   "v": "ok",
+   "why": "고Si 용선은 슬래그량이 많아 슬로핑하기 쉽다고 설명한다.",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "Si가 낮아도 탈탄이 일찍 시작되어 초기 슬로핑이 날 수 있다",
+   "v": "fix",
+   "why": "슬로핑 자료의 내용을 Si 과소 항목에 보탰다.",
+   "was": "Si 과소: 열 부족·초기 슬래그 형성 지연",
+   "url": "https://www.ispatguru.com/slopping-of-slag-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "초기 산성 슬래그는 산화마그네슘 라이닝을 침식한다",
+   "v": "ok",
+   "why": "산성 슬래그가 염기성 라이닝을 공격한다고 쓴다.",
+   "url": "https://www.ispatguru.com/role-of-slag-in-converter-steelmaking/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "초기 슬래그가 스피팅을 줄이고 고Si가 용선 S 안정과 이어진다",
+   "v": "open",
+   "why": "초기 슬래그의 덮개 효과는 일반적이나, 유리한 점으로서의 교재 서술은 확인하지 못했다."
+  }
+ ]
+}

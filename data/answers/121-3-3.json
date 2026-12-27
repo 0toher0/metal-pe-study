@@ -2,8 +2,8 @@
  "id": "121-3-3",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -33,7 +33,7 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "- **탈탄반응**: 상취 O2로 용선 [C]를 CO로 제거하는 반응으로, 취련 중 초기·중기·말기로 속도가 변한다.\n- **복망간(Mn 융기, Mn hump)**: 취련 초기에 산화되어 감소했던 용강 [Mn]이 **탈탄이 활발한 중기에 슬래그의 MnO가 환원되면서 일시적으로 다시 증가**하고, 말기에 다시 감소하는 현상이다.\n- 두 현상은 슬래그 (FeO)를 매개로 연결되어 있어, Mn 거동은 슬래그 산화도를 읽는 지표가 된다."
+   "body": "- **탈탄반응**: 상취 O2로 용선 [C]를 CO로 제거하는 반응으로, 취련 중 초기·중기·말기로 속도가 변한다.\n- **복망간(Mn 융기, Mn hump)**: 취련 초기에 산화되어 감소했던 용강 [Mn]이 **탈탄이 활발한 중기에 슬래그의 MnO가 환원되면서 일시적으로 다시 증가**하고, 말기에 다시 감소하는 현상이다(정점은 취련 약 2/3 시점이라는 자료가 있으며 조업에 따라 다름).\n- 두 현상은 슬래그 (FeO)를 매개로 연결되어 있어, Mn 거동은 슬래그 산화도를 읽는 지표가 된다."
   },
   {
    "h": "2. 관련 이론",
@@ -41,11 +41,11 @@
   },
   {
    "h": "3. 본론 ① 탈탄반응",
-   "body": "```\n 탈탄속도 −d[C]/dt\n   │          ┌──────────────────┐\n   │         ╱  Ⅱ 중기: 최대·일정   ╲\n   │        ╱   (산소공급 율속)       ╲   Ⅲ 말기\n   │       ╱                         ╲  (C 물질이동 율속)\n   │  Ⅰ   ╱ Si·Mn 우선 산화,             ╲\n   │ 초기 ╱  온도 상승 중                   ╲____\n   └────┴───────────────────────┴──────────────→ 취련 시간\n                               ↑ 임계 [C](약 0.3~0.5%)\n```\n\n- Ⅰ 초기: −d[C]/dt = k1·t  (시간에 따라 증가)\n- Ⅱ 중기: −d[C]/dt = k2 ≈ 일정 (k2 ∝ 송산 속도 F_O2)\n- Ⅲ 말기: −d[C]/dt = k3·([%C] − [%C]e)  (1차 반응형, [C] 감소에 비례해 감속)\n- 반응 위치: 화점(직접 산화), 에멀전 중 금속액적·슬래그/메탈 계면((FeO)에 의한 탈탄), 저취 기포 표면"
+   "body": "```\n 탈탄속도 −d[C]/dt\n   │          ┌──────────────────┐\n   │         ╱  Ⅱ 중기: 최대·일정   ╲\n   │        ╱   (산소공급 율속)       ╲   Ⅲ 말기\n   │       ╱                         ╲  (C 물질이동 율속)\n   │  Ⅰ   ╱ Si·Mn 우선 산화,             ╲\n   │ 초기 ╱  온도 상승 중                   ╲____\n   └────┴───────────────────────┴──────────────→ 취련 시간\n                               ↑ 임계 [C](약 0.2~0.6%)\n```\n\n- Ⅰ 초기: −d[C]/dt = k1·t  (시간에 따라 증가)\n- Ⅱ 중기: −d[C]/dt = k2 ≈ 일정 (k2 ∝ 송산 속도 F_O2)\n- Ⅲ 말기: −d[C]/dt = k3·([%C] − [%C]e)  (1차 반응형, [C] 감소에 비례해 감속)\n- 반응 위치: 화점(직접 산화), 에멀전 중 금속액적·슬래그/메탈 계면((FeO)에 의한 탈탄), 저취 기포 표면"
   },
   {
    "h": "3-2. 본론 ② Mn 융기 기구",
-   "body": "```\n 농도\n  │[C]━━━━━━━━━━━━━━━━━╲\n  │                      ╲━━━━━━╲___\n  │ [Mn] ╲            ___           ╲___\n  │       ╲_______ __╱   ╲_____         ← 중기 Mn 융기(hump)\n  │ (FeO) ‾‾‾╲___________╱‾‾‾‾‾‾‾‾‾‾  ← 중기 저하, 말기 상승\n  └──────────┬───────────┬──────────→ 취련 시간\n          초기        중기        말기\n```\n\n| 단계 | (FeO)·온도 | Mn 거동 | 기구 |\n|---|---|---|---|\n| 초기 | (FeO) 높음, 저온 | [Mn] 급감 | Si와 함께 우선 산화, 저온이라 MnO 안정 |\n| 중기 | 탈탄이 (FeO) 소비 → (FeO) 저하, 승온 | **[Mn] 재상승(융기)** | (MnO) + [C] → [Mn] + CO, 평형 이동 |\n| 말기 | 탈탄 둔화 → (FeO) 급증 | [Mn] 재감소 | 잉여 산소로 Mn 재산화 |\n\n- 융기의 크기는 중기 (FeO) 저하 정도에 비례 → **Mn 융기가 크다 = 슬래그가 과도하게 환원(건조)되었다**는 신호\n- 유사하게 중기에는 P도 슬래그에서 일부 복귀(복인)할 수 있다."
+   "body": "```\n 농도\n  │[C]━━━━━━━━━━━━━━━━━╲\n  │                      ╲━━━━━━╲___\n  │ [Mn] ╲            ___           ╲___\n  │       ╲_______ __╱   ╲_____         ← 중기 Mn 융기(hump)\n  │ (FeO) ‾‾‾╲___________╱‾‾‾‾‾‾‾‾‾‾  ← 중기 저하, 말기 상승\n  └──────────┬───────────┬──────────→ 취련 시간\n          초기        중기        말기\n```\n\n| 단계 | (FeO)·온도 | Mn 거동 | 기구 |\n|---|---|---|---|\n| 초기 | (FeO) 높음, 저온 | [Mn] 급감 | Si와 함께 우선 산화, 저온이라 MnO 안정 |\n| 중기 | 탈탄이 (FeO) 소비 → (FeO) 저하, 승온 | **[Mn] 재상승(융기)** | (MnO) + [C] → [Mn] + CO, 평형 이동 |\n| 말기 | 탈탄 둔화 → (FeO) 급증 | [Mn] 재감소 | 잉여 산소로 Mn 재산화 |\n\n- 융기의 크기는 중기 (FeO) 저하 정도에 비례 → **Mn 융기가 크다 = 슬래그가 과도하게 환원(건조)되었다**는 신호\n- 반대로 광석 등을 넣어 (FeO)를 보충하면 융기는 작아진다.\n- 같은 조건((FeO)↓·승온)에서는 탈인에도 불리해 P가 일부 복귀(복인)할 수 있다."
   },
   {
    "h": "4. 문제점 및 대책",
@@ -66,30 +66,121 @@
  ],
  "theories": [
   {
-   "name": "산화물 안정성과 Mn·C 산화",
-   "summary": "MnO·FeO·CO의 생성 자유에너지 — 온도에 따른 산화 우선순위.",
+   "name": "탈탄 반응식과 C–O 평형",
+   "summary": "탄소 산화는 생성물이 CO 기체인 유일한 주요 제강 반응이다. 묽은 용액에서 [%C]·[%O]는 온도와 P_CO로 정해지며, P_CO가 낮으면 같은 [C]에서 평형 [O]도 낮아진다.",
    "links": [
     {
-     "title": "Wikipedia — Ellingham diagram",
-     "url": "https://en.wikipedia.org/wiki/Ellingham_diagram",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Steelmaking Lecture 7: Oxidation of Carbon (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_4.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "탄소 산화 반응식과 P_CO의 영향"
+    },
+    {
+     "title": "Steelmaking Lecture 7: C–O 평형 계산표 (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_5.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "1,600℃에서 [C]별 평형 [O] 계산표"
     }
    ]
   },
   {
-   "name": "전로 취련 성분 변화",
-   "summary": "상취 전로의 취련 중 성분·슬래그 거동.",
+   "name": "Mn의 산화와 환원 평형",
+   "summary": "Mn의 산화는 발열 반응이라 저온과 높은 (FeO)에서 잘 일어난다. 반대로 온도가 오르고 (FeO)가 줄면 슬래그의 MnO가 환원되어 용강 [Mn]이 다시 올라간다.",
    "links": [
     {
-     "title": "Wikipedia — Basic oxygen steelmaking",
-     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Steelmaking Lecture 7: Oxidation of Manganese (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_2.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "Mn 산화 반응식과 저온·고FeO 조건"
+    },
+    {
+     "title": "Steelmaking Lecture 7: Reduction of Mn in slag (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_3.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "MnO 환원 조건 — 낮은 FeO와 높은 온도"
+    },
+    {
+     "title": "Steelmaking Lecture 12: Composition and temperature during the blow (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_3.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "취련 중 Mn이 다시 오르는 이유"
+    }
+   ]
+  },
+  {
+   "name": "Mn 복귀의 시점과 제어",
+   "summary": "온도 상승으로 슬래그의 Mn이 용강으로 돌아와 정점을 만든 뒤 종점으로 가며 다시 줄어든다. 초기 취련 조건을 바꾸면 정점의 시점과 종점 Mn이 달라진다.",
+   "links": [
+    {
+     "title": "US3661560A Manganese control in basic steelmaking process (특허 전문)",
+     "url": "https://patents.google.com/patent/US3661560A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "복귀 정점이 취련 약 2/3 시점이라는 설명"
+    },
+    {
+     "title": "Industrial test of smelting reduction for manganese ore in converter 초록",
+     "url": "https://agris.fao.org/search/en/providers/122436/records/690ca19964e79225843f8310",
+     "source": "FAO AGRIS",
+     "verified": "2026-12-27",
+     "why": "200 t 전로에서 Mn 광석 투입과 회수율"
+    }
+   ]
+  },
+  {
+   "name": "취련 3단계와 임계 탄소",
+   "summary": "초기는 Si·Mn 산화가 산소를 먼저 써서 탈탄이 점차 빨라지고, 중기는 산소 공급이 속도를 정해 최대로 일정하다. 임계 탄소 아래에서는 용강 속 탄소가 계면까지 오는 속도가 지배해 탄소 농도에 비례해 느려진다.",
+   "links": [
+    {
+     "title": "Continuous Prediction Model of Carbon Content in 120 t Converter Blowing Process (2022, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/12/1/151",
+     "source": "MDPI Metals",
+     "verified": "2026-12-27",
+     "why": "3단계 속도식 (12)~(14)와 임계 탄소 0.2~0.6%"
+    },
+    {
+     "title": "Steelmaking Lecture 12: Concept of bottom stirring (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_5.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "탈탄속도 곡선과 초기·말기 교반 부족"
+    }
+   ]
+  },
+  {
+   "name": "저취 교반과 임계 탄소",
+   "summary": "바닥에서 가스를 불어 교반하면 물질이동 능력이 커져 더 낮은 탄소까지 산소 공급 율속이 유지된다. 그만큼 말기의 철 산화가 줄어든다.",
+   "links": [
+    {
+     "title": "Effect of Top and Bottom Blowing Conditions on Metallurgical Characteristics in Converter (2000, 철과강)",
+     "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/86/10/86_10_654/_article",
+     "source": "J-STAGE 일본철강협회",
+     "verified": "2026-12-27",
+     "why": "교반력이 커지면 임계 탄소가 낮아진다는 시험 결과"
+    },
+    {
+     "title": "Influence of Bath Agitation Intensity on Metallurgical Characteristics in Top and Bottom Blown Converter (1982, 철과강)",
+     "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/68/14/68_14_1946/_article",
+     "source": "J-STAGE 일본철강협회",
+     "verified": "2026-12-27",
+     "why": "상저취 전로의 산화철·산소 저하"
+    },
+    {
+     "title": "US5584909A Controlled foamy slag process (특허 전문)",
+     "url": "https://patents.google.com/patent/US5584909A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "랜스 높이와 슬래그 FeO의 관계"
     }
    ]
   }
  ],
  "pitfalls": "Mn 융기를 '중기 (FeO) 저하 + 승온 → MnO 환원'으로 반응식과 함께 설명해야 한다. 성분 추이 그림(C·Mn·FeO)을 한 장에 그리면 탈탄과의 연결이 한눈에 보인다.",
- "books": "제강기능장 / 제철제강공학(양훈영)"
+ "books": "제강기능장 / 제철제강공학(양훈영)",
+ "review_notes": "중기 복인과 Mn 융기의 동시 발생, 융기 크기와 dry slag의 직접 관계는 교재로 대조 필요."
 }

@@ -1,0 +1,61 @@
+{
+ "id": "121-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "통기 지수 = (Q/A)×(h/ΔP)^0.6, 지수 0.6은 Voice의 실험값",
+   "v": "ok",
+   "why": "같은 형태의 식 P=(F/A)(h/s)^0.6이 Voice 값으로 제시됨",
+   "url": "https://publications.polymtl.ca/57964/1/1991_Choudhury.pdf",
+   "src": "몬트리올 공대 학위논문 (1991)"
+  },
+  {
+   "claim": "지수의 실측 범위는 약 0.55~0.65",
+   "v": "ok",
+   "why": "경험 지수 n이 0.55~0.65로 변한다고 나옴",
+   "url": "https://eprints.nmlindia.org/5910/1/132-149.PDF",
+   "src": "CSIR-NML"
+  },
+  {
+   "claim": "조립 적정 수분은 통상 약 6~8%, 과다하면 통기도 저하",
+   "v": "ok",
+   "why": "6~8%가 보통이고 과잉 수분은 해롭다고 설명",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "생석회는 소화해 Ca(OH)2가 되어 결합제로 작용한다",
+   "v": "ok",
+   "why": "수화물이 점성이 커 미분 부착과 의사입자 강도를 높인다고 나옴",
+   "url": "https://www.mdpi.com/2075-163X/16/6/630",
+   "src": "Minerals, MDPI (2026)",
+   "calc": "CaO+H2O=Ca(OH)2: 양변 Ca1 O2 H2"
+  },
+  {
+   "claim": "생석회 소화열이 혼합원료 온도를 올려 수분 응축을 줄인다(보강)",
+   "v": "ok",
+   "why": "온도 상승으로 응축이 준다고 명시",
+   "url": "https://www.mdpi.com/2075-163X/16/6/630",
+   "src": "Minerals, MDPI (2026)"
+  },
+  {
+   "claim": "소결 완료대는 저항이 작다",
+   "v": "ok",
+   "why": "다공질 구조라 저항이 크지 않다고 설명",
+   "url": "https://publications.polymtl.ca/57964/1/1991_Choudhury.pdf",
+   "src": "몬트리올 공대 학위논문 (1991)"
+  },
+  {
+   "claim": "편석 장입으로 상층의 코크스 양을 늘린다",
+   "v": "ok",
+   "why": "상층 코크스 증가가 필요하고 편석 장입으로 가능하다고 나옴",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "통기도가 지나치면 고온 유지 시간이 짧아 강도·수율이 떨어진다",
+   "v": "open",
+   "why": "원리상 타당하나 정량 근거를 본문에서 확인하지 못함"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "136-1-12",
  "type": "compare",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -25,7 +25,7 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "- **건식제련(pyrometallurgy)**: 원료를 고온(통상 수백~1,600℃ 이상)으로 가열하여 배소·용련·정련 등 **고온 화학반응**으로 금속을 분리·회수하는 방법.\n- **습식제련(hydrometallurgy)**: 원료를 산·알칼리·시안 등 **수용액으로 침출**한 뒤 정제하고, 전해채취·치환·환원으로 금속을 회수하는 방법.\n- 원료 품위·광물 형태·규모·환경 제약에 따라 선택하며, 실제로는 두 방법을 조합하는 경우가 많다."
+   "body": "- **건식제련(pyrometallurgy)**: 원료를 고온(약 300~2,000℃)으로 가열하여 배소·용련·정련 등 **고온 화학반응**으로 금속을 분리·회수하는 방법.\n- **습식제련(hydrometallurgy)**: 원료를 산·알칼리·시안 등 **수용액으로 침출**한 뒤 정제하고, 전해채취·치환·환원으로 금속을 회수하는 방법.\n- 원료 품위·광물 형태·규모·환경 제약에 따라 선택하며, 실제로는 두 방법을 조합하는 경우가 많다."
   },
   {
    "h": "2. 원리",
@@ -33,7 +33,7 @@
   },
   {
    "h": "3. 차이점",
-   "body": "| 항목 | 건식제련 | 습식제련 |\n|---|---|---|\n| 반응 온도·상 | 고온, 용융체(슬래그·매트)·기상 | 상온~약 250℃(가압침출), 수용액 |\n| 적합 원료 | 고품위 정광, 황화광(자열 가능) | 저품위·복합광, 산화광, 잔재 |\n| 반응 속도·규모 | 빠름, 대용량 연속 처리 | 느림, 침출·고액분리 시간 필요 |\n| 에너지 | 열에너지 다량(황화물은 반응열 이용) | 열은 적으나 전해 전력·시약 소비 |\n| 선택성·순도 | 낮음 → 추가 정련 필요 | 높음(SX·IX로 고순도 가능) |\n| 환경 부하 | SO2·분진·CO2, 슬래그 | 폐액·침출 잔재(중금속), 시약 관리 |\n| 대표 금속 | Fe, Cu, Pb, Ni(매트), 합금철 | Zn(RLE), Al(Bayer 공정의 알루미나), Au(시안화), U, Cu(SX-EW) |"
+   "body": "| 항목 | 건식제련 | 습식제련 |\n|---|---|---|\n| 반응 온도·상 | 고온, 용융체(슬래그·매트)·기상 | 상온~약 270℃(고온은 가압침출), 수용액 |\n| 적합 원료 | 고품위 정광, 황화광(자열 가능) | 저품위·복합광, 산화광, 잔재 |\n| 반응 속도·규모 | 빠름(분 단위), 대용량 연속 처리에 유리 | 느림(시간~년 단위), 소규모도 가능 |\n| 에너지 | 열에너지 다량(황화물은 반응열 이용) | 열은 적으나 전해 전력·시약 소비 |\n| 선택성·순도 | 낮음 → 추가 정련 필요(귀금속 포집은 유리) | 높음(SX·IX로 고순도 가능) |\n| 환경 부하 | SO2·분진·CO2, 슬래그 | 폐액·침출 잔재(중금속), 시약 관리 |\n| 대표 금속 | Fe, Cu, Pb, Ni(매트), 합금철 | Zn(RLE), Al(Bayer 공정의 알루미나), Au(시안화), U, Cu(SX-EW) |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -51,43 +51,67 @@
  ],
  "theories": [
   {
-   "name": "건식제련",
-   "summary": "배소·용련·정련 등 고온 제련 단위공정의 개요.",
+   "name": "건식·습식 비교",
+   "summary": "건식은 고온에서 빠르게 반응시키며 고품위 정광과 대규모에 맞는다. 습식은 물속 화학이라 느리지만 저품위·복합·재활용 원료에 유연하다. 온도, 속도, 부산물, 오염 형태를 짝지어 비교한다.",
    "links": [
     {
-     "title": "위키백과: Pyrometallurgy",
+     "title": "Basics of Extractive Metallurgy Processes — Aqueous Pathways",
+     "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/basics-of-extractive-metallurgy-processes/",
+     "source": "BCcampus 공개 교재",
+     "verified": "2026-12-27",
+     "why": "표 6.1 건식·습식 비교: 속도, 품위, 온도, 부산물, 환경, 규모"
+    }
+   ]
+  },
+  {
+   "name": "건식제련",
+   "summary": "하소·배소·용련·정련으로 나뉘고 연소열이나 전기로 온도를 유지한다. 원료의 반응열만으로 유지되면 자열이라 부른다.",
+   "links": [
+    {
+     "title": "Pyrometallurgy",
      "url": "https://en.wikipedia.org/wiki/Pyrometallurgy",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "하소·배소·용련·정련 분류, 자열(autogenous)과 부분배소의 정의"
+    },
+    {
+     "title": "Environmental Code of Practice for Base Metals Smelters and Refineries — Ch. 3",
+     "url": "https://www.canada.ca/en/environment-climate-change/services/canadian-environmental-protection-act-registry/publications/code-practice-base-metals-smelters/chapter-3.html",
+     "source": "캐나다 정부",
+     "verified": "2026-12-27",
+     "why": "자용제련의 에너지 이점, SO2·분진·중금속, 양극 슬라임, 침출 잔재 문제"
     }
    ]
   },
   {
-   "name": "습식제련",
-   "summary": "침출 → 정제(SX·IX) → 회수(전해·치환)의 단위공정.",
+   "name": "습식제련과 복합 공정",
+   "summary": "침출, 용액 정제·농축, 금속 회수의 세 단계로 이뤄진다. 아연은 배소(건식) 뒤 침출·전해(습식)를 잇는 대표적 복합 공정이다.",
    "links": [
     {
-     "title": "위키백과: Hydrometallurgy",
+     "title": "Hydrometallurgy",
      "url": "https://en.wikipedia.org/wiki/Hydrometallurgy",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "동 제련 사례",
-   "summary": "건식(매트 제련·전로)과 습식(SX-EW)이 공존하는 동 제련의 공정 비교.",
-   "links": [
+     "verified": "2026-12-27",
+     "why": "침출 → 용액 정제·농축 → 금속 회수의 세 단계와 침출 방식"
+    },
     {
-     "title": "Wikipedia — Copper extraction",
+     "title": "Zinc smelting",
+     "url": "https://en.wikipedia.org/wiki/Zinc_smelting",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "다단·부유·유동배소로의 온도와 연료 필요 여부, 아연 페라이트, 침출·전해 흐름"
+    },
+    {
+     "title": "Copper extraction",
      "url": "https://en.wikipedia.org/wiki/Copper_extraction",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "동 정광의 배소·용련·전해정련(양극 슬라임)과 산화광 침출-SX-EW"
     }
    ]
   }
  ],
  "pitfalls": "비교표만 쓰고 반응식·공정 흐름을 빠뜨리면 1교시 변별이 약하다. 건식의 장점 3·단점 2를 묻는 변형 → 124-1-13 답안 참고.",
  "books": "비철금속 고온제련 원리",
- "review_notes": "습식 가압침출 온도 범위(약 250℃ 이하)와 대표 금속 분류는 교재(비철금속 제련 총론)와 대조할 것."
+ "review_notes": "습식 비중이 커지는 추세라는 서술은 통계로 확인하지 못했으므로 교재·최신 자료와 대조할 것."
 }

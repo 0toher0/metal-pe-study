@@ -2,8 +2,8 @@
  "id": "109-1-1",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-15",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 원리",
-   "body": "- 시효 반응: α-Mg(과포화) → α-Mg + 석출상 (예: Mg-Al계 β-Mg17Al12)\n- 조건: 고용한도의 온도 의존성이 클 것, 석출상이 미세·균일하게 분포할 것\n- Mg-Al계: 공정온도(약 437℃)에서 Al 최대 고용도 약 12% → 상온 부근 약 2% 수준으로 감소\n\n```\n 온도\n  ↑   L\n  │      ╲\n  │  α-Mg  ╲____ 공정(약 437℃)\n  │    ╲  고용한도선\n  │     ╲    α + β(Mg17Al12)\n  │      ╲\n  └──────────────────→ Al(wt%)\n  Mg      용체화 → 급랭 → 시효 시 β 석출\n```"
+   "body": "- 시효 반응: α-Mg(과포화) → α-Mg + 석출상 (예: Mg-Al계 β-Mg17Al12)\n- 조건: 고용한도의 온도 의존성이 클 것, 석출상이 미세·균일하게 분포할 것\n- Mg-Al계: 공정온도(약 437℃)에서 Al 최대 고용도 약 12.7 wt% → 상온 부근 약 2% 수준으로 감소\n\n```\n 온도\n  ↑   L\n  │      ╲\n  │  α-Mg  ╲____ 공정(약 437℃)\n  │    ╲  고용한도선\n  │     ╲    α + β(Mg17Al12)\n  │      ╲\n  └──────────────────→ Al(wt%)\n  Mg      용체화 → 급랭 → 시효 시 β 석출\n```"
   },
   {
    "h": "3. 석출경화 합금원소 4종",
-   "body": "| 원소 | 석출상(예) | 대표 합금(ASTM 기호) | 특징 |\n|---|---|---|---|\n| ① Al | β-Mg17Al12 | AZ91, AM60 | 가장 보편적, 주조성 향상, 연속·불연속 석출로 시효 효과 중간, 고온(약 120℃ 이상) 크리프 약함 |\n| ② Zn | Mg-Zn계(MgZn2형 등) | ZK60(Zr 미세화 병용), AZ계 | 강도·시효경화 향상, 단독으로는 주조 균열 경향 |\n| ③ 희토류(RE: Y·Nd·Gd 등) | Mg-RE 금속간화합물 | WE43(Y-Nd), Mg-Gd-Y계 | 고온 안정 석출물 → 내열·내크리프 우수, 고가 |\n| ④ Ag | Mg-Ag-RE계 석출상 | QE22 | RE와 함께 시효 응답 크게 향상, 고온 강도 |\n\n- 참고: Th(HK31 등)도 내열 석출경화 원소였으나 방사성 때문에 현재는 RE로 대체\n- 합금 기호: A=Al, Z=Zn, E=RE, W=Y, Q=Ag, K=Zr, M=Mn"
+   "body": "| 원소 | 석출상(예) | 대표 합금(ASTM 기호) | 특징 |\n|---|---|---|---|\n| ① Al | β-Mg17Al12 | AZ91, AZ80 | 가장 보편적, 주조성 향상, 연속·불연속 석출로 시효 효과 중간, 고온(약 120℃ 이상) 크리프 약함 |\n| ② Zn | β′계(MgZn2·Mg4Zn7형) | ZK60(Zr 미세화 병용), AZ계 | 강도·시효경화 향상, 단독으로는 주조 균열 경향 |\n| ③ 희토류(RE: Y·Nd·Gd 등) | Mg-RE 금속간화합물 | WE43(Y-Nd), Mg-Gd-Y계 | 고온 안정 석출물 → 내열·내크리프 우수, 고가 |\n| ④ Ag | Mg-Ag-RE계 석출상 | QE22 | 고용도가 472℃ 약 15 wt% → 200℃ 거의 0으로 급감, RE와 함께 시효 응답 크게 향상 |\n\n- 참고: Th(HK31 등)도 내열 석출경화 원소였으나 방사성 때문에 현재는 RE로 대체\n- 합금 기호: A=Al, Z=Zn, E=RE, W=Y, Q=Ag, K=Zr, M=Mn"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -51,30 +51,65 @@
  "theories": [
   {
    "name": "석출경화 원리",
-   "summary": "용체화 → 급랭 → 시효로 미세 석출물을 만들어 전위 이동을 방해하는 강화 기구.",
+   "summary": "고온에서 용질을 녹이고 급랭한 뒤 시효하면 미세 석출물이 전위를 막는다. 고용도가 온도에 따라 크게 줄어야 성립한다.",
    "links": [
     {
      "title": "Wikipedia — Precipitation hardening",
      "url": "https://en.wikipedia.org/wiki/Precipitation_hardening",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "고용도의 온도 변화를 이용한 석출 강화의 원리"
+    }
+   ]
+  },
+  {
+   "name": "Mg-Al·Mg-Zn·Mg-RE계 석출",
+   "summary": "계마다 석출상의 종류와 놓이는 면이 다르다. Mg-Al은 밑면에 놓인 판상 Mg17Al12, Mg-Zn은 c축 막대상, Mg-RE는 기둥면 판상이라 강화 효과가 다르다.",
+   "links": [
+    {
+     "title": "Regulating Precipitates by Simple Cold Deformations to Strengthen Mg Alloys: A Review (2019, Materials)",
+     "url": "https://www.mdpi.com/1996-1944/12/16/2507",
+     "source": "MDPI (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "Al·Zn·RE계 석출상의 모양과 대표 합금(AZ91·AZ80·WE43)"
+    },
+    {
+     "title": "Crystal Structure and Stability of Phases in Mg-Zn Alloys: A Comprehensive First-Principles Study (NSF 공개본)",
+     "url": "https://par.nsf.gov/servlets/purl/10391488",
+     "source": "NSF Public Access Repository",
+     "verified": "2026-12-27",
+     "why": "Zn 최대 고용도(340℃, 2.4 at%)와 MgZn2·Mg4Zn7 석출상"
+    }
+   ]
+  },
+  {
+   "name": "Ag 첨가와 QE22",
+   "summary": "Ag는 고온에서 많이 녹고 저온에서 거의 녹지 않으며, Mg-Nd계의 시효 응답을 크게 높여 QE22 합금으로 이어졌다.",
+   "links": [
+    {
+     "title": "Microstructures and Mechanical Properties of Precipitation-Hardenable Magnesium–Silver–Calcium Alloy Sheets (2020, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/10/12/1632/htm",
+     "source": "MDPI (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "QE22(Mg-2.5Ag-2Nd-0.7Zr) 개발 배경과 Ag 고용도"
     }
    ]
   },
   {
    "name": "Mg 합금 계열과 기호",
-   "summary": "ASTM 기호 체계, AZ·ZK·WE·QE 등 계열별 특성.",
+   "summary": "ASTM 기호는 주 합금원소 두 글자와 함량으로 되어 있다. A는 Al, Z는 Zn, E는 희토류, W는 Y, Q는 Ag, K는 Zr이다.",
    "links": [
     {
      "title": "Wikipedia — Magnesium alloy",
      "url": "https://en.wikipedia.org/wiki/Magnesium_alloy",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "합금 기호표와 WE43·QE22·HK31 등 합금 목록"
     }
    ]
   }
  ],
- "pitfalls": "Zr·Mn을 석출경화 원소로 쓰면 감점 — 미세화·불순물 제어 원소다. Mg 용해 유의점 → 103-1-5, Al 시효경화 → 97-1-5 답안 참고.",
- "review_notes": "Mg-Al 공정온도·최대 고용도 수치와 Zn·RE·Ag계 석출상 명칭을 교재로 확인할 것.",
- "books": "실전 금속재료 기술사"
+ "pitfalls": "Zr·Mn을 네 원소에 넣으면 감점 — 주 역할이 미세화·불순물 제어인 원소다. Mg 용해 유의점 → 103-1-5, Al 시효경화 → 97-1-5 답안 참고.",
+ "books": "실전 금속재료 기술사",
+ "review_notes": "Mg-Al계의 사용 한계 온도(약 120℃)와 AM60의 열처리 여부를 교재로 확인할 것."
 }

@@ -2,8 +2,8 @@
  "id": "136-1-13",
  "type": "cause",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -33,7 +33,7 @@
   },
   {
    "h": "3. 주요 문제점과 대책",
-   "body": "| 문제점 | 주요 원인 | 대책 |\n|---|---|---|\n| 걸림(hanging)·슬립 | 통기 악화(분 발생·융착대 비대), 벽마찰 | 원료 입도·강도 관리, 장입분포 조정, 송풍량 일시 감소 |\n| 취발(channeling) | 국부 가스 관통류, 장입분포 불균일 | 장입 패턴 조정, 통기 균일화 |\n| 노상 냉각(냉입) | 노열 부족, 출선 불량, 냉각수 누수 | 환원재비 증가, 풍구 누수 점검, 출선 관리 |\n| 풍구 손상 | 용선 접촉, 미분탄 마모, 냉각 불량 | 풍구 냉각수 관리, 미분탄 취입 위치·속도 조정 |\n| 부착물(scaffold) | 알칼리·Zn 순환, 노벽부 저온 | 원료 알칼리·Zn 부하 관리, 주변류 일시 강화 |\n| 노열·[Si] 변동 | 원료·코크스 품질 편차 | 품질 안정화, 노황 예측 모델로 선제 조정 |\n| CO2 다량 배출 | 탄소 환원재(코크스·미분탄) 의존 | 환원재비 저감, 수소계 가스 취입, 고로가스 순환 |\n| 원료 사전처리 부담 | 코크스로·소결 필요(환경 부하) | 펠렛·성형코크스, 집진·배가스 처리 강화 |"
+   "body": "| 문제점 | 주요 원인 | 대책 |\n|---|---|---|\n| 걸림(hanging)·슬립 | 통기 악화(분 발생·융착대 비대·알칼리 응축), 벽마찰 | 원료 입도·강도 관리, 장입분포 조정, 송풍량·풍온 일시 감소 |\n| 취발(channeling) | 국부 가스 관통류, 장입분포 불균일 | 장입 패턴 조정, 통기 균일화 |\n| 노상 냉각(냉입) | 노열 부족, 큰 슬립(미예열 장입물 낙하), 냉각수 누수 | 환원재비 증가, 풍구 누수 점검, 출선 관리 |\n| 풍구 손상 | 용선 접촉, 미분탄 마모, 냉각 불량 | 풍구 냉각수 관리, 미분탄 취입 위치·속도 조정 |\n| 부착물(scaffold) | 알칼리·Zn 순환, 노벽부 저온 | 원료 알칼리·Zn 부하 관리, 주변류 일시 강화 |\n| 노열·[Si] 변동 | 원료·코크스 품질 편차 | 품질 안정화, 노황 예측 모델로 선제 조정 |\n| CO2 다량 배출 | 탄소 환원재(코크스·미분탄) 의존(고로–전로 강 1톤당 CO2 약 2톤) | 환원재비 저감, 수소계 가스 취입, 고로가스 순환 |\n| 원료 사전처리 부담 | 코크스로·소결 필요(환경 부하) | 펠렛·성형코크스, 집진·배가스 처리 강화 |"
   },
   {
    "h": "4. 개선 방향·결론",
@@ -50,9 +50,22 @@
  ],
  "theories": [
   {
-   "name": "고로 공정",
-   "summary": "고로 구조·반응·조업 변수 전반.",
+   "name": "고로 이상조업",
+   "summary": "걸림은 통기 저하로 장입물이 멈춘 상태, 슬립은 그것이 무너지는 현상이다. 슬립으로 예열되지 않은 장입물이 떨어지면 노가 식고, 가스가 한 곳으로 뚫리면 취발이 된다.",
    "links": [
+    {
+     "title": "Blast Furnace Irregularities during Operation (IspatGuru)",
+     "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "걸림·슬립·취발·부착물·노상 냉각의 원인과 조치"
+    },
+    {
+     "title": "Studies on Hanging in a Blast Furnace (1964, Tetsu-to-Hagané Overseas)",
+     "url": "https://www.jstage.jst.go.jp/article/isijintoverseas/4/1/4_26/_pdf",
+     "source": "ISIJ (J-STAGE)",
+     "verified": "2026-10-03"
+    },
     {
      "title": "위키백과: Blast furnace",
      "url": "https://en.wikipedia.org/wiki/Blast_furnace",
@@ -62,21 +75,36 @@
    ]
   },
   {
-   "name": "걸림(행잉) 연구",
-   "summary": "고로 행잉의 원인 분석과 진단 모델.",
+   "name": "부착물과 알칼리 순환",
+   "summary": "분이 벽 쪽에 몰리고 가스 흐름이 약하면 부착물이 자란다. 알칼리는 노내를 순환하므로 투입량을 제한하고 슬래그로 빼낸다.",
    "links": [
     {
-     "title": "Studies on Hanging in a Blast Furnace (1964, Tetsu-to-Hagané Overseas)",
-     "url": "https://www.jstage.jst.go.jp/article/isijintoverseas/4/1/4_26/_pdf",
-     "source": "ISIJ (J-STAGE)",
-     "verified": "2026-10-03"
+     "title": "Formation of Scaffold in Blast Furnace Shaft (IspatGuru)",
+     "url": "https://www.ispatguru.com/formation-of-scaffold-in-blast-furnace-shaft/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "노벽 부착물의 생성 조건"
+    },
+    {
+     "title": "Effect of Alkalis on Ironmaking Process in a Blast Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/effect-of-alkalis-on-ironmaking-process-in-a-blast-furnace/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "알칼리 순환, 투입 부하와 슬래그 배출"
     }
    ]
   },
   {
-   "name": "노상 상태 지표",
-   "summary": "노상 냉각·출선 이상을 판단하는 노상 내부 상태 지표.",
+   "name": "노상 상태와 출선",
+   "summary": "노상의 통액성이 나빠지면 용선과 슬래그가 쌓여 풍압과 강하가 흔들린다. 노상 지표로 상태를 미리 감시한다.",
    "links": [
+    {
+     "title": "Importance of Hearth, Dead man and Tapping in Blast Furnace Operation (IspatGuru)",
+     "url": "https://www.ispatguru.com/importance-of-hearth-dead-man-and-tapping-in-blast-furnace-operation/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "노심·출선 불량이 노황에 주는 영향"
+    },
     {
      "title": "Indicators of the Internal State of the Blast Furnace Hearth. (2002, ISIJ International)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/42/5/42_5_504/_pdf",
@@ -84,8 +112,29 @@
      "verified": "2026-10-03"
     }
    ]
+  },
+  {
+   "name": "CO2 한계와 수소 취입",
+   "summary": "용선 기반 제강은 탄소 환원재를 쓰므로 CO2 배출이 구조적으로 많다. 수소 취입은 탄소 일부를 대체하지만 코크스의 통기 역할까지 없앨 수는 없다.",
+   "links": [
+    {
+     "title": "Effect of H2 on Blast Furnace Ironmaking: A Review (2022, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/12/11/1864",
+     "source": "MDPI Metals (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "수소가 고로 조업에 주는 영향 종합"
+    },
+    {
+     "title": "Green LD (BOF) Steelmaking—Reduced CO2 Emissions via Increased Scrap Rate (2022, Metals)",
+     "url": "https://mdpi.com/2075-4701/12/3/466",
+     "source": "MDPI Metals (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "용선 기반 강의 CO2 배출량 수준"
+    }
+   ]
   }
  ],
  "pitfalls": "문제 범위가 넓으므로 '이상조업'과 '구조적 한계(CO2)'로 나눠 표로 정리할 것. 고로공정 문제점 25점 → 109-3-6, 걸림·슬립 → 115-2-3, 노상 냉각 → 112-1-5 답안 참고.",
- "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)"
+ "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
+ "review_notes": "'취발'이 교재에서 편류(channeling)와 같은 뜻인지, 별도의 분출 현상(blow-through)을 가리키는지 확인할 것."
 }

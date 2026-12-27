@@ -1,0 +1,56 @@
+{
+ "id": "121-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "현행 주류는 탈S 선행 후 전로형 탈P, 탈Si→탈P→탈S는 종래 방식",
+   "v": "fix",
+   "was": "탈Si→탈P→제재→탈S(KR) 흐름만 제시",
+   "why": "탈S·탈P 조건 상반으로 탈S를 앞으로 분리한 경과를 서술",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "인젝션 탈P 전 [Si] 약 0.15% 이하",
+   "v": "ok",
+   "why": "효과적 탈P의 전제로 같은 값을 제시",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탈S 약제는 CaO·CaC2·Mg, 소다회도 가능하나 흄·슬래그 처리 문제",
+   "v": "ok",
+   "why": "소다회의 흄·폐기 문제와 카바이드·Mg의 높은 능력을 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture11/11_4.html",
+   "src": "NPTEL (인도 공과대학 공개강의)"
+  },
+  {
+   "claim": "KR·인젝션으로 [S] 0.005% 이하 도달 가능",
+   "v": "ok",
+   "why": "두 방법 모두 0.001% 미만까지 보고",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "형석 없는 전로형 탈P로 전환",
+   "v": "ok",
+   "why": "2000년대 불소 규제에 대응한 무형석 탈인을 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "소량 슬래그 취련으로 석회·슬래그 감소, 철 수율 향상, Mn 광석 활용",
+   "v": "ok",
+   "why": "최소 슬래그 취련의 효과로 제시",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "산화철 탈Si는 온도를 낮추고 기체 산소 탈Si는 온도를 올린다",
+   "v": "ok",
+   "why": "0.1%Si당 온도 변화를 반대 부호로 제시",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "IspatGuru"
+  }
+ ]
+}

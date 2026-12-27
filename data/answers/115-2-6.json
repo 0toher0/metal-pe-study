@@ -2,8 +2,8 @@
  "id": "115-2-6",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 평형상수**\n- K = (a_S²⁻ · a_O) / (a_S · a_O²⁻)\n\n**(2) 활동도 표현**\n- 메탈 중(헨리 기준, 1 mass% 표준): a_S = f_S·[%S],  a_O = f_O·[%O]\n- 슬래그 중: a_S²⁻ = γ_S²⁻·(%S),  a_O²⁻ = 슬래그 염기도(유리 산소이온 활동도)\n- log f_S = Σ e_S^j·[%j]  (e_S^C·e_S^Si > 0 → C·Si가 f_S↑)\n\n**(3) 황화물 용량(sulfide capacity)**\n- ½S2(g) + (O²⁻) = ½O2(g) + (S²⁻)\n- C_S = (%S)·(P_O2/P_S2)^½ — 슬래그 조성·온도만의 함수(염기도가 클수록 큼)\n- 광학염기도 Λ와의 관계(Sosinsky–Sommerville 식, 문헌식): log C_S = (22690 − 54640Λ)/T + 43.6Λ − 25.2"
+   "body": "**(1) 평형상수**\n- K = (a_S²⁻ · a_O) / (a_S · a_O²⁻)\n\n**(2) 활동도 표현**\n- 메탈 중(헨리 기준, 1 mass% 표준): a_S = f_S·[%S],  a_O = f_O·[%O]\n- 슬래그 중: a_S²⁻ = γ_S²⁻·(%S),  a_O²⁻ = 슬래그 염기도(유리 산소이온 활동도)\n- log f_S = Σ e_S^j·[%j]  (e_S^C·e_S^Si > 0 → C·Si가 f_S↑)\n\n**(3) 황화물 용량(sulfide capacity)**\n- ½S2(g) + (O²⁻) = ½O2(g) + (S²⁻)\n- C_S = (%S)·(P_O2/P_S2)^½ — 슬래그 조성·온도만의 함수(염기도가 클수록 큼)\n- 광학염기도 Λ와의 관계(Sosinsky–Sommerville 식, Λ<0.8): log C_S = (22690 − 54640Λ)/T + 43.6Λ − 25.2"
   },
   {
    "h": "3. 본론 — Ls 식 유도와 그래프 해석",
-   "body": "**(1) Ls를 활동도·활동도계수로 표현**\n- K = γ_S²⁻·(%S)·a_O / (f_S·[%S]·a_O²⁻)\n- ∴ **Ls = (%S)/[%S] = K · a_O²⁻ · f_S / (γ_S²⁻ · a_O)**\n- C_S로 쓰면: log Ls = log C_S + log f_S − log a_O + (온도 항)  — 문헌식 예: 온도 항 약 −935/T + 1.375\n\n**(2) 식의 각 항이 말하는 것**\n\n| 항 | 증가시키는 조건 | Ls 영향 |\n|---|---|---|\n| a_O²⁻ (염기도) | CaO↑, CaO/SiO2↑ (MgO 일부) | ↑ |\n| γ_S²⁻ | 슬래그 조성에 의존(실무는 C_S로 묶어 다룸) | ↓일수록 Ls↑ |\n| f_S | 메탈 중 C·Si↑ (용선) | ↑ |\n| a_O | 슬래그 FeO↓, 강탈산(Al) → a_O↓ | a_O↓일수록 ↑ |\n| K (온도) | 흡열 반응 → 고온 | 대체로 ↑ |\n\n**(3) 그래프 해석(일반형)**\n```\n Ls                    Ls                    Ls\n ↑        ___          ↑ \\                   ↑        /\n │      /              │   \\                 │      /\n │    /                │     \\___            │    /\n │__/                  │         ‾‾‾         │__/\n └──────▶ 염기도        └──────▶ (%FeO)       └──────▶ 온도\n  (a)                   (b)                   (c)\n```\n- (a) 염기도↑ → 유리 O²⁻(a_O²⁻)↑ → 반응이 오른쪽으로 → Ls↑. 단, CaO 포화 이후 고상 석출로 증가가 둔화\n- (b) 슬래그 FeO↑ → 메탈 a_O↑ → 반응식 우변 [O]가 커져 역반응 → Ls 급감 (전로 탈황이 어려운 이유)\n- (c) 온도↑ → 흡열 반응의 K↑, 슬래그 유동성↑로 반응·물질이동 촉진 → Ls↑\n- 광학염기도(Λ)–log C_S 그래프가 주어진 경우: Λ↑ → C_S 직선적 증가 → 동일 a_O·f_S에서 Ls↑"
+   "body": "**(1) Ls를 활동도·활동도계수로 표현**\n- K = γ_S²⁻·(%S)·a_O / (f_S·[%S]·a_O²⁻)\n- ∴ **Ls = (%S)/[%S] = K · a_O²⁻ · f_S / (γ_S²⁻ · a_O)**\n- C_S로 쓰면: log Ls = log C_S + log f_S − log a_O + (온도 항)  — 문헌식: 온도 항 −935/T + 1.375\n\n**(2) 식의 각 항이 말하는 것**\n\n| 항 | 증가시키는 조건 | Ls 영향 |\n|---|---|---|\n| a_O²⁻ (염기도) | CaO↑, CaO/SiO2↑ (MgO 일부) | ↑ |\n| γ_S²⁻ | 슬래그 조성에 의존(실무는 C_S로 묶어 다룸) | ↓일수록 Ls↑ |\n| f_S | 메탈 중 C·Si↑ (용선) | ↑ |\n| a_O | 슬래그 FeO↓, 강탈산(Al) → a_O↓ | a_O↓일수록 ↑ |\n| K (온도) | 흡열 반응 → 고온 | 대체로 ↑ |\n\n**(3) 그래프 해석(일반형)**\n```\n Ls                    Ls                    Ls\n ↑        ___          ↑ \\                   ↑        /\n │      /              │   \\                 │      /\n │    /                │     \\___            │    /\n │__/                  │         ‾‾‾         │__/\n └──────▶ 염기도        └──────▶ (%FeO)       └──────▶ 온도\n  (a)                   (b)                   (c)\n```\n- (a) 염기도↑ → 유리 O²⁻(a_O²⁻)↑ → 반응이 오른쪽으로 → Ls↑. 단, CaO 포화 이후 고상 석출로 증가가 둔화\n- (b) 슬래그 FeO↑ → 메탈 a_O↑ → 반응식 우변 [O]가 커져 역반응 → Ls 급감 (전로 탈황이 어려운 이유)\n- (c) 온도↑ → 흡열 반응의 K↑, 슬래그 유동성↑로 반응·물질이동 촉진 → Ls↑\n- 광학염기도(Λ)–log C_S 그래프가 주어진 경우: Λ↑ → log C_S 직선적 증가(1600℃에서 Λ가 0.1 늘면 C_S 약 28배) → 동일 a_O·f_S에서 Ls↑"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -66,44 +66,61 @@
  ],
  "theories": [
   {
+   "name": "분배비의 활동도 표현",
+   "summary": "이온 반응에서 분배비 식을 세우고 황화물 용량과 잇는 과정을 보여 준다. 산소가 분모에 오는 이유를 확인한다.",
+   "links": [
+    {
+     "title": "Control of Sulfur in Melts (Total Materia)",
+     "url": "https://www.totalmateria.com/articles/control-of-sulfur-in-melts/",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "Ls 식과 log C_S 관계"
+    }
+   ]
+  },
+  {
    "name": "황화물 용량과 광학염기도",
-   "summary": "CaO–Al2O3–SiO2–MgO 슬래그의 C_S를 광학염기도 모델로 예측 — 염기도와 Ls의 관계.",
+   "summary": "광학염기도와 온도로 C_S를 예측하는 식들을 비교한다. 염기도 그래프가 나왔을 때의 해석 근거다.",
    "links": [
     {
-     "title": "Relationship between the common optical basicity models and the sulphide capacities of CaO-Al2O3-SiO2-MgO slag (Metallic Materials, 2012)",
+     "title": "Optical basicity models and sulphide capacities of CaO-Al2O3-SiO2-MgO slag (2012, Kovové materiály)",
      "url": "http://www.kovmat.sav.sk/full.php?rr=50&cc=3&ss=185",
-     "source": "Kovové materiály (Metallic Materials)",
-     "verified": "2026-10-03"
+     "source": "Kovové materiály",
+     "verified": "2026-12-27",
+     "why": "Sosinsky–Sommerville 식과 Young 식"
     }
    ]
   },
   {
-   "name": "활동도·활동도계수",
-   "summary": "a = f·[%], a = γ·x — 비이상 용액의 열역학 표현.",
+   "name": "슬래그 FeO와 분배비",
+   "summary": "염기도가 오르면 분배비가 커지고 FeO가 늘면 크게 떨어진다는 시험 결과를 서술한 특허다.",
    "links": [
     {
-     "title": "Wikipedia — Activity coefficient",
-     "url": "https://en.wikipedia.org/wiki/Activity_coefficient",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "US8157888B2 — 용선 제조와 S 분배비 (특허)",
+     "url": "https://patents.google.com/patent/US8157888B2/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "Ls–염기도, Ls–FeO 경향"
     }
    ]
   },
   {
-   "name": "슬래그-메탈 탈황",
-   "summary": "용철 탈황 반응과 슬래그 역할.",
+   "name": "온도·염기도의 영향",
+   "summary": "용선 탈황 실험에서 염기도와 온도가 오를수록 탈황이 빨라졌다. 온도 항이 든 분배비 식은 레이들 논문에 있다.",
    "links": [
     {
-     "title": "Wikipedia — Desulfurization",
-     "url": "https://en.wikipedia.org/wiki/Desulfurization",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    },
-    {
-     "title": "Hot Metal Desulfurization Kinetics by CaO–Al2O3–SiO2–MgO–TiO2–Na2O Slags (ISIJ International, 2016, 무료 PDF)",
+     "title": "Hot Metal Desulfurization Kinetics by CaO–Al2O3–SiO2–MgO–TiO2–Na2O Slags (2017, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/57/2/57_ISIJINT-2016-414/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "염기도·온도 영향 실험"
+    },
+    {
+     "title": "Slag-metal Reactions and Desulfurization in Gas-stirred Ladles (2015, ISIJ International, 무료 PDF)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/55/5/55_961/_pdf",
+     "source": "ISIJ International (J-STAGE)",
+     "verified": "2026-12-27",
+     "why": "lg Ls 온도식"
     }
    ]
   }

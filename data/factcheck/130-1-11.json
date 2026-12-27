@@ -1,0 +1,56 @@
+{
+ "id": "130-1-11",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "C + CO2 → 2CO, 약 +172 kJ/mol 흡열",
+   "v": "ok",
+   "why": "본문에 172.4 kJ로 나옴",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "FeO + CO → Fe + CO2와 합하면 FeO + C → Fe + CO",
+   "v": "ok",
+   "why": "두 식을 더해 확인",
+   "calc": "FeO+CO+CO2+C → Fe+CO2+2CO ⇒ FeO+C → Fe+CO"
+  },
+  {
+   "claim": "열역학적으로 약 700℃ 이상에서 CO 쪽으로 진행",
+   "v": "ok",
+   "why": "700℃ 위에서 CO가 더 안정하다고 나옴",
+   "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+   "src": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "고로에서는 약 900~950℃에서 가스화 시작",
+   "v": "fix",
+   "why": "개시 온도 900~950℃, 알칼리 축적 시 760~810℃까지 하락한다고 나옴",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)",
+   "was": "약 900~1000℃ 이상에서 본격 진행"
+  },
+  {
+   "claim": "CRI 200 g·1100℃·2 h, CSR 600회·+10 mm",
+   "v": "ok",
+   "why": "시험 조건이 일치",
+   "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+   "src": "BF Coke and its Role in Blast Furnace (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "CO2 유량 약 5 L/min",
+   "v": "ok",
+   "why": "논문 시험 조건으로 확인",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8510098/",
+   "src": "A Simple Method of Evaluating the Thermal Properties of Metallurgical Cokes under High Temperature (PMC)"
+  },
+  {
+   "claim": "CRI 약 30% 이하(대형 20~23% 예), CSR 약 60% 이상(65~68% 예)",
+   "v": "fix",
+   "why": "실제 관리 예시를 덧붙임",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "Technologies for Improving Blast Furnace Operating Performance (IspatGuru 기술 해설)",
+   "was": "30% 이하, 60% 이상"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "97-1-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "버블링은 온도·성분 균일화, 개재물 부상, 슬래그-메탈 반응 촉진을 목적으로 함",
+   "v": "ok",
+   "why": "레이들 교반의 목적으로 같은 항목을 듦",
+   "url": "https://www.ispatguru.com/ladle-metallurgy/",
+   "src": "Ladle Metallurgy (IspatGuru)"
+  },
+  {
+   "claim": "τ ≈ 800·ε^(−0.4)",
+   "v": "ok",
+   "why": "Nakanishi의 식으로 본문에 인용됨(수모델 추적자 실험 기반)",
+   "url": "https://mdpi.com/2075-4701/11/2/369/html",
+   "src": "가스 교반 레이들의 유동·혼합시간 수모델 연구 (2021, Metals)"
+  },
+  {
+   "claim": "200톤 레이들은 0.2 Nm³/min에서 2~2.5분에 균일화",
+   "v": "ok",
+   "why": "본문의 계산 예(답안에 추가)",
+   "url": "https://www.ispatguru.com/operations-in-steel-teeming-ladle-in-steel-melting-shop/",
+   "src": "Operations in Steel Teeming Ladle in Steel Melting Shop (IspatGuru)"
+  },
+  {
+   "claim": "미세 개재물은 기포에 붙어 제거되고 작은 기포일수록 효율이 높음",
+   "v": "ok",
+   "why": "논문 초록의 결론(답안에 보강)",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/45/3/45_3_331/_pdf",
+   "src": "Mathematical Model for Growth and Removal of Inclusion in a Multi-tuyere Ladle during Gas-stirring (2005, ISIJ International)"
+  },
+  {
+   "claim": "난류 충돌로 개재물이 커짐",
+   "v": "ok",
+   "why": "난류 충돌에 의한 성장이 가장 중요하다는 결론",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/45/3/45_3_331/_pdf",
+   "src": "Mathematical Model for Growth and Removal of Inclusion in a Multi-tuyere Ladle during Gas-stirring (2005, ISIJ International)"
+  },
+  {
+   "claim": "과도한 교반은 슬래그 혼입과 산소·질소 흡수를 일으킴",
+   "v": "ok",
+   "why": "서론에 같은 부작용이 나옴",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/48/12/48_12_1704/_pdf",
+   "src": "Modeling of Three-phase Flows and Behavior of Slag/Steel Interface in an Argon Gas Stirred Ladle (2008, ISIJ International)"
+  },
+  {
+   "claim": "강교반 후 약교반으로 마무리",
+   "v": "ok",
+   "why": "먼저 세게 저어 충돌시키고 마지막에 천천히 저어 부상시키는 조업 소개",
+   "url": "https://www.ispatguru.com/steel-cleanliness-and-clean-steel-technologies/",
+   "src": "Steel Cleanliness and Clean Steel Technologies (IspatGuru)"
+  },
+  {
+   "claim": "v = 2gr²(ρ강 − ρ개재물)/(9μ)",
+   "v": "ok",
+   "why": "Stokes 식의 차원과 r² 의존을 검산",
+   "calc": "(m/s²)(m²)(kg/m³)/(kg/m·s)=m/s"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "112-4-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "감척종풍은 장입 없이 송풍해 레벨을 풍구 부근까지 낮춘다",
+   "v": "ok",
+   "why": "장입물이 풍구 높이쯤 될 때까지 장입 없이 가동하는 방법으로 설명됨",
+   "url": "https://www.ispatguru.com/methods-of-shutting-down-a-blast-furnace/",
+   "src": "Methods of Shutting Down a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "노정 가스 온도 상한 약 300~450℃",
+   "v": "fix",
+   "was": "대략 수백 ℃ 이하",
+   "why": "노정 최고 온도 관리값이 이 범위로 제시됨",
+   "url": "https://www.ispatguru.com/methods-of-shutting-down-a-blast-furnace/",
+   "src": "Methods of Shutting Down a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "관리 예: H2 15% 미만, O2 없음",
+   "v": "fix",
+   "was": "수치 없이 상한 관리로만 기술",
+   "why": "노정 가스 H2 15% 미만, O2 불검출이 관리 조건으로 나옴",
+   "url": "https://www.ispatguru.com/methods-of-shutting-down-a-blast-furnace/",
+   "src": "Methods of Shutting Down a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "잔선 출선은 송풍 압력을 일부 남겨 밀어내는 방식이 일반적",
+   "v": "fix",
+   "was": "종풍 뒤 배출로만 기술",
+   "why": "예전에는 완전 정지 후였으나 지금은 노내 압력을 구동력으로 쓴다고 나옴",
+   "url": "https://www.ispatguru.com/salamander-tapping-for-capital-repairs-of-blast-furnace/",
+   "src": "Salamander Tapping for Capital Repairs of Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "레벨 강하에 따라 감풍과 함께 풍온도 내린다",
+   "v": "fix",
+   "was": "감풍만 기술",
+   "why": "장입물이 내려갈수록 풍량과 풍온을 줄인다고 설명됨",
+   "url": "https://www.ispatguru.com/methods-of-shutting-down-a-blast-furnace/",
+   "src": "Methods of Shutting Down a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "감척종풍이 충전 종풍보다 해체·개수가 빠르다",
+   "v": "ok",
+   "why": "장입물이 든 노보다 보수가 빠르고 싸다고 설명됨",
+   "url": "https://www.ispatguru.com/methods-of-shutting-down-a-blast-furnace/",
+   "src": "Methods of Shutting Down a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "물이 고온 코크스와 만나면 수소가 생긴다",
+   "v": "ok",
+   "why": "두 반응식의 양변 원자 수 일치",
+   "calc": "H2O+C: H2 O1 C1 = H2+CO; CO+H2O: C1 O2 H2 = CO2+H2"
+  },
+  {
+   "claim": "노내 수분 유입은 폭발 위험이 있다",
+   "v": "ok",
+   "why": "포트탤벗 5고로에서 냉각수 유입 후 폭발이 일어남",
+   "url": "https://www.icheme.org/media/10689/the-explosion-of-no-5-blast-furnace-corus-uk-ltd-port-talbot.pdf",
+   "src": "The explosion of No. 5 Blast Furnace, Corus UK Ltd, Port Talbot (HSE 조사보고서)"
+  },
+  {
+   "claim": "개수는 감척 → 잔선 출선 → 냉각 → 보수 순서",
+   "v": "ok",
+   "why": "같은 순서로 정리되어 있음",
+   "url": "https://www.ispatguru.com/capital-repairs-of-a-blast-furnace/",
+   "src": "Capital Repairs of a Blast Furnace (IspatGuru)"
+  },
+  {
+   "claim": "감척 전 고노열·경장입·세정 코크스로 부착물을 미리 제거",
+   "v": "open",
+   "why": "절차의 세부는 공개 자료에서 확인하지 못함 — 교재 대조"
+  }
+ ]
+}

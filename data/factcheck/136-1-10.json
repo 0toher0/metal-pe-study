@@ -1,0 +1,65 @@
+{
+ "id": "136-1-10",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "고로는 일관제철 CO2 배출의 약 70%를 차지한다",
+   "v": "fix",
+   "was": "대부분",
+   "why": "본문 수치로 구체화",
+   "url": "https://en.wikipedia.org/wiki/Blast_furnace",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "수소 환원은 흡열, 탄소(CO) 환원은 발열",
+   "v": "ok",
+   "why": "탄소 환원은 발열, 수소 환원은 흡열이라 열 균형이 과제라고 설명",
+   "url": "https://www.nipponsteel.com/en/news/20241220_100.html",
+   "src": "일본제철 (2024)",
+   "calc": "H2: 3(−241.8)+824.2=+98.7, CO: 3(−283.0)+824.2=−24.7 kJ"
+  },
+  {
+   "claim": "COURSE50은 고로 CO2 약 30% 저감이 목표",
+   "v": "ok",
+   "why": "과제 목표를 30% 저감으로 소개",
+   "url": "https://www.mdpi.com/2075-4701/12/11/1864",
+   "src": "Metals (2022)"
+  },
+  {
+   "claim": "Super COURSE50 시험고로(12 m³)에서 43% 저감 달성",
+   "v": "fix",
+   "was": "COURSE50 목표만 기재",
+   "why": "2024년 12월 발표된 시험 결과를 추가",
+   "url": "https://www.nipponsteel.com/en/news/20241220_100.html",
+   "src": "일본제철 (2024)"
+  },
+  {
+   "claim": "HBI 100 kg/t-용선 장입 시 환원재비 약 22~28 kg/t 감소",
+   "v": "fix",
+   "was": "코크스비 감소(수치 없음)",
+   "why": "실조업 분석에서 21.9~27.5 kg/t 감소로 나옴",
+   "url": "https://www.midrex.com/tech-article/using-hbi-in-blast-furnaces/",
+   "src": "Midrex"
+  },
+  {
+   "claim": "코크스는 통기성·지지 역할 때문에 없앨 수 없다",
+   "v": "ok",
+   "why": "HBI를 써도 최소 코크스비가 필요하다고 설명",
+   "url": "https://www.midrex.com/tech-article/using-hbi-in-blast-furnaces/",
+   "src": "Midrex"
+  },
+  {
+   "claim": "HyREX는 유동환원로와 전기용융로(ESF)의 조합",
+   "v": "fix",
+   "was": "HyREX + 전기로",
+   "why": "DRI를 ESF에 넣어 용선을 만든다고 설명되어 일반 전기로와 구분",
+   "url": "https://www.posco.com/homepage/docs/eng7/jsp/hyrex/",
+   "src": "POSCO"
+  },
+  {
+   "claim": "COURSE50 30%의 내역은 수소 약 10% + CO2 분리 약 20%",
+   "v": "open",
+   "why": "원문 논문이 503으로 열리지 않아 본문에서 확인하지 못함"
+  }
+ ]
+}

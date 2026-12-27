@@ -2,31 +2,114 @@
  "id": "124-1-7",
  "type": "process",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-15",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
-  {"h": "1. 개요(정의)", "guide": "SMP = 용선예비처리(탈Si·탈P·탈S) 후 전로는 탈탄 위주로 최소 슬래그 취련"},
-  {"h": "2. 원리(공정 흐름·반응식)", "guide": "기능 분담 블록도 + 탈P·탈Si 반응식"},
-  {"h": "3. 장점 3가지(기존 조업과 비교표)", "guide": "① 부원료·슬래그 저감 ② 철·Mn 실수율 향상 ③ 취련 안정(슬로핑↓)·고순도강"},
-  {"h": "4. 현장 적용·결론", "guide": "예비처리 비용·온도 손실과 균형, 슬래그 재활용"}
+  {
+   "h": "1. 개요(정의)",
+   "guide": "SMP = 용선예비처리(탈Si·탈P·탈S) 후 전로는 탈탄 위주로 최소 슬래그 취련"
+  },
+  {
+   "h": "2. 원리(공정 흐름·반응식)",
+   "guide": "기능 분담 블록도 + 탈P·탈Si 반응식"
+  },
+  {
+   "h": "3. 장점 3가지(기존 조업과 비교표)",
+   "guide": "① 부원료·슬래그 저감 ② 철·Mn 실수율 향상 ③ 취련 안정(슬로핑↓)·고순도강"
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "guide": "예비처리 비용·온도 손실과 균형, 슬래그 재활용"
+  }
  ],
  "answer": [
-  {"h": "1. 개요", "body": "SMP(Slag Minimum Process)는 **용선 단계에서 탈규·탈린·탈황을 미리 끝낸(용선예비처리) 저Si·저P·저S 용선**을 전로에 장입해, 전로에서는 주로 **탈탄·승온만** 하도록 하여 **생석회 투입과 슬래그 발생을 최소화**하는 전로 조업법이다.\n- 정련 기능을 '용선예비처리 = 불순물 제거, 전로 = 탈탄'으로 분담하는 것이 핵심이다."},
-  {"h": "2. 원리", "body": "**(1) 공정 흐름**\n```\n 고로 용선 → [탈Si] → [탈P·탈S] → 전로(탈탄 위주, 소량 슬래그) → 2차정련\n             (주상·토페도)  (토페도·레이들·전로형)\n```\n**(2) 예비처리 반응**\n- 탈규: [Si] + 2(FeO) = (SiO2) + 2Fe\n- 탈린: 2[P] + 5(FeO) + 3(CaO) = (3CaO·P2O5) + 5Fe  → 저온(용선 온도)일수록 유리\n- 탈황: CaO(s) + [S] = CaS(s) + [O]\n**(3) 전로에서**: Si가 적어 SiO2 생성이 작으므로 염기도 확보용 CaO가 적게 필요 → 슬래그량 자체가 감소하고, 남는 산소는 대부분 탈탄 [C] + [O] = CO(g)에 쓰인다."},
-  {"h": "3. 장점 3가지", "body": "| 항목 | 기존 전로 조업 | SMP 조업 |\n|---|---|---|\n| 부원료(CaO 등) | 탈Si·탈P용 다량 | 소량(염기도 유지분만) |\n| 슬래그 발생량 | 많음 | 대폭 감소 |\n| 철·Mn 실수율 | 슬래그 중 FeO·MnO 손실 | 손실 감소, Mn광석 환원 가능 |\n| 취련 안정성 | 슬로핑 위험 | 슬래그 적어 슬로핑·분출 감소 |\n| 종점 P·S | 슬래그 의존, 변동 | 극저P·S 안정 |\n\n**① 부원료·슬래그 처리비 절감** — 생석회·형석 원단위와 슬래그 발생량이 크게 줄어 원가와 슬래그 처리 부담(환경)이 감소한다.\n**② 실수율 향상(철·Mn)** — 슬래그량이 적어 슬래그로 빠지는 철분(T.Fe) 손실이 줄고, 슬래그의 MnO가 적어 Mn 산화 손실도 감소한다. Mn광석을 전로에 넣어 (MnO) + [C] = [Mn] + CO로 환원 회수하면 FeMn 합금철을 절감할 수 있다.\n**③ 취련 안정·고순도강 생산** — 슬래그 포밍에 의한 슬로핑이 줄어 취련 시간 단축·적중률 향상, 전로 내화물 부담이 감소하고 극저P·극저S강을 안정적으로 생산할 수 있다."},
-  {"h": "4. 현장 적용·결론", "body": "- 예비처리 설비비·처리 중 온도 강하(고철 장입비 감소)가 단점이므로, 전체 공정 원가로 판단해야 한다.\n- 탈린 슬래그와 전로 소량 슬래그를 재활용(전로 슬래그의 예비처리 재사용)하면 효과가 커진다.\n- 기술사 의견: SMP는 '정련 기능의 공정 간 최적 분담' 사례로, 고급강 비중이 높은 일관제철소에서 원가·품질을 함께 잡는 표준 조업이다."}
+  {
+   "h": "1. 개요",
+   "body": "SMP(Slag Minimum Process)는 **용선 단계에서 탈규·탈린·탈황을 미리 끝낸(용선예비처리) 저Si·저P·저S 용선**을 전로에 장입해, 전로에서는 주로 **탈탄·승온만** 하도록 하여 **생석회 투입과 슬래그 발생을 최소화**하는 전로 조업법이다.\n- 정련 기능을 '용선예비처리 = 불순물 제거, 전로 = 탈탄'으로 분담하는 것이 핵심이다.\n- 1983년 신일본제철이 도입했으며, 처음에는 탈규만 분리해도 슬래그가 약 절반(용선 Si 0.15% 기준)으로 줄었다."
+  },
+  {
+   "h": "2. 원리",
+   "body": "**(1) 공정 흐름**\n```\n 고로 용선 → [탈Si] → [탈P]·[탈S] → 전로(탈탄 위주, 소량 슬래그) → 2차정련\n             (주상·토페도)  (토페도·레이들·전로형)\n```\n**(2) 예비처리 반응**\n- 탈규: [Si] + 2(FeO) = (SiO2) + 2Fe\n- 탈린: 2[P] + 5(FeO) + 3(CaO) = (3CaO·P2O5) + 5Fe  → 저온(용선 온도)·고산화성일수록 유리, 용선 Si 약 0.15% 미만이 전제\n- 탈황: CaO(s) + [S] = CaS(s) + [O]  → 저산소일수록 유리(탈린과 반대라 분리 처리)\n**(3) 전로에서**: Si가 적어 SiO2 생성이 작으므로 염기도 확보용 CaO가 적게 필요 → 슬래그량 자체가 감소하고, 남는 산소는 대부분 탈탄 [C] + [O] = CO(g)에 쓰인다."
+  },
+  {
+   "h": "3. 장점 3가지",
+   "body": "| 항목 | 기존 전로 조업 | SMP 조업 |\n|---|---|---|\n| 부원료(CaO 등) | 탈Si·탈P용 다량 | 소량(염기도 유지분만) |\n| 슬래그 발생량 | 많음 | 대폭 감소 |\n| 철·Mn 실수율 | 슬래그 중 FeO·MnO 손실 | 손실 감소, Mn광석 환원 가능 |\n| 취련 안정성 | 슬로핑 위험 | 슬래그 적어 슬로핑·분출 감소 |\n| 종점 P·S | 슬래그 의존, 변동 | 극저P·S 안정 |\n\n**① 부원료·슬래그 처리비 절감** — 생석회·형석 원단위와 슬래그 발생량이 크게 줄어 원가와 슬래그 처리 부담(환경)이 감소한다.\n**② 실수율 향상(철·Mn)** — 슬래그량이 적어 슬래그로 빠지는 철분(T.Fe) 손실이 줄고, 슬래그의 MnO가 적어 Mn 산화 손실도 감소한다. Mn광석을 전로에 넣어 (MnO) + [C] = [Mn] + CO로 환원 회수하면 FeMn 합금철을 절감할 수 있다.\n**③ 취련 안정·고순도강 생산** — 슬래그 포밍에 의한 슬로핑이 줄어 취련 시간 단축·적중률 향상, 전로 내화물 부담이 감소하고 극저P·극저S강을 안정적으로 생산할 수 있다."
+  },
+  {
+   "h": "4. 현장 적용·결론",
+   "body": "- 예비처리 설비비·처리 중 온도 강하(고철 장입비 감소)가 단점이므로, 전체 공정 원가로 판단해야 한다.\n- 탈린 슬래그와 전로 소량 슬래그를 재활용(전로 슬래그의 예비처리 재사용)하면 효과가 커진다.\n- 기술사 의견: SMP는 '정련 기능의 공정 간 최적 분담' 사례로, 고급강 비중이 높은 일관제철소에서 원가·품질을 함께 잡는 대표 조업이다."
+  }
  ],
- "keywords": ["SMP", "용선예비처리", "탈린", "슬래그 최소화", "Mn광석 환원", "부원료 절감"],
+ "keywords": [
+  "SMP",
+  "용선예비처리",
+  "탈린",
+  "슬래그 최소화",
+  "Mn광석 환원",
+  "부원료 절감"
+ ],
  "theories": [
-  {"name": "전로 제강과 슬래그", "summary": "상취 산소 전로의 취련 과정, 부원료와 슬래그 형성 — SMP가 줄이는 대상.", "links": [
-   {"title": "위키백과: Basic oxygen steelmaking", "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking", "source": "Wikipedia (영문)", "verified": "2026-10-03"},
-   {"title": "Wikipedia — Slag", "url": "https://en.wikipedia.org/wiki/Slag", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
-  ]},
-  {"name": "용선 탈황", "summary": "CaO계 탈황 반응과 용선 단계 탈황이 유리한 이유 — 예비처리의 한 축.", "links": [
-   {"title": "Wikipedia — Desulfurization", "url": "https://en.wikipedia.org/wiki/Desulfurization", "source": "Wikipedia (영문)", "verified": "2026-10-03"}
-  ]}
+  {
+   "name": "SMP와 용선예비처리",
+   "summary": "전로 한 곳에서 하던 탈규·탈린·탈황을 용선 단계로 나누어, 전로 슬래그와 부원료를 줄이는 방식이다. 단계마다 유리한 산소 포텐셜과 온도가 달라 나누는 것이 이득이다.",
+   "links": [
+    {
+     "title": "Pre-treatment of Hot Metal (IspatGuru)",
+     "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "1983년 SMP의 개념, 슬래그·석회 절감 효과, 단계별 유리 조건 표"
+    },
+    {
+     "title": "제강 정련 플럭스 효율 향상과 슬래그 저감 기술 (Nippon Steel & Sumitomo Metal Technical Report No.109, 무료 PDF)",
+     "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+     "source": "Nippon Steel & Sumitomo Metal",
+     "verified": "2026-12-27",
+     "why": "탈린·탈황 조건이 서로 반대라 분리한 이유, 열 여유·고철비 문제, 슬래그 재활용"
+    }
+   ]
+  },
+  {
+   "name": "슬래그 최소화 공정(ZSP 등)의 효과",
+   "summary": "탈규·탈린이 끝난 저규소 용선을 쓰면 전로는 탈탄과 승온에 집중한다. 슬래그가 적으면 철·망간 손실이 줄고 망간광석을 직접 환원해 쓸 수 있다.",
+   "links": [
+    {
+     "title": "More Metal, Less Waste: The Zero Slag Process (Total Materia)",
+     "url": "https://www.totalmateria.com/articles/more-metal-less-waste-the-zero-slag-process/",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "SMP·LSP·ZSP·SRP의 등장, 철 실수율·종점 적중률·Mn광석 환원 효과"
+    }
+   ]
+  },
+  {
+   "name": "용선 탈황",
+   "summary": "생석회로 황을 황화칼슘으로 고정하는 반응이다. 산소가 생성물이므로 산소 포텐셜이 낮은 용선 단계가 유리하다.",
+   "links": [
+    {
+     "title": "Reagents for Desulphurization of Hot Metal (IspatGuru)",
+     "url": "https://www.ispatguru.com/reagents-for-desulphurization-of-hot-metal",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "CaO + S = CaS + O 반응과 산소 활동도의 영향"
+    }
+   ]
+  },
+  {
+   "name": "전로 슬로핑과 슬래그",
+   "summary": "규소가 많은 용선은 점성이 큰 슬래그를 많이 만들어 슬로핑 확률을 높인다. 저규소 용선이 취련 안정에 유리한 근거다.",
+   "links": [
+    {
+     "title": "Refining high-silicon hot metal in an oxygen converter (2010, Metallurgical Research & Technology, 초록)",
+     "url": "https://www.cambridge.org/core/journals/metallurgical-research-and-technology/article/abs/refining-highsilicon-hot-metal-in-an-oxygen-converter-newprocess-to-decrease-slopping-and-fume-emissions/22411446B0F989A749D6ED36C2B6B52A",
+     "source": "Metallurgical Research & Technology",
+     "verified": "2026-12-27",
+     "why": "고규소 용선 → 다량의 고점도 슬래그 → 슬로핑 증가, 0.60% Si 이상에서의 개선 실적"
+    }
+   ]
+  }
  ],
- "review_notes": "SMP 조업 시 전로 슬래그 발생량 감소 정도와 Mn광석 환원 적용 사례를 제강 교재에서 확인할 것.",
  "pitfalls": "장점 3가지는 '원가(부원료)·실수율·품질/조업 안정'처럼 관점이 겹치지 않게 고른다. 목적을 묻는 106-1-13과 짝 문항이므로 → 106-1-13 답안 참고.",
- "books": "제강기능장 / 제철제강공학(양훈영)"
+ "books": "제강기능장 / 제철제강공학(양훈영)",
+ "review_notes": "교재가 꼽는 장점 3가지의 분류, 취련 시간 단축 폭은 교재와 대조할 것."
 }

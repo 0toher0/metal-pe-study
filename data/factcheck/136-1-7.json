@@ -1,0 +1,67 @@
+{
+ "id": "136-1-7",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "배가스 온도는 약 1,600~1,700℃",
+   "v": "fix",
+   "was": "약 1,500℃ 이상",
+   "why": "자료가 후드 입구 가스를 1,600~1,700℃로 제시",
+   "url": "https://www.ispatguru.com/basic-oxygen-furnace-gas-recovery-and-cleaning-system/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "회수 가스 조성은 CO 약 55~60%, CO2 12~18%",
+   "v": "ok",
+   "why": "대표 조성으로 제시된 값",
+   "url": "https://www.ispatguru.com/basic-oxygen-furnace-gas-recovery-and-cleaning-system/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "비연소식 가스량은 연소식보다 훨씬 작다(50~100 대 1,000~2,000 Nm³/t)",
+   "v": "ok",
+   "why": "두 방식의 가스량을 나란히 제시",
+   "url": "https://www.ispatguru.com/basic-oxygen-furnace-gas-recovery-and-cleaning-system/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "건식(LT)은 에너지·용수에 유리하나 설비비가 크다",
+   "v": "ok",
+   "why": "비교표에서 에너지 습식 100·건식 50, 투자비 습식 75·건식 100",
+   "url": "https://www.ispatguru.com/basic-oxygen-furnace-gas-recovery-and-cleaning-system/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "습식 벤투리는 압력손실을 키울수록 집진 효율이 오른다",
+   "v": "ok",
+   "why": "압력손실 증가가 포집 효율을 높인다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Venturi_scrubber",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "취련 초기·말기 가스는 회수하지 않고 연소탑으로 보낸다",
+   "v": "ok",
+   "why": "시작·종료 구간의 가스는 방산한다고 설명",
+   "url": "https://www.ispatguru.com/basic-oxygen-furnace-gas-recovery-and-cleaning-system/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "CO–공기 혼합가스는 폭발 위험이 있어 퍼지가 필요하다",
+   "v": "ok",
+   "why": "CO의 공기 중 폭발 한계가 12.5~74.2%로 제시됨",
+   "url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "CO + ½O2 = CO2",
+   "v": "ok",
+   "why": "원자 수 일치",
+   "calc": "좌 C1 O(1+1)=2, 우 C1 O2"
+  },
+  {
+   "claim": "회수 전환 기준이 되는 CO·O2 농도값",
+   "v": "open",
+   "why": "공개 자료에서 구체 기준값을 찾지 못함 — 교재·사내 기준 대조 필요"
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "id": "124-3-4",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -41,7 +41,7 @@
   },
   {
    "h": "3. 본론 — 감소 기구",
-   "body": "**① 진공 탄소탈산에 의한 '생성량' 감소**\n- 미탈산 상태에서 감압 탈탄 → 용존 [O]를 CO로 먼저 낮춤 → 이후 투입하는 Al량 감소 → Al2O3 생성량 자체 감소\n\n**② 순환 교반에 의한 충돌·응집·조대화**\n- 상승관·진공조의 강한 난류 → 미세 Al2O3 간 난류 충돌·응집 → 클러스터화 → Stokes 속도↑\n- 응집 빈도: 난류 충돌계수 β ∝ (ε/ν)^½·(r_i + r_j)³ (ε: 교반 에너지 소산율)\n\n**③ 기포 부착 부상(flotation)**\n- 환류 Ar 기포·CO 기포 표면에 개재물 부착 → 기포와 함께 상승\n- Al2O3는 용강에 대한 젖음성이 나빠(접촉각 큼) 기포·계면에 잘 부착\n\n**④ 진공조 자유표면·레이들 슬래그로의 흡수 분리**\n- 순환 흐름이 개재물을 슬래그-메탈 계면까지 운반 → 슬래그가 용해·흡수\n- 흡수능: 슬래그 점도 낮고 Al2O3 용해도 높을수록(CaO-Al2O3계) 유리\n\n**⑤ 불안정 산화물의 환원**\n- 진공 하에서 C가 FeO·MnO계 개재물을 일부 환원: (MnO) + [C] = [Mn] + CO(g)\n- 단, Al2O3처럼 안정한 산화물은 환원되지 않으므로 ②~④가 주 기구\n\n| 기구 | 작용 | 주요 인자 |\n|---|---|---|\n| 탄소탈산 | 개재물 생성 억제 | 진공도, [C]·[O], 처리 순서 |\n| 충돌·응집 | 크기 증대 | 순환량, 교반 강도, 시간 |\n| 기포 부상 | 분리 촉진 | 기포 크기·수, 젖음성 |\n| 슬래그 흡수 | 최종 제거 | 슬래그 조성·점도 |\n| 환원 | 불안정 산화물 제거 | 진공도, [C] |"
+   "body": "**① 진공 탄소탈산에 의한 '생성량' 감소**\n- 미탈산 상태에서 감압 탈탄 → 용존 [O]를 CO로 먼저 낮춤 → 이후 투입하는 Al량 감소 → Al2O3 생성량 자체 감소\n\n**② 순환 교반에 의한 충돌·응집·조대화**\n- 상승관·진공조의 강한 난류 → 미세 Al2O3 간 난류 충돌·응집 → 클러스터화 → Stokes 속도↑\n- 용강 중 [O]·[S]가 낮을수록 Al2O3 간 응집력이 커져 제거에 유리([O]의 영향이 더 큼)\n- 응집 빈도: 난류 충돌계수 β ∝ (ε/ν)^½·(r_i + r_j)³ (ε: 교반 에너지 소산율)\n\n**③ 기포 부착 부상(flotation)**\n- 환류 Ar 기포·CO 기포 표면에 개재물 부착 → 기포와 함께 상승\n- Al2O3는 용강에 대한 젖음성이 나빠(접촉각 약 144°) 기포·계면에 잘 부착\n\n**④ 진공조 자유표면·레이들 슬래그로의 흡수 분리**\n- 순환 흐름이 개재물을 슬래그-메탈 계면까지 운반 → 슬래그가 용해·흡수\n- 흡수능: 슬래그 점도 낮고 Al2O3 용해도 높을수록(CaO-Al2O3계) 유리\n\n**⑤ 불안정 산화물의 환원**\n- 진공 하에서 C가 FeO·MnO계 개재물을 일부 환원: (MnO) + [C] = [Mn] + CO(g)\n- 단, Al2O3처럼 안정한 산화물은 통상 RH 조건에서 거의 환원되지 않으므로 ②~④가 주 기구\n\n| 기구 | 작용 | 주요 인자 |\n|---|---|---|\n| 탄소탈산 | 개재물 생성 억제 | 진공도, [C]·[O], 처리 순서 |\n| 충돌·응집 | 크기 증대 | 순환량, 교반 강도, 시간 |\n| 기포 부상 | 분리 촉진 | 기포 크기·수, 젖음성 |\n| 슬래그 흡수 | 최종 제거 | 슬래그 조성·점도 |\n| 환원 | 불안정 산화물 제거 | 진공도, [C] |"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -66,48 +66,94 @@
  ],
  "theories": [
   {
-   "name": "진공탈가스 공정",
-   "summary": "RH 순환 처리 — 탈탄·청정화 기능.",
+   "name": "탄소탈산에 의한 생성 억제",
+   "summary": "감압하면 탄소가 산소를 CO로 데려가므로 고체 산화물이 남지 않는다. 먼저 [O]를 낮추면 뒤에 넣을 Al이 줄고 Al2O3 생성량도 준다.",
    "links": [
     {
-     "title": "Wikipedia — Vacuum degassing",
-     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Simulation of the Refining Process of Ultra-Low Carbon (ULC) Steel (2021, Crystals)",
+     "url": "https://mdpi.com/2073-4352/11/8/893",
+     "source": "MDPI Crystals",
+     "verified": "2026-12-27",
+     "why": "탄소 예비탈산이 개재물 양을 줄인다는 계산"
+    },
+    {
+     "title": "The Research of Low-Oxygen Control and Oxygen Behavior during RH Process in Silicon-Deoxidization Bearing Steel (2019, Metals, 무료 PDF)",
+     "url": "https://mdpi-res.com/d_attachment/metals/metals-09-00812/article_deploy/metals-09-00812.pdf?version=1563972170",
+     "source": "MDPI Metals",
+     "verified": "2026-12-27",
+     "why": "RH 중 산소 감소의 내용과 고진공 탄소탈산"
     }
    ]
   },
   {
    "name": "Stokes 부상",
-   "summary": "개재물 부상속도 ∝ r²·밀도차/점도 — 응집으로 크기를 키워야 하는 이유.",
+   "summary": "개재물 부상속도는 크기의 제곱과 밀도차에 비례하고 점도에 반비례한다. 작은 입자는 거의 뜨지 못하므로 응집으로 키우는 것이 핵심이다.",
    "links": [
     {
-     "title": "Wikipedia — Stokes' law",
+     "title": "Steelmaking Lecture 24: Deoxidation — Stokes 부상 (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_6.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "부상속도 식과 크기의 영향"
+    },
+    {
+     "title": "Wikipedia — Stokes's law",
      "url": "https://en.wikipedia.org/wiki/Stokes%27_law",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "2/9 계수가 있는 속도식 유도"
     }
    ]
   },
   {
-   "name": "기포 부착 부상",
-   "summary": "기포 크기와 개재물 제거 효율의 관계 연구.",
+   "name": "충돌·응집과 기포 부착",
+   "summary": "난류 속에서 부딪힌 알루미나는 덩어리로 커지고, 젖지 않는 성질 때문에 기포에도 잘 붙는다. 두 작용이 함께 일어나 제거가 빨라진다.",
    "links": [
+    {
+     "title": "Agglomeration and Removal of Alumina Inclusions in Molten Steel (2020, ISIJ International)",
+     "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/3/60_ISIJINT-2019-107/_html/-char/en",
+     "source": "J-STAGE ISIJ International",
+     "verified": "2026-12-27",
+     "why": "알루미나 응집·부상 제거와 O·S의 영향"
+    },
     {
      "title": "Prediction of the Optimum Bubble Size for Inclusion Removal from Molten Steel by Flotation (1996, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/1/36_1_7/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "source": "J-STAGE ISIJ International",
+     "verified": "2026-12-27",
+     "why": "기포 크기와 부착 확률, 접촉각 144°"
     },
     {
      "title": "Model Experiment on Inclusion Removal by Bubble Flotation Accompanied by Particle Coagulation in Turbulent Flow (2009, ISIJ International, 무료 PDF)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/7/49_7_965/_pdf",
-     "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
+     "source": "J-STAGE ISIJ International",
+     "verified": "2026-12-27",
+     "why": "난류 충돌식과 기포 부상 결합 모델"
+    }
+   ]
+  },
+  {
+   "name": "슬래그 재산화 방지",
+   "summary": "슬래그의 FeO·MnO와 공기는 용강을 다시 산화시켜 새 개재물을 만든다. 유출 슬래그를 줄이고 개질해야 청정화 효과가 남는다.",
+   "links": [
+    {
+     "title": "Evolution of Inclusions and Cleanliness in Ti-Bearing IF Steel (2022, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/12/3/434",
+     "source": "MDPI Metals",
+     "verified": "2026-12-27",
+     "why": "레이들 슬래그 산화도와 재산화"
+    },
+    {
+     "title": "Steelmaking Lecture 28: Control of inclusions (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture28/28_4.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "유출 슬래그 FeO가 Al2O3를 만드는 계산"
     }
    ]
   }
  ],
  "pitfalls": "'진공으로 개재물이 증발한다'식 서술은 오답 — Al2O3는 진공으로 분해되지 않는다. 탄소탈산(생성 억제)과 순환 응집·부상(분리)을 나눠 쓰고, 재산화 대책을 넣는 것이 채점 포인트.",
- "books": "제강기능장 / 제철제강공학(양훈영)"
+ "books": "제강기능장 / 제철제강공학(양훈영)",
+ "review_notes": "T.O의 1차 감소식과 순환량 비례 관계는 교재로 대조 필요."
 }

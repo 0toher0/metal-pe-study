@@ -1,0 +1,76 @@
+{
+ "id": "124-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "탄소로 먼저 탈산하면 Al2O3 생성과 개재물 양이 준다",
+   "v": "ok",
+   "why": "탄소 예비탈산 시 개재물 부피분율과 슬래그 FeO·MnO가 감소한다는 계산",
+   "url": "https://mdpi.com/2073-4352/11/8/893",
+   "src": "Simulation of the Refining Process of Ultra-Low Carbon (ULC) Steel (2021, Crystals)"
+  },
+  {
+   "claim": "부상속도 v=2gr²Δρ/(9μ)",
+   "v": "ok",
+   "why": "크기의 제곱과 밀도차에 비례하는 식",
+   "url": "https://en.wikipedia.org/wiki/Stokes%27_law",
+   "src": "Wikipedia — Stokes's law"
+  },
+  {
+   "claim": "난류 충돌 빈도는 (ε/ν)^½·(ri+rj)³에 비례",
+   "v": "ok",
+   "why": "Saffman–Turner 식으로 같은 형태가 본문에 제시됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/7/49_7_965/_pdf",
+   "src": "Model Experiment on Inclusion Removal by Bubble Flotation Accompanied by Particle Coagulation in Turbulent Flow (2009, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "Al2O3와 용강의 접촉각은 약 144°",
+   "v": "fix",
+   "was": "접촉각이 크다고만 적음",
+   "why": "논문에 알루미나 접촉각 144°, 용강에 젖지 않아 기포에 붙는다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/1/36_1_7/_pdf",
+   "src": "Prediction of the Optimum Bubble Size for Inclusion Removal from Molten Steel by Flotation (1996, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "[O]·[S]가 낮을수록 Al2O3 응집·제거가 잘 되고 [O] 영향이 더 크다",
+   "v": "fix",
+   "was": "응집에 대한 용존 원소의 영향이 빠져 있었음",
+   "why": "O·S 농도가 높을수록 제거 속도상수가 작아지고 O의 효과가 더 크다고 보고",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/3/60_ISIJINT-2019-107/_html/-char/en",
+   "src": "Agglomeration and Removal of Alumina Inclusions in Molten Steel (2020, ISIJ International)"
+  },
+  {
+   "claim": "Al2O3는 통상 RH 조건에서 거의 환원되지 않는다",
+   "v": "fix",
+   "was": "Al2O3처럼 안정한 산화물은 환원되지 않는다(단정)",
+   "why": "진공에서는 산화물과 C의 반응이 촉진되고 고진공에서 C의 탈산력이 커지므로 단정을 피함",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture25/25_5.htm",
+   "src": "Steelmaking Lecture 25: Side reactions·일반 고려사항 (NPTEL)"
+  },
+  {
+   "claim": "슬래그 FeO·MnO가 높으면 재산화로 청정도가 나빠진다",
+   "v": "ok",
+   "why": "불안정 산화물이 많고 유지 시간이 길면 심한 재산화가 일어난다고 설명",
+   "url": "https://www.mdpi.com/2075-4701/12/3/434",
+   "src": "Evolution of Inclusions and Cleanliness in Ti-Bearing IF Steel (2022, Metals)"
+  },
+  {
+   "claim": "2[Al]+3[O]=Al2O3, (MnO)+[C]=[Mn]+CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Al2O3=Al2O3 / Mn1O1C1=Mn1C1O1"
+  },
+  {
+   "claim": "RH 중에는 개재물 부상이 촉진되어 개수가 준다",
+   "v": "ok",
+   "why": "Ar 구동 교반으로 개재물이 빨리 떠올라 개수 밀도가 감소",
+   "url": "https://www.mdpi.com/2075-4701/12/3/434",
+   "src": "Evolution of Inclusions and Cleanliness in Ti-Bearing IF Steel (2022, Metals)"
+  },
+  {
+   "claim": "T.O가 1차 반응식으로 감소하고 k가 순환량에 비례한다",
+   "v": "open",
+   "why": "일반 모델이나 이번에 연 본문에서 같은 식을 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

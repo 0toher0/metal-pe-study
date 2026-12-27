@@ -1,0 +1,64 @@
+{
+ "id": "130-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "전로는 외부 연료 없이 산화열과 용선 현열로 승온하는 자열 공정이다",
+   "v": "ok",
+   "why": "자열 공정으로 설명",
+   "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
+   "src": "Wikipedia — Basic oxygen steelmaking"
+  },
+  {
+   "claim": "별도 열보상 없이 균형을 이루는 고철비는 약 15~20%",
+   "v": "fix",
+   "why": "열수지상 15~20%에서 균형, 25~30%는 추가 조치 필요로 확인",
+   "url": "https://www.mdpi.com/2075-4701/12/3/466",
+   "src": "Green LD (BOF) Steelmaking—Reduced CO2 Emissions via Increased Scrap Rate (2022, Metals)",
+   "was": "15~25% 범위만 제시"
+  },
+  {
+   "claim": "실제 전로의 고철비 예는 약 20~23%",
+   "v": "ok",
+   "why": "19.8~23.2% 조업 실적과 용선 온도 제약을 보고",
+   "url": "https://scindeks-clanci.ceon.rs/data/pdf/proc-0055/2025/proc-00552504300V.pdf",
+   "src": "Industrial Optimization of BOF Steelmaking: Increasing Scrap Ratio (2025, IOC 학술대회, 무료 PDF)"
+  },
+  {
+   "claim": "고철 20%의 입열은 용선 현열 약 60%, 반응열 약 34%",
+   "v": "fix",
+   "why": "열수지 예를 확인해 보강",
+   "url": "https://www.mdpi.com/2075-4701/12/3/466",
+   "src": "Green LD (BOF) Steelmaking—Reduced CO2 Emissions via Increased Scrap Rate (2022, Metals)",
+   "was": "열수지 비중이 없었음"
+  },
+  {
+   "claim": "전기로는 고철 100% 조업이 가능하다",
+   "v": "ok",
+   "why": "고철만으로 강을 만들 수 있다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
+   "src": "Wikipedia — Electric arc furnace"
+  },
+  {
+   "claim": "취련 시간은 약 15~20분",
+   "v": "ok",
+   "why": "대표 취련 시간으로 제시",
+   "url": "https://www.ispatguru.com/blowing-of-oxygen-in-converter-steelmaking/",
+   "src": "Blowing of Oxygen in Converter Steelmaking (IspatGuru)"
+  },
+  {
+   "claim": "두껍고 큰 고철은 용해가 어렵다",
+   "v": "ok",
+   "why": "중량 고철의 용해 문제를 설명",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "Materials needed for Steel Production in Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "2차 연소율을 높이면 고철을 더 쓸 수 있다",
+   "v": "ok",
+   "why": "10→17%로 높이면 고철 약 4%포인트 증가로 제시",
+   "url": "https://www.mdpi.com/2075-4701/12/3/466",
+   "src": "Green LD (BOF) Steelmaking—Reduced CO2 Emissions via Increased Scrap Rate (2022, Metals)"
+  }
+ ]
+}

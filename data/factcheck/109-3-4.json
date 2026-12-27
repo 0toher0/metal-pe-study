@@ -1,0 +1,84 @@
+{
+ "id": "109-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "CO 기포가 질소를 실어 나가는 것이 전로·전기로 탈질의 중심이다",
+   "v": "ok",
+   "why": "탈탄으로 생긴 CO에 의한 제거를 주 기구로 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/Suppl/36_Suppl_S58/_pdf",
+   "src": "ISIJ International"
+  },
+  {
+   "claim": "진공 탈질은 CO 기포·욕 표면·Ar 기포에서 일어난다",
+   "v": "ok",
+   "why": "모델 계산에서 세 반응 자리의 기여를 구분",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/4/36_4_395/_pdf",
+   "src": "ISIJ International"
+  },
+  {
+   "claim": "진공 처리만으로는 탈질량이 제한적이다",
+   "v": "ok",
+   "why": "래들 처리·진공 탈가스로 질소를 효과적으로 빼기 어렵다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/Suppl/36_Suppl_S58/_pdf",
+   "src": "ISIJ International"
+  },
+  {
+   "claim": "속도상수는 1/(1+K_O·a_O+K_S·a_S)에 비례해 줄어든다",
+   "v": "fix",
+   "was": "1/(1+K_O·a_O+K_S·a_S)²에 비례",
+   "why": "확인한 자료는 1차 분모 형태로 제시함",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/Suppl/36_Suppl_S58/_pdf",
+   "src": "ISIJ International"
+  },
+  {
+   "claim": "저N 영역 탈질은 물질이동과 화학반응의 혼합 율속이다",
+   "v": "fix",
+   "was": "순수 2차 반응으로만 서술",
+   "why": "용강측 물질이동과 계면 반응이 함께 속도를 정한다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/Suppl/36_Suppl_S58/_pdf",
+   "src": "ISIJ International"
+  },
+  {
+   "claim": "DRI는 저N 원료라 희석용으로 쓴다",
+   "v": "fix",
+   "was": "고N DRI 관리",
+   "why": "DRI 투입 시 질소는 단순 희석 곡선을 따라 낮아진다고 제시",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/Suppl/36_Suppl_S58/_pdf",
+   "src": "ISIJ International"
+  },
+  {
+   "claim": "탈산하지 않고 출강하면 흡질이 준다",
+   "v": "ok",
+   "why": "높은 산소가 표면을 덮어 질소 흡수를 늦춘다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/Suppl/36_Suppl_S58/_pdf",
+   "src": "ISIJ International"
+  },
+  {
+   "claim": "용철의 질소 용해도는 약 440~450 ppm",
+   "v": "ok",
+   "why": "약 450 ppm으로 제시",
+   "url": "https://www.ispatguru.com/nitrogen-in-steels/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "고용 N은 변형 시효와 스트레처 스트레인을 일으킨다",
+   "v": "ok",
+   "why": "저온 시효와 표면 결함의 원인으로 설명",
+   "url": "https://www.ispatguru.com/nitrogen-in-steels/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "출강류·주입류 접촉과 합금철·탄재가 질소를 올린다",
+   "v": "ok",
+   "why": "출강, 주입부, 합금철과 가탄재를 흡질 원인으로 제시",
+   "url": "https://www.energy.gov/sites/prod/files/2013/11/f4/casting_ops.pdf",
+   "src": "미국 에너지부(DOE) 보고서"
+  },
+  {
+   "claim": "'탈질 반응기구 2가지'의 교재 분류",
+   "v": "open",
+   "why": "기상 탈질 두 가지인지 기상·슬래그 구분인지 공개 자료로 확정할 수 없음"
+  }
+ ]
+}

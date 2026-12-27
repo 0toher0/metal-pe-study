@@ -2,8 +2,8 @@
  "id": "121-1-8",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 구조·원리",
-   "body": "```\n   ┌──────────────┬────┐   ← 우측 돌출부 상부: 충전재 투입·점검 커버\n   │              │ ▓▓ │   ← 출강구 안 충전재(필러샌드)\n   │              │ ▓▓ │   ← 노 안: 용강 + 잔탕 유지\n   └──────────────┴─┬──┘\n                    ↓      ← 짧고 굵은 수직 출강류\n                  레이들\n   출강 종료 시 반대 방향으로 경사 → 슬래그 차단·잔탕 유지\n```\n- 출강 전: 출강구를 충전재(필러샌드)로 채워 둠 → 출강 시 하부 게이트를 열면 충전재가 빠지며 자연 개공\n- 출강: 약 10~15° 경사로 짧고 굵은 수직 출강류\n- 종료: 노체를 반대 방향으로 되돌려 **슬래그와 일정량의 잔탕을 노 안에 남김**"
+   "body": "```\n   ┌──────────────┬────┐   ← 우측 돌출부 상부: 충전재 투입·점검 커버\n   │              │ ▓▓ │   ← 출강구 안 충전재(필러샌드)\n   │              │ ▓▓ │   ← 노 안: 용강 + 잔탕 유지\n   └──────────────┴─┬──┘\n                    ↓      ← 짧고 굵은 수직 출강류\n                  레이들\n   출강 종료 시 반대 방향으로 경사 → 슬래그 차단·잔탕 유지\n```\n- 출강 전: 출강구를 충전재(필러샌드)로 채워 둠 → 출강 시 하부 게이트를 열면 충전재가 빠지며 자연 개공\n- 출강: 먼저 약 5° 기울여 개공한 뒤 15° 안팎까지 기울이며 짧고 굵은 수직 출강류\n- 종료: 노체를 반대 방향으로 되돌려 **슬래그와 일정량의 잔탕을 노 안에 남김**"
   },
   {
    "h": "3. 장점 3가지",
-   "body": "**① 슬래그 혼입이 적은 출강(slag-free tapping)**\n- 슬래그가 노 안에 남아 레이들 복인(P 복귀)·재산화 감소, 합금·탈산제 수율 향상, LF 정련 부하 감소\n\n**② 잔탕(hot heel) 조업과 온도강하 감소 → 에너지 절감**\n- 잔탕이 다음 장입 스크랩의 용해를 촉진하고 아크 안정\n- 짧은 수직 출강류로 공기 접촉·방열이 적어 출강온도를 낮출 수 있어 전력원단위↓, 출강시간 단축\n\n**③ 노체 구조상 이점(수냉화 확대·설비 단순화)**\n- 출강통이 없어 노벽 둘레 거의 전체를 수냉 패널로 할 수 있고, 출강통 내화물 보수가 없어짐\n- 경사각이 작아 경동 장치가 작고 2차 도체를 짧게 할 수 있음\n\n| 항목 | Tea Spout | EBT |\n|---|---|---|\n| 슬래그 혼입 | 많다 | 적다 |\n| 경사각 | 약 40~45° | 약 10~15° |\n| 잔탕 조업 | 어렵다 | 쉽다 |\n| 온도강하·[N]·[O] 픽업 | 크다 | 작다 |\n| 수냉 패널 범위 | 제한적 | 넓다 |"
+   "body": "**① 슬래그 혼입이 적은 출강(slag-free tapping)**\n- 슬래그가 노 안에 남아 레이들 복인(P 복귀)·재산화 감소, 합금·탈산제 수율 향상, LF 정련 부하 감소\n\n**② 잔탕(hot heel) 조업과 온도강하 감소 → 에너지 절감**\n- 잔탕이 다음 장입 스크랩의 용해를 촉진하고 아크 안정\n- 짧은 수직 출강류로 공기 접촉·방열이 적어 출강온도를 낮출 수 있어 전력원단위↓, 출강시간 단축\n\n**③ 노체 구조상 이점(수냉화 확대·설비 단순화)**\n- 출강통이 없어 노벽의 수냉 패널 면적을 넓힐 수 있고(제조사 자료 예: 약 70% → 87~90%), 출강통 내화물 보수가 없어짐\n- 경사각이 작아 경동 장치가 작고 2차 도체를 짧게 할 수 있음\n\n| 항목 | Tea Spout | EBT |\n|---|---|---|\n| 슬래그 혼입 | 많다 | 적다 |\n| 경사각 | 약 45° | 약 15° 안팎(12~20°) |\n| 잔탕 조업 | 어렵다 | 쉽다 |\n| 온도강하·[N]·[O] 픽업 | 크다 | 작다 |\n| 수냉 패널 범위 | 제한적 | 넓다 |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -50,31 +50,80 @@
  ],
  "theories": [
   {
-   "name": "전기로 설비",
-   "summary": "EBT를 포함한 전기로 노체·출강 구조.",
+   "name": "출강 방식과 경동각",
+   "summary": "출강통식은 노를 크게 눕혀야 용강이 다 나오지만 노저출강은 조금만 기울이면 된다. 기울기가 작을수록 노벽 내화물을 낮추고 수냉 패널을 넓힐 수 있다.",
    "links": [
     {
-     "title": "Wikipedia — Electric arc furnace",
-     "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Design Features of an AC Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/design-features-of-an-ac-electric-arc-furnace/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "출강통식 45°, 노저출강 15~20° 경동과 빠른 복귀"
+    },
+    {
+     "title": "Refractory Lining of the Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/refractory-lining-of-the-electric-arc-furnace/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "측면 출강과 노저출강의 구조·내화물 차이"
+    },
+    {
+     "title": "전기로의 경사형 출강구 구조 KR20020041059A (특허 전문)",
+     "url": "https://patents.google.com/patent/KR20020041059A/ko",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "중심노저출강(CBT)·편심노저출강(EBT) 정의와 충전 샌드 개공"
     }
    ]
   },
   {
-   "name": "제강 슬래그",
-   "summary": "슬래그 유입 시 복인·재산화가 생기는 이유.",
+   "name": "EBT의 효과",
+   "summary": "편심 노저출강은 1980년대에 개발되어 출강통식을 대체했다. 출강 끝에 노를 되돌려 슬래그와 잔탕을 노 안에 남기므로 복인과 온도강하가 줄고 다음 용해가 빨라진다.",
    "links": [
     {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Development of the Technology of Electric Arc Furnace Steelmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/development-of-the-technology-of-electric-arc-furnace-steelmaking/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "출강시간·온도손실·슬래그 유입 감소와 전력 절감"
+    },
+    {
+     "title": "Advantages of the EBT Electric Arc Furnace (Sanrui)",
+     "url": "https://www.srfurnace.com/advantages-of-the-electric-bottom-tapping-ebt-electric-arc-furnace.html",
+     "source": "Sanrui 전기로 제조사 기술 자료",
+     "verified": "2026-12-27",
+     "why": "경동각 축소, 수냉 면적 확대, 잔탕 10~15%"
+    },
+    {
+     "title": "Steelmaking in Electric Arc Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "잔탕 조업과 복인 방지"
+    }
+   ]
+  },
+  {
+   "name": "슬래그 유입과 와류",
+   "summary": "레이들로 넘어간 산화성 슬래그는 복인과 탈산제 소모, 개재물 증가를 부른다. 출강 말기에는 출강구 위에 와류가 생겨 슬래그가 빨려 들어간다.",
+   "links": [
+    {
+     "title": "Steelmaking Lecture 14: Slag free tapping (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture14/14_7.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "출강 슬래그를 막아야 하는 이유와 와류"
+    },
+    {
+     "title": "Electromagnetic Stirring and EAF (2020, Steel Times International)",
+     "url": "https://library.e.abb.com/public/f51152175d504c6aa0fb1f75e69d4079/Electromagnetic%20Stirring%20and%20EAF%20-%20(ArcSave)%20Steel%20Times%20International%20November%20December%202020.pdf",
+     "source": "ABB 기술 자료",
+     "verified": "2026-12-27",
+     "why": "EBT에서도 와류로 슬래그가 유입됨"
     }
    ]
   }
  ],
  "pitfalls": "장점을 정확히 3가지로 번호 매겨 제시하고, 각 장점에 '왜(원리)'를 붙인다. 그림 없이 장점만 나열하면 1교시 점수가 깎인다. → 동일 주제 124-1-8·118-1-7·106-2-2 답안 참고.",
- "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "EBT 출강 경사각(약 10~15°)과 출강구 충전재 명칭·재질은 교재와 대조할 것."
+ "books": "제강기능장 / 제철제강공학(양훈영)"
 }

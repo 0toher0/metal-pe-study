@@ -2,8 +2,8 @@
  "id": "106-4-6",
  "type": "cause",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 용해도와 Mn의 영향**\n- ½H2(g) = [H],  [H] = K_H·√P_H2 / f_H\n- log f_H = Σ e_H^j·[%j]  — Mn의 상호작용계수 e_H^Mn은 음(−)의 값 → f_H↓ → **Mn이 많을수록 H 용해도 증가**\n- 고상에서도 오스테나이트(γ)는 페라이트보다 H 용해도가 크고 확산계수는 작다 → 한번 들어온 H가 잘 빠지지 않음\n\n**(2) 응고 시 기포(핀홀) 생성 조건**\n- P_H2 + P_N2 + P_CO > P_대기 + P_정압(ρgh) + 2σ/r\n- 응고 시 H는 잔액으로 분배(편석)되어 농화 → 위 조건을 넘으면 수지상 간에서 기포 생성\n\n```\n [H] 농도 ↑ (잔액 농화)\n   │            ╱ 기포 발생 한계 초과 → 핀홀\n   │       ╱‾‾‾  \n   │  ___╱  ─────────── 기포 발생 한계\n   └──────────────────▶ 응고 진행(고상률)\n```\n\n**(3) 진공 탈수소의 제약**\n- Mn은 증기압이 높아 고진공에서 증발 손실·흄 발생 → 진공도를 충분히 높이지 못하거나 처리 시간이 제한됨"
+   "body": "**(1) 용해도와 Mn의 영향**\n- ½H2(g) = [H],  [H] = K_H·√P_H2 / f_H\n- log f_H = Σ e_H^j·[%j]  — Mn의 상호작용계수 e_H^Mn은 음(−)의 값 → f_H↓ → **Mn이 많을수록 H 용해도 증가**\n- 고상에서도 오스테나이트(γ)는 페라이트보다 H 용해도가 크고 확산계수는 작다 → 한번 들어온 H가 잘 빠지지 않음\n- 순철·P_H2 1기압 기준 용해도: 액상 약 26 ppm(1600℃) → γ 약 8 ppm(1400℃) → 응고 때 남는 H가 기포의 원천\n\n**(2) 응고 시 기포(핀홀) 생성 조건**\n- P_H2 + P_N2 + P_CO > P_대기 + P_정압(ρgh) + 2σ/r\n- 응고 시 H는 잔액으로 분배(편석)되어 농화 → 위 조건을 넘으면 수지상 간에서 기포 생성\n\n```\n [H] 농도 ↑ (잔액 농화)\n   │            ╱ 기포 발생 한계 초과 → 핀홀\n   │       ╱‾‾‾  \n   │  ___╱  ─────────── 기포 발생 한계\n   └──────────────────▶ 응고 진행(고상률)\n```\n\n**(3) 진공 탈수소의 제약**\n- Mn은 증기압이 높아(1600℃ 순Mn 포화증기압 약 5.4 kPa) 고진공에서 증발 손실·흄 발생 → 진공도를 충분히 높이지 못하거나 처리 시간이 제한됨"
   },
   {
    "h": "3. 본론 — 결함 종류와 원인",
-   "body": "**(1) 수소성 결함 종류**\n\n| 결함 | 단계 | 특징 |\n|---|---|---|\n| 핀홀·블로홀 | 연주 주편·주물 | 표피 하 미세 기공, 압연 후 표면 결함(부풀음·선상흠) |\n| 내부 기공 | 대형 주물·잉곳 | 중심부 기공 |\n| 수소 지연파괴 | 성형품·제품 | 성형 후 시간 지나 균열(TWIP 컵 시험 등) |\n| 용접부 저온균열 | 용접 시 | 용접 금속·HAZ 수소 |\n\n**(2) 원인**\n- ① **원료**: 다량의 Mn 합금(FeMn·Mn 금속) 투입 — 합금 자체의 수소·흡습 수분, 전해 Mn은 수소 함량이 높은 편\n- ② **부원료·내화물**: 생석회·플럭스 수분, 레이들·턴디시 내화물 미건조, 몰드 파우더 수분\n- ③ **용해도 증가**: Mn 다량 → H 용해도↑, 대기 습분에서 흡수량↑\n- ④ **탈수소 제약**: Mn 증발로 진공 처리 조건 제한, 대량 합금 첨가로 온도 강하 → 처리 시간 부족\n- ⑤ **응고**: H 편석·농화로 기포 생성 조건 초과, 주편 응고 속도·정압 조건\n- ⑥ **제품**: γ 중 H 확산 느림 → 잔류 H, 변형유기(쌍정·ε 마르텐사이트 등) 계면에 H 집적 → 지연파괴"
+   "body": "**(1) 수소성 결함 종류**\n\n| 결함 | 단계 | 특징 |\n|---|---|---|\n| 핀홀·블로홀 | 연주 주편·주물 | 표피 하 미세 기공, 압연 후 표면 결함(부풀음·선상흠) |\n| 내부 기공 | 대형 주물·잉곳 | 중심부 기공 |\n| 수소 지연파괴 | 성형품·제품 | 성형 후 시간 지나 균열(예: Fe-22Mn-0.6C TWIP강 컵 성형 후 대기 방치 중 균열) |\n| 용접부 기공 | 용접 시 | 용접 재료 수분에서 흡수된 H (오스테나이트계라 페라이트강식 저온균열보다 기공이 문제) |\n\n**(2) 원인**\n- ① **원료**: 다량의 Mn 합금(FeMn·Mn 금속) 투입 — 합금 자체의 수소·흡습 수분, 전해 Mn은 수소 함량이 높은 편\n- ② **부원료·내화물**: 생석회·플럭스 수분, 레이들·턴디시 내화물 미건조, 몰드 파우더 수분\n- ③ **용해도 증가**: Mn 다량 → H 용해도↑, 대기 습분에서 흡수량↑\n- ④ **탈수소 제약**: Mn 증발로 진공 처리 조건 제한, 대량 합금 첨가로 온도 강하 → 처리 시간 부족\n- ⑤ **응고**: H 편석·농화로 기포 생성 조건 초과, 주편 응고 속도·정압 조건\n- ⑥ **제품**: γ 중 H 확산 느림 → 잔류 H, 변형유기(쌍정·ε 마르텐사이트 등) 계면에 H 집적 → 지연파괴"
   },
   {
    "h": "4. 대책(문제점 및 대책)",
@@ -68,60 +68,93 @@
  "theories": [
   {
    "name": "고망간강",
-   "summary": "약 13% Mn의 해드필드강 — 오스테나이트계 고Mn강의 특성.",
+   "summary": "해드필드강은 C 약 1.2%, Mn 약 12~13%의 오스테나이트강으로 인성과 가공경화성이 크다. TWIP강은 Mn을 더 높여(예: 18~22%) 강도와 연성을 함께 얻는다.",
    "links": [
+    {
+     "title": "Austenitic Manganese Steels (Total Materia)",
+     "url": "https://www.totalmateria.com/articles/austenitic-manganese-steels",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "해드필드강 조성·특성, 주물의 가스 기공 언급"
+    },
     {
      "title": "Wikipedia — Mangalloy",
      "url": "https://en.wikipedia.org/wiki/Mangalloy",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "Mn 함량과 오스테나이트 안정화"
     }
    ]
   },
   {
-   "name": "수소취성",
-   "summary": "수소에 의한 지연파괴 기구.",
+   "name": "수소 용해도와 유입원",
+   "summary": "수소는 시버츠 법칙에 따라 원자 상태로 녹고 액상 > γ > 페라이트 순으로 많이 녹는다. 유입원은 젖은 고철·부원료·합금철·내화물의 수분이다.",
    "links": [
     {
-     "title": "Wikipedia — Hydrogen embrittlement",
-     "url": "https://en.wikipedia.org/wiki/Hydrogen_embrittlement",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "Sieverts 법칙·활동도계수",
-   "summary": "H 용해도와 합금원소 상호작용(f_H) 개념.",
-   "links": [
+     "title": "Hydrogen in Steels (IspatGuru)",
+     "url": "https://www.ispatguru.com/hydrogen-in-steels/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "상별 용해도 식, 수분 유입원, 합금 첨가 후 재증가"
+    },
     {
      "title": "Wikipedia — Sieverts's law",
      "url": "https://en.wikipedia.org/wiki/Sieverts%27s_law",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "용해도가 분압 제곱근에 비례하는 이유"
     },
     {
-     "title": "Wikipedia — Activity coefficient",
-     "url": "https://en.wikipedia.org/wiki/Activity_coefficient",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Hydrogen Content of Electrolytic Manganese and Its Removal (1945, AIME 초록)",
+     "url": "https://onemine.org/documents/hydrogen-content-of-electrolytic-manganese-and-its-removal",
+     "source": "OneMine (AIME)",
+     "verified": "2026-12-27",
+     "why": "전해 망간에 수소가 갇히는 이유와 사전 탈수소"
     }
    ]
   },
   {
-   "name": "진공 탈가스",
-   "summary": "진공 처리에 의한 탈수소.",
+   "name": "Mn 증발과 진공 처리",
+   "summary": "Mn은 포화증기압이 커서 진공에서 다른 원소보다 훨씬 잘 증발한다. 그래서 고Mn강은 진공 탈수소 조건과 Mn 실수율이 서로 부딪친다.",
    "links": [
     {
-     "title": "Wikipedia — Vacuum degassing",
-     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Study on Mn Volatilization Behavior During Vacuum Melting of High-manganese Steel (2024, Archives of Foundry Engineering, 무료 PDF)",
+     "url": "https://czasopisma.pan.pl/Content/131630",
+     "source": "Polish Academy of Sciences",
+     "verified": "2026-12-27",
+     "why": "1873 K에서 Mn 증기압과 진공 중 휘발 손실"
+    }
+   ]
+  },
+  {
+   "name": "수소 지연파괴와 Al 첨가",
+   "summary": "변형 쌍정·ε 마르텐사이트 계면에 수소가 모여 파괴가 진행된다. Al은 적층결함에너지를 높여 이를 억제한다.",
+   "links": [
+    {
+     "title": "Effect of aluminium on hydrogen-induced fracture behavior in austenitic Fe-Mn-C steel (2013, Proc. R. Soc. A 초록)",
+     "url": "https://www.phase-trans.msm.cam.ac.uk/2013/hydrogen.html",
+     "source": "University of Cambridge",
+     "verified": "2026-12-27",
+     "why": "Al이 수소취성 저항을 높이는 기구"
+    },
+    {
+     "title": "Hydrogen Embrittlement in TRIP and TWIP Steels (2012, POSTECH 박사논문, 무료 PDF)",
+     "url": "https://www.phase-trans.msm.cam.ac.uk/2012/Ryu_Thesis.pdf",
+     "source": "University of Cambridge / POSTECH",
+     "verified": "2026-12-27",
+     "why": "컵 성형 후 지연파괴 사례(22Mn과 18Mn-Al 비교)"
+    },
+    {
+     "title": "Al 첨가 TWIP강에서의 지연파괴에 대한 변형유기 마르텐사이트 변태의 영향 (2008, 대한금속재료학회지 초록)",
+     "url": "https://koreascience.kr/article/JAKO200836439079532.page?lang=en",
+     "source": "KoreaScience",
+     "verified": "2026-12-27",
+     "why": "국내 연구: Al 첨가와 변형유기 마르텐사이트"
     }
    ]
   }
  ],
  "pitfalls": "일반 수소 결함(백점)만 쓰면 감점 — 'Mn이 H 용해도를 높이고 Mn 증기압이 진공 탈수소를 제약한다'는 고Mn강 고유 원인이 핵심이다. 백점 → 130-3-1, 탈수소 → 136-4-3 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "e_H^Mn 부호·크기, 전해 Mn의 수소 함량 수준, 고Mn강 Mn 범위와 교재가 다루는 결함 종류(주물 기공 중심인지)를 교재로 대조할 것."
+ "review_notes": "e_H^Mn 값, 고Mn강 Mn 범위와 교재가 다루는 결함 종류(주물 기공 중심인지)를 교재로 대조할 것."
 }

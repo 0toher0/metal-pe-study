@@ -1,0 +1,79 @@
+{
+ "id": "124-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "화점 온도는 약 2,000℃ 이상",
+   "v": "ok",
+   "why": "화점 휘도 복사온도 측정값 2,000~2,600℃. 다른 모델은 1,900~2,300℃",
+   "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/74/5/74_5_831/_article",
+   "src": "Evaporation Phenomena at the Hot Spot of Oxygen Jet in BOF Process (1988, 철과강)"
+  },
+  {
+   "claim": "에멀전 액적의 탈탄 기여는 연구·모델에 따라 약 5~76%로 크게 다르다",
+   "v": "fix",
+   "was": "에멀전 액적이 중기 탈탄의 큰 몫(상당 부분)을 담당",
+   "why": "논문이 인용한 연구값이 5~75%, 76%, 45%로 갈리고 해당 논문은 약 14%로 계산",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12526458/",
+   "src": "Study on Decarburization Behavior in BOF Steelmaking Based on Multi-Zone Reaction Mechanism (2025, Materials)"
+  },
+  {
+   "claim": "r=1 μm이면 2σ/r은 약 3~4 MPa(약 30~38기압)",
+   "v": "fix",
+   "was": "2σ/r ≈ 3 MPa",
+   "why": "표면장력 범위 1.5~1.9 N/m를 그대로 넣으면 상한이 3.8 MPa. 논문의 용강 표면장력은 1.89 N/m",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/1/36_1_7/_pdf",
+   "src": "Prediction of the Optimum Bubble Size for Inclusion Removal from Molten Steel by Flotation (1996, ISIJ International, 무료 PDF)",
+   "calc": "2×1.5/1e-6=3.0 MPa, 2×1.9/1e-6=3.8 MPa"
+  },
+  {
+   "claim": "액적은 바깥 표면뿐 아니라 내부에서도 탈탄해 부푼다",
+   "v": "ok",
+   "why": "액적 실험에서 잠복기 뒤 대부분의 탈탄이 내부에서 일어났다고 보고",
+   "url": "https://experts.mcmaster.ca/scholarly-works/2139971",
+   "src": "Decarburization of Bloated Droplets 초록 (McMaster 대학)"
+  },
+  {
+   "claim": "[C]+½O2=CO, [C]+[O]=CO, [C]+(FeO)=[Fe]+CO, [C]+CO2=2CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "C1O1=C1O1 / C1Fe1O1=Fe1C1O1 / C2O2=C2O2"
+  },
+  {
+   "claim": "1,600℃ C–O 평형 [%C][%O] = m·P_CO, m ≈ 0.002~0.0025",
+   "v": "ok",
+   "why": "강의 자료의 1873 K 평형상수 494에서 m=0.0020, 표에서도 0.05%C일 때 0.0405%O",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_5.htm",
+   "src": "Steelmaking Lecture 7: C–O 평형 계산표 (NPTEL)",
+   "calc": "1/494=0.00202, 0.05×0.0405=0.00203"
+  },
+  {
+   "claim": "욕 깊은 곳에서는 P_CO가 커져 CO 생성이 불리하다",
+   "v": "ok",
+   "why": "깊은 곳에서 CO가 생기면 P_CO가 대기압보다 커진다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_4.htm",
+   "src": "Steelmaking Lecture 7: Oxidation of Carbon (NPTEL)"
+  },
+  {
+   "claim": "화점에서는 Fe가 증발한다",
+   "v": "ok",
+   "why": "화점의 철·망간 증발 현상을 다룬 연구",
+   "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/74/5/74_5_831/_article",
+   "src": "Evaporation Phenomena at the Hot Spot of Oxygen Jet in BOF Process (1988, 철과강)"
+  },
+  {
+   "claim": "랜스를 높이면 (FeO)가 늘어 슬래그가 잘 부풀고 슬로핑 위험이 커진다",
+   "v": "ok",
+   "why": "랜스가 높을수록 FeO가 많이 생기고 저염기도와 겹치면 포밍이 커진다고 설명",
+   "url": "https://patents.google.com/patent/US5584909A/en",
+   "src": "US5584909A Controlled foamy slag process (특허 전문)"
+  },
+  {
+   "claim": "복합취련은 같은 종점 [C]에서 슬래그 산화철과 용강 산소가 낮다",
+   "v": "ok",
+   "why": "70 t 전로 시험에서 LD 대비 산화철·산소 저하와 종점 Mn 상승 확인",
+   "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/68/14/68_14_1946/_article",
+   "src": "Influence of Bath Agitation Intensity on Metallurgical Characteristics in Top and Bottom Blown Converter (1982, 철과강)"
+  }
+ ]
+}

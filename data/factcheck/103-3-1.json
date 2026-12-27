@@ -1,0 +1,72 @@
+{
+ "id": "103-3-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "고로 슬래그 발생량은 선철 1 t당 약 250~350 kg",
+   "v": "ok",
+   "why": "고품위 광석에서 약 0.25 t/t로 제시됨. 저품위 광석이면 훨씬 많아짐",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12195297/",
+   "src": "Review of Research Progress on Dry Granulation Technology for Blast Furnace Slag (2025, Materials)"
+  },
+  {
+   "claim": "대표 조성은 CaO 약 40, SiO2 34~36, Al2O3 10~15, MgO 7~10, S 1~2%",
+   "v": "fix",
+   "was": "SiO2 33~35, Al2O3 13~15, MgO 5~7, S 1% 내외",
+   "why": "조성표에서 MgO 7~10%로 더 높게 나와 고침",
+   "url": "https://en.wikipedia.org/wiki/Slag",
+   "src": "Wikipedia — Slag"
+  },
+  {
+   "claim": "4대 산화물이 슬래그의 약 95%, 황은 약 1~2%",
+   "v": "ok",
+   "why": "조성 범위 표에서 확인",
+   "url": "https://www.ispatguru.com/properties-and-uses-of-ironmaking-slag/",
+   "src": "Properties and Uses of Ironmaking Slag (IspatGuru)"
+  },
+  {
+   "claim": "서냉하면 결정질, 급랭하면 유리질이 된다",
+   "v": "ok",
+   "why": "냉각 속도에 따른 구조 차이와 광물 종류가 설명됨",
+   "url": "https://www.ispatguru.com/properties-and-uses-of-ironmaking-slag/",
+   "src": "Properties and Uses of Ironmaking Slag (IspatGuru)"
+  },
+  {
+   "claim": "급랭 슬래그 미분말은 Ca(OH)2 등 자극제가 있으면 C-S-H를 만들며 굳는다",
+   "v": "ok",
+   "why": "잠재수경성 결합재로 설명되고 수화열 저감도 확인",
+   "url": "https://en.wikipedia.org/wiki/Ground_granulated_blast-furnace_slag",
+   "src": "Wikipedia — Ground granulated blast-furnace slag"
+  },
+  {
+   "claim": "서냉 골재의 붕괴는 고CaO 슬래그의 2CaO·SiO2 결정 전이가 원인",
+   "v": "fix",
+   "was": "유리 CaO·MgO 수화, 결정 전이",
+   "why": "고로 슬래그의 분화 원인은 규산이칼슘 전이에 따른 부피 증가로 설명됨",
+   "url": "https://www.ispatguru.com/blast-furnace-slag/",
+   "src": "Blast Furnace Slag (IspatGuru)"
+  },
+  {
+   "claim": "황색 침출수는 물이 고일 때 생기며 에이징은 발생을 늦출 뿐이다",
+   "v": "fix",
+   "was": "에이징·산화 처리를 근본 대책으로 적음",
+   "why": "에이징은 지연 효과만 있고 예방책은 아니라고 나옴. 배수·차수를 대책으로 보강",
+   "url": "https://www.ispatguru.com/properties-and-uses-of-ironmaking-slag/",
+   "src": "Properties and Uses of Ironmaking Slag (IspatGuru)"
+  },
+  {
+   "claim": "서냉 슬래그는 도로 기층·골재·도상·암면, 팽창 슬래그는 경량골재로 쓴다",
+   "v": "ok",
+   "why": "용도 목록에서 확인",
+   "url": "https://www.ispatguru.com/properties-and-uses-of-ironmaking-slag/",
+   "src": "Properties and Uses of Ironmaking Slag (IspatGuru)"
+  },
+  {
+   "claim": "건식 입상화는 물 사용과 유해가스를 줄이고 현열을 회수한다",
+   "v": "ok",
+   "why": "풍쇄·원심 방식 비교 논문에서 확인",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12195297/",
+   "src": "Review of Research Progress on Dry Granulation Technology for Blast Furnace Slag (2025, Materials)"
+  }
+ ]
+}

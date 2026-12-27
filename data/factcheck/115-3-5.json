@@ -1,0 +1,88 @@
+{
+ "id": "115-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "v = 2g·r²·Δρ/(9μ), 부상속도는 크기의 제곱에 비례",
+   "v": "ok",
+   "why": "용강 중 Al2O3 계산에 같은 식을 사용",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/3/60_ISIJINT-2019-107/_html/-char/en",
+   "src": "Agglomeration and Removal of Alumina Inclusions in Molten Steel (2020, ISIJ International)"
+  },
+  {
+   "claim": "용강 밀도 약 7,000 kg/m³, 점도 약 0.005~0.006 Pa·s",
+   "v": "ok",
+   "why": "논문 계산에 7000 kg/m³과 0.005 Pa·s를 사용",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/3/60_ISIJINT-2019-107/_html/-char/en",
+   "src": "Agglomeration and Removal of Alumina Inclusions in Molten Steel (2020, ISIJ International)"
+  },
+  {
+   "claim": "r=20 μm Al2O3: v ≈ 4.9×10⁻⁴ m/s, 3 m 부상에 약 1.7시간",
+   "v": "ok",
+   "why": "직접 검산",
+   "calc": "2×9.81×(2e-5)²×3100/(9×0.0055)=4.91e-4 m/s; 3/4.91e-4=6,104 s=1.70 h"
+  },
+  {
+   "claim": "r=5 μm이면 약 27시간",
+   "v": "ok",
+   "why": "직접 검산",
+   "calc": "v=3.07e-5 m/s; 3/3.07e-5=97,660 s=27.1 h"
+  },
+  {
+   "claim": "수 μm급 개재물은 사실상 뜨지 못한다",
+   "v": "ok",
+   "why": "3 μm 단독 입자는 10분에 2 mm도 못 떠 거의 부상하지 못한다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/3/60_ISIJINT-2019-107/_html/-char/en",
+   "src": "Agglomeration and Removal of Alumina Inclusions in Molten Steel (2020, ISIJ International)"
+  },
+  {
+   "claim": "기포에 붙이면 자연 부상보다 훨씬 빨리 제거된다",
+   "v": "ok",
+   "why": "μm급은 자연 부상에 수 시간~수일이 걸려 기포 취입이 중요하다고 설명",
+   "url": "https://repository.tudelft.nl/file/File_545ffc5b-5369-4344-8f49-94e0fd152015",
+   "src": "Bubble plume effects on the flotation kinetics of nonmetallic inclusions (2025, TU Delft, 무료 PDF)"
+  },
+  {
+   "claim": "밀도는 SiO2(약 2.2~2.65) < Al2O3(약 3.9~4.0) < MnO(약 5.4) g/cm³ 순",
+   "v": "ok",
+   "why": "MnO 5.43 g/cm³ 확인. Al2O3 3.99, SiO2 석영 2.65도 각 문서에서 확인",
+   "url": "https://en.wikipedia.org/wiki/Manganese(II)_oxide",
+   "src": "Wikipedia — Manganese(II) oxide"
+  },
+  {
+   "claim": "Stokes 식의 가정은 층류·구형·입자 간섭 없음",
+   "v": "ok",
+   "why": "가정 목록에 같은 항목",
+   "url": "https://en.wikipedia.org/wiki/Stokes%27_law",
+   "src": "Wikipedia — Stokes' law"
+  },
+  {
+   "claim": "계수는 반경이면 2/9, 지름이면 1/18이다",
+   "v": "ok",
+   "why": "r = d/2를 대입해 검산",
+   "calc": "2/9×(d/2)² = 2d²/36 = d²/18"
+  },
+  {
+   "claim": "클러스터는 형상 때문에 Stokes 속도와 다르게 뜬다",
+   "v": "ok",
+   "why": "프랙탈 차원에 따라 종말속도가 달라지나 Stokes 식은 이를 반영하지 못한다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/62/7/62_ISIJINT-2021-551/_pdf",
+   "src": "Water Model Study on the Flotation Behaviors of Inclusion Clusters in Molten Steel (2022, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "최적 기포 지름은 약 0.5~2 mm",
+   "v": "ok",
+   "why": "50 μm 미만 알루미나에 대한 계산 결과",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/36/1/36_1_7/_pdf",
+   "src": "Prediction of the Optimum Bubble Size for Inclusion Removal from Molten Steel by Flotation (1996, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "고상 Al2O3도 잘 뭉쳐 제거가 쉽다는 보고가 있다",
+   "v": "fix",
+   "was": "액상 생성물 유도만 서술",
+   "why": "액상화만 유리한 것처럼 읽히지 않게 보완",
+   "url": "https://documents.thermofisher.com/TFS-Assets/MSD/Reference-Materials/Steel-Cleanliness-Paper.pdf",
+   "src": "Steel Cleanliness Paper (Thermo Fisher Scientific, 무료 PDF)"
+  }
+ ]
+}

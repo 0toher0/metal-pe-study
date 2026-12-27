@@ -1,0 +1,67 @@
+{
+ "id": "139-2-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "제트 중심 속도는 노즐로부터 거리에 반비례한다",
+   "v": "ok",
+   "why": "측정과 해석에서 역비례 감쇠를 확인",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-07.pdf",
+   "src": "Behavior of Top-blowing Lance Jets in BOF (2013, Nippon Steel Technical Report No.104, 무료 PDF)"
+  },
+  {
+   "claim": "충돌 동압은 대략 1/h²에 비례한다",
+   "v": "ok",
+   "why": "동압이 속도 제곱에 비례하므로 유도됨",
+   "calc": "v ∝ 1/h, P=½ρv² → P ∝ 1/h²"
+  },
+  {
+   "claim": "침투깊이식 M/(ρgh³) = (π/β)(L/h)(1+L/h)², β 약 125",
+   "v": "ok",
+   "why": "단공 노즐 침투깊이 추정식으로 제시",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-07.pdf",
+   "src": "Behavior of Top-blowing Lance Jets in BOF (2013, Nippon Steel Technical Report No.104, 무료 PDF)"
+  },
+  {
+   "claim": "랜스가 낮으면 선단이 고온에 노출되어 용손된다",
+   "v": "fix",
+   "why": "너무 낮은 랜스에서 냉각이 부족해 선단이 녹는다고 설명 — 방향이 반대였음",
+   "url": "https://www.ispatguru.com/oxygen-blowing-lance-and-its-role-in-basic-oxygen-furnace/",
+   "src": "Oxygen Blowing Lance and its Role in Basic Oxygen Furnace (IspatGuru)",
+   "was": "랜스가 높을 때 복사로 랜스 열부하가 커진다고 표기"
+  },
+  {
+   "claim": "랜스가 높으면 제트 효율이 떨어져 정련 시간과 산소량이 는다",
+   "v": "ok",
+   "why": "랜스 높이의 영향으로 명시",
+   "url": "https://www.ispatguru.com/oxygen-blowing-lance-and-its-role-in-basic-oxygen-furnace/",
+   "src": "Oxygen Blowing Lance and its Role in Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "초기 약 3~4분은 2.2~2.5 m로 높게 두고 이후 낮춘다",
+   "v": "ok",
+   "why": "대표 조업 예로 제시",
+   "url": "https://www.ispatguru.com/chemistry-of-steelmaking-by-basic-oxygen-furnace/",
+   "src": "Chemistry of Steelmaking by Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "소프트 블로우는 재화·탈인에 유리하나 길면 슬로핑",
+   "v": "ok",
+   "why": "과산화에 의한 슬로핑을 설명",
+   "url": "https://www.ispatguru.com/blowing-of-oxygen-in-converter-steelmaking/",
+   "src": "Blowing of Oxygen in Converter Steelmaking (IspatGuru)"
+  },
+  {
+   "claim": "하드 블로우는 탈탄을 촉진하고 탈인을 약화시킨다",
+   "v": "ok",
+   "why": "하드 제트의 효과로 열거",
+   "url": "https://www.ispatguru.com/blowing-of-oxygen-in-converter-steelmaking/",
+   "src": "Blowing of Oxygen in Converter Steelmaking (IspatGuru)"
+  },
+  {
+   "claim": "노저 레벨을 레이저 등으로 재어 랜스 원점을 보정한다",
+   "v": "open",
+   "why": "조업상 타당하나 구체 방식·정밀도를 다룬 자료를 이번에 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

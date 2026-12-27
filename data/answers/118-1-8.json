@@ -2,8 +2,8 @@
  "id": "118-1-8",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-15",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 원리",
-   "body": "**(1) 녹 생성 반응**\n- 양극: Fe → Fe²⁺ + 2e⁻ / 음극: O2 + 2H2O + 4e⁻ → 4OH⁻\n- Fe²⁺ + 2OH⁻ → Fe(OH)2,  4Fe(OH)2 + O2 → 4FeOOH + 2H2O\n\n**(2) 보호성 녹층 형성**\n- 일반강: 성긴 γ-FeOOH·β-FeOOH 녹 → 박리·균열 → 부식 지속\n- 내후성강: 건습 반복 중 합금원소(Cu·Cr·P)가 녹층 내층에 농화 → **미세·치밀한 α-FeOOH(Cr 치환형)** 내층 → O2·H2O·Cl⁻ 투과 억제\n\n```\n 대기(O2, H2O)\n ───────────────────────── \n   외층: 성긴 녹 (γ-FeOOH)\n ═════════════════════════ ← 내층: 치밀 α-FeOOH(Cr·Cu 농화)\n ///////// 강 기지 /////////\n```"
+   "body": "**(1) 녹 생성 반응**\n- 양극: Fe → Fe²⁺ + 2e⁻ / 음극: O2 + 2H2O + 4e⁻ → 4OH⁻\n- Fe²⁺ + 2OH⁻ → Fe(OH)2,  4Fe(OH)2 + O2 → 4FeOOH + 2H2O\n\n**(2) 보호성 녹층 형성**\n- 일반강: 성긴 γ-FeOOH·β-FeOOH 녹 → 박리·균열 → 부식 지속\n- 내후성강: 건습 반복 중 합금원소(Cu·Cr·P)가 녹층 내층에 농화 → 초기 γ-FeOOH가 수년에 걸쳐 **미세·치밀한 α-FeOOH(Cr 치환형)** 내층으로 전이 → O2·H2O·Cl⁻ 투과 억제\n\n```\n 대기(O2, H2O)\n ───────────────────────── \n   외층: 성긴 녹 (γ-FeOOH)\n ═════════════════════════ ← 내층: 치밀 α-FeOOH(Cr·Cu 농화)\n ///////// 강 기지 /////////\n```"
   },
   {
    "h": "3. 특징 — 원소 역할과 비교",
-   "body": "| 원소 | 역할 |\n|---|---|\n| Cu | 녹층 치밀화·밀착성 향상(가장 기본 원소) |\n| P | 녹층 치밀화, 내후성 크게 향상(단, 용접성·인성 저하로 용접구조용은 제한) |\n| Cr | α-FeOOH 미세화·Cr 치환으로 보호성 강화 |\n| Ni | 해염(Cl⁻) 환경에서 내후성 보완 |\n\n| 항목 | 일반 탄소강(도장) | 내후성강(무도장) |\n|---|---|---|\n| 방식 수단 | 도막 | 자체 보호성 녹층 |\n| 초기 비용 | 낮음 | 강재 단가 다소 높음 |\n| 유지관리 | 재도장 주기적 필요 | 재도장 불필요(LCC 유리) |\n| 외관 | 도장색 | 갈색 녹 외관(초기 녹물 유출) |\n| 적용 제약 | 적음 | 해안 비래염분·상시 습윤·제설염 환경 부적합 |"
+   "body": "| 원소 | 역할 |\n|---|---|\n| Cu | 녹층 치밀화·밀착성 향상(가장 기본 원소) |\n| P | 녹층 치밀화, 내후성 크게 향상(단, 용접성·인성 저하로 용접구조용은 제한) |\n| Cr | α-FeOOH 미세화·Cr 치환으로 보호성 강화 |\n| Ni | 해염(Cl⁻) 환경에서 내후성 보완 |\n\n| 항목 | 일반 탄소강(도장) | 내후성강(무도장) |\n|---|---|---|\n| 방식 수단 | 도막 | 자체 보호성 녹층 |\n| 초기 비용 | 낮음 | 강재 단가 다소 높음 |\n| 유지관리 | 재도장 주기적 필요 | 재도장 불필요(LCC 유리), 녹층·배수 점검은 필요 |\n| 외관 | 도장색 | 갈색 녹 외관(초기 녹물 유출) |\n| 적용 제약 | 적음 | 해안 비래염분·상시 습윤·제설염 환경 부적합 |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -50,43 +50,60 @@
  ],
  "theories": [
   {
-   "name": "내후성강과 보호성 녹",
-   "summary": "Cu·P 등 첨가로 건습 반복 시 보호성 녹층 형성, ASTM A242/A588 조성, 해안 환경 제약.",
+   "name": "내후성강의 원리와 원소 역할",
+   "summary": "Cu·Cr·Ni·P를 소량 넣으면 건습 반복 중에 밀착된 녹층이 생겨 부식이 느려진다. 고P 강은 용접성이 떨어져 용접구조용은 P를 낮춘다.",
    "links": [
     {
      "title": "Wikipedia — Weathering steel",
      "url": "https://en.wikipedia.org/wiki/Weathering_steel",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "ASTM A242·A588 조성과 적용 제약"
+    },
+    {
+     "title": "Weathering Steels (IspatGuru)",
+     "url": "https://www.ispatguru.com/weathering-steels/",
+     "source": "IspatGuru (제철 해설)",
+     "verified": "2026-12-27",
+     "why": "합금원소 역할, 건습 반복 조건, 용접성"
     }
    ]
   },
   {
-   "name": "내후성강 교량의 생애주기비용",
-   "summary": "내후성강·스테인리스·도장 탄소강 트러스교의 부식 기반 LCC를 확률적으로 비교한 연구.",
+   "name": "보호성 녹층의 전이",
+   "summary": "초기의 γ-FeOOH가 오래 지나며 안정한 α-FeOOH로 바뀐다. 염화물이 많으면 β-FeOOH가 생겨 보호성이 나빠진다.",
    "links": [
     {
-     "title": "Probabilistic Corrosion-Driven LCC Comparison for Steel Truss Bridges (2026, Applied and Computational Engineering)",
-     "url": "https://ace.ewapub.com/article/view/31998.pdf",
-     "source": "Applied and Computational Engineering (오픈액세스)",
-     "verified": "2026-10-03"
+     "title": "Corrosion Performance of Atmospheric Corrosion Resistant Steel Bridges in the Current Climate: A Performance Review (2025, Materials)",
+     "url": "https://www.mdpi.com/1996-1944/18/15/3510",
+     "source": "MDPI Materials (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "녹층 구성 변화와 원소별 효과, 교량 유지관리"
+    },
+    {
+     "title": "The Performance of Accelerated Testing Methods for the Evaluation of Weathering Steels (2026, Metals)",
+     "url": "https://research.chalmers.se/publication/551040/file/551040_Fulltext.pdf",
+     "source": "Chalmers 공대 리포지터리",
+     "verified": "2026-12-27",
+     "why": "염화물·습윤 환경에서의 한계와 가속시험"
     }
    ]
   },
   {
-   "name": "내후성강의 피로 강도",
-   "summary": "내후성강 구조물의 피로 특성 — 녹 표면 요철이 피로에 미치는 영향 참고.",
+   "name": "구조물 적용 시 피로 강도",
+   "summary": "오래 노출된 표면은 부식 요철 때문에 피로 강도가 떨어질 수 있어 설계에서 고려한다.",
    "links": [
     {
      "title": "Fatigue Strength of Weathering Steel (2012, Materials Science)",
      "url": "https://matsc.ktu.lt/index.php/MatSc/article/download/1335/1253",
      "source": "Materials Science (KTU, 오픈액세스)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "장기 노출 전후 피로 한도 비교"
     }
    ]
   }
  ],
  "pitfalls": "'녹이 안 스는 강'으로 쓰면 오답 — 녹은 생기되 보호성 녹층이 진행을 늦추는 원리다. 스테인리스(Cr 부동태)와 혼동하지 않는다(→ 124-1-1 답안 참고).",
- "review_notes": "KS 규격 강종 기호(SMA·SPA)와 각 원소 함량 범위를 교재로 확인할 것.",
+ "review_notes": "KS 강종 기호(SMA·SPA)와 원소별 함량 범위는 교재·규격 원문으로 확인할 것.",
  "books": "실전 금속재료 기술사"
 }

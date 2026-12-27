@@ -1,0 +1,65 @@
+{
+ "id": "106-1-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "오스테나이트계는 스테인리스 생산량의 약 2/3이다",
+   "v": "fix",
+   "was": "생산량의 대부분",
+   "why": "출처 수치는 약 3분의 2",
+   "url": "https://en.wikipedia.org/wiki/Stainless_steel",
+   "src": "Wikipedia — Stainless steel"
+  },
+  {
+   "claim": "304L·316L은 C 0.03% 이하, 316은 Mo 2~3%",
+   "v": "ok",
+   "why": "규격 조성 표에 그대로 나옴",
+   "url": "https://worldstainless.org/wp-content/uploads/2025/03/Austenitics.pdf",
+   "src": "Practical guide to using high performance austenitic stainless steels 2판 (IMOA·Nickel Institute, worldstainless)"
+  },
+  {
+   "claim": "310S는 25Cr-20Ni이다",
+   "v": "ok",
+   "why": "강종 표의 1.4845(310S)가 25Cr·20Ni",
+   "url": "https://en.wikipedia.org/wiki/Austenitic_stainless_steel",
+   "src": "Wikipedia — Austenitic stainless steel"
+  },
+  {
+   "claim": "321은 Ti, 347은 Nb로 안정화한다",
+   "v": "ok",
+   "why": "표에 Ti 5×(C+N), Nb 10×C 최소로 나옴",
+   "url": "https://worldstainless.org/wp-content/uploads/2025/03/Austenitics.pdf",
+   "src": "Practical guide to using high performance austenitic stainless steels 2판 (IMOA·Nickel Institute, worldstainless)"
+  },
+  {
+   "claim": "Cr2O3 + 3C = 2Cr + 3CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
+   "src": "Wikipedia — Argon oxygen decarburization",
+   "calc": "좌 Cr2 O3 C3 = 우 Cr2 C3 O3"
+  },
+  {
+   "claim": "AOD는 Cr 산화를 억제하며 탈탄하고, 산화된 Cr은 환원기에 회수한다",
+   "v": "fix",
+   "was": "Cr 손실 없이 저C 달성",
+   "why": "실제로는 일부 Cr이 산화되어 환원 단계에서 되돌림",
+   "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
+   "src": "Wikipedia — Argon oxygen decarburization"
+  },
+  {
+   "claim": "냉간가공하면 일부 마르텐사이트가 생겨 자성을 띨 수 있다",
+   "v": "ok",
+   "why": "풀림 상태는 비자성, 가공 후 자성 가능이라고 나옴",
+   "url": "https://www.outokumpu.com/en/expertise/2020/the-stainless-steel-family",
+   "src": "The stainless steel family (2020, Outokumpu)"
+  },
+  {
+   "claim": "탄소강보다 열팽창이 크고 열전도가 낮아 용접 변형이 크다",
+   "v": "ok",
+   "why": "물성 비교와 용접 변형 설명이 나옴",
+   "url": "https://worldstainless.org/wp-content/uploads/2025/03/Austenitics.pdf",
+   "src": "Practical guide to using high performance austenitic stainless steels 2판 (IMOA·Nickel Institute, worldstainless)"
+  }
+ ]
+}

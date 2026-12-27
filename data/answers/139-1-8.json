@@ -2,8 +2,8 @@
  "id": "139-1-8",
  "type": "cause",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -25,15 +25,15 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "- **제선 슬래그(고로 슬래그)**: 철광석 맥석과 코크스 회분이 석회석과 반응해 생긴 슬래그. 기본계 **CaO–SiO2–Al2O3–MgO**.\n- **제강 슬래그(전로·전기로 슬래그)**: 용선 중 Si·Mn·P·Fe의 산화물과 생석회가 만든 산화성 슬래그. 기본계 **CaO–SiO2–FeO(FetO)–MgO**(+ MnO·P2O5).\n- 고로 슬래그는 시멘트·콘크리트 재료로 대부분 재활용되나, 제강 슬래그는 용도가 제한되어 재사용률이 상대적으로 낮다."
+   "body": "- **제선 슬래그(고로 슬래그)**: 철광석 맥석과 코크스 회분이 석회석과 반응해 생긴 슬래그. 기본계 **CaO–SiO2–Al2O3–MgO**.\n- **제강 슬래그(전로·전기로 슬래그)**: 용선 중 Si·Mn·P·Fe의 산화물과 생석회가 만든 산화성 슬래그. 기본계 **CaO–SiO2–FeO(FetO)–MgO**(+ MnO·P2O5).\n- 고로 슬래그는 시멘트·콘크리트 재료로 대부분 고부가 재활용되나, 제강 슬래그는 용도가 도로·토목·공정 재사용에 치우쳐 재사용률이 상대적으로 낮다(국내 2009년 제강 슬래그의 시멘트 원료 사용은 약 0.2%). 활용률은 나라마다 달라 일본 98.4%, 중국 29.5%로 보고된 예가 있다."
   },
   {
    "h": "2. 기본계와 특성",
-   "body": "| 항목 | 제선(고로) 슬래그 | 제강(전로) 슬래그 |\n|---|---|---|\n| 기본계 | CaO–SiO2–Al2O3–MgO | CaO–SiO2–FeO–MgO(–MnO–P2O5) |\n| 염기도 CaO/SiO2 | 통상 약 1.1~1.3 | 통상 약 3~4 이상 |\n| FeO | 매우 낮음(환원성) | 높음(산화성, 통상 10~25% 수준) |\n| 냉각 처리 | 수재(급랭·유리질) / 서냉 | 대부분 서냉(결정질) |\n\n**팽창·분화 관련 반응**\n- free CaO 수화: CaO + H2O → Ca(OH)2 (부피 증가 → 팽창 균열)\n- free MgO 수화: MgO + H2O → Mg(OH)2 (장기간에 걸친 지연 팽창)\n- 2CaO·SiO2(C2S)의 β → γ 상변태 시 부피 팽창 → 분화(dusting)"
+   "body": "| 항목 | 제선(고로) 슬래그 | 제강(전로) 슬래그 |\n|---|---|---|\n| 기본계 | CaO–SiO2–Al2O3–MgO | CaO–SiO2–FeO–MgO(–MnO–P2O5) |\n| 염기도 CaO/SiO2 | 통상 약 1.1~1.3 | 통상 약 3~4(약 2~4.5) |\n| FeO | 매우 낮음(환원성) | 높음(산화성, 통상 10~25% 수준) |\n| 냉각 처리 | 수재(급랭·유리질) / 서냉 | 대부분 서냉(결정질) |\n\n**팽창·분화 관련 반응**\n- free CaO 수화: CaO + H2O → Ca(OH)2 (고체 부피 약 2배 → 팽창 균열)\n- free MgO 수화: MgO + H2O → Mg(OH)2 (장기간에 걸친 지연 팽창)\n- 2CaO·SiO2(C2S)의 β → γ 상변태 시 부피 약 10~12% 팽창 → 분화(dusting)"
   },
   {
    "h": "3. 제강 슬래그 재사용률이 낮은 이유",
-   "body": "| 원인 | 내용 |\n|---|---|\n| ① 체적 팽창성 | 미재화 free CaO·MgO가 물과 반응해 팽창 → 도로·콘크리트 골재로 쓰면 균열·융기 발생 |\n| ② 잠재수경성 부족 | 고로 수재슬래그는 유리질로 시멘트 혼화재(고로슬래그 미분말)가 되나, 제강 슬래그는 결정질·고FeO라 수경성이 낮음 |\n| ③ 높은 FeO·비중 | Fe 산화물이 많아 무겁고 단단하며, 시멘트 원료로는 Fe 과잉 |\n| ④ 성분 변동 | 강종·취련 조건마다 염기도·FeO·P2O5 변동이 커 품질 일정성 부족 |\n| ⑤ 분화(dusting) | C2S 상변태로 서냉 중 분말화 → 골재 강도·입도 관리 곤란 |\n| ⑥ 환경 우려 | 고알칼리(pH↑) 침출수, 전기로 슬래그는 Cr 등 중금속 용출 관리 필요 |"
+   "body": "| 원인 | 내용 |\n|---|---|\n| ① 체적 팽창성 | 미재화 free CaO(보고 범위 약 0.1~20%)·MgO가 물과 반응해 팽창 → 도로·콘크리트 골재로 쓰면 균열·융기 발생 |\n| ② 잠재수경성 부족 | 고로 수재슬래그는 유리질로 시멘트 혼화재(고로슬래그 미분말)가 되나, 제강 슬래그는 서냉 결정질(γ-C2S, RO상 등)이라 수경성이 낮음 |\n| ③ 높은 FeO·비중 | Fe 산화물이 많아 무겁고 단단하며, 시멘트 원료로는 Fe 과잉 |\n| ④ 성분 변동 | 강종·취련 조건마다 염기도·FeO·P2O5 변동이 커 품질 일정성 부족 |\n| ⑤ 분화(dusting) | C2S 상변태로 서냉 중 분말화 → 골재 강도·입도 관리 곤란 |\n| ⑥ 환경 우려 | 고알칼리(pH↑) 침출수, Cr·V 등 중금속 용출 관리 필요 |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -51,43 +51,67 @@
  ],
  "theories": [
   {
-   "name": "슬래그 일반",
-   "summary": "제선·제강 슬래그의 성분과 재활용 용도.",
+   "name": "제선·제강 슬래그의 조성과 용도",
+   "summary": "고로 슬래그는 CaO–SiO2–Al2O3–MgO계, 제강 슬래그는 CaO–SiO2–FeO–MgO계이다. 고로 슬래그는 급랭해 시멘트 재료로, 제강 슬래그는 에이징 후 도로·토목재로 주로 쓴다.",
    "links": [
+    {
+     "title": "Overview of Iron/Steel Slag Application and Development of New Utilization Technologies (2015, Nippon Steel & Sumitomo Metal Technical Report No.109)",
+     "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-03.pdf",
+     "source": "일본제철",
+     "verified": "2026-12-27",
+     "why": "슬래그 조성표, free CaO 팽창 문제와 에이징 방법, 용도 통계"
+    },
     {
      "title": "Wikipedia — Slag",
      "url": "https://en.wikipedia.org/wiki/Slag",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "고로·제강 슬래그의 생성과 성분"
+    },
+    {
+     "title": "제강슬래그의 특성과 재활용 현황 (2014, 한국건설순환자원학회지)",
+     "url": "https://koreascience.kr/article/JAKO201424566495654.pdf",
+     "source": "한국건설순환자원학회",
+     "verified": "2026-12-27",
+     "why": "국내 제강 슬래그 용도별 재활용 통계, free CaO 문제와 급랭(아토마이징) 처리"
     }
    ]
   },
   {
-   "name": "고로슬래그 미분말",
-   "summary": "수재 고로슬래그의 잠재수경성과 시멘트 혼화재 활용.",
+   "name": "제강 슬래그의 팽창과 분화",
+   "summary": "free CaO와 free MgO는 물과 반응해 부피가 크게 늘고, C2S는 냉각 중 β에서 γ로 바뀌며 부서진다. 그래서 골재로 쓰기 전에 에이징이나 성분 개질이 필요하다.",
+   "links": [
+    {
+     "title": "Sustainable Utilization Strategies for Basic Oxygen Furnace Slag (2025, Metals)",
+     "url": "https://www.mdpi.com/2075-4701/15/5/537",
+     "source": "MDPI (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "팽창 반응별 부피 변화, 낮은 수화 활성, 국가별 활용률, 한계와 대책 표"
+    },
+    {
+     "title": "Properties and Uses of Steelmaking Slag (IspatGuru)",
+     "url": "https://www.ispatguru.com/properties-and-uses-of-steelmaking-slag/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "제강 슬래그 성분 범위와 용도, 체적 안정성 시험"
+    }
+   ]
+  },
+  {
+   "name": "고로슬래그 미분말의 잠재수경성",
+   "summary": "고로 슬래그를 물로 급랭하면 유리질이 되어, 알칼리 자극을 받으면 굳는 잠재수경성을 가진다. 이것이 고로 슬래그 재활용률이 높은 이유이다.",
    "links": [
     {
      "title": "Wikipedia — Ground granulated blast-furnace slag",
      "url": "https://en.wikipedia.org/wiki/Ground_granulated_blast-furnace_slag",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "생석회 수화 팽창",
-   "summary": "CaO의 수화 반응과 부피 변화 — 제강 슬래그 팽창의 원인.",
-   "links": [
-    {
-     "title": "Wikipedia — Calcium oxide",
-     "url": "https://en.wikipedia.org/wiki/Calcium_oxide",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "급랭 유리질(유리 함량 90~100%)과 수경성의 관계"
     }
    ]
   }
  ],
  "pitfalls": "기본계(4성분계)를 먼저 정확히 쓰고, 이유는 'free CaO 팽창'을 첫 번째로 반응식과 함께 제시할 것. 제강 슬래그 탈인·염기도 관련 답안과 연계해 복습.",
  "books": "제철제강공학(양훈영) / 비철금속 고온제련 원리(슬래그)",
- "review_notes": "고로·전로 슬래그의 통상 염기도·FeO 범위와 C2S 상변태 부피 변화는 교재(제철제강공학 슬래그 장)와 대조할 것."
+ "review_notes": "최신 국내 고로·제강 슬래그 재활용률 통계(한국철강협회)는 확인하지 못함 — 최근 값을 쓰려면 따로 확인할 것."
 }

@@ -1,0 +1,62 @@
+{
+ "id": "121-1-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "용선 [C]는 온도↑·[Mn]↑이면 증가, [Si]↑이면 감소",
+   "v": "ok",
+   "why": "온도·Mn 증가 시 탄소가 늘고 Si 증가 시 준다고 명시",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "선철 [C]는 약 4.0~4.8%(고로·조업에 따라 다름)",
+   "v": "fix",
+   "was": "약 4.3~4.8%",
+   "why": "선철 통상값이 3.8~4.7%로 소개되어 하한을 넓힘",
+   "url": "https://en.wikipedia.org/wiki/Pig_iron",
+   "src": "Wikipedia"
+  },
+  {
+   "claim": "흑연 석출은 포화 용선의 온도 강하로 생기며, 주물선은 고Si라 포화 [C]가 낮다",
+   "v": "fix",
+   "was": "[C] 과다(주물선 영역)·흑연 석출 시 노열 과잉 점검",
+   "why": "과포화가 되면 흑연이 석출하고 온도가 오르면 녹는다고 나옴",
+   "url": "https://www.mdpi.com/2075-4701/12/10/1608",
+   "src": "Metals, MDPI (2022)"
+  },
+  {
+   "claim": "저Si 조업은 포화 [C]를 올려 용선이 불포화로 남기 쉽다",
+   "v": "fix",
+   "was": "저Si·고PCI 조업에서 [C] 저하와 노상 침식이 동시에 생기기 쉽다",
+   "why": "본론의 저Si→[C]↑와 모순. 고Si일수록 포화에 가깝다고 나옴",
+   "url": "https://www.ispatguru.com/operation-practices-and-campaign-life-of-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "불포화 용선은 노상 카본 내화물을 녹이므로 조기 침탄이 필요하다",
+   "v": "ok",
+   "why": "조기 침탄이 노상 마모를 줄인다고 설명",
+   "url": "https://www.ispatguru.com/operation-practices-and-campaign-life-of-a-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "중심 코크스 장입으로 노심(deadman) 통액성을 유지한다",
+   "v": "ok",
+   "why": "중심에 크고 좋은 코크스를 넣으면 노심 통기성이 유지된다고 나옴",
+   "url": "https://www.ispatguru.com/importance-of-hearth-dead-man-and-tapping-in-blast-furnace-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "3Fe + 2CO = Fe3C + CO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Fe3 C2 O2 = 우 Fe3 C1 + C1 O2"
+  },
+  {
+   "claim": "[P]·[S]의 영향 계수와 '3가지 방법'의 교재 항목 구성",
+   "v": "open",
+   "why": "포화 탄소 경험식의 계수를 본문에서 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

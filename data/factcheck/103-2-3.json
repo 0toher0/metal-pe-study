@@ -1,0 +1,76 @@
+{
+ "id": "103-2-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "[C]+[O]=CO, (FeO)+[C]=Fe+CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 C1 O1=우 C1 O1 / 좌 Fe1 O1 C1=우 Fe1 C1 O1"
+  },
+  {
+   "claim": "1600℃, 1기압에서 [%C][%O] ≈ 0.002",
+   "v": "ok",
+   "why": "1873 K 평형 표에서 0.05%C일 때 0.0405%O로 곱이 약 0.0020",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_5.htm",
+   "src": "Lecture 7: Oxidation of Manganese and Carbon — C·O 평형 계산"
+  },
+  {
+   "claim": "CO는 고액 계면에서 발생해 떠오르며 용강을 순환시킨다",
+   "v": "ok",
+   "why": "림드강에서 가스가 고액 계면에서 나와 용강을 교반한다고 서술됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_4.htm",
+   "src": "Lecture 32: Ingot casting — Mechanism of solidification"
+  },
+  {
+   "claim": "1차 관상 기포는 강괴 하반부 표면 가까이에 생긴다",
+   "v": "fix",
+   "was": "리밍이 약해질 때 생긴다고만 하고 위치를 밝히지 않음",
+   "why": "표면 근처 하반부에 길쭉한 1차 기포가 줄지어 있다고 서술됨",
+   "url": "https://www.911metallurgist.com/solidification-steel-ingots",
+   "src": "Steel Ingot Solidification"
+  },
+  {
+   "claim": "2차 구상 기포는 강괴 전 높이에, 코어에는 큰 기포가 산재한다",
+   "v": "fix",
+   "was": "2차는 리밍 종료 후, 코어는 상부에 작은 기포로 서술",
+   "why": "깊은 곳의 구상 기포가 전 길이에 걸치고 큰 기포가 코어 전체에 흩어진다고 서술됨",
+   "url": "https://www.911metallurgist.com/solidification-steel-ingots",
+   "src": "Steel Ingot Solidification"
+  },
+  {
+   "claim": "용강 정압이 큰 하부는 리밍이 약해 림이 얇고 기포가 남는다",
+   "v": "fix",
+   "was": "정압의 영향과 강괴 상·하부 차이를 서술하지 않음",
+   "why": "정압이 하부 리밍을 억제해 림이 얇아지고 기포가 생긴다고 설명됨",
+   "url": "https://patents.google.com/patent/US3436209",
+   "src": "US3436209A Production of rimmed steels"
+  },
+  {
+   "claim": "림층은 C·S가 평균보다 낮고 중심은 높다",
+   "v": "ok",
+   "why": "고탄소 림드강에서 림은 평균의 약 2/3, 중심은 1.5배 이상",
+   "url": "https://patents.google.com/patent/US2850373A/en",
+   "src": "US2850373A High-carbon rimmed steel and method of making it"
+  },
+  {
+   "claim": "기포가 수축을 보상해 수축공이 거의 없고 압연 때 압착된다",
+   "v": "ok",
+   "why": "CO 기포가 수축공을 상쇄하고 기공은 압연 중 용착된다고 서술됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113105023/Lecture38.pdf",
+   "src": "Lecture 38: Structural steel I — Killed, semi-killed & rimming steel"
+  },
+  {
+   "claim": "수율은 킬드 약 80%, 세미킬드 약 90%, 림드는 그보다 약간 높다",
+   "v": "ok",
+   "why": "강종별 수율이 같은 값으로 제시됨",
+   "url": "https://en.wikipedia.org/wiki/Deoxidized_steel",
+   "src": "Deoxidized steel (killed·semi-killed·rimmed·capped)"
+  },
+  {
+   "claim": "순환 방향은 주형벽을 따라 상승하고 중심에서 하강한다",
+   "v": "open",
+   "why": "벽 쪽 계면에서 기포가 떠오르는 것은 확인했으나 중심 하강을 명시한 공개 본문은 못 찾음"
+  }
+ ]
+}

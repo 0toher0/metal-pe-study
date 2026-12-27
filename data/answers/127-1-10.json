@@ -2,8 +2,8 @@
  "id": "127-1-10",
  "type": "concept",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -33,7 +33,7 @@
   },
   {
    "h": "3. 처리 효과",
-   "body": "| 효과 | 내용 |\n|---|---|\n| 탈수소 | [H] 통상 2 ppm 이하로 → 백점(flake)·수소취성·후판 내부결함 방지 |\n| 탈탄 | 진공 CO 반응으로 극저탄소강(IF강·전기강판 등, [C] 수십 ppm 이하) 제조 |\n| 탈산 | 탄소 탈산으로 Al 사용량↓, 산화물 개재물↓ |\n| 탈질 | 가능하나 제한적(표면활성원소 O·S가 방해) |\n| 개재물 제거 | 환류·교반으로 개재물 응집·부상 |\n| 성분·온도 균일화 | 강교반으로 성분 편차·온도 편차 감소 |\n| 합금 수율·정밀 성분 조정 | 진공·저산소 분위기에서 합금 첨가 → 산화 손실↓, 협폭 성분 적중 |"
+   "body": "| 효과 | 내용 |\n|---|---|\n| 탈수소 | [H] 통상 2 ppm 이하로 → 백점(flake)·수소취성·후판 내부결함 방지 |\n| 탈탄 | 진공 CO 반응으로 극저탄소강(IF강·전기강판 등, [C] 수십 ppm 이하) 제조 |\n| 탈산 | 탄소 탈산으로 Al 사용량↓, 산화물 개재물↓ |\n| 탈질 | 가능하나 제한적(표면활성원소 O·S가 방해, 통상 제거율 20% 미만) |\n| 개재물 제거 | 환류·교반으로 개재물 응집·부상 |\n| 성분·온도 균일화 | 강교반으로 성분 편차·온도 편차 감소 |\n| 합금 수율·정밀 성분 조정 | 진공·저산소 분위기에서 합금 첨가 → 산화 손실↓, 협폭 성분 적중 |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -51,37 +51,81 @@
  "theories": [
   {
    "name": "Sieverts 법칙",
-   "summary": "이원자 기체의 금속 중 용해량은 분압의 제곱근에 비례 — 진공 탈가스의 근거.",
+   "summary": "수소·질소 같은 이원자 기체는 금속 속에 원자로 나뉘어 녹으므로 용해도가 분압의 제곱근에 비례한다. 압력을 100분의 1로 낮추면 평형 농도는 10분의 1이 된다.",
    "links": [
     {
      "title": "Wikipedia — Sieverts's law",
-     "url": "https://en.wikipedia.org/wiki/Sieverts%27s_law",
+     "url": "https://en.wikipedia.org/wiki/Sieverts%27_law",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "법칙의 정의와 √P가 나오는 유도"
+    },
+    {
+     "title": "Steel Degassing에 사용되는 진공 기술 (2015, 진공 이야기, 무료 PDF)",
+     "url": "https://koreascience.or.kr/article/JAKO201510254116731.pdf",
+     "source": "한국진공학회 · Korea Science",
+     "verified": "2026-12-27",
+     "why": "1,600℃ 압력별 평형 [H] 표(25.8→0.81 ppm)"
+    },
+    {
+     "title": "Steelmaking Lecture 25: 진공도별 [H] 계산 (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture25/25_4.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "진공도별 [H] 계산 예"
     }
    ]
   },
   {
-   "name": "진공 탈가스 설비",
-   "summary": "RH·VD 등 진공 처리 방식 개요.",
+   "name": "진공탈가스의 효과",
+   "summary": "레이들 탈가스와 RH는 수소를 2 ppm 아래로 낮추고, 감압한 CO 반응으로 탄소도 줄인다. 진공도와 처리 시간, 교반이 최종 값을 정한다.",
    "links": [
     {
-     "title": "Wikipedia — Vacuum degassing",
-     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Steelmaking Lecture 26: Ladle degassing (NPTEL)",
+     "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture26/26_3.htm",
+     "source": "NPTEL (인도 공개 대학강의)",
+     "verified": "2026-12-27",
+     "why": "[H] 4~6 ppm → 2 ppm 이하"
+    },
+    {
+     "title": "Study on Decarburization and Mechanical Properties of Ultra-Low Carbon Steel by Enlarged Vacuum Chamber Volume (2025, Materials)",
+     "url": "https://www.mdpi.com/1996-1944/18/21/4891",
+     "source": "MDPI Materials",
+     "verified": "2026-12-27",
+     "why": "RH로 [C] 0.003%까지 탈탄한 예"
     }
    ]
   },
   {
-   "name": "수소취성",
-   "summary": "강 중 수소가 백점·지연파괴를 일으키는 원리 — 탈수소의 필요성.",
+   "name": "질소·산소·개재물",
+   "summary": "질소는 표면활성 원소 때문에 제거가 제한적이다. 산소는 CO로 줄고, 그만큼 Al 탈산량과 개재물이 감소한다.",
    "links": [
     {
-     "title": "Wikipedia — Hydrogen embrittlement",
-     "url": "https://en.wikipedia.org/wiki/Hydrogen_embrittlement",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Hydrogen and Nitrogen Control in Ladle and Casting Operations (미국 에너지부 보고서, 무료 PDF)",
+     "url": "https://www.energy.gov/sites/prod/files/2013/11/f4/casting_ops.pdf",
+     "source": "U.S. DOE",
+     "verified": "2026-12-27",
+     "why": "진공 탈질률과 O·S의 영향"
+    },
+    {
+     "title": "Simulation of the Refining Process of Ultra-Low Carbon (ULC) Steel (2021, Crystals)",
+     "url": "https://mdpi.com/2073-4352/11/8/893",
+     "source": "MDPI Crystals",
+     "verified": "2026-12-27",
+     "why": "탄소 예비탈산과 개재물 감소"
+    }
+   ]
+  },
+  {
+   "name": "탈수소가 필요한 이유",
+   "summary": "수소는 단조품과 후판에서 백점과 균열을 일으킨다. 굵은 제품일수록 나중에 빼기 어려워 용강 단계에서 낮춘다.",
+   "links": [
+    {
+     "title": "US4869749A Dehydrogenation of molten ferrous alloys (특허 전문)",
+     "url": "https://patents.google.com/patent/US4869749A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "수소 취성·flaking과 2 ppm 기준"
     }
    ]
   }

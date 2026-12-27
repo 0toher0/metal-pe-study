@@ -1,0 +1,57 @@
+{
+ "id": "112-1-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Zener 한계는 결정립 반경 R_lim ≈ 4r/(3f)",
+   "v": "fix",
+   "was": "한계 입경 D_lim ≈ 4r/(3f)",
+   "why": "P = 2γ/R에서 R은 반경이므로 같은 식을 지름으로 쓰면 두 배 틀림",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2026/SG-Zener.html",
+   "src": "University of Cambridge",
+   "calc": "2γ/R = 3fγ/(2r) → R = 4r/(3f), D = 8r/(3f)"
+  },
+  {
+   "claim": "2차 재결정은 정상 성장이 억제된 상태에서 소수 Goss 립이 선택적으로 크는 것",
+   "v": "ok",
+   "why": "약 10⁶개 중 1개꼴의 Goss 립이 자란다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Recrystallization_(metallurgy)",
+   "src": "Wikipedia — Recrystallization"
+  },
+  {
+   "claim": "원인 ①: MnS·AlN 억제제가 고온에서 풀리며 이상 성장이 시작된다",
+   "v": "ok",
+   "why": "MnS 입자가 용해될 때 재결정이 시작된다고 기술",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/57/10/57_ISIJINT-2017-119/_pdf",
+   "src": "ISIJ International (2017)"
+  },
+  {
+   "claim": "원인 ②: 우선 성장 입계는 고에너지 입계설·CSL 입계설로 설명",
+   "v": "fix",
+   "was": "고경각 입계라서 우선 성장",
+   "why": "대부분의 입계가 고경각이라 설명이 부족. 널리 받아들여지는 두 이론으로 교체",
+   "url": "https://www.mdpi.com/2079-4991/12/23/4148",
+   "src": "Nanomaterials (2022)"
+  },
+  {
+   "claim": "원인 ③: 표면에너지가 낮은 방위의 립이 우선 성장",
+   "v": "ok",
+   "why": "표면에너지 {110}<{100}<{111}이고 표면에 닿은 Goss 립이 유리하다고 설명",
+   "url": "https://mdpi.com/2073-4352/13/9/1396",
+   "src": "Crystals (2023)"
+  },
+  {
+   "claim": "2차 재결정은 약 950~1,100℃, 이후 약 1,200℃ 수소 순화",
+   "v": "fix",
+   "was": "약 1,100~1,200℃에서 2차 재결정",
+   "why": "2차 재결정 풀림과 1,180℃ 이상 순화 풀림을 구분함",
+   "url": "https://patents.google.com/patent/US7465361B2/en",
+   "src": "US7465361B2"
+  },
+  {
+   "claim": "결정립이 판두께 수준이면 열에칭 홈이 입계를 고정해 정상 성장이 정체한다",
+   "v": "open",
+   "why": "이번에 연 자료에서 본문 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

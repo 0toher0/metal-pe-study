@@ -2,8 +2,8 @@
  "id": "133-3-4",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -33,11 +33,11 @@
  "answer": [
   {
    "h": "1. 개요",
-   "body": "상취 전로의 작업면 내화물은 주로 **MgO–C 연와**(마그네시아 + 흑연, 탄소 통상 약 10~20%)로, 고염기도·고FeO 슬래그, 1,600~1,700℃의 고온, 스크랩 장입 충격과 강한 탕 유동에 동시에 노출된다.\n- 손상기구는 **① 화학적 침식(탄소 산화·슬래그 침투·용해) ② 열적 손상(스폴링) ③ 기계적 마모·충격**으로 나뉘며, 실제로는 이들이 연쇄적으로 작용한다.\n- 내화물 원단위와 노체 수명(가동률)·보수 비용을 좌우하므로 손상기구 이해가 수명 관리의 출발점이다."
+   "body": "상취 전로의 작업면 내화물은 주로 **MgO–C 연와**(마그네시아 + 흑연, 흑연 통상 약 15~20%, 제품 범위 약 7~30%)로, 고염기도·고FeO 슬래그, 1,600~1,700℃의 고온, 스크랩 장입 충격과 강한 탕 유동에 동시에 노출된다.\n- 손상기구는 **① 화학적 침식(탄소 산화·슬래그 침투·용해) ② 열적 손상(스폴링) ③ 기계적 마모·충격**으로 나뉘며, 실제로는 이들이 연쇄적으로 작용한다.\n- 내화물 원단위와 노체 수명(가동률)·보수 비용을 좌우하므로 손상기구 이해가 수명 관리의 출발점이다."
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) MgO–C 연와의 탄소 산화(탈탄)**\n- 슬래그 FeO에 의한 산화: C + (FeO) = Fe + CO(g)\n- 기상 산화: C + ½O2(g) = CO(g),  C + CO2(g) = 2CO(g)  (노구·콘 부위, 2차 연소 분위기)\n- 내부 반응(고온·저P_CO에서 진행): MgO(s) + C(s) = Mg(g) + CO(g) → 생성 Mg(g)가 작업면 근처에서 재산화되어 치밀 MgO 층을 만들기도 함\n\n**(2) 슬래그에 의한 MgO 용해**\n- MgO(연와) → (MgO)(슬래그): 구동력 ∝ (MgO 포화 농도 − 슬래그 중 MgO 농도)\n- MgO 포화 농도는 FeO↑·저염기도·고온일수록 증가 → 침식 증가\n- FeO는 MgO와 고용체(마그네시오우스타이트)를 만들어 입자 경계로 침투\n\n**(3) 열응력(스폴링)**\n- 열응력 σ ∝ E·α·ΔT/(1−ν) → 급열·급랭, 침투층과 원조직의 열팽창 차가 클수록 균열"
+   "body": "**(1) MgO–C 연와의 탄소 산화(탈탄)**\n- 슬래그 FeO에 의한 산화: C + (FeO) = Fe + CO(g)\n- 기상 산화: C + ½O2(g) = CO(g),  C + CO2(g) = 2CO(g)  (노구·콘 부위, 2차 연소 분위기)\n- 내부 반응(각 분압 1 atm이면 1,850℃부터, 저분압이면 더 낮은 온도에서 진행): MgO(s) + C(s) = Mg(g) + CO(g) → 생성 Mg(g)가 작업면 근처에서 재산화되어 치밀 MgO 층을 만들기도 함\n\n**(2) 슬래그에 의한 MgO 용해**\n- MgO(연와) → (MgO)(슬래그): 구동력 ∝ (MgO 포화 농도 − 슬래그 중 MgO 농도)\n- MgO 포화 농도는 저염기도·고온일수록, 염기도 2 이상에서는 FeO↑일수록 증가 → 침식 증가\n- FeO는 MgO와 고용체(마그네시오우스타이트)를 만들어 입자 경계로 침투\n\n**(3) 열응력(스폴링)**\n- 열응력 σ ∝ E·α·ΔT/(1−ν) → 급열·급랭, 침투층과 원조직의 열팽창 차가 클수록 균열"
   },
   {
    "h": "3. 본론 — 손상기구와 부위별 손상",
@@ -49,7 +49,7 @@
   },
   {
    "h": "5. 최신 기술·동향",
-   "body": "- 슬래그 스플래싱·코팅 일상화로 노체 수명이 크게 늘어난 사례가 보고됨(수만 회 수준 사례도 있음)\n- 레이저 스캐너로 매 회 잔존 두께를 측정해 보수 위치·양을 데이터로 결정\n- 저탄소 MgO–C(열손실·탄소 산화 저감)와 사용 후 내화물 재활용 확대"
+   "body": "- 슬래그 스플래싱·코팅 일상화로 노체 수명이 크게 늘어난 사례가 보고됨(최대 약 3만 회 언급 사례도 있음)\n- 레이저 스캐너로 매 회 잔존 두께를 측정해 보수 위치·양을 데이터로 결정\n- 저탄소 MgO–C(열손실·탄소 산화 저감)와 사용 후 내화물 재활용 확대"
   },
   {
    "h": "6. 결론(기술사 의견)",
@@ -67,55 +67,87 @@
  ],
  "theories": [
   {
-   "name": "내화물 일반",
-   "summary": "염기성 내화물의 종류와 열적·화학적 손상 개념.",
+   "name": "MgO–C 연와의 손상기구",
+   "summary": "MgO–C 연와는 슬래그 침식, 탄소 산화, MgO–C 반응, 스폴링, 마모로 닳는다. 탄소는 슬래그 침투를 막지만 스스로 산화되는 약점이 있다.",
    "links": [
     {
-     "title": "Wikipedia — Refractory",
-     "url": "https://en.wikipedia.org/wiki/Refractory",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)",
+     "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+     "source": "Nippon Steel 기술 보고서",
+     "verified": "2026-12-27",
+     "why": "다섯 가지 손상기구와 부위별 주된 원인 표"
     },
     {
-     "title": "Wikipedia — Magnesium oxide",
-     "url": "https://en.wikipedia.org/wiki/Magnesium_oxide",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Evaluation of Factors Affecting the MgO–C Refractory Lining Degradation in a BOF (2023, Applied Sciences)",
+     "url": "https://mdpi.com/2076-3417/13/22/12473",
+     "source": "MDPI Applied Sciences",
+     "verified": "2026-12-27",
+     "why": "직접·간접 산화, MgO 용해, 재산화 치밀층"
+    }
+   ]
+  },
+  {
+   "name": "슬래그의 MgO 포화",
+   "summary": "슬래그가 MgO로 포화되면 연와에서 녹아 나갈 구동력이 거의 없어진다. 포화 농도는 염기도가 낮고 온도가 높을수록 커진다.",
+   "links": [
+    {
+     "title": "Role of MgO in prevention of lining corrosion in BOF (IspatGuru)",
+     "url": "https://www.ispatguru.com/89-2/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "수명 영향 인자 표와 MgO 포화 약 8%"
+    },
+    {
+     "title": "MgO Saturation Analysis of CaO-SiO2-FeO-MgO-Al2O3 Slag System (Materials Research)",
+     "url": "https://www.scielo.br/j/mr/a/mMcNkJs4fMBmV3c4xYDdRrk/?lang=en",
+     "source": "SciELO Brasil",
+     "verified": "2026-12-27",
+     "why": "염기도·FeO·온도에 따른 MgO 포화 농도 계산"
+    }
+   ]
+  },
+  {
+   "name": "보수와 노체 수명",
+   "summary": "출강 뒤 남은 슬래그를 질소로 노벽에 뿌려 붙이고, 얇아진 곳은 내화재를 분사해 메운다. 트러니언부는 회전축 위라 슬래그 코팅이 닿기 어려워 분사 보수에 의존한다.",
+   "links": [
+    {
+     "title": "Refractory lining of a Basic Oxygen Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+     "source": "IspatGuru 제철 기술 해설",
+     "verified": "2026-12-27",
+     "why": "스플래싱·코팅·분사 보수와 트러니언부 설명"
+    },
+    {
+     "title": "Oxygen Lance Copper Tip Position and Corrosion of MgO–C Lining in BOF (2025, Applied Sciences)",
+     "url": "https://www.mdpi.com/2076-3417/15/9/5109/html",
+     "source": "MDPI Applied Sciences",
+     "verified": "2026-12-27",
+     "why": "17,669회 조업의 두께 측정과 보수 사례"
+    },
+    {
+     "title": "US6197086B1 Minimizing slag carryover during the production of steel (특허 전문)",
+     "url": "https://patents.google.com/patent/US6197086B1/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "스플래싱 시 최대 약 3만 회 조업 언급"
     }
    ]
   },
   {
    "name": "열충격(스폴링)",
-   "summary": "온도 급변에 의한 열응력이 인장강도를 넘으면 균열 — 열적 스폴링의 원리.",
+   "summary": "온도가 급히 변하면 부위별 팽창 차로 열응력이 생긴다. 열팽창계수와 탄성률이 작고 열전도가 클수록 잘 견딘다.",
    "links": [
     {
      "title": "Wikipedia — Thermal shock",
      "url": "https://en.wikipedia.org/wiki/Thermal_shock",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "name": "상취 전로 조업",
-   "summary": "전로 슬래그·온도·장입 조건이 내화물에 주는 부하.",
-   "links": [
-    {
-     "title": "Wikipedia — Basic oxygen steelmaking",
-     "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    },
-    {
-     "title": "Wikipedia — Slag",
-     "url": "https://en.wikipedia.org/wiki/Slag",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "열충격 저항 식과 영향 인자"
     }
    ]
   }
  ],
  "pitfalls": "손상기구를 '화학·열적·기계적'으로 분류하고 MgO–C의 탄소 산화 반응식과 연와 단면 그림을 반드시 넣는다. 부위별(트러니언·장입측·노저) 차이를 쓰면 가산점. → 동일 주제 115-4-4, 121-4-2, 130-2-1 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "MgO–C 연와 탄소 함량 범위와 MgO+C 내부 반응 진행 온도, 부위별 손상 특징은 교재와 대조할 것."
+ "review_notes": "구조적 스폴링의 분류와 정의를 교재와 대조할 것."
 }

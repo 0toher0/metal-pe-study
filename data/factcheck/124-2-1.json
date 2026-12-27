@@ -1,0 +1,77 @@
+{
+ "id": "124-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "경사 슈트는 팔레트 진행과 반대로 기울어지고 조립이 먼저 하층에 깔림",
+   "v": "fix",
+   "why": "스크린형 슈트가 진행 반대 방향으로 기울어 있다고 명시됨",
+   "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP0787809NWA1/document.pdf",
+   "src": "EP0787809 소결 원료 장입 장치 — 스크린형 슈트 (특허 전문)",
+   "was": "그림에서 슈트가 진행 방향으로 기울어져 있었음"
+  },
+  {
+   "claim": "세립은 틈으로 가라앉고 조립은 위로 뜬 뒤 낙하하며 역전",
+   "v": "fix",
+   "why": "percolation 분급과 팔레트에서의 역전을 설명",
+   "url": "https://patents.google.com/patent/US6349833B1/en",
+   "src": "US6349833B1 Method of feeding sintering material by use of magnetic forces (특허 전문)",
+   "was": "조립이 멀리 굴러 먼저 떨어짐"
+  },
+  {
+   "claim": "하층 조립·상층 세립 장입은 통기성과 표면 수율을 높임",
+   "v": "ok",
+   "why": "종래기술의 목적 설명과 일치",
+   "url": "https://patents.google.com/patent/JPH01139731A/en",
+   "src": "JPH01139731A Method for charging sintering raw material into sintering machine (특허 전문)"
+  },
+  {
+   "claim": "상층 고코크스·하층 저코크스가 바람직",
+   "v": "ok",
+   "why": "본문의 코크스 분포 설명과 일치",
+   "url": "https://patents.google.com/patent/JPH10281652A/en",
+   "src": "JPH10281652A Sintering raw material charging method (특허 전문)"
+  },
+  {
+   "claim": "해석 예: 최고온도 상층 +76 K, 하층 −79 K",
+   "v": "fix",
+   "why": "연료 편석 해석 결과를 근거로 추가",
+   "url": "https://www.mdpi.com/2075-4701/12/12/2126",
+   "src": "Mathematical Simulation of Iron Ore Fines Sintering Process with Solid Fuel Segregation Distribution (2022, Metals)",
+   "was": "수치 없음"
+  },
+  {
+   "claim": "편석 장입은 통기성과 생산성을 높임",
+   "v": "ok",
+   "why": "통기성 향상이 생산성 향상으로 이어진다고 나옴",
+   "url": "https://www.ispatguru.com/technologies-for-improvement-in-sintering-process/",
+   "src": "Technologies for Improvement in Sintering Process (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "FeO 증가는 피환원성을 낮춤",
+   "v": "ok",
+   "why": "FeO가 높으면 환원성에 불리하다고 나옴",
+   "url": "https://www.ispatguru.com/understanding-sinter-and-sinter-plant-operations/",
+   "src": "Understanding Sinter and Sinter Plant Operations (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "측벽부 통기 과다는 다짐으로 완화",
+   "v": "ok",
+   "why": "측벽 근처 다짐이 대책으로 나옴",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "Factors influencing Sinter and Sintering Process (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "ΔP/L ∝ (1−ε)²/ε³·1/d²(층류항)",
+   "v": "ok",
+   "why": "에르군 식 첫째 항과 일치",
+   "url": "https://en.wikipedia.org/wiki/Ergun_equation",
+   "src": "위키백과: Ergun equation"
+  },
+  {
+   "claim": "수직편석만으로 줄어드는 총 코크스량",
+   "v": "open",
+   "why": "편석 단독의 원단위 절감 수치를 공개 자료에서 확인하지 못함"
+  }
+ ]
+}

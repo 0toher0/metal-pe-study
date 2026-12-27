@@ -1,0 +1,62 @@
+{
+ "id": "118-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "편석은 고상·액상의 용해도 차이로 생기는 강괴 내 성분 불균일이다",
+   "v": "ok",
+   "why": "평균 조성과의 차이로 정의하고 원인을 분배계수로 설명함",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_6.htm",
+   "src": "Lecture 32: Ingot defects — Segregation"
+  },
+  {
+   "claim": "미크로편석은 균질화 소둔으로 경감되나 매크로편석은 제거가 불가능하다",
+   "v": "ok",
+   "why": "확산 거리가 커서 매크로편석은 사실상 없앨 수 없다고 서술됨",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2013/macro.pdf",
+   "src": "Macrosegregation in Steel Ingots (2013, ISIJ International, Pickering)"
+  },
+  {
+   "claim": "Scheil 식 CL=C0·fL^(k−1), Cs=k·C0·(1−fs)^(k−1)",
+   "v": "ok",
+   "why": "두 식은 Cs=k·CL, fL=1−fs로 서로 일치",
+   "calc": "Cs=k·CL=k·C0·fL^(k−1)=k·C0·(1−fs)^(k−1)"
+  },
+  {
+   "claim": "편석 경향은 S > C > P > Si > Mn 순이다",
+   "v": "fix",
+   "was": "원소별 순서를 제시하지 않음",
+   "why": "Q345강 평형분배계수로 편석 경향 순서를 제시함",
+   "url": "https://www.mdpi.com/2075-4701/7/8/288",
+   "src": "Phase Transition of Peritectic Steel Q345 and Its Effect on the Equilibrium Partition Coefficients (2017, Metals)"
+  },
+  {
+   "claim": "강괴가 클수록 편석되기 쉽다",
+   "v": "ok",
+   "why": "큰 강괴는 응고에 시간이 더 걸려 편석이 심하다고 서술됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_6.htm",
+   "src": "Lecture 32: Ingot defects — Segregation"
+  },
+  {
+   "claim": "저농도 등축정의 침강이 하부 부편석을 만든다",
+   "v": "ok",
+   "why": "고상이 액상보다 무거워 가라앉는 기구로 설명됨",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2013/macro.pdf",
+   "src": "Macrosegregation in Steel Ingots (2013, ISIJ International, Pickering)"
+  },
+  {
+   "claim": "저과열은 등축정을 늘린다",
+   "v": "ok",
+   "why": "과열도가 오를수록 등축정 영역이 감소함",
+   "url": "https://www.mdpi.com/1996-1944/17/3/682",
+   "src": "Effect of Superheat on Solidification Microstructure Evolution of Billet in Continuous Casting (2024, Materials)"
+  },
+  {
+   "claim": "중심편석대의 MnS는 HIC의 기점이 된다",
+   "v": "ok",
+   "why": "편석부에 무리 지어 생긴 MnS가 HIC 개시점이 될 수 있다고 서술됨",
+   "url": "https://patents.google.com/patent/US12625125B2/en",
+   "src": "US12625125B2 Method of evaluating central segregation in steel"
+  }
+ ]
+}

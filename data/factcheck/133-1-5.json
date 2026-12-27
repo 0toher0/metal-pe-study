@@ -1,0 +1,63 @@
+{
+ "id": "133-1-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "노구 배가스 온도는 약 1,600~1,700℃",
+   "v": "fix",
+   "was": "약 1,500℃ 이상",
+   "why": "자료에서 후드로 들어가는 가스를 1,600~1,700℃로 제시",
+   "url": "https://www.ispatguru.com/basic-oxygen-furnace-gas-recovery-and-cleaning-system/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "후드·냉각연도를 지난 가스는 약 900℃ 전후",
+   "v": "fix",
+   "was": "약 1,000℃ 전후",
+   "why": "냉각 단계의 목표 온도를 약 900℃로 제시",
+   "url": "https://www.ispatguru.com/basic-oxygen-furnace-gas-recovery-and-cleaning-system/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "900℃까지 식히는 것은 습식 집진 때 수성가스(CO+H2) 생성을 막기 위함",
+   "v": "ok",
+   "why": "같은 자료가 수성가스의 폭발성을 이유로 설명",
+   "url": "https://www.ispatguru.com/basic-oxygen-furnace-gas-recovery-and-cleaning-system/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "후드 냉각은 냉각수식과 증발(증기) 냉각식으로 나뉜다",
+   "v": "ok",
+   "why": "온수식·증기식 냉각연도 두 방식을 소개",
+   "url": "https://www.primetals.com/en/portfolio/solutions/steelmaking/ld-converter-primary-dry-dedusting-systems/",
+   "src": "Primetals Technologies"
+  },
+  {
+   "claim": "간헐 취련이라 증기 축열기가 필요하다",
+   "v": "ok",
+   "why": "주기적 증기 발생의 대책으로 보조 연소와 축열기를 언급",
+   "url": "https://downloads.unido.org/ot/46/84/4684103/00001-10000_01318.pdf",
+   "src": "UNIDO"
+  },
+  {
+   "claim": "건식은 폐수·슬러지 처리가 없다",
+   "v": "ok",
+   "why": "LT 공정의 특징으로 폐수·슬러지 처리 불필요를 제시",
+   "url": "https://www.gea.com/assets/170585/",
+   "src": "GEA"
+  },
+  {
+   "claim": "비연소식은 가스량이 작아 설비 부담이 준다",
+   "v": "ok",
+   "why": "연소식 1,000~2,000에 비해 비연소식 50~100 Nm³/t로 제시",
+   "url": "https://www.ispatguru.com/basic-oxygen-furnace-gas-recovery-and-cleaning-system/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "가스 체적은 절대온도에 비례해 줄어든다",
+   "v": "ok",
+   "why": "이상기체 법칙 검산",
+   "calc": "V2/V1 = (900+273)/(1650+273) ≈ 0.61 → 약 39% 감소"
+  }
+ ]
+}

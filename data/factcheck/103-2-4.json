@@ -1,0 +1,72 @@
+{
+ "id": "103-2-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "주어진 합금의 상당아연량은 약 44.2%이다",
+   "v": "ok",
+   "why": "직접 계산",
+   "calc": "(38+7.9)/(58+38+7.9) = 45.9/103.9 = 0.4418"
+  },
+  {
+   "claim": "Σt·q = 7.9",
+   "v": "ok",
+   "why": "2%·1%·1%에 계수를 곱해 합산",
+   "calc": "2×0.5 + 1×0.9 + 1×6.0 = 7.9"
+  },
+  {
+   "claim": "분모에서 Σt·q를 빼면 약 47.8%로 틀린다",
+   "v": "ok",
+   "why": "흔한 실수값을 검산",
+   "calc": "45.9/96 = 0.478"
+  },
+  {
+   "claim": "계수 Si 10, Al 6, Sn 2, Pb 1, Fe 0.9, Mn 0.5, Ni −1.3",
+   "v": "ok",
+   "why": "특허 본문의 값과 일치",
+   "url": "https://patents.google.com/patent/US9963764",
+   "src": "US9963764B2 — Lead-free free-machining brass having improved castability"
+  },
+  {
+   "claim": "44.2%는 α+β 영역이다",
+   "v": "ok",
+   "why": "α+β 구간이 39~45.5%로 나옴",
+   "url": "https://ee.iust.ac.ir/ijmse/article-1-2063-en.pdf",
+   "src": "The Influence of Silicon Addition on Microstructure and Mechanical Properties of Manganese Bronze Alloys (2021, IJMSE)"
+  },
+  {
+   "claim": "As 등의 탈아연 억제는 α 황동에 유효하고 α+β에는 효과가 작다",
+   "v": "fix",
+   "was": "As·Sb·P 첨가를 황동 전체의 대책처럼 씀",
+   "why": "두 상 황동에서는 효과가 작다고 설명됨",
+   "url": "https://library.imarest.org/record/10055/files/v05b1p03a.pdf",
+   "src": "The Dezincification of Brasses in Marine Environments (Kenworthy·O’Driscoll, IMarEST)"
+  },
+  {
+   "claim": "애드미럴티는 70Cu-1Sn, 네이벌은 약 61Cu-1Sn 황동이다",
+   "v": "ok",
+   "why": "조성과 상(α, α+β)이 나옴",
+   "url": "https://library.imarest.org/record/10055/files/v05b1p03a.pdf",
+   "src": "The Dezincification of Brasses in Marine Environments (Kenworthy·O’Driscoll, IMarEST)"
+  },
+  {
+   "claim": "자연균열은 암모니아와 잔류응력이 겹쳐 생기고 풀림으로 막는다",
+   "v": "ok",
+   "why": "탄피 사례로 설명됨",
+   "url": "https://en.wikipedia.org/wiki/Season_cracking",
+   "src": "Wikipedia — Season cracking"
+  },
+  {
+   "claim": "탈아연은 Zn 약 15%를 넘는 황동에서 문제가 된다",
+   "v": "ok",
+   "why": "15% 초과와 Sn·As 대책이 나옴",
+   "url": "https://en.wikipedia.org/wiki/Selective_leaching",
+   "src": "Wikipedia — Selective leaching"
+  },
+  {
+   "claim": "응력제거 약 250~300℃, Zn 비점 약 907℃, β 규칙화 약 450℃",
+   "v": "open",
+   "why": "이번 점검에서 열린 출처로 확인하지 못함"
+  }
+ ]
+}

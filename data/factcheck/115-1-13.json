@@ -1,0 +1,55 @@
+{
+ "id": "115-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "포밍은 노벽·천정을 보호하고 [N] 흡수와 소음을 줄인다",
+   "v": "ok",
+   "why": "열효율, 수냉 패널·천정 보호, 소음 감소, 질소 혼입 감소를 이점으로 듦",
+   "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+   "src": "Foaming of Slag in Electric Arc Furnace"
+  },
+  {
+   "claim": "포밍이 있어야 노벽 손상 없이 장아크(고전압·저전류)를 쓴다",
+   "v": "ok",
+   "why": "포밍이 전류를 낮추는 장아크 운전을 가능하게 하고 전극 소모를 줄인다고 설명",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies"
+  },
+  {
+   "claim": "아크가 슬래그에 완전히 잠기면 에너지 이용률이 약 52~66% → 80~93%, 약 10~30 kWh/t 절감",
+   "v": "fix",
+   "was": "전력원단위가 줄어든다고만 표시",
+   "why": "선행 연구를 인용해 두 수치를 제시(150톤 전기로)",
+   "url": "http://journals.pan.pl/Content/85171/PDF/10172%20Volume55%20Issue1-11%20paper.pdf",
+   "src": "Energy Saving Effect of Slag Foaming by Carbonate Additions in EAF Process"
+  },
+  {
+   "claim": "포밍은 아크를 안정시킨다",
+   "v": "ok",
+   "why": "포밍슬래그가 아크 연소를 안정시켜 불규칙한 거동을 줄인다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/3/52_3_413/_pdf",
+   "src": "Modeling and Validation of an Electric Arc Furnace: Part 2, Thermo-chemistry"
+  },
+  {
+   "claim": "(FeO) + C = Fe + CO, [C] + ½O2 = CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Fe1 O1 C1 = Fe1 + C1 O1; C1 + O1 = C1 O1"
+  },
+  {
+   "claim": "취입 탄재가 슬래그 FeO를 환원해 CO 기포를 만든다",
+   "v": "ok",
+   "why": "탄소가 FeO를 환원해 CO가 생기고 이것이 슬래그를 부풀린다고 설명",
+   "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+   "src": "Foaming of Slag in Electric Arc Furnace"
+  },
+  {
+   "claim": "포밍은 슬래그-메탈 반응 면적을 늘린다",
+   "v": "ok",
+   "why": "포밍의 이점으로 넓은 반응 표면적을 듦",
+   "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+   "src": "Foaming of Slag in Electric Arc Furnace"
+  }
+ ]
+}

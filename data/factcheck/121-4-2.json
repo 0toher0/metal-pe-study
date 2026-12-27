@@ -1,0 +1,97 @@
+{
+ "id": "121-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "수명 악화 인자는 T.Fe·종점온도(영향 큼), 용선 Si·저염기도(중간)이다",
+   "v": "ok",
+   "why": "수명 영향 인자 표와 일치",
+   "url": "https://www.ispatguru.com/89-2/",
+   "src": "Role of MgO in prevention of lining corrosion in BOF (IspatGuru)"
+  },
+  {
+   "claim": "C + (FeO) = Fe + CO: 슬래그 산화철이 연와 탄소를 산화해 조직을 약하게 한다",
+   "v": "ok",
+   "why": "액상 산화로 설명, 산화철 농도가 마모속도에 큰 영향",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)",
+   "calc": "C1 Fe1 O1 = Fe1 + C1 O1"
+  },
+  {
+   "claim": "슬래그를 MgO로 포화시키면 연와 용해가 준다",
+   "v": "ok",
+   "why": "용해 구동력을 줄이는 간단한 방법으로 제시",
+   "url": "https://mdpi.com/2076-3417/13/22/12473",
+   "src": "Evaluation of Factors Affecting the MgO–C Refractory Lining Degradation in a BOF (2023, Applied Sciences)"
+  },
+  {
+   "claim": "MgO–C 내부 반응은 분압 1 atm에서 1,850℃부터, 저분압이면 더 낮은 온도에서 진행",
+   "v": "fix",
+   "was": "고온에서 진행(온도 기준 없음)",
+   "why": "평형 온도와 분압 조건을 보완",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "장입 고철의 충격과 급격한 온도 변화가 라이닝을 손상시킨다",
+   "v": "ok",
+   "why": "고철 충격, 급격한 온도·슬래그 조성 변화를 파괴 요인으로 듦",
+   "url": "https://mdpi.com/2076-3417/13/22/12473",
+   "src": "Evaluation of Factors Affecting the MgO–C Refractory Lining Degradation in a BOF (2023, Applied Sciences)"
+  },
+  {
+   "claim": "스플래싱으로 수만 회 조업한 사례가 있다",
+   "v": "ok",
+   "why": "스플래싱 시 최대 약 3만 회까지 조업한다고 기재",
+   "url": "https://patents.google.com/patent/US6197086B1/en",
+   "src": "US6197086B1 Minimizing slag carryover during the production of steel (특허 전문)"
+  },
+  {
+   "claim": "트러니언부는 코팅이 닿기 어려워 보수가 까다롭다",
+   "v": "ok",
+   "why": "회전축 위라 슬래그로 씻어 덮을 수 없고 분사 보수에 의존한다고 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+   "src": "Refractory lining of a Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "산화방지제로 Al·Si·B4C를 쓴다",
+   "v": "ok",
+   "why": "세 산화방지제의 반응이 표로 제시됨",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "부위별로 연와 재질·두께를 달리한다(zoned lining)",
+   "v": "ok",
+   "why": "전로 라이닝 설계의 일반 방식으로 설명",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/125-09.pdf",
+   "src": "Magnesia-Carbon Refractories for Converters (2020, Nippon Steel Technical Report No.125)"
+  },
+  {
+   "claim": "슬래그 스플래싱은 출강 후 질소로 잔류 슬래그를 노벽에 붙이는 것이다",
+   "v": "ok",
+   "why": "산소 랜스로 질소를 2~3분 불어 코팅한다고 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+   "src": "Refractory lining of a Basic Oxygen Furnace (IspatGuru)"
+  },
+  {
+   "claim": "레이저로 잔존 두께를 재어 보수 위치를 정한다",
+   "v": "ok",
+   "why": "17,669회 조업 동안 레이저로 751회 측정",
+   "url": "https://mdpi.com/2076-3417/13/22/12473",
+   "src": "Evaluation of Factors Affecting the MgO–C Refractory Lining Degradation in a BOF (2023, Applied Sciences)"
+  },
+  {
+   "claim": "형석 첨가가 많으면 수명에 불리하다",
+   "v": "ok",
+   "why": "수명 영향 표에서 CaF2 첨가는 부정·중간",
+   "url": "https://www.ispatguru.com/89-2/",
+   "src": "Role of MgO in prevention of lining corrosion in BOF (IspatGuru)"
+  },
+  {
+   "claim": "구조적 스폴링은 침투 변질층과 원조직의 물성 차로 층상 박리하는 것이다",
+   "v": "open",
+   "why": "기술 보고서는 열적·기계적 스폴링으로 나눔. 구조적 스폴링 분류는 교재 대조 필요"
+  }
+ ]
+}

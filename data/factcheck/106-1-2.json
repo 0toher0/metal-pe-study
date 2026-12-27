@@ -1,0 +1,69 @@
+{
+ "id": "106-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "롱 아크는 고전압·저전류, 숏 아크는 저전압·고전류 조업이다",
+   "v": "ok",
+   "why": "폼슬래그 자료가 롱 아크 조업을 고전압·저전류로 설명한다.",
+   "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "전류가 같으면 아크 길이는 아크 전압에 비례한다",
+   "v": "ok",
+   "why": "교류 전기로 해석 논문이 아크 길이가 전압에 정비례한다고 쓴다.",
+   "url": "https://imim.pl/files/archiwum/Vol2_2008/artykuly/Munoz.pdf",
+   "src": "Archives of Metallurgy and Materials"
+  },
+  {
+   "claim": "같은 전력이면 저전류인 롱 아크가 전극 소모와 전기 손실에 유리하다",
+   "v": "ok",
+   "why": "숏 아크·고전류는 전극 소모가 크고, 폼슬래그 롱 아크는 전류와 전극 소모를 줄인다고 설명한다.",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "TERI"
+  },
+  {
+   "claim": "롱 아크의 역률이 높고 실조업 상한은 약 0.85이다",
+   "v": "fix",
+   "why": "전기로 조업 자료가 최대 역률을 약 0.85로 제시해 수치를 보탰다.",
+   "was": "역률: 높음(수치 없음)",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "내화물 마모지수는 1상 아크 전력과 아크 전압의 곱을 전극-노벽 거리 제곱으로 나눈 값이다",
+   "v": "fix",
+   "why": "식의 형태는 맞다. 기호 정의를 특허 본문대로 명확히 하고, 확인 못 한 Schwabe 이름은 뺐다.",
+   "was": "Schwabe 내화물 마모지수 RWI ∝ P_arc·V_arc/d²",
+   "url": "https://patents.google.com/patent/US6689182B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "통전 초기에는 낮은 전압, 고철에 묻힌 뒤에는 높은 전압의 긴 아크를 쓴다",
+   "v": "ok",
+   "why": "전극이 고철에 충분히 파고든 뒤 천정 손상 걱정 없이 장아크 탭을 쓴다고 설명한다.",
+   "url": "https://www.ispatguru.com/understanding-electric-arc-furnace-steel-making-operations/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "평탕기에는 폼슬래그로 아크를 덮어야 고전압을 유지할 수 있다",
+   "v": "ok",
+   "why": "폼슬래그로 아크를 매몰시켜 평탕 이후에도 고전압 조업을 유지한다.",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "롱 아크는 전압 변동이 커 리액터로 안정시킨다",
+   "v": "ok",
+   "why": "롱 아크에서 플리커가 늘어 임피던스를 높여 안정시키는 방법을 설명한다.",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "TERI"
+  },
+  {
+   "claim": "이 마모지수를 Schwabe 식이라고 부른다",
+   "v": "open",
+   "why": "이름의 유래는 열어 본 자료에서 확인하지 못했다. 교재로 확인이 필요하다."
+  }
+ ]
+}

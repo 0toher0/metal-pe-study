@@ -1,0 +1,77 @@
+{
+ "id": "115-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "출강 말기 와류로 슬래그가 말려 들어간다",
+   "v": "ok",
+   "why": "레벨이 임계 높이보다 낮아지면 와류 유입이 심해진다고 설명",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10145598/",
+   "src": "Numerical Simulation of Slag Entrainment by Vortex Flux during Tapping at Converter (2023, Materials)"
+  },
+  {
+   "claim": "임계 높이는 출강구 직경의 영향을 크게 받고 연구별 경향이 다르다",
+   "v": "fix",
+   "why": "모형 실험은 직경의 강한 영향을 보고, 다른 전로 해석은 직경이 커질 때 임계 높이가 낮아진다고 보고",
+   "url": "https://www.osti.gov/biblio/22933615",
+   "src": "Control of Slag Carryover from the BOF Vessel During Tapping: BOF Cold Model Studies (2019, Metall. Mater. Trans. B 초록)",
+   "was": "유량·직경이 커질수록 임계 높이가 커진다고 단정"
+  },
+  {
+   "claim": "유입 시점은 초기·말기·복귀 경동의 셋이다",
+   "v": "fix",
+   "why": "강의 자료가 세 시점을 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture14/14_7.htm",
+   "src": "NPTEL 제강 강의 14강 — Slag free tapping (IIT Kanpur)",
+   "was": "초기·말기 두 시점만 제시"
+  },
+  {
+   "claim": "말기 유입이 가장 문제다",
+   "v": "ok",
+   "why": "초기는 소량이고 말기 유입이 주된 관심이라고 명시",
+   "url": "https://patents.google.com/patent/US6129888A/en",
+   "src": "US6129888A — BOF 출강 슬래그 유입 최소화 (2000, 특허)"
+  },
+  {
+   "claim": "부유체 비중은 강 약 7, 슬래그 약 2.8의 중간인 약 4.2~4.7",
+   "v": "fix",
+   "why": "특허의 파운드/세제곱인치 값을 환산",
+   "url": "https://patents.google.com/patent/US4462574",
+   "src": "US4462574A — Method for minimizing slag carryover (1984, 특허)",
+   "calc": "0.25×27.68=6.9, 0.10×27.68=2.8, 0.15~0.17×27.68=4.2~4.7",
+   "was": "중간이라고만 쓰고 수치가 없었음"
+  },
+  {
+   "claim": "다트·볼은 슬래그 점성과 투입 위치에 따라 실패할 수 있다",
+   "v": "ok",
+   "why": "점성이 크면 실패하고 위치 잡기가 어렵다고 설명",
+   "url": "https://patents.google.com/patent/US5968227A/en",
+   "src": "US5968227A — BOF 출강 슬래그 유입 최소화(적외선 검출) (1999, 특허)"
+  },
+  {
+   "claim": "검출은 출강구 전자기 코일과 적외선 방식이 쓰인다",
+   "v": "ok",
+   "why": "두 방식과 감지 뒤 출강 차단을 설명",
+   "url": "https://patents.google.com/patent/US6129888A/en",
+   "src": "US6129888A — BOF 출강 슬래그 유입 최소화 (2000, 특허)"
+  },
+  {
+   "claim": "방지 효과: 복인·탈산제 손실 감소, 탈황·청정도·실수율 개선",
+   "v": "ok",
+   "why": "유입량 감소의 이점으로 열거됨",
+   "url": "https://patents.google.com/patent/US5968227A/en",
+   "src": "US5968227A — BOF 출강 슬래그 유입 최소화(적외선 검출) (1999, 특허)"
+  },
+  {
+   "claim": "3(FeO) + 2[Al] = (Al2O3) + 3[Fe]",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Fe3 O3 Al2 = 우 Al2 O3 + Fe3"
+  },
+  {
+   "claim": "빠른 경동과 게이트를 닫은 채 경동하면 초기 유입이 준다",
+   "v": "open",
+   "why": "원리는 타당하나 효과를 직접 다룬 공개 자료를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

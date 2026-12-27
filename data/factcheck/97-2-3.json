@@ -1,0 +1,88 @@
+{
+ "id": "97-2-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "CaF2의 점도 저하는 SiO2가 많을수록 크고 FeO가 많으면 작다",
+   "v": "fix",
+   "was": "점도 크게 감소",
+   "why": "FeO-SiO2계에서는 CaO-SiO2계만큼 효과가 뚜렷하지 않다는 측정 결과를 반영",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/39/7/39_7_687/_pdf",
+   "src": "ISIJ Int. (1999)"
+  },
+  {
+   "claim": "CaF2를 넣으면 규산염 중합도가 낮아져 점도가 떨어진다",
+   "v": "ok",
+   "why": "중합 지표가 낮아지고 점도가 줄었음(MnO 10% 슬래그)",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/53/6/53_958/_pdf",
+   "src": "ISIJ Int. (2013)"
+  },
+  {
+   "claim": "SiF4 등 불소가 휘발한다",
+   "v": "ok",
+   "why": "측정 중 SiF4 등의 휘발을 언급",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/39/7/39_7_687/_pdf",
+   "src": "ISIJ Int. (1999)"
+  },
+  {
+   "claim": "MgO 소량은 점도 감소 또는 영향 작음",
+   "v": "fix",
+   "was": "소량 시 감소",
+   "why": "7.4% 이하 완전 용융 구간에서 점도 변화가 작았음",
+   "url": "https://www.mdpi.com/2075-4701/11/2/249/htm",
+   "src": "Metals (2021)"
+  },
+  {
+   "claim": "MgO 13.6%에서 약 1.1 Pa·s로 급증",
+   "v": "fix",
+   "was": "수치 없음",
+   "why": "고상이 나오며 1088 mPa·s로 측정되어 예시로 추가",
+   "url": "https://www.mdpi.com/2075-4701/11/2/249/htm",
+   "src": "Metals (2021)",
+   "calc": "1088 mPa·s = 1.088 Pa·s"
+  },
+  {
+   "claim": "ZnO는 완전 용융 상태에서 점도를 낮추고 액상선을 높인다",
+   "v": "fix",
+   "was": "소량 약간 감소, 다량 증가",
+   "why": "고온 점도는 내려가고 액상선·결정화 경향은 올라간다는 결과로 조건을 명확히 함",
+   "url": "https://aseestant.ceon.rs/index.php/jmm/article/download/22282/14989",
+   "src": "J. Min. Metall. B (2020)"
+  },
+  {
+   "claim": "ZnO가 많으면 스피넬·홍아연석이 정출한다",
+   "v": "fix",
+   "was": "스피넬(ZnO·Fe2O3)·규산아연(Zn2SiO4)",
+   "why": "확인한 자료의 정출상은 ZnxFe3−xO4와 홍아연석",
+   "url": "https://aseestant.ceon.rs/index.php/jmm/article/download/22282/14989",
+   "src": "J. Min. Metall. B (2020)"
+  },
+  {
+   "claim": "형석 대체 플럭스에서 Al2O3를 뺌",
+   "v": "fix",
+   "was": "Al2O3·B2O3·Na2O",
+   "why": "CaO-FeO-SiO2-CaF2계에서 Al2O3는 점도를 높임",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/42/2/42_2_155/_pdf",
+   "src": "ISIJ Int. (2002)"
+  },
+  {
+   "claim": "B2O3는 형석 대체재로 연구된다",
+   "v": "ok",
+   "why": "액상선 온도를 낮추는 대체 플럭스로 다룸",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7085049",
+   "src": "PMC"
+  },
+  {
+   "claim": "연 제련 슬래그의 아연은 퓨밍으로 회수한다",
+   "v": "ok",
+   "why": "아연 6~17% 연 슬래그의 퓨밍을 설명",
+   "url": "https://www.saimm.co.za/Conferences/Slags2004/050_Reuter.pdf",
+   "src": "SAIMM (2004)"
+  },
+  {
+   "claim": "MgO 포화 농도와 ZnO 전환 함량의 구체적 값",
+   "v": "open",
+   "why": "조성·온도에 따라 달라 일반값을 확인하지 못함"
+  }
+ ]
+}

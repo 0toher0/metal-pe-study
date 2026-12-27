@@ -1,0 +1,78 @@
+{
+ "id": "106-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "RH는 침지관 2개와 상승관 Ar으로 용강을 순환시키며, 순환량은 가스량·진공도에 좌우",
+   "v": "ok",
+   "why": "RH 구조와 운전 순서, 순환량 인자를 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture26/26_5.htm",
+   "src": "Steelmaking Lecture 26: Recirculation degassing(RH) (NPTEL)"
+  },
+  {
+   "claim": "VD는 레이들을 진공실에 넣고 저취 Ar으로 교반, 프리보드 필요",
+   "v": "ok",
+   "why": "설비와 튀는 용강을 받을 여유 높이를 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture26/26_3.htm",
+   "src": "Steelmaking Lecture 26: Ladle degassing (NPTEL)"
+  },
+  {
+   "claim": "VD는 RH보다 낮은 [S]를 얻을 수 있다",
+   "v": "ok",
+   "why": "API급에서 VD가 RH보다 훨씬 낮은 황을 달성한다고 설명",
+   "url": "https://www.primetals.com/en/metals-magazine/refining-quality-with-secondary-metallurgy/",
+   "src": "Refining Quality with Secondary Metallurgy (Primetals Technologies)"
+  },
+  {
+   "claim": "RH의 탈황은 거의 기대하기 어렵고 탈질은 매우 제한적",
+   "v": "fix",
+   "was": "탈황 제한적, 탈질은 RH·VD 모두 제한적",
+   "why": "특허 배경에 RH는 탈황 능력이 거의 없고 탈질은 매우 제한적이라고 나옴",
+   "url": "https://patents.google.com/patent/US12168808B2/en",
+   "src": "US12168808B2 Degassing method for ultra-low carbon, nitrogen, sulfur steel (특허 전문)"
+  },
+  {
+   "claim": "VD(탱크)는 탈산·저S 조건에서 탈질에 상대적으로 유리",
+   "v": "fix",
+   "was": "탈질은 두 설비가 비슷하게 제한적",
+   "why": "탱크 탈가스는 질소·황 제거용으로 쓰인다고 설명",
+   "url": "https://patents.google.com/patent/US12168808B2/en",
+   "src": "US12168808B2 Degassing method for ultra-low carbon, nitrogen, sulfur steel (특허 전문)"
+  },
+  {
+   "claim": "RH 승열은 KTB의 CO 2차연소열 또는 RH-OB의 Al 산화열",
+   "v": "fix",
+   "was": "KTB+Al 화학승열",
+   "why": "표면에 산소를 불어 CO를 태우는 방식과 Al을 넣어 산화시키는 방식은 원리가 다름",
+   "url": "https://patents.google.com/patent/US4979983A/en",
+   "src": "US4979983A Vacuum degassing with temperature drop compensating feature (특허 전문)"
+  },
+  {
+   "claim": "VD는 설비비가 작지만 탈탄이 RH보다 느리다",
+   "v": "ok",
+   "why": "투자비가 낮고, 흐름·비산 공간이 좁아 탈탄이 느리다고 설명",
+   "url": "https://patents.google.com/patent/US6461404B1/en",
+   "src": "US6461404B1 Ladle for enhanced steel vacuum decarburization (특허 전문)"
+  },
+  {
+   "claim": "감압 중 100~20 mbar 구간에서 감압 속도를 조절한다",
+   "v": "ok",
+   "why": "이 구간의 슬래그 문제를 피하려 감압률을 제어한다고 설명",
+   "url": "https://koreascience.or.kr/article/JAKO201510254116731.pdf",
+   "src": "Steel Degassing에 사용되는 진공 기술 (2015, 진공 이야기, 무료 PDF)"
+  },
+  {
+   "claim": "실조업에서 [H]는 통상 2 ppm 이하로 낮아진다",
+   "v": "ok",
+   "why": "4~6 ppm에서 2 ppm 아래로 줄인다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture26/26_3.htm",
+   "src": "Steelmaking Lecture 26: Ladle degassing (NPTEL)"
+  },
+  {
+   "claim": "(CaO)+[S]=(CaS)+[O]",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "Ca1O1S1=Ca1S1O1"
+  }
+ ]
+}

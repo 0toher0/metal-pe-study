@@ -1,0 +1,72 @@
+{
+ "id": "121-2-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Σ=ΔH/V_g이고 Σ∝μ/√(σρ)",
+   "v": "ok",
+   "why": "Σ=115μ/√(ρσ) 등 같은 형태의 식을 소개",
+   "url": "https://sarjaweb.vtt.fi/pdf/technology/2012/T63.pdf",
+   "src": "VTT (핀란드 기술연구소)"
+  },
+  {
+   "claim": "CO 발생: (FeO)+C=Fe+CO, [C]+½O2=CO",
+   "v": "ok",
+   "why": "포밍 기체를 만드는 반응으로 제시",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/49/10/49_10_1530/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "FeO 약 15~25%, 과다하면 점도 저하로 포밍 불안정",
+   "v": "fix",
+   "was": "수치 없이 적정 범위로만 서술",
+   "why": "적정 FeO 범위로 제시, ISIJ 49권 논문도 최대 높이를 25% 부근으로 봄",
+   "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "염기도 약 1.5~2.2",
+   "v": "fix",
+   "was": "수치 없이 적정 범위로만 서술",
+   "why": "포밍 슬래그의 염기도 범위로 제시(조업별 차이)",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "TERI"
+  },
+  {
+   "claim": "포밍은 전압·전류 변동과 고조파를 줄이나 장아크 자체는 플리커 과제",
+   "v": "fix",
+   "was": "역률↑·플리커↓",
+   "why": "장아크의 플리커·고조파를 과제로 지적",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "TERI"
+  },
+  {
+   "claim": "장아크·저전류 운전으로 전극 소모 감소",
+   "v": "ok",
+   "why": "포밍 때 전류와 전극 소모가 준다고 서술",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "TERI"
+  },
+  {
+   "claim": "포밍은 질소 흡수와 소음을 줄이고 열을 차폐한다",
+   "v": "ok",
+   "why": "포밍의 이점으로 같은 항목을 제시",
+   "url": "https://sarjaweb.vtt.fi/pdf/technology/2012/T63.pdf",
+   "src": "VTT (핀란드 기술연구소)"
+  },
+  {
+   "claim": "MgO 포화는 고상 입자를 확보하고 내화물 소모를 줄인다",
+   "v": "ok",
+   "why": "두 역할을 초록에서 명시",
+   "url": "https://www.scielo.br/j/mr/a/mMcNkJs4fMBmV3c4xYDdRrk/?lang=en",
+   "src": "SciELO"
+  },
+  {
+   "claim": "폐타이어·바이오차를 대체 포밍제로 연구",
+   "v": "ok",
+   "why": "국내 전기로 포밍 실험 논문",
+   "url": "https://journal.mrs-k.or.kr/articles/pdf/ew8O/mrsk-2025-035-12-6.pdf",
+   "src": "한국재료학회지"
+  }
+ ]
+}

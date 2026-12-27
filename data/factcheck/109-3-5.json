@@ -1,0 +1,60 @@
+{
+ "id": "109-3-5",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "[S]+(O²⁻)=(S²⁻)+[O]",
+   "v": "ok",
+   "why": "이온식과 평형상수를 같은 형태로 제시",
+   "url": "https://www.totalmateria.com/articles/control-of-sulfur-in-melts/",
+   "src": "Total Materia"
+  },
+  {
+   "claim": "Ls=K·a_O²⁻·f_S/(γ_S²⁻·a_O)",
+   "v": "ok",
+   "why": "기호만 다르고 같은 형태의 분배비 식",
+   "url": "https://www.totalmateria.com/articles/control-of-sulfur-in-melts/",
+   "src": "Total Materia"
+  },
+  {
+   "claim": "log Ls=log C_S+log f_S−log a_O−935/T+1.375",
+   "v": "ok",
+   "why": "논문의 분배비 식과 상수가 일치",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/55/5/55_961/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "C_S는 슬래그 조성과 온도만의 함수",
+   "v": "ok",
+   "why": "황화물 용량의 정의로 설명",
+   "url": "http://www.kovmat.sav.sk/full.php?rr=50&cc=3&ss=185",
+   "src": "Kovové materiály"
+  },
+  {
+   "claim": "탈황은 고온에서 유리(흡열)",
+   "v": "ok",
+   "why": "CaO 탈황 ΔG°=109,956−31.045T로 엔탈피 항이 양수",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "염기도·온도가 오르면 탈황이 촉진된다",
+   "v": "ok",
+   "why": "용선 탈황 실험에서 확인, 슬래그상 물질이동이 율속",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/57/2/57_ISIJINT-2016-414/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "Ls 100, 슬래그 10kg/t이면 [S]는 절반",
+   "v": "ok",
+   "why": "물질수지 식에 대입",
+   "calc": "1/(1+100×10/1000)=0.5"
+  },
+  {
+   "claim": "3[S]+3(O²⁻)+2[Al]=3(S²⁻)+(Al2O3)",
+   "v": "ok",
+   "why": "전하와 원자수가 모두 일치",
+   "calc": "전하 −6=−6, O 3=3, Al 2=2, S 3=3"
+  }
+ ]
+}

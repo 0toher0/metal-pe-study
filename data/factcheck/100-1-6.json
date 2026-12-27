@@ -1,0 +1,58 @@
+{
+ "id": "100-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "V_c를 2배로 하면 몰드 출구 셸은 약 0.71배",
+   "v": "ok",
+   "why": "제곱근 법칙 검산",
+   "calc": "d=k√(Lm/Vc) → 1/√2=0.707"
+  },
+  {
+   "claim": "액심 길이 L_M = V_c·D²/(4k²), V_c에 비례",
+   "v": "ok",
+   "why": "D/2=k√t에서 유도",
+   "calc": "t=(D/2)²/k², L=Vc·t=Vc·D²/(4k²)"
+  },
+  {
+   "claim": "고속 주조에서는 셸이 얇아 벌징이 쉽고, 불균일 셸로 세로크랙이 생기며 파우더 소모가 준다",
+   "v": "ok",
+   "why": "고속 주조의 위험으로 본문에 정리됨",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/56/1/56_ISIJINT-2015-355/_pdf",
+   "src": "Structure and Properties of Slags Used in the Continuous Casting of Steel: Part 2 Specialist Mould Powders (2016, ISIJ International)"
+  },
+  {
+   "claim": "파우더 필요 소모량은 Q ≈ 0.55/(η^0.5·V_c)로 속도에 반비례",
+   "v": "ok",
+   "why": "본문에 같은 식이 있음(답안에 추가)",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/56/1/56_ISIJINT-2015-355/_pdf",
+   "src": "Structure and Properties of Slags Used in the Continuous Casting of Steel: Part 2 Specialist Mould Powders (2016, ISIJ International)"
+  },
+  {
+   "claim": "주조속도가 빠르면 토출류가 깊이 들어가 몰드 파우더·불순물을 끌고 간다",
+   "v": "ok",
+   "why": "본문 설명과 일치",
+   "url": "https://library.e.abb.com/public/3800d818dfc774f2c1256ddd00346f1a/04-10m176.pdf",
+   "src": "Electromagnetic brake (1996, ABB Review)"
+  },
+  {
+   "claim": "속도를 높이면 세로크랙과 스티커 경보가 늘 수 있다",
+   "v": "ok",
+   "why": "박슬래브 고속 주조(4.5~5.5 m/min) 연구 내용과 일치",
+   "url": "https://www.mdpi.com/2075-4701/14/8/909",
+   "src": "Analysis of Longitudinal Cracking and Mold Flux Optimization in High-Speed Continuous Casting of Hyper-Peritectic Steel Thin Slabs (2024, Metals)"
+  },
+  {
+   "claim": "고속화에는 기계 길이 연장이 유효하다",
+   "v": "ok",
+   "why": "액심이 길어지므로 기계 길이를 늘린 사례가 나옴",
+   "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/104-04.pdf",
+   "src": "일본제철 연속주조 기술의 역사와 현황 (2013, Nippon Steel Technical Report No.104)"
+  },
+  {
+   "claim": "고속 주조가 중심편석을 키우는 정도",
+   "v": "open",
+   "why": "속도만의 정량 효과는 이번 자료에서 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

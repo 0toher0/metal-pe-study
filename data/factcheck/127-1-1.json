@@ -1,0 +1,62 @@
+{
+ "id": "127-1-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "KR은 1965년 히로하타에서 개발된 기계교반식 용선 탈황법",
+   "v": "ok",
+   "why": "개발 제철소와 연도를 명시",
+   "url": "https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-26.pdf",
+   "src": "Nippon Steel Technical Report"
+  },
+  {
+   "claim": "임펠러 60~120rpm, 석회계 5~15kg/t, 교반 5~15분",
+   "v": "ok",
+   "why": "KR 조업 범위로 제시된 값(설비별로 다름)",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "KR은 온도 강하와 철손이 공동취입보다 크다",
+   "v": "ok",
+   "why": "KR의 온도 손실 약 3배, 철손 2~3%로 비교",
+   "url": "https://www.ispatguru.com/desulphurization-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "KR로 0.005% 이하의 저황에 안정적으로 도달",
+   "v": "ok",
+   "why": "일관된 저황이 필요할 때 KR이 가장 알맞다고 평가",
+   "url": "https://www.ispatguru.com/desulphurization-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탈황 속도는 S의 물질이동이 지배한다",
+   "v": "ok",
+   "why": "S 경계층 확산 율속의 1차 반응으로 설명",
+   "url": "https://www.ispatguru.com/reagents-for-desulphurization-of-hot-metal",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "KR은 약제비가 싸지만 총 운영비 우열은 조업에 따라 다름",
+   "v": "fix",
+   "was": "저가 탈황제 사용으로 원단위 유리(단점에 철손 없음)",
+   "why": "철손·마모를 넣으면 KR 운영비가 가장 높다는 반대 평가(설비 공급사 자료)",
+   "url": "https://abmproceedings.com.br/en/article/download-pdf/the-leading-hot-metal-desulfurization-methods-a-comparison-between-kr-mmi-and-co-injection",
+   "src": "ABM Proceedings"
+  },
+  {
+   "claim": "2CaO+[S]+½[Si]=CaS+½(2CaO·SiO2)",
+   "v": "ok",
+   "why": "양변 원자수가 일치",
+   "calc": "Ca 2=1+1, O 2=½×4, S 1=1, Si ½=½"
+  },
+  {
+   "claim": "교반이 지나치면 복황과 온도 강하·비용이 늘어난다",
+   "v": "ok",
+   "why": "회전수 증가의 이점과 부작용을 함께 서술",
+   "url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/08982000.pdf",
+   "src": "IEEE Access (오픈액세스)"
+  }
+ ]
+}

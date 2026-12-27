@@ -1,0 +1,79 @@
+{
+ "id": "97-2-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "고로 수명은 15~20년 이상이다",
+   "v": "ok",
+   "why": "15년 안팎 이상, 다른 논문은 20년 초과 가능으로 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/54/4/54_810/_pdf",
+   "src": "ISIJ Int. (2014)"
+  },
+  {
+   "claim": "2CO = C + CO2 탄소 침적은 철 성분이 촉매로 작용해 벽돌을 부순다",
+   "v": "ok",
+   "why": "철 상이 반응을 촉진하고 내화물이 붕괴한다고 설명",
+   "url": "https://vtechworks.lib.vt.edu/items/89967015-045c-45ea-80d2-cf0b18e23484/full",
+   "src": "Virginia Tech"
+  },
+  {
+   "claim": "알칼리 반응 생성물로 칼실라이트(K2O·Al2O3·2SiO2)를 적음",
+   "v": "fix",
+   "was": "팽창성 알칼리 알루미노실리케이트",
+   "why": "실험에서 확인된 광물 이름으로 구체화",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/21/12/21_12_839/_pdf",
+   "src": "Trans. ISIJ (1981)"
+  },
+  {
+   "claim": "아연은 홍아연석·규산아연으로 쌓여 균열을 만든다",
+   "v": "fix",
+   "was": "기공·줄눈에 축적 → 팽창",
+   "why": "논문에서 확인한 화합물 이름을 추가",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/21/12/21_12_839/_pdf",
+   "src": "Trans. ISIJ (1981)"
+  },
+  {
+   "claim": "SiC는 알칼리·아연에 강하고 열전도가 높아 보시·노복에 쓴다",
+   "v": "ok",
+   "why": "질화규소 결합 SiC의 적용 부위와 성질을 설명",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "노상 탄소 블록에는 고열전도, 저투과, 내알칼리성이 필요하다",
+   "v": "ok",
+   "why": "노상 요구 성질로 제시",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "세라믹컵은 저열전도로 용선과 탄소의 접촉을 막는다",
+   "v": "fix",
+   "was": "노상 전체를 고열전도로 설명",
+   "why": "컵은 열전도가 낮고 탄소 미포화 용선에 녹지 않는다고 설명",
+   "url": "https://www.ceramicsrefractories.saint-gobain.com/sites/hps-mac3-cma-pcr/files/assetbank_media/sg-ceramic-cup-aistech-2017-usa-article-215400.pdf",
+   "src": "Saint-Gobain (2017)"
+  },
+  {
+   "claim": "TiO2 장입으로 Ti(C,N) 보호층이 생긴다",
+   "v": "fix",
+   "was": "TiO2 장입으로 보호층",
+   "why": "보호층의 정체를 밝혀 적음",
+   "url": "https://www.ispatguru.com/protection-of-blast-furnace-hearth-lining-by-the-addition-of-tio2/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "세라믹컵·SiC가 널리 채택되어 수명 연장에 기여",
+   "v": "fix",
+   "was": "표준화되어 수명이 크게 늘었다",
+   "why": "표준이라고 단정할 근거를 찾지 못해 표현을 낮춤",
+   "url": "https://www.ispatguru.com/refractory-lining-of-blast-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탄소 침적 온도 범위와 류사이트 생성",
+   "v": "open",
+   "why": "본문에서 확인할 수 있는 자료를 찾지 못함"
+  }
+ ]
+}

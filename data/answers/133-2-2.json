@@ -2,8 +2,8 @@
  "id": "133-2-2",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,11 +37,11 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 노내 구역 단면(개략)**\n```\n  노정  ▽ 장입(광석/코크스 층상)\n        ═══════════   ← (가) 괴상대: 층상 고체, 건조·예열·간접환원 시작\n        ───────────   ← (나) 간접환원대(열보존대): 가스≒고체 온도, FeO→Fe\n         ╱‾‾‾‾‾‾‾╲    ← (다) 연화·융착대: 역V형 융착층 + 코크스 슬릿\n        ╱  ·  ·  · ╲  ← (라) 적하대: 코크스 충전층 사이로 용철·슬래그 적하\n   풍구 ═►( )   ( )◄═ ← 연소대(레이스웨이)\n        ~~~~~~~~~~~   ← 노상: 용선·슬래그 저류\n```\n**(2) 주요 반응**\n- 간접환원(가스환원): 3Fe2O3 + CO = 2Fe3O4 + CO2 → Fe3O4 + CO = 3FeO + CO2 → FeO + CO = Fe + CO2 (약 발열·평형 제약)\n- 솔루션 로스(Boudouard): CO2 + C = 2CO (흡열, 약 1000℃ 이상에서 활발)\n- 직접환원: FeO + C = Fe + CO (= 간접환원 + 솔루션 로스, 강한 흡열)\n\n**(3) 온도 분포**\n- 가스는 위로 갈수록 냉각, 고체는 아래로 갈수록 가열. 중간 높이에서 둘의 온도차가 작고 반응이 거의 일정한 **열보존대(약 900~1000℃ 전후)**가 나타난다."
+   "body": "**(1) 노내 구역 단면(개략)**\n```\n  노정  ▽ 장입(광석/코크스 층상)\n        ═══════════   ← (가) 괴상대: 층상 고체, 건조·예열·간접환원 시작\n        ───────────   ← (나) 간접환원대(열보존대): 가스≒고체 온도, FeO→Fe\n         ╱‾‾‾‾‾‾‾╲    ← (다) 연화·융착대: 역V형 융착층 + 코크스 슬릿\n        ╱  ·  ·  · ╲  ← (라) 적하대: 코크스 충전층 사이로 용철·슬래그 적하\n   풍구 ═►( )   ( )◄═ ← 연소대(레이스웨이)\n        ~~~~~~~~~~~   ← 노상: 용선·슬래그 저류\n```\n**(2) 주요 반응**\n- 간접환원(가스환원): 3Fe2O3 + CO = 2Fe3O4 + CO2 → Fe3O4 + CO = 3FeO + CO2 → FeO + CO = Fe + CO2 (약 발열·평형 제약)\n- 솔루션 로스(Boudouard): CO2 + C = 2CO (흡열, 약 1000℃ 이상에서 활발)\n- 직접환원: FeO + C = Fe + CO (= 간접환원 + 솔루션 로스, 강한 흡열)\n\n**(3) 온도 분포**\n- 가스는 위로 갈수록 냉각, 고체는 아래로 갈수록 가열. 중간 높이에서 둘의 온도차가 작고 반응이 거의 일정한 **열보존대(약 900~1000℃, 코크스 가스화가 시작되는 온도에 가까움)**가 나타난다."
   },
   {
    "h": "3. 본론 — 구간별 현상",
-   "body": "**(가) 괴상대(lumpy zone)**\n- 노정 ~ 연화 개시 전(대략 1000~1100℃ 이하). 광석층·코크스층이 **장입 때의 층상 구조를 유지한 채 고체로 하강**\n- 현상: 부착수·결정수 제거, 탄산염 분해(CaCO3 = CaO + CO2), Fe2O3 → Fe3O4 → FeO 간접환원 시작\n- 약 400~600℃ 구간: 헤마타이트 → 마그네타이트 변태 부피 팽창으로 **환원분화(RDI)** → 분 발생·통기 저하, 탄소 석출(2CO = C + CO2)\n- 가스 흐름은 층별 입도·공극률(장입물 분포)이 지배\n\n**(나) 간접환원대(열보존대·화학보존대)**\n- 가스·고체 온도가 거의 같아 열교환이 적은 구간(약 900~1000℃ 전후)\n- 현상: 가스 조성이 FeO/Fe 평형(CO-CO2)에 가깝게 유지, **FeO + CO = Fe + CO2** 간접환원이 주로 진행\n- 이 구간에서 환원이 많이 될수록 → 직접환원(흡열) 부담↓ → 코크스비↓ (간접환원율이 연료비의 핵심)\n- Boudouard 반응은 온도가 낮아 상대적으로 억제\n\n**(다) 연화·융착대(cohesive zone)**\n- 광석이 연화 개시(약 1100~1200℃)부터 용융 적하(약 1400℃ 전후)까지의 영역, 통상 **역V형**\n- 현상: 환원된 금속철 + 저융점 FeO계 슬래그로 광석 입자가 수축·연화 → 서로 융착해 **통기성이 거의 없는 융착층** 형성\n- 가스는 융착층 사이의 **코크스 슬릿(coke slit)**으로만 수평 통과 → 노내 압력손실의 큰 부분이 여기서 발생\n- 잔류 FeO의 직접환원 시작, 슬래그 1차 생성(1차 슬래그는 FeO 높음)\n\n**(라) 적하대(dripping zone)**\n- 융착대 아래 ~ 풍구 높이. 코크스만 고체로 남은 **코크스 충전층** 사이로 용철·슬래그가 방울·유막으로 떨어짐(중심부엔 정체 코크스 '노심(deadman)')\n- 현상: 직접환원 완료(FeO + C = Fe + CO), **침탄**(Fe + C → 선철 약 4~5%C), Si·Mn·P 환원(SiO(g) + [C] = [Si] + CO), 슬래그 염기도 상승(최종 슬래그)\n- 상승 고온가스와 적하 액체의 **역류 접촉** → 범람(flooding)·홀드업 시 통기 장해\n\n**(종합 비교표)**\n\n| 구간 | 온도(대략) | 장입물 상태 | 주 반응·현상 | 통기 |\n|---|---|---|---|---|\n| 괴상대 | ~1000℃ 이하 | 층상 고체 | 건조·탄산염 분해·간접환원 시작, 환원분화 | 장입물 분포 지배 |\n| 간접환원대 | 약 900~1000℃ | 고체 | FeO + CO = Fe + CO2 | 양호 |\n| 연화·융착대 | 약 1100~1400℃ | 연화·반용융 융착층 | 융착, 1차 슬래그, 직접환원 시작 | 코크스 슬릿만 통과(압손 최대) |\n| 적하대 | 약 1400~1500℃ | 코크스 고체 + 액체 적하 | 직접환원·침탄·Si/Mn 환원 | 액 홀드업·범람 주의 |"
+   "body": "**(가) 괴상대(lumpy zone)**\n- 노정 ~ 연화 개시 전(대략 1000~1100℃ 이하). 광석층·코크스층이 **장입 때의 층상 구조를 유지한 채 고체로 하강**\n- 현상: 부착수·결정수 제거, 탄산염 분해(CaCO3 = CaO + CO2), Fe2O3 → Fe3O4 → FeO 간접환원 시작\n- 약 400~600℃ 구간: 헤마타이트 → 마그네타이트 변태 부피 팽창으로 **환원분화(RDI)** → 분 발생·통기 저하, 탄소 석출(2CO = C + CO2)\n- 가스 흐름은 층별 입도·공극률(장입물 분포)이 지배\n\n**(나) 간접환원대(열보존대·화학보존대)**\n- 가스·고체 온도가 거의 같아 열교환이 적은 구간(약 900~1000℃ 전후)\n- 현상: 가스 조성이 FeO/Fe 평형(CO-CO2)에 가깝게 유지, **FeO + CO = Fe + CO2** 간접환원이 주로 진행\n- 이 구간에서 환원이 많이 될수록 → 직접환원(흡열) 부담↓ → 코크스비↓ (간접환원율이 연료비의 핵심)\n- 코크스의 가스화(Boudouard)가 본격화하기 직전 온도 → 반응성 높은 코크스를 쓰면 열보존대 온도가 낮아져 환원 효율↑\n\n**(다) 연화·융착대(cohesive zone)**\n- 광석이 연화 개시(약 1100~1200℃)부터 용융 적하(약 1400~1450℃)까지의 영역, 통상 **역V형**\n- 현상: 환원된 금속철 + 저융점 FeO계 슬래그로 광석 입자가 수축·연화 → 서로 융착해 **통기성이 거의 없는 융착층** 형성\n- 가스는 융착층 사이의 **코크스 슬릿(coke slit)**으로만 수평 통과 → 노내 압력손실의 큰 부분이 여기서 발생\n- 잔류 FeO의 직접환원 시작, 슬래그 1차 생성(1차 슬래그는 FeO 높음)\n\n**(라) 적하대(dripping zone)**\n- 융착대 아래 ~ 풍구 높이. 코크스만 고체로 남은 **코크스 충전층** 사이로 용철·슬래그가 방울·유막으로 떨어짐(중심부엔 정체 코크스 '노심(deadman)')\n- 현상: 직접환원 완료(FeO + C = Fe + CO), **침탄**(Fe + C → 선철 약 3.8~4.7%C), Si·Mn·P 환원(SiO(g) + [C] = [Si] + CO), 슬래그는 FeO가 환원되어 줄고 코크스 회분을 흡수하며 최종 슬래그로 변화\n- 상승 고온가스와 적하 액체의 **역류 접촉** → 범람(flooding)·홀드업 시 통기 장해\n\n**(종합 비교표)**\n\n| 구간 | 온도(대략) | 장입물 상태 | 주 반응·현상 | 통기 |\n|---|---|---|---|---|\n| 괴상대 | ~1000℃ 이하(연화 전) | 층상 고체 | 건조·탄산염 분해·간접환원 시작, 환원분화 | 장입물 분포 지배 |\n| 간접환원대 | 약 900~1000℃ | 고체 | FeO + CO = Fe + CO2 | 양호 |\n| 연화·융착대 | 약 1100~1450℃ | 연화·반용융 융착층 | 융착, 1차 슬래그, 직접환원 시작 | 코크스 슬릿만 통과(압손 최대) |\n| 적하대 | 약 1400℃ 이상 | 코크스 고체 + 액체 적하 | 직접환원·침탄·Si/Mn 환원 | 액 홀드업·범람 주의 |"
   },
   {
    "h": "4. 문제점 및 대책",
@@ -67,27 +67,70 @@
  ],
  "theories": [
   {
-   "name": "고로 구역별 환원 거동",
-   "summary": "고로 각 구역을 모사한 환원 조건에서 광석 환원 거동 실험.",
+   "name": "고로 내부 구역",
+   "summary": "고로 안은 고체가 층을 이루는 괴상대, 광석이 물러지는 융착대, 코크스 사이로 액체가 떨어지는 적하대, 풍구 앞 연소대와 노심으로 나뉜다.",
    "links": [
     {
-     "title": "Reduction Behavior of Low Grade Iron Ore at Reducing Conditions Simulating Different Zones of Blast Furnace (2019, Materials Research, 무료 PDF)",
-     "url": "http://www.scielo.br/pdf/mr/v22n4/1516-1439-mr-22-04-e20180891.pdf",
-     "source": "Materials Research (SciELO, 오픈액세스)",
-     "verified": "2026-10-03"
+     "title": "Preparation and Charging of Blast Furnace Burden (IspatGuru)",
+     "url": "https://www.ispatguru.com/preparation-and-charging-of-blast-furnace-burden/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "고로 내부 구역 구분과 장입물 하강"
     },
     {
-     "title": "위키백과: Blast furnace",
-     "url": "https://en.wikipedia.org/wiki/Blast_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Understanding Ironmaking in Blast Furnace and Dissection studies in Japan (IspatGuru)",
+     "url": "https://www.ispatguru.com/understanding-ironmaking-in-blast-furnace-and-dissection-studies-in-japan/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "고로 해체조사로 본 층상 구조, 융착대 형상(역V·W)과 온도"
+    },
+    {
+     "title": "Reduction Behavior of Low Grade Iron Ore at Reducing Conditions Simulating Different Zones of Blast Furnace (2019, Materials Research)",
+     "url": "http://www.scielo.br/pdf/mr/v22n4/1516-1439-mr-22-04-e20180891.pdf",
+     "source": "SciELO (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "노정·열보존대·융착대 조건별 환원 거동 비교"
     }
    ]
   },
   {
-   "name": "층상 융착대 모델",
-   "summary": "광석·코크스 층상 구조의 융착대가 가스 흐름에 미치는 영향 모델.",
+   "name": "열보존대와 간접환원",
+   "summary": "가스와 고체의 온도가 거의 같은 구간으로 FeO + CO = Fe + CO2의 평형에 가깝다. 그 온도는 코크스 가스화가 시작되는 온도와 대응하며, 낮출수록 환원 효율이 좋아진다.",
    "links": [
+    {
+     "title": "Improvement of Blast Furnace Reaction Efficiency by Temperature Control of Thermal Reserve Zone (2006, Nippon Steel)",
+     "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9417.pdf",
+     "source": "Nippon Steel",
+     "verified": "2026-12-27",
+     "why": "열보존대 온도와 FeO-Fe 환원 평형점, 코크스 반응성의 관계"
+    },
+    {
+     "title": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+     "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "고로 환원 반응식·반응열, 570℃ 경계, 탄소 석출과 슬래그 형성 설명"
+    }
+   ]
+  },
+  {
+   "name": "융착대와 코크스 슬릿",
+   "summary": "융착대는 광석의 연화 등온선과 용융 등온선 사이의 영역이다. 물러진 광석층은 가스가 지나지 못하고, 녹지 않는 코크스층만 통로가 되어 가스 분배기 역할을 한다.",
+   "links": [
+    {
+     "title": "Calculation of Coke Layers Situation in the Cohesive Zone of Blast Furnace (2021, Materials)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7795097",
+     "source": "PMC (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "융착층은 가스가 못 지나고 코크스 슬릿만 통로가 되는 구조"
+    },
+    {
+     "title": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)",
+     "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "융착대 온도, 레이스웨이 깊이·온도, 노심의 설명"
+    },
     {
      "title": "Modeling of Blast Furnace with Layered Cohesive Zone (2010, Metallurgical and Materials Transactions B)",
      "url": "https://link.springer.com/content/pdf/10.1007/s11663-009-9327-y.pdf",
@@ -97,19 +140,27 @@
    ]
   },
   {
-   "name": "솔루션 로스(Boudouard 반응)",
-   "summary": "CO2 + C = 2CO 흡열 반응 — 간접/직접 환원 구분의 열쇠.",
+   "name": "적하대의 액체 흐름과 성분 변화",
+   "summary": "쇳물과 슬래그가 코크스층을 지나며 직접환원·침탄·규소 흡수가 일어난다. 가스나 액체가 많아지면 범람이 생겨 통기가 막힌다.",
    "links": [
     {
-     "title": "Wikipedia — Boudouard reaction",
-     "url": "https://en.wikipedia.org/wiki/Boudouard_reaction",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Blast Furnace Irregularities during Operation (IspatGuru)",
+     "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "행잉·슬립·플러딩의 원인, 상부·하부 행잉 구분과 조치"
+    },
+    {
+     "title": "Slag and its Role in Blast Furnace Ironmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/slag-and-its-role-in-blast-furnace-ironmaking/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "융착대·적하대·풍구·노상에서 달라지는 네 가지 슬래그"
     }
    ]
   }
  ],
  "pitfalls": "4구간을 '위치·온도·상태·반응' 같은 틀로 반복 서술하고 종합표로 묶어야 한다. 같은 주제 → 124-2-2·118-4-2(괴상대·융착대), 112-4-3(용융대·연소대), 100-4-3(적하대·연소대) 답안 참고.",
  "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
- "review_notes": "구간별 온도 경계(연화 개시·적하 개시 온도, 열보존대 온도)와 '간접환원대'를 교재가 열보존대와 같은 의미로 쓰는지 교재로 대조할 것."
+ "review_notes": "구간별 온도 경계와 '간접환원대'를 교재가 열보존대와 같은 의미로 쓰는지 대조할 것."
 }

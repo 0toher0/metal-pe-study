@@ -2,8 +2,8 @@
  "id": "124-1-1",
  "type": "compare",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-15",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 원리 — 조직을 정하는 합금원소",
-   "body": "- 부동태 피막: 2Cr + 3/2 O2 → Cr2O3 (수 nm 두께, 손상 시 자기 재생)\n- 페라이트(BCC) 안정화 원소: Cr, Mo, Si, Ti, Nb → **Cr당량** Creq = Cr + Mo + 1.5Si + 0.5Nb\n- 오스테나이트(FCC) 안정화 원소: Ni, Mn, C, N → **Ni당량** Nieq = Ni + 30C + 0.5Mn (+ 30N)\n- 두 당량의 조합으로 상온 조직을 예측(Schaeffler 선도, 개략):\n\n```\n Ni당량\n   ↑\n   │  A(오스테나이트)\n   │        A+F(2상)\n   │  A+M\n   │  M     M+F      F(페라이트)\n   └────────────────────────→ Cr당량\n```"
+   "body": "- 부동태 피막: 2Cr + 3/2 O2 → Cr2O3 (수 nm 두께, 손상 시 자기 재생)\n- 페라이트(BCC) 안정화 원소: Cr, Mo, Si, Ti, Nb → **Cr당량** Creq = Cr + Mo + 1.5Si + 0.5Nb\n- 오스테나이트(FCC) 안정화 원소: Ni, Mn, C, N → **Ni당량** Nieq = Ni + 30C + 0.5Mn (N은 강력한 오스테나이트 안정화 원소 — 후속 보정식에서 추가)\n- 두 당량의 조합으로 상온 조직을 예측(Schaeffler 선도, 개략):\n\n```\n Ni당량\n   ↑\n   │  A(오스테나이트)\n   │        A+F(2상)\n   │  A+M\n   │  M     M+F      F(페라이트)\n   └────────────────────────→ Cr당량\n```"
   },
   {
    "h": "3. 5종 비교",
-   "body": "| 구분 | 대표 조성·강종 | 결정구조/자성 | 열처리·강화 | 특징·용도 |\n|---|---|---|---|---|\n| 페라이트계 | 약 11~30Cr, 저C (STS 430) | BCC / 자성 | 경화 불가(풀림) | 값쌈, 응력부식에 강함, 475℃ 취화·σ상 주의 → 주방용품·자동차 배기계 |\n| 마르텐사이트계 | 약 12~18Cr, 0.1~1.0C (410, 420, 440C) | BCT / 자성 | 퀜칭·템퍼링 경화 | 고경도·내마모, 내식성은 가장 낮음 → 칼·공구·터빈 블레이드 |\n| 오스테나이트계 | 18Cr-8Ni (304, 316) | FCC / 비자성 | 경화 불가, 가공경화 | 내식·인성·용접성 우수, 극저온용, 입계부식·Cl⁻ 응력부식 주의 |\n| 2상(듀플렉스)계 | 약 22~25Cr-5~7Ni-Mo-N (2205) | α+γ 약 50:50 | 용체화 후 급랭 | 고강도(오스테나이트계의 약 2배 항복), 내SCC·내공식 → 해양·화학 플랜트 |\n| 석출경화계 | 17-4PH(630), 17-7PH | M 또는 반오스테나이트 | 용체화 + 시효(Cu·Al 석출) | 고강도 + 내식 → 항공기·샤프트·스프링 |"
+   "body": "| 구분 | 대표 조성·강종 | 결정구조/자성 | 열처리·강화 | 특징·용도 |\n|---|---|---|---|---|\n| 페라이트계 | 약 11~30Cr, 저C (STS 430) | BCC / 자성 | 경화 불가(풀림) | 값쌈, 응력부식에 강함, 475℃ 취화·σ상 주의 → 주방용품·자동차 배기계 |\n| 마르텐사이트계 | 약 10.5~18Cr, C 약 0.1~1.2 (410, 420, 440C) | BCT / 자성 | 퀜칭·템퍼링 경화 | 고경도·내마모, 내식성은 온화한 환경용으로 낮은 편 → 칼·공구·터빈 블레이드 |\n| 오스테나이트계 | 18Cr-8Ni (304, 316) | FCC / 비자성(풀림 상태) | 경화 불가, 가공경화 | 내식·인성·용접성 우수, 극저온용, 입계부식·Cl⁻ 응력부식 주의 |\n| 2상(듀플렉스)계 | 약 20~25Cr-1.5~7Ni-Mo-N (2205는 22Cr계) | α+γ 약 50:50 / 자성 | 용체화 후 급랭 | 고강도(오스테나이트계의 약 2배 항복), 내SCC·내공식 → 해양·화학 플랜트 |\n| 석출경화계 | 17-4PH(630), 17-7PH | M 또는 반오스테나이트 / 자성(시효 후) | 용체화 + 시효(Cu·Al 석출) | 고강도 + 내식 → 항공기·샤프트·스프링 |"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -50,49 +50,74 @@
  ],
  "theories": [
   {
-   "name": "스테인리스강 분류와 부동태",
-   "summary": "Cr 약 10.5% 이상에서 부동태 피막 형성, 조직(페라이트·오스테나이트·마르텐사이트·2상·석출경화)별 특성과 대표 강종.",
+   "name": "스테인리스강 5종 분류와 부동태",
+   "summary": "Cr 10.5% 이상에서 산화크롬 부동태 피막이 생겨 스스로 재생한다. 조직에 따라 페라이트·마르텐사이트·오스테나이트·2상·석출경화계로 나누며 결정구조가 자성과 열처리성을 정한다.",
    "links": [
     {
      "title": "Wikipedia — Stainless steel",
      "url": "https://en.wikipedia.org/wiki/Stainless_steel",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "스테인리스 정련(AOD)",
-   "summary": "Ar 희석으로 CO 분압을 낮춰 Cr 산화 없이 탈탄 — 스테인리스 대량생산의 핵심 공정.",
-   "links": [
-    {
-     "title": "Wikipedia — Argon oxygen decarburization",
-     "url": "https://en.wikipedia.org/wiki/Argon_oxygen_decarburization",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "오스테나이트·페라이트 상",
-   "summary": "FCC 오스테나이트와 BCC 페라이트의 결정구조·고용한 차이 — 조직 분류의 기초.",
-   "links": [
-    {
-     "title": "Wikipedia — Austenite",
-     "url": "https://en.wikipedia.org/wiki/Austenite",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-15"
+     "verified": "2026-12-27",
+     "why": "Cr 하한 10.5%, 계열별 결정구조·자성·경화 방법"
     },
     {
-     "title": "Wikipedia — Ferrite (iron)",
-     "url": "https://en.wikipedia.org/wiki/Ferrite_(iron)",
+     "title": "Stainless Steels (IspatGuru)",
+     "url": "https://www.ispatguru.com/stainless-steels/",
+     "source": "IspatGuru (제철 해설)",
+     "verified": "2026-12-27",
+     "why": "5종 분류와 계열별 Cr·C 범위, 듀플렉스의 항복강도"
+    },
+    {
+     "title": "The stainless steel family (2020, Outokumpu)",
+     "url": "https://www.outokumpu.com/en/expertise/2020/the-stainless-steel-family",
+     "source": "Outokumpu (스테인리스 제조사)",
+     "verified": "2026-12-27",
+     "why": "듀플렉스 Cr·Ni 범위와 상비율, 계열별 용도"
+    }
+   ]
+  },
+  {
+   "name": "Cr당량·Ni당량과 Schaeffler 선도",
+   "summary": "페라이트를 만드는 원소는 Cr당량으로, 오스테나이트를 만드는 원소는 Ni당량으로 묶어 용접금속 조직을 예측한다. 계수는 보정식마다 조금씩 다르다.",
+   "links": [
+    {
+     "title": "Computational methods for creation materials with required composition and structure (2018, arXiv)",
+     "url": "https://arxiv.org/pdf/1810.12534",
+     "source": "arXiv (무료 PDF)",
+     "verified": "2026-12-27",
+     "why": "Creq·Nieq 식과 Schaeffler 선도의 용도"
+    },
+    {
+     "title": "Wikipedia — Austenitic stainless steel",
+     "url": "https://en.wikipedia.org/wiki/Austenitic_stainless_steel",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-15"
+     "verified": "2026-12-27",
+     "why": "Schaeffler 선도의 유래와 200·300계 구분"
+    }
+   ]
+  },
+  {
+   "name": "스테인리스 정련(AOD)과 취화",
+   "summary": "Ar 희석으로 CO 분압을 낮추면 Cr 산화를 억제하며 탈탄할 수 있다. 페라이트를 포함한 강은 400~550℃에 오래 두면 475℃ 취화가 생긴다.",
+   "links": [
+    {
+     "title": "Argon Oxygen Decarburization Process (IspatGuru)",
+     "url": "https://www.ispatguru.com/argon-oxygen-decarburization-process/",
+     "source": "IspatGuru (제철 해설)",
+     "verified": "2026-12-27",
+     "why": "CO 분압 저하와 Cr 산화 억제의 관계"
+    },
+    {
+     "title": "What is the origin of embrittlement in austenitic stainless steel welds exposed to high temperatures? (TWI)",
+     "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-the-origin-of-embrittlement-in-austenitic-stainless-steel-welds-exposed-to-high-temperatures",
+     "source": "TWI (영국 용접연구소)",
+     "verified": "2026-12-27",
+     "why": "475℃ 취화의 온도 범위와 원인"
     }
    ]
   }
  ],
  "pitfalls": "5종을 이름만 나열하면 감점 — 조성·결정구조·자성·열처리 여부를 표로 대비한다. 오스테나이트계 단독 문항 → 106-1-4 답안, 입계부식 → 118-1-1 답안 참고.",
- "review_notes": "Cr당량·Ni당량 계수(Schaeffler식)와 듀플렉스 2205 조성 범위를 교재로 확인할 것.",
+ "review_notes": "Ni당량의 N 계수(30N 등)와 계열별 조성 범위는 교재 표기로 확인할 것.",
  "books": "실전 금속재료 기술사"
 }

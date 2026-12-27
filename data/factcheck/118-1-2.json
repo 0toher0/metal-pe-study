@@ -1,0 +1,70 @@
+{
+ "id": "118-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "크리프는 약 0.4Tm(절대온도) 이상에서 두드러진다",
+   "v": "ok",
+   "why": "상동온도 약 0.4 이상을 기준으로 제시",
+   "url": "https://www.doitpoms.ac.uk/tlplib/creep/printall.php",
+   "src": "DoITPoMS"
+  },
+  {
+   "claim": "곡선은 1차(감속)·2차(정상)·3차(가속)로 나뉜다",
+   "v": "ok",
+   "why": "세 단계를 같은 순서로 설명",
+   "url": "https://www.mtu.edu/materials/k12/experiments/creep/",
+   "src": "Michigan Technological University"
+  },
+  {
+   "claim": "응력지수 n은 약 3~8(자료에 따라 3~6), 확산 크리프는 약 1",
+   "v": "fix",
+   "was": "통상 약 3~8",
+   "why": "전위 크리프 약 3~6, 확산 크리프 약 1~2로 제시됨",
+   "url": "https://www.doitpoms.ac.uk/tlplib/creep/printall.php",
+   "src": "DoITPoMS"
+  },
+  {
+   "claim": "Nabarro-Herring은 입내 확산, Coble은 입계 확산",
+   "v": "ok",
+   "why": "같은 구분으로 설명",
+   "url": "https://www.doitpoms.ac.uk/tlplib/creep/printall.php",
+   "src": "DoITPoMS"
+  },
+  {
+   "claim": "LMP의 C는 약 20이나 재료마다 달라 보정이 필요하다",
+   "v": "fix",
+   "was": "C ≈ 20 (강)",
+   "why": "10CrMo9-10강에서 C=18은 +8%, C=20은 −27% 오차를 보임",
+   "url": "https://www.mdpi.com/1996-1944/15/13/4431",
+   "src": "Materials (2022)"
+  },
+  {
+   "claim": "2차 크리프는 보통 수명의 대부분을 차지한다",
+   "v": "fix",
+   "was": "수명 대부분 차지",
+   "why": "2차가 항상 수명을 지배하지는 않는다는 주의가 있음",
+   "url": "https://www.doitpoms.ac.uk/tlplib/creep/printall.php",
+   "src": "DoITPoMS"
+  },
+  {
+   "claim": "3차 크리프는 진응력 증가와 공동 생성으로 가속된다",
+   "v": "ok",
+   "why": "단면 감소에 따른 진응력 상승과 공동을 원인으로 설명",
+   "url": "https://www.doitpoms.ac.uk/tlplib/creep/printall.php",
+   "src": "DoITPoMS"
+  },
+  {
+   "claim": "활성화에너지 Q는 자기확산 활성화에너지와 비슷하다",
+   "v": "ok",
+   "why": "두 값이 거의 같다는 그래프를 제시",
+   "url": "https://www.doitpoms.ac.uk/tlplib/creep/printall.php",
+   "src": "DoITPoMS"
+  },
+  {
+   "claim": "S·P·Sn 등 불순물이 입계 공동 생성을 조장한다",
+   "v": "open",
+   "why": "이번에 연 자료에서 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

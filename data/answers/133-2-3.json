@@ -2,8 +2,8 @@
  "id": "133-2-3",
  "type": "cause",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -37,19 +37,19 @@
   },
   {
    "h": "2. 관련 이론",
-   "body": "**(1) 경화능 기구**: 용존 B가 오스테나이트 입계에 편석 → 입계 에너지를 낮춰 냉각 중 초석 페라이트 핵생성 억제 → 마르텐사이트·베이나이트 형성 용이\n\n**(2) B 손실 반응과 대책 반응**\n- 산화: 2[B] + 3[O] = (B2O3)  → 탈산 불충분·슬래그 FeO·대기 재산화 시 손실\n- 질화: [B] + [N] = BN(s)  → 유효 B 감소, 입계 BN 석출\n- 질소 고정(대책): [Ti] + [N] = TiN(s)  (Ti는 B보다 N 친화력이 커서 먼저 결합)\n- 용존(유효) B ≈ 총 B − (10.8/14.0)×[BN으로 결합한 N] ≈ 총 B − 0.77×N_BN\n- N을 모두 TiN으로 고정하는 화학양론: Ti/N = 47.9/14.0 ≈ **3.42**\n\n```\n 경화능 증가 효과\n   │          ___\n   │        ／   ＼\n   │      ／       ＼     ← 과잉 B: 입계 붕화물 석출\n   │    ／\n   │  ／   ← 용존 B 수 ppm부터 급증\n   └───────────────────── 용존 B 함량(ppm)\n          적정 범위(통상 약 10~30 ppm)\n```"
+   "body": "**(1) 경화능 기구**: 용존 B가 오스테나이트 입계에 편석 → 입계 에너지를 낮춰 냉각 중 초석 페라이트 핵생성 억제 → 마르텐사이트·베이나이트 형성 용이\n\n**(2) B 손실 반응과 대책 반응**\n- 산화: 2[B] + 3[O] = (B2O3)  → 탈산 불충분·슬래그 FeO·대기 재산화 시 손실\n- 질화: [B] + [N] = BN(s)  → 유효 B 감소, 입계 BN 석출\n- 질소 고정(대책): [Ti] + [N] = TiN(s)  (Ti는 B보다 N 친화력이 커서 먼저 결합)\n- 용존(유효) B ≈ 총 B − (10.8/14.0)×[BN으로 결합한 N] ≈ 총 B − 0.77×N_BN\n- N을 모두 TiN으로 고정하는 화학양론: Ti/N = 47.9/14.0 ≈ **3.42**\n\n```\n 경화능 증가 효과\n   │          ___\n   │        ／   ＼\n   │      ／       ＼     ← 과잉 B: 입계 붕탄화물 석출\n   │    ／\n   │  ／   ← 용존 B 수 ppm부터 급증\n   └───────────────────── 용존 B 함량(ppm)\n          적정 범위(용존 B 약 5~20 ppm, 총 B로는 약 5~30 ppm)\n```"
   },
   {
    "h": "3. 본론 — B 첨가법과 문제점",
-   "body": "**(1) 첨가 형태**\n| 방법 | 내용 | 특징 |\n|---|---|---|\n| Fe-B 괴상 투입 | 레이들에 합금철 투입 | 간편, 탕면 산화·슬래그 접촉으로 실수율 변동 큼 |\n| Fe-B 와이어(Cored wire) 피딩 | 용강 깊숙이 정량 공급 | 실수율 높고 안정, 미량 조정 유리 — 주로 사용 |\n| B 함유 복합 합금(B-Ti 등) | B와 보호 원소 동시 투입 | 첨가 공정 단순화 |\n\n**(2) 첨가 시기·위치**\n- 출강 중 첨가: 탈산·N 관리 전이라 손실 큼 → 부적합\n- 2차정련(RH·LF) **말기** 첨가: 탈산·탈가스·Ti 첨가 완료 후 → 일반적 방법\n\n**(3) 문제점**\n- ① **산화 손실**: B는 산소 친화력이 커서 탈산이 불충분하거나 슬래그 (FeO) 높으면 B2O3로 손실 → 실수율 변동\n- ② **질화(BN)**: [N]이 높으면 BN 생성 → 유효 B 감소, 입계 BN은 열간 연성 저하·주편 크랙 원인\n- ③ **ppm 단위 적중의 어려움**: 첨가량이 미량이라 실수율 몇 %만 변해도 목표 이탈\n- ④ **과잉 B**: 입계 붕화물 석출 → 경화능 효과 감소·인성 저하·열간 취성\n- ⑤ **Ti 병용의 부작용**: Ti 과잉 시 조대 TiN(피로 균열 기점), 노즐 막힘 영향\n- ⑥ **주조 중 재산화·흡질**: 정련에서 맞춘 용존 B가 연주 단계에서 감소\n\n```\n 전로 출강 → 탈산(Al) → RH/LF 성분조정 → Ti 첨가 → B 첨가 → 진정 → 연주\n              [O]↓        [N]↓ 흡질 방지      N 고정     최후 첨가       실링 주조\n```"
+   "body": "**(1) 첨가 형태**\n| 방법 | 내용 | 특징 |\n|---|---|---|\n| Fe-B 괴상 투입 | 레이들에 합금철 투입 | 간편, 탕면 산화·슬래그 접촉으로 실수율 변동 큼 |\n| Fe-B 와이어(Cored wire) 피딩 | 용강 깊숙이 정량 공급 | 실수율 높고 안정, 미량 조정 유리 — 주로 사용 |\n| B 함유 복합 합금(B-Ti 등) | B와 보호 원소 동시 투입 | 첨가 공정 단순화 |\n\n**(2) 첨가 시기·위치**\n- 출강 중(레이들 약 1/4~3/4 채움) 첨가: 탈산제·다른 합금을 넣은 뒤 마지막에 투입하는 전통적 방법 — 출강류의 공기 접촉으로 [O]·[N]이 변해 실수율 편차가 큼\n- 2차정련(RH·LF) **말기** 첨가: 탈산·탈가스·Ti 첨가 완료 후 투입 → 용존 B 안정에 유리\n\n**(3) 문제점**\n- ① **산화 손실**: B는 산소 친화력이 커서 탈산이 불충분하거나 슬래그 (FeO) 높으면 B2O3로 손실 → 실수율 변동\n- ② **질화(BN)**: [N]이 높으면 BN 생성 → 유효 B 감소, 입계 BN은 열간 연성 저하·주편 크랙 원인\n- ③ **ppm 단위 적중의 어려움**: 첨가량이 미량이라 실수율 몇 %만 변해도 목표 이탈\n- ④ **과잉 B(약 30 ppm 초과)**: 입계 붕탄화물(Fe23(C,B)6 등) 석출 → 경화능 효과 감소·인성 저하·열간 취성\n- ⑤ **Ti 병용의 부작용**: Ti 과잉 시 조대 TiN(피로 균열 기점), 노즐 막힘 영향\n- ⑥ **주조 중 재산화·흡질**: 정련에서 맞춘 용존 B가 연주 단계에서 감소\n\n```\n 전로 출강 → 탈산(Al) → RH/LF 성분조정 → Ti 첨가 → B 첨가 → 진정 → 연주\n              [O]↓        [N]↓ 흡질 방지      N 고정     최후 첨가       실링 주조\n```"
   },
   {
    "h": "4. 문제점 및 대책(용존 B 안정화)",
-   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| B 산화 손실·실수율 변동 | 탈산 불충분, 슬래그 (FeO)·(MnO) 높음, 대기 재산화 | Al 완전 탈산 후 첨가, 슬래그 탈산(저FeO화), 첨가 시 탕면 노출 최소화 |\n| BN 생성 → 유효 B 저하 | 용강 [N] 높음(전기로강·흡질) | RH 탈가스·저N 조업, Ti로 N 선고정(Ti/N ≥ 약 3.42) |\n| 연주 흡질·재산화 | 롱노즐·턴디시 공기 흡입 | 롱노즐 Ar 실링, 턴디시 커버·Ar 퍼지, 침지노즐 관리 |\n| 과잉 Ti → 조대 TiN | Ti 과다 첨가 | Ti 상한 관리(필요량 + 약간의 여유), 개재물 관리 |\n| 과잉 B → 입계 붕화물·취화 | 첨가량 과다, 실수율 과대 추정 | 상한 관리, 신속 분석·피드백 |\n| 열간 연성 저하·주편 크랙 | 입계 BN·AlN 석출 | N 저감·고정, 2차 냉각 패턴 조정 |\n\n**핵심 관리 순서**: 탈산(Al) → [N] 저감(RH) → Ti 첨가(N 고정) → **B 최후 첨가(와이어)** → 진정 → 실링 주조 → 성분 분석 피드백"
+   "body": "| 문제점 | 원인 | 대책 |\n|---|---|---|\n| B 산화 손실·실수율 변동 | 탈산 불충분, 슬래그 (FeO)·(MnO) 높음, 대기 재산화 | Al 완전 탈산 후 첨가, 슬래그 탈산(저FeO화), 첨가 시 탕면 노출 최소화 |\n| BN 생성 → 유효 B 저하 | 용강 [N] 높음(전기로강·흡질) | RH 탈가스·저N 조업, Ti로 N 선고정(Ti/N ≥ 약 3.42) |\n| 연주 흡질·재산화 | 롱노즐·턴디시 공기 흡입 | 롱노즐 Ar 실링, 턴디시 커버·Ar 퍼지, 침지노즐 관리 |\n| 과잉 Ti → 조대 TiN | Ti 과다 첨가 | Ti 상한 관리(필요량 + 약간의 여유), 개재물 관리 |\n| 과잉 B → 입계 붕탄화물·취화 | 첨가량 과다, 실수율 과대 추정 | 상한 관리, 신속 분석·피드백 |\n| 열간 연성 저하·주편 크랙 | 입계 BN·AlN 석출 | N 저감·고정, 2차 냉각 패턴 조정 |\n\n**핵심 관리 순서**: 탈산(Al) → [N] 저감(RH) → Ti 첨가(N 고정) → **B 최후 첨가(와이어)** → 진정 → 실링 주조 → 성분 분석 피드백"
   },
   {
    "h": "5. 최신 기술·동향",
-   "body": "- 실수율 예측 모델(용강 [O]·[N]·Al·Ti·슬래그 조성 입력)로 B 첨가량 자동 계산\n- Ti 없이 저N 조업과 Al로 N을 관리하는 무(無)Ti B강 연구(TiN 개재물 회피)\n- 고속 성분 분석·데이터 기반 성분 적중률 관리"
+   "body": "- 실수율 예측 모델(용강 [O]·[N]·Al·Ti·슬래그 조성 입력)로 B 첨가량 자동 계산\n- Ti를 줄이거나 쓰지 않는 무(無)Ti B강(총 B를 높여 N을 BN으로 묶고 용존 B를 남기는 특허 사례)\n- 고속 성분 분석·데이터 기반 성분 적중률 관리"
   },
   {
    "h": "6. 결론(기술사 의견)",
@@ -68,72 +68,80 @@
  "theories": [
   {
    "name": "붕소강과 경화능",
-   "summary": "ppm 수준 B가 오스테나이트 입계에 편석해 페라이트 핵생성을 억제 → 경화능 증대. 용존(free) B만 효과.",
+   "summary": "수~수십 ppm의 용존 B가 오스테나이트 입계에 편석해 페라이트 핵생성을 늦추므로 경화능이 커진다. 산화물·질화물로 묶인 B는 효과가 없고, 약 30 ppm을 넘으면 입계에 붕탄화물이 생겨 오히려 나빠진다.",
    "links": [
     {
-     "title": "Wikipedia — Boron",
-     "url": "https://en.wikipedia.org/wiki/Boron",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Boron in Steels (IspatGuru)",
+     "url": "https://www.ispatguru.com/boron-in-steels/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "B 목표 범위 0.0015~0.0030%, 탄소량 영향, 용존 B만 유효"
     },
     {
-     "title": "Wikipedia — Hardenability",
-     "url": "https://en.wikipedia.org/wiki/Hardenability",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Boron in Steel: Part Two (Total Materia)",
+     "url": "https://www.totalmateria.com/articles/boron-in-steel-2",
+     "source": "Total Materia",
+     "verified": "2026-12-27",
+     "why": "경화능이 최대인 B 범위, 30 ppm 초과 시 취화"
+    },
+    {
+     "title": "Austenitizing in Steels (2013, ASM Handbook Vol. 4A, 대학 공개 PDF)",
+     "url": "https://wpfiles.mines.edu/wp-content/uploads/aspprc/ResearchMaterials/Publications/566-Speer.pdf",
+     "source": "Colorado School of Mines",
+     "verified": "2026-12-27",
+     "why": "용존 B의 입계 편석, Ti 첨가 이유"
     }
    ]
   },
   {
-   "name": "BN·TiN 생성(질소 고정)",
-   "summary": "B는 N과 결합해 BN을 만들어 유효 B를 잃음 → N과 더 강하게 결합하는 Ti로 N을 TiN으로 먼저 고정(Ti/N ≈ 3.42).",
+   "name": "질소 고정(BN 억제)",
+   "summary": "B는 N과 결합해 BN이 되면 효력을 잃는다. N과 더 강하게 결합하는 Ti를 먼저 넣어 TiN으로 묶으면 B가 용존 상태로 남고, 입계 BN에 의한 열간 연성 저하도 줄어든다.",
    "links": [
     {
-     "title": "Wikipedia — Boron nitride",
-     "url": "https://en.wikipedia.org/wiki/Boron_nitride",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "US2528867A — Production of thermally hardenable boron-titanium steels (특허)",
+     "url": "https://patents.google.com/patent/US2528867",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "질소가 높은 강에서 B보다 Ti를 먼저(또는 함께) 넣는 방법"
     },
     {
-     "title": "Wikipedia — Titanium nitride",
-     "url": "https://en.wikipedia.org/wiki/Titanium_nitride",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Influence of B- and Ti-Content on the Hot Ductility Behavior of Microalloyed Steels (2022, Metals)",
+     "url": "https://mdpi.com/2075-4701/12/11/1808",
+     "source": "MDPI",
+     "verified": "2026-12-27",
+     "why": "TiN이 BN·AlN보다 먼저 생겨 열간 연성이 좋아짐"
+    },
+    {
+     "title": "US4491476A — Boron-containing steel and a process for producing the same (특허)",
+     "url": "https://patents.google.com/patent/US4491476A/en",
+     "source": "Google Patents",
+     "verified": "2026-12-27",
+     "why": "산가용 B 5~20 ppm, Al·Ti 없이 B를 확보하는 강"
     }
    ]
   },
   {
-   "name": "B 첨가강 사례",
-   "summary": "단조 부품용 강에서 B 첨가 효과 분석 — 경화능·기계적 성질 변화 감 잡기용.",
+   "name": "B 첨가 방법과 시기",
+   "summary": "B는 산소·질소와 잘 결합하므로 탈산과 다른 합금 첨가를 마친 뒤 마지막에 넣는다. 레이들 투입 외에 LF·아르곤 처리장·진공 설비에서 코어드 와이어로 넣을 수 있다.",
    "links": [
     {
-     "title": "Analysis of the effect of boron addition on steels for forged components (2021, Advanced Materials Proceedings, 무료 PDF)",
-     "url": "https://amp.iaamonline.org/article_16169_52fc3f76869a6a754f9e787902756a7c.pdf",
-     "source": "Advanced Materials Proceedings (오픈액세스)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "탈산·진공 탈가스",
-   "summary": "B 첨가 전 완전 탈산(킬드강)·RH 처리로 [O]·[N]을 낮추는 공정 기반.",
-   "links": [
-    {
-     "title": "Wikipedia — Killed steel",
-     "url": "https://en.wikipedia.org/wiki/Killed_steel",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Adding Boron to a Heat of Steel (킬대학 강의 자료)",
+     "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_9/illustr/i9_2_2.html",
+     "source": "University of Kiel",
+     "verified": "2026-12-27",
+     "why": "Fe-B 품위, 와이어 공급, 산소·질소 고정 원소 다음에 첨가"
     },
     {
-     "title": "Wikipedia — Vacuum degassing",
-     "url": "https://en.wikipedia.org/wiki/Vacuum_degassing",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "title": "Ladle Metallurgy (IspatGuru)",
+     "url": "https://www.ispatguru.com/ladle-metallurgy/",
+     "source": "IspatGuru",
+     "verified": "2026-12-27",
+     "why": "완전 탈산·저황일 때 진공 처리로 일부 탈질 가능"
     }
    ]
   }
  ],
  "pitfalls": "첨가법(형태·시기)을 묻고 있으므로 와이어 피딩·첨가 시기 비교를 반드시 넣는다. 대책은 '산소 제어 → 질소 제어(Ti) → B 최후 첨가' 순서로 논리를 세운다. → 동일 주제 109-4-3, 127-1-8 답안 참고.",
  "books": "제강기능장 / 제철제강공학(양훈영)",
- "review_notes": "적정 용존 B 범위(약 10~30 ppm), 과잉 B 석출상 명칭, 무Ti B강 동향은 교재·최신 자료에서 확인 필요."
+ "review_notes": "조대 TiN의 피로 균열·노즐 막힘 영향, 용존 B 적정 범위(자료별 약 3~15, 5~20, 10~20 ppm)를 교재 값과 대조할 것."
 }

@@ -1,0 +1,68 @@
+{
+ "id": "118-3-4",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "EMS는 위치에 따라 M-EMS·S-EMS·F-EMS로 나뉘며 야금 효과가 다르다",
+   "v": "ok",
+   "why": "설치 위치별 분류와 각각의 효과가 다르다고 서술됨",
+   "url": "https://www.mdpi.com/1996-1944/17/2/530",
+   "src": "Numerical Simulation of Fluid Flow, Solidification, and Solute Distribution in Billets under Combined M-EMS and F-EMS (2024, Materials)"
+  },
+  {
+   "claim": "몰드용 EMS는 동판 투과를 위해 저주파(수 Hz)를 쓴다",
+   "v": "ok",
+   "why": "몰드 교반에 감쇠가 작은 1.5~10 Hz를 사용한다고 명시됨",
+   "url": "https://patents.google.com/patent/US4515203A/en",
+   "src": "US4515203A Continuous steel casting process (EMS 다단 교반 특허)"
+  },
+  {
+   "claim": "표피 깊이 δ=√(2/(ωμσ)) — 주파수가 낮을수록 깊다",
+   "v": "ok",
+   "why": "ω가 1/4이면 δ는 2배",
+   "calc": "δ∝ω^(-1/2) → (1/4)^(-1/2)=2"
+  },
+  {
+   "claim": "S-EMS는 슬래브에서도 등축정률을 높인다",
+   "v": "ok",
+   "why": "PW800 슬래브에서 S-EMS 적용 전후 평균 등축정률 8%→33%",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10935404/",
+   "src": "Impact of EMS Roller Arrangement Pattern on Solidification Structure of PW800 Steel in the Second Cooling Zone (2024, Materials)"
+  },
+  {
+   "claim": "F-EMS는 중심 고상률 약 0.3~0.4 위치가 권장된 예가 있고 조업별로 다르다",
+   "v": "fix",
+   "was": "응고 말기 f_s 약 0.3~0.7을 F-EMS 위치로 표시",
+   "why": "고상률이 크면 점도가 높아 교반이 안 되고 작으면 미응고부가 남는다는 이유로 0.3~0.4 권장",
+   "url": "https://www.mdpi.com/2075-4701/13/4/816",
+   "src": "Digital-Twin-Based Coordinated Optimal Control for Steel Continuous Casting Process (2023, Metals)"
+  },
+  {
+   "claim": "백색대는 S-EMS가 대표적이나 M·F-EMS에서도 생긴다",
+   "v": "fix",
+   "was": "백색대를 S-EMS 과교반만의 부작용으로 서술",
+   "why": "연속 F-EMS가 심한 부편석대(백색대)를 만들 수 있어 정·역 교번 교반을 쓴다고 서술됨",
+   "url": "https://www.mdpi.com/2075-4701/15/6/605",
+   "src": "Fluid Flow and Solidification in Round Bloom Continuous Casting with Alternate Final EMS (2025, Metals)"
+  },
+  {
+   "claim": "M+F-EMS 조합은 중심편석을 크게 줄인다",
+   "v": "ok",
+   "why": "중심 탄소편석이 실험 1.15→1.05, 계산 1.13→1.02로 감소",
+   "url": "https://www.mdpi.com/1996-1944/17/2/530",
+   "src": "Numerical Simulation of Fluid Flow, Solidification, and Solute Distribution in Billets under Combined M-EMS and F-EMS (2024, Materials)"
+  },
+  {
+   "claim": "과열도가 낮을수록 등축정 비율이 커진다",
+   "v": "ok",
+   "why": "빌릿에서 과열도 20 K일 때 등축정 영역이 가장 넓고 과열도가 오르면 감소",
+   "url": "https://www.mdpi.com/1996-1944/17/3/682",
+   "src": "Effect of Superheat on Solidification Microstructure Evolution of Billet in Continuous Casting (2024, Materials)"
+  },
+  {
+   "claim": "과열도 통상 관리 범위 약 15~30℃",
+   "v": "open",
+   "why": "저과열이 유리한 것은 확인했으나 이 범위를 표준으로 제시한 공개 자료는 못 찾음"
+  }
+ ]
+}

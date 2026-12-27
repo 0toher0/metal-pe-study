@@ -2,8 +2,8 @@
  "id": "118-1-2",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-15",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 크리프 곡선과 지배식",
-   "body": "```\n 변형률 ε\n   ↑                                  × 파단\n   │                              ╱\n   │                         ╱    3차(가속)\n   │            ─────────╱\n   │      ╱ 2차(정상: dε/dt 최소·일정)\n   │   ╱ 1차(천이: 속도 감소)\n   │ ε0 (순간 변형)\n   └──────────────────────────────→ 시간 t\n```\n- 정상 크리프 속도(Norton·Arrhenius형): ε̇s = A·σⁿ·exp(−Q/RT)\n  (n: 응력지수, 전위 크리프에서 통상 약 3~8, Q: 활성화에너지 ≈ 자기확산 활성화에너지)\n- 파단 외삽(Larson-Miller): P = T(C + log tr), C ≈ 20 (강)"
+   "body": "```\n 변형률 ε\n   ↑                                  × 파단\n   │                              ╱\n   │                         ╱    3차(가속)\n   │            ─────────╱\n   │      ╱ 2차(정상: dε/dt 최소·일정)\n   │   ╱ 1차(천이: 속도 감소)\n   │ ε0 (순간 변형)\n   └──────────────────────────────→ 시간 t\n```\n- 정상 크리프 속도(Norton·Arrhenius형): ε̇s = A·σⁿ·exp(−Q/RT)\n  (n: 응력지수, 전위 크리프에서 통상 약 3~8(자료에 따라 3~6), 확산 크리프는 n ≈ 1, Q: 활성화에너지 ≈ 자기확산 활성화에너지)\n- 파단 외삽(Larson-Miller): P = T(C + log tr), C ≈ 20 (재료마다 달라 시험값으로 보정)"
   },
   {
    "h": "3. 단계별 특징",
-   "body": "| 구분 | 1차(천이) 크리프 | 2차(정상) 크리프 | 3차(가속) 크리프 |\n|---|---|---|---|\n| 변형속도 | 시간에 따라 **감소** | **최소·일정** (ε̇min) | 급격히 **증가** → 파단 |\n| 지배 기구 | 가공경화 > 회복 | 가공경화 = 회복(동적 평형) | 단면 감소(네킹)·공동·균열 |\n| 조직 변화 | 전위 밀도 증가 | 아결정립(subgrain) 형성·유지 | 입계 공동(cavity) 생성·합체, 석출물 조대화 |\n| 설계상 의미 | 초기 변형량 | 수명 대부분 차지 → **설계 기준** | 파손 임박 신호 |\n| 영향 인자 | 온도·응력↑ → 짧아짐 | 온도·응력↑ → ε̇min↑ | 산화·입계 취화 시 조기 진입 |\n\n- 기구 구분: 고응력은 **전위 크리프**(상승·활주), 저응력·고온은 **확산 크리프**(Nabarro-Herring: 입내 확산, Coble: 입계 확산)"
+   "body": "| 구분 | 1차(천이) 크리프 | 2차(정상) 크리프 | 3차(가속) 크리프 |\n|---|---|---|---|\n| 변형속도 | 시간에 따라 **감소** | **최소·일정** (ε̇min) | 급격히 **증가** → 파단 |\n| 지배 기구 | 가공경화 > 회복 | 가공경화 = 회복(동적 평형) | 단면 감소에 따른 진응력 증가·공동·균열 |\n| 조직 변화 | 전위 밀도 증가 | 아결정립(subgrain) 형성·유지 | 입계 공동(cavity) 생성·합체, 석출물 조대화 |\n| 설계상 의미 | 초기 변형량 | 보통 수명의 대부분 → **설계 기준** | 파손 임박 신호 |\n| 영향 인자 | 온도·응력↑ → 짧아짐 | 온도·응력↑ → ε̇min↑ | 산화·입계 취화 시 조기 진입 |\n\n- 기구 구분: 고응력은 **전위 크리프**(상승·활주), 저응력·고온은 **확산 크리프**(Nabarro-Herring: 입내 확산, Coble: 입계 확산)"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -50,31 +50,67 @@
  ],
  "theories": [
   {
-   "name": "크리프 변형 기구",
-   "summary": "전위 크리프와 확산 크리프(Nabarro-Herring, Coble), 단계별 곡선, 온도·응력 의존식.",
+   "name": "크리프 곡선과 변형 기구",
+   "summary": "크리프는 1차·2차·3차로 나뉘고 응력과 온도에 따라 전위 크리프와 확산 크리프가 지배한다. 확산 크리프는 응력지수가 약 1로 작다.",
    "links": [
+    {
+     "title": "Creep Deformation of Metals (DoITPoMS)",
+     "url": "https://www.doitpoms.ac.uk/tlplib/creep/printall.php",
+     "source": "University of Cambridge",
+     "verified": "2026-12-27",
+     "why": "0.4Tm 기준, 응력지수, Coble·Nabarro-Herring 구분, 3차 크리프의 진응력·공동"
+    },
+    {
+     "title": "Creep Testing (Michigan Technological University)",
+     "url": "https://www.mtu.edu/materials/k12/experiments/creep/",
+     "source": "Michigan Technological University",
+     "verified": "2026-12-27",
+     "why": "크리프 시험과 세 단계의 쉬운 설명"
+    },
     {
      "title": "Wikipedia — Creep (deformation)",
      "url": "https://en.wikipedia.org/wiki/Creep_(deformation)",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "크리프 단계와 기구별 식"
     }
    ]
   },
   {
-   "name": "강화 기구와 내크리프 설계",
-   "summary": "석출·고용·결정립 강화가 고온에서 어떻게 작동/약화되는지 — 내크리프 합금 설계 근거.",
+   "name": "Larson-Miller 외삽",
+   "summary": "온도와 파단시간을 하나의 변수로 묶어 짧은 고온 시험으로 긴 수명을 추정한다. 상수 C는 재료마다 달라 고정값을 쓰면 오차가 커진다.",
    "links": [
     {
-     "title": "Wikipedia — Strengthening mechanisms of materials",
-     "url": "https://en.wikipedia.org/wiki/Strengthening_mechanisms_of_materials",
+     "title": "Creep Life Prediction of 10CrMo9–10 Steel by Larson–Miller Model (2022, Materials)",
+     "url": "https://www.mdpi.com/1996-1944/15/13/4431",
+     "source": "MDPI (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "C = 18과 C = 20의 수명 예측 오차 비교, Norton-Arrhenius 식"
+    },
+    {
+     "title": "Wikipedia — Larson–Miller relation",
+     "url": "https://en.wikipedia.org/wiki/Larson%E2%80%93Miller_relation",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-15"
+     "verified": "2026-12-27",
+     "why": "LMP 식과 상수 C의 통상 범위"
+    }
+   ]
+  },
+  {
+   "name": "크리프와 응력완화의 구분",
+   "summary": "크리프는 응력이 일정할 때 변형이 늘어나는 현상이고, 응력완화는 변형이 일정할 때 응력이 줄어드는 현상이다.",
+   "links": [
+    {
+     "title": "Wikipedia — Stress relaxation",
+     "url": "https://en.wikipedia.org/wiki/Stress_relaxation",
+     "source": "Wikipedia (영문)",
+     "verified": "2026-12-27",
+     "why": "일정 변형에서 응력이 줄어드는 현상"
     }
    ]
   }
  ],
  "pitfalls": "곡선 그림 없이 표만 쓰면 감점 — 1·2·3단계 구간과 최소 크리프속도를 그림에 표시한다. 크리프는 '일정 하중' 시험이고 응력완화는 '일정 변형' 시험임을 혼동하지 않는다.",
- "review_notes": "응력지수 n 범위, Larson-Miller 상수 C≈20, 확산 크리프 명칭·기구를 교재로 확인할 것.",
- "books": "실전 금속재료 기술사"
+ "books": "실전 금속재료 기술사",
+ "review_notes": "불순물(S·P·Sn)의 입계 공동 조장, 전위 크리프 응력지수 범위의 교재 표기를 확인할 것."
 }

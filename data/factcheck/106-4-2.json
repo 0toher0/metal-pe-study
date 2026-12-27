@@ -1,0 +1,84 @@
+{
+ "id": "106-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "킬드강은 수축공이 깊어 상광형 주형과 압탕을 쓴다",
+   "v": "ok",
+   "why": "상광형 주형과 압탕, 상부 보온·발열재 사용이 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_3.htm",
+   "src": "Lecture 32: Ingot casting — Ingot mould types"
+  },
+  {
+   "claim": "상광형은 하광형보다 수축공이 작고 2차 파이프가 없다",
+   "v": "ok",
+   "why": "하광형에는 1·2차 파이프, 상광형에는 1차 파이프만 보인다고 서술됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_5.htm",
+   "src": "Lecture 32: Ingot defects — Pipe, Blow holes"
+  },
+  {
+   "claim": "압탕 보온·높이 개선은 편석을 줄인다",
+   "v": "ok",
+   "why": "압탕 높이 165 mm 증가로 정·부편석이 6% 이상 감소",
+   "url": "https://www.mdpi.com/2075-4701/12/11/1906",
+   "src": "Influence of Hot Top Height on Macrosegregation and Material Yield in a Large-Size Cast Steel Ingot (2022, Metals)"
+  },
+  {
+   "claim": "H/D는 최적화 대상이며 A편석은 H/D를 높일 때 줄었다는 보고가 있다",
+   "v": "fix",
+   "was": "H/D 비를 낮춰 A·V편석을 경감한다고 단정",
+   "why": "H/D 1.3 미만 권장과, H/D 증가 시 A편석 감소·중심 기공 증가가 함께 보고됨",
+   "url": "https://www.mdpi.com/2075-4701/12/11/1906",
+   "src": "Influence of Hot Top Height on Macrosegregation and Material Yield in a Large-Size Cast Steel Ingot (2022, Metals)"
+  },
+  {
+   "claim": "Si를 낮추고 Mo를 높이면 A편석이 줄어든다",
+   "v": "ok",
+   "why": "액상 밀도 변화를 줄여 A편석을 최소화했다고 정리됨",
+   "url": "https://www.phase-trans.msm.cam.ac.uk/2013/macro.pdf",
+   "src": "Macrosegregation in Steel Ingots (2013, ISIJ International, Pickering)"
+  },
+  {
+   "claim": "저과열은 등축정을 늘리지만 하부 부편석 원뿔은 커질 수 있다",
+   "v": "fix",
+   "was": "저과열의 이점만 서술",
+   "why": "과열도를 0→50℃로 올리면 하부 부편석 원뿔 높이가 줄었다는 계산 결과",
+   "url": "http://www.kovmat.sav.sk/full.php?rr=49&cc=2&ss=143",
+   "src": "Modeling of macrosegregation in steel ingot: influence of mold shape and melt superheat (2011, Kovove Mater.)"
+  },
+  {
+   "claim": "과열도가 낮을수록 등축정 영역이 넓다",
+   "v": "ok",
+   "why": "과열도 20·40·60 K 비교에서 20 K의 등축정 비율이 최대",
+   "url": "https://www.mdpi.com/1996-1944/17/3/682",
+   "src": "Effect of Superheat on Solidification Microstructure Evolution of Billet in Continuous Casting (2024, Materials)"
+  },
+  {
+   "claim": "성분을 달리한 레이들을 순차 주입하는 다중 주입(multi-pouring)",
+   "v": "fix",
+   "was": "다중 주입을 MCP로 표기",
+   "why": "레이들별 용강 성분을 조절하는 multi-pouring으로 소개되며 MCP라는 약어는 확인되지 않음",
+   "url": "https://public.magnet.fsu.edu/AToth/NSF%20publication%20access/2024/03%20Newly%20Entered%20Pubs%20March%202024/2024%20Cited/2024_A%20Homogenization%20Technology%20for%20Heavy%20Ingots.pdf",
+   "src": "A Homogenization Technology for Heavy Ingots (2024, Metall. Mater. Trans. B)"
+  },
+  {
+   "claim": "재용해는 용융풀이 깊어지지 않게 해야 편석을 줄인다",
+   "v": "ok",
+   "why": "VAR은 응고속도 제어로 편석을 최소화할 수 있다고 서술됨",
+   "url": "https://en.wikipedia.org/wiki/Vacuum_arc_remelting",
+   "src": "Vacuum arc remelting"
+  },
+  {
+   "claim": "테이퍼가 크면 수축공과 그 아래 편석부가 얕아진다",
+   "v": "ok",
+   "why": "큰 테이퍼가 얕은 수축공·편석대와 안정된 급탕을 만든다고 설명됨",
+   "url": "https://patents.google.com/patent/US2654144",
+   "src": "US2654144A Method of forming big end up ingots"
+  },
+  {
+   "claim": "하주법이 상주법보다 편석을 줄인다",
+   "v": "open",
+   "why": "하주법의 편석 저감 효과를 직접 비교한 공개 자료를 찾지 못함"
+  }
+ ]
+}

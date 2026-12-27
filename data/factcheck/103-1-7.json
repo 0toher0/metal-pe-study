@@ -1,0 +1,72 @@
+{
+ "id": "103-1-7",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "Si는 SiO(g) 경유가 주경로",
+   "v": "ok",
+   "why": "슬래그-메탈 반응보다 SiO 가스 기구가 주류라고 서술됨",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/123-17.pdf",
+   "src": "Behavior of Hot Metal and Slag in the Lower Part of a Blast Furnace and Its Application to Heat Indices (2020, Nippon Steel Technical Report No.123)"
+  },
+  {
+   "claim": "레이스웨이의 SiO 발생이 [Si]를 좌우한다",
+   "v": "ok",
+   "why": "광양 고로 해석에서 같은 결론",
+   "url": "https://www.osti.gov/biblio/129070",
+   "src": "Hot metal Si control at Kwangyang blast furnaces (1995, OSTI 초록)"
+  },
+  {
+   "claim": "융착대가 낮으면 Si 흡수가 준다",
+   "v": "ok",
+   "why": "좁고 낮은 융착대가 적하 거리를 줄여 Si 흡수를 낮춘다고 나옴",
+   "url": "https://www.ispatguru.com/slag-and-its-role-in-blast-furnace-ironmaking/",
+   "src": "Slag and its Role in Blast Furnace Ironmaking (IspatGuru)"
+  },
+  {
+   "claim": "염기도를 올리면 [Si]가 낮아진다",
+   "v": "ok",
+   "why": "염기도가 높을수록 슬래그 S는 늘고 용선 Si는 준다고 나옴",
+   "url": "https://www.ispatguru.com/slag-and-its-role-in-blast-furnace-ironmaking/",
+   "src": "Slag and its Role in Blast Furnace Ironmaking (IspatGuru)"
+  },
+  {
+   "claim": "노정압 상향도 저Si 방법",
+   "v": "fix",
+   "was": "방법 표에 노정압 없음",
+   "why": "노정압을 올리면 SiO 발생이 억제돼 Si가 낮아진다고 나옴",
+   "url": "https://www.ispatguru.com/technologies-for-improving-blast-furnace-operating-performance/",
+   "src": "Technologies for Improving Blast Furnace Operating Performance (IspatGuru)"
+  },
+  {
+   "claim": "Si 이행 반응식 세 개",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "SiO2+C: Si1 O2 C1 = SiO+CO; SiO+C: Si1 O1 C1 = Si+CO; SiO2+2C = Si+2CO"
+  },
+  {
+   "claim": "0.2% 수준의 저Si 조업 실적이 있다",
+   "v": "ok",
+   "why": "후쿠야마 고로 Si 0.2% 조업 사례가 제시됨",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "Pre-treatment of Hot Metal (IspatGuru)"
+  },
+  {
+   "claim": "저Si화와 연료비 저감이 함께 간다",
+   "v": "ok",
+   "why": "실적표에서 [Si] 0.51→0.31%, 연료비 472→436 kg/t",
+   "url": "https://patents.google.com/patent/GB2077298A/en",
+   "src": "GB2077298A — Control of blast furnace charging (장입 패턴별 조업 실적표 포함)"
+  },
+  {
+   "claim": "통상 [Si] 약 0.4~0.6%, 저Si 기준 약 0.2~0.3% 이하",
+   "v": "open",
+   "why": "기준 구간을 정의한 자료는 확인하지 못함 — 교재 대조"
+  },
+  {
+   "claim": "소결광 MgO 조정으로 [Si]를 낮춘다",
+   "v": "open",
+   "why": "직접 근거를 열지 못함 — 교재 대조"
+  }
+ ]
+}

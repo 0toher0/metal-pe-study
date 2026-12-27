@@ -1,0 +1,88 @@
+{
+ "id": "139-4-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "적열 코크스 약 1,000℃ 이상을 약 200℃로 냉각",
+   "v": "ok",
+   "why": "장입 1,000~1,050℃, 배출 200℃로 나옴",
+   "url": "https://www.ispatguru.com/dry-cooling-of-coke/",
+   "src": "Dry Quenching of Hot Coke (IspatGuru)"
+  },
+  {
+   "claim": "냉각실을 나온 가스는 약 800~850℃로 보일러에 들어간다",
+   "v": "ok",
+   "why": "본문 온도와 일치. 보일러를 나오면 약 170~180℃",
+   "url": "https://www.ispatguru.com/dry-cooling-of-coke/",
+   "src": "Dry Quenching of Hot Coke (IspatGuru)"
+  },
+  {
+   "claim": "증기 회수량은 코크스 1 t당 약 0.45~0.5 t",
+   "v": "fix",
+   "was": "약 0.5 t 안팎",
+   "why": "56 t/h 설비에서 25 t/h, 1980년 논문은 0.45~0.50 t/t로 나옴",
+   "url": "https://www.ispatguru.com/dry-cooling-of-coke/",
+   "src": "Dry Quenching of Hot Coke (IspatGuru)",
+   "calc": "25/56 = 0.446 t/t"
+  },
+  {
+   "claim": "건식소화는 강도(DI·CSR)를 높이고 수분은 거의 0",
+   "v": "ok",
+   "why": "DI 약 1.5%, CSR 약 2.5% 향상, 수분 거의 0으로 나옴",
+   "url": "https://www.ispatguru.com/dry-cooling-of-coke/",
+   "src": "Dry Quenching of Hot Coke (IspatGuru)"
+  },
+  {
+   "claim": "순환가스는 N2 주성분에 CO2·CO·H2가 섞인다",
+   "v": "ok",
+   "why": "N2 70~75, CO2 10~15, CO 8~10, H2 2~3%로 나옴",
+   "url": "https://www.ispatguru.com/dry-cooling-of-coke/",
+   "src": "Dry Quenching of Hot Coke (IspatGuru)"
+  },
+  {
+   "claim": "품질 향상 원리는 수성가스 반응 없음·서랭·마모 세 가지",
+   "v": "fix",
+   "was": "서랭과 마모만 적음",
+   "why": "논문이 화학·열·기계적 효과 세 가지로 정리",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/21/9/21_9_632/_pdf",
+   "src": "Improvement of the Mechanical Properties of Dry Quenched Coke (1981, Transactions ISIJ)"
+  },
+  {
+   "claim": "완충 저장은 예비실의 역할",
+   "v": "fix",
+   "was": "냉각탑 전체의 역할로 적음",
+   "why": "예비실이 버퍼로 설치된다고 명시",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational1966/21/9/21_9_632/_pdf",
+   "src": "Improvement of the Mechanical Properties of Dry Quenched Coke (1981, Transactions ISIJ)"
+  },
+  {
+   "claim": "산소(공기)를 넣어 순환가스의 가연 성분을 연소시킨다",
+   "v": "ok",
+   "why": "연도에 산소 함유 가스를 넣어 가연 성분을 태우는 운전법 기재",
+   "url": "https://patents.google.com/patent/US5609730A/en",
+   "src": "US5609730A — Method of operating dry quenching apparatus for hot coke"
+  },
+  {
+   "claim": "C + H2O = CO + H2, C + O2 = CO2, CO2 + C = 2CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "C1 H2 O1 = C1 O1 + H2 / C1 O2 / C2 O2 = 2(C1 O1)"
+  },
+  {
+   "claim": "향류 열수지: 코크스 방출열 = 가스 흡수열 + 손실",
+   "v": "ok",
+   "why": "온도 수치를 넣어 회수열을 어림하면 증기 0.45~0.5 t/t와 같은 크기",
+   "calc": "1.5 kJ/kgK×800 K ≈ 1.2 GJ/t, 증기 1 t에 약 2.5~3 GJ → 약 0.4~0.5 t"
+  },
+  {
+   "claim": "공기 도입의 목적이 폭발 방지이며 그만큼 코크스가 소손된다는 부분",
+   "v": "open",
+   "why": "가연 성분 연소는 확인했으나 폭발 한계·소손율 수치는 공개 본문에서 확인하지 못함"
+  },
+  {
+   "claim": "습식소화 코크스의 수분은 수 % 수준",
+   "v": "open",
+   "why": "건식이 거의 0이고 습식이 더 높다는 것만 확인, 수치는 교재 대조 필요"
+  }
+ ]
+}

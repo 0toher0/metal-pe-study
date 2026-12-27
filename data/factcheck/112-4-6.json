@@ -1,0 +1,69 @@
+{
+ "id": "112-4-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "통전 순서는 점호, 보링, 용탕 형성, 주 용해, 용락, 승온이다",
+   "v": "ok",
+   "why": "보어인 뒤 용탕이 생기고 주 용해를 거쳐 평탕·승온으로 가는 흐름이 영문 자료와 맞는다.",
+   "url": "https://www.ispatguru.com/understanding-electric-arc-furnace-steel-making-operations/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "점호기에는 천정을 지키려고 낮은~중간 전압 탭을 쓴다",
+   "v": "ok",
+   "why": "통전 초기에는 중간 전압 탭을 골라 전극이 고철에 파고들 때까지 쓴다.",
+   "url": "https://www.ispatguru.com/understanding-electric-arc-furnace-steel-making-operations/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "보링기 초반은 중간 전압이고 전극이 충분히 묻힌 뒤 고전압 장아크로 올린다",
+   "v": "fix",
+   "why": "몇 분 뒤 충분히 침투해야 천정 복사 손상 걱정 없이 장아크 탭을 쓴다고 설명한다.",
+   "was": "보링기는 고전압 장아크로 전력 증가",
+   "url": "https://www.ispatguru.com/understanding-electric-arc-furnace-steel-making-operations/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "플리커는 전극이 고철을 파고드는 기간에 특히 심하다",
+   "v": "fix",
+   "why": "플리커와 고조파가 특히 보어다운 기간에 문제라고 쓴다.",
+   "was": "플리커가 가장 심한 구간은 점호기",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "TERI"
+  },
+  {
+   "claim": "평탕에서 폼슬래그로 아크를 덮으면 고전압을 유지할 수 있다",
+   "v": "ok",
+   "why": "폼슬래그가 아크를 묻어 평탕 이후에도 고전압 조업을 가능하게 한다.",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "노벽 손모지수는 아크 전력과 아크 전압의 곱을 거리 제곱으로 나눈 값이다",
+   "v": "ok",
+   "why": "특허가 같은 식을 내화물 마모지수로 정의한다.",
+   "url": "https://patents.google.com/patent/US6689182B2/en",
+   "src": "Google Patents"
+  },
+  {
+   "claim": "고철은 보통 2~3회로 나누어 장입한다",
+   "v": "ok",
+   "why": "전기로 모델 논문이 한 히트에 보통 두세 번 장입한다고 쓴다.",
+   "url": "https://eldorado.tu-dortmund.de/bitstream/2003/42079/1/s11663-022-02576-5.pdf",
+   "src": "TU Dortmund Eldorado"
+  },
+  {
+   "claim": "측온과 시료 채취는 평탕 상태에서 한다",
+   "v": "ok",
+   "why": "평탕이 된 뒤 온도와 시료를 잡는다고 설명한다.",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "여섯 단계의 한글 명칭과 구분은 국내 교재 표기와 같다",
+   "v": "open",
+   "why": "영문 자료는 단계 수와 이름이 달라 교재 표기까지는 확인하지 못했다."
+  }
+ ]
+}

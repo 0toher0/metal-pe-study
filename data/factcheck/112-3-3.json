@@ -1,0 +1,77 @@
+{
+ "id": "112-3-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "구역별 축로의 목표는 모든 부위가 동시에 한계 두께에 이르는 것이다",
+   "v": "ok",
+   "why": "라이닝 자료가 균형 축로를 같은 뜻으로 정의하고 부위별로 품위를 달리한다.",
+   "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "트러니언부는 슬래그 코팅이 어려워 손상이 심하다",
+   "v": "ok",
+   "why": "회전축 쪽이라 코팅이 안 되어 탄소 산화가 심하고 건닝에 의존한다고 쓴다.",
+   "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "측온·시료 채취 때 슬래그가 닿는 곳은 장입측이다",
+   "v": "fix",
+   "why": "노가 장입측으로 기울어 그쪽에 시료 채취 슬래그 라인이 생긴다고 설명한다.",
+   "was": "트러니언·출강측과 장시간 접촉",
+   "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "MgO와 탄소의 반응은 약 1850℃ 부근 고온에서 시작된다",
+   "v": "fix",
+   "why": "전로 내화물 논문이 약 1846℃에서 시작한다고 적는다.",
+   "was": "고온·감압 측에서 진행(온도 없음)",
+   "url": "https://mdpi.com/2076-3417/13/22/12473",
+   "src": "MDPI"
+  },
+  {
+   "claim": "재취련은 탄소 산화를 늘려 라이닝을 해친다",
+   "v": "ok",
+   "why": "재취련이 벽돌의 탄소 산화를 증가시킨다고 쓴다.",
+   "url": "https://mdpi.com/2076-3417/13/22/12473",
+   "src": "MDPI"
+  },
+  {
+   "claim": "저염기도·고산화철 슬래그일수록 침식이 심하다",
+   "v": "ok",
+   "why": "염기도 1~1.5, 산화철 약 30%에서 침식이 가장 크다고 적는다.",
+   "url": "https://www.ispatguru.com/89-2/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "직접 출강은 종점 시료 분석을 기다리지 않고 출강하는 것이다",
+   "v": "ok",
+   "why": "취련 중 동적 측정 결과로 판단해 시료 채취 없이 출강한다고 설명한다.",
+   "url": "https://www.nipponsteel.com/en/tech/report/pdf/124-14.pdf",
+   "src": "Nippon Steel"
+  },
+  {
+   "claim": "서브랜스와 동적 제어로 재취련을 줄이고 출강 간격을 줄인다",
+   "v": "ok",
+   "why": "재취련 없이 목표에 맞추고 시간과 내화물비를 줄인다고 쓴다.",
+   "url": "https://www.totalmateria.com/articles/bof-sublance-technology",
+   "src": "Total Materia"
+  },
+  {
+   "claim": "슬래그 스플래싱은 질소로 약 2~3분 한다",
+   "v": "fix",
+   "why": "라이닝 자료의 시간을 보탰다.",
+   "was": "슬래그 스플래싱(시간 없음)",
+   "url": "https://www.ispatguru.com/refractory-lining-of-a-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "QDT가 Quick Direct Tapping의 약자다",
+   "v": "open",
+   "why": "직접 출강 기술은 확인했으나 이 약어의 교재 정의는 확인하지 못했다."
+  }
+ ]
+}

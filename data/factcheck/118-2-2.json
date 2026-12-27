@@ -1,0 +1,77 @@
+{
+ "id": "118-2-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "바람직한 분포는 상층 세립·고코크스, 하층 조립·저코크스",
+   "v": "ok",
+   "why": "특허의 종래기술 설명과 일치",
+   "url": "https://patents.google.com/patent/JPH10281652A/en",
+   "src": "JPH10281652A Sintering raw material charging method (특허 전문)"
+  },
+  {
+   "claim": "하향 흡인 소결은 열이 하층에 쌓여 상층은 열부족",
+   "v": "ok",
+   "why": "열 결손과 과잉의 원인이 본문에 설명됨",
+   "url": "https://www.mdpi.com/2075-4701/12/12/2126",
+   "src": "Mathematical Simulation of Iron Ore Fines Sintering Process with Solid Fuel Segregation Distribution (2022, Metals)"
+  },
+  {
+   "claim": "연료 편석 시 상층 최고온도 +76 K, 하층 −79 K(해석 예)",
+   "v": "fix",
+   "why": "수치 해석 결과를 근거로 추가",
+   "url": "https://www.mdpi.com/2075-4701/12/12/2126",
+   "src": "Mathematical Simulation of Iron Ore Fines Sintering Process with Solid Fuel Segregation Distribution (2022, Metals)",
+   "was": "수치 없이 열량이 균일해진다고 씀"
+  },
+  {
+   "claim": "경사 슈트 분급은 세립이 틈으로 가라앉는 percolation과 낙하 시 뒤집힘",
+   "v": "fix",
+   "why": "특허가 슈트 위 분급과 팔레트에서의 역전을 설명",
+   "url": "https://patents.google.com/patent/US6349833B1/en",
+   "src": "US6349833B1 Method of feeding sintering material by use of magnetic forces (특허 전문)",
+   "was": "큰 입자가 멀리 굴러가는 자연 분급"
+  },
+  {
+   "claim": "바 슈트는 팔레트 진행과 반대로 기울이고 조립이 시작측에 먼저 깔림",
+   "v": "fix",
+   "why": "스크린형 슈트의 기울기 방향과 조립의 낙하 위치가 나옴",
+   "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP0787809NWA1/document.pdf",
+   "src": "EP0787809 소결 원료 장입 장치 — 스크린형 슈트 (특허 전문)",
+   "was": "세립을 먼저 떨어뜨리고 조립을 뒤로"
+  },
+  {
+   "claim": "ISF·슬릿바 슈트로 상층 코크스를 늘림",
+   "v": "ok",
+   "why": "수직 균일화 대책으로 두 장치를 듦",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "Factors influencing Sinter and Sintering Process (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "측벽부는 통기가 과다해 다짐 등으로 대책",
+   "v": "ok",
+   "why": "측벽 공기 흐름이 가장 크고 다짐이 유효하다고 나옴",
+   "url": "https://www.ispatguru.com/factors-influencing-sintering-process/",
+   "src": "Factors influencing Sinter and Sintering Process (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "상부광은 굵은 소결광으로 그레이트를 보호",
+   "v": "ok",
+   "why": "10~20 mm, 두께 30~60 mm로 나옴",
+   "url": "https://www.ispatguru.com/the-sintering-process-of-iron-ore-fines-2/",
+   "src": "The Sintering Process of Iron Ore Fines (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "압력손실 ∝ (1−ε)²/ε³·μu/d² + (1−ε)/ε³·ρu²/d",
+   "v": "ok",
+   "why": "에르군 식의 두 항과 일치",
+   "url": "https://en.wikipedia.org/wiki/Ergun_equation",
+   "src": "위키백과: Ergun equation"
+  },
+  {
+   "claim": "상층에 고염기도 미분을 두는 편석이 바람직함",
+   "v": "open",
+   "why": "근거를 찾지 못해 답안에서 삭제함 — 교재 대조 필요"
+  }
+ ]
+}

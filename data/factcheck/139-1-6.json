@@ -1,0 +1,76 @@
+{
+ "id": "139-1-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "[C]+[O]=CO, (FeO)+[C]=Fe+CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 C1 O1=우 C1 O1 / 좌 Fe1 O1 C1=우 Fe1 C1 O1"
+  },
+  {
+   "claim": "1600℃, 1기압에서 [%C][%O] ≈ 0.002",
+   "v": "ok",
+   "why": "1873 K 평형 표에서 0.05%C일 때 0.0405%O로 곱이 약 0.0020",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_5.htm",
+   "src": "Lecture 7: Oxidation of Manganese and Carbon — C·O 평형 계산"
+  },
+  {
+   "claim": "CO 기포는 고액 계면에서 생겨 자라다가 부력으로 떠오른다",
+   "v": "ok",
+   "why": "림과 액상의 경계에서 CO가 생겨 붙어 있다 떠오른다고 설명됨",
+   "url": "https://patents.google.com/patent/US3754591A/en",
+   "src": "US3754591A Method of making rim-stabilized steel ingots"
+  },
+  {
+   "claim": "림드강 탄소는 통상 0.15% 이하다",
+   "v": "ok",
+   "why": "상한 쪽 0.12~0.15%, 하한 쪽 0.10% 이하로 나누어 설명함",
+   "url": "https://www.ispatguru.com/deoxidation-of-steel/",
+   "src": "Deoxidation of Steel"
+  },
+  {
+   "claim": "탄소가 낮을수록 평형 산소가 높아 CO를 낼 산소가 충분하다",
+   "v": "fix",
+   "was": "[C][O] 곱이 클수록 유리하다고만 써서 저탄소가 조건인 이유가 빠짐",
+   "why": "탄소가 줄면 용존 산소가 늘어나는 평형 표가 제시됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_5.htm",
+   "src": "Lecture 7: Oxidation of Manganese and Carbon — C·O 평형 계산"
+  },
+  {
+   "claim": "정압이 낮을수록 활발하고 높은 강괴의 하부는 리밍이 약하다",
+   "v": "fix",
+   "was": "pCO가 낮아도 기포가 생긴다고만 서술",
+   "why": "주형 높이가 약 70인치(1.8 m)를 넘으면 정압이 하부 리밍을 억제한다고 설명됨",
+   "url": "https://patents.google.com/patent/US3436209",
+   "src": "US3436209A Production of rimmed steels"
+  },
+  {
+   "claim": "하광형 주형이 CO 배출에 유리하다",
+   "v": "fix",
+   "was": "하광형과 상주법을 함께 표준으로 서술",
+   "why": "하광형 주형이 CO를 쉽게 내보낸다고 서술됨. 상주는 근거를 찾지 못해 삭제",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture32/32_3.htm",
+   "src": "Lecture 32: Ingot casting — Ingot mould types"
+  },
+  {
+   "claim": "산화철계 촉진제와 Al로 리밍 세기를 조절한다",
+   "v": "ok",
+   "why": "산화철을 포함한 촉진제 조성과 산화도·주입온도·탈산제의 영향이 서술됨",
+   "url": "https://patents.google.com/patent/US2854329",
+   "src": "US2854329A Rimming agents and method of producing rimmed steel"
+  },
+  {
+   "claim": "리밍은 뚜껑이나 탈산제로 1~12분 정도에서 멈춘다",
+   "v": "ok",
+   "why": "정해진 시간 뒤 캡과 탈산제로 리밍을 정지시키는 방법이 서술됨",
+   "url": "https://patents.google.com/patent/US2819503",
+   "src": "US2819503A Method of producing rimmed and capped steel"
+  },
+  {
+   "claim": "주입온도가 낮으면 기포가 표면에 갇힌다",
+   "v": "open",
+   "why": "주입온도가 인자라는 것은 확인했으나 방향까지 적은 공개 자료는 못 찾음"
+  }
+ ]
+}

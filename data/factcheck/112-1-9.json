@@ -1,0 +1,56 @@
+{
+ "id": "112-1-9",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "[C]+½O2=CO, [C]+[O]=CO, [C]+(FeO)=[Fe]+CO, [C]+CO2=2CO",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "C1O1=C1O1 / C1Fe1O1=Fe1C1O1 / C2O2=C2O2"
+  },
+  {
+   "claim": "1,600℃ C–O 평형 [%C][%O] = m·P_CO, m ≈ 0.002~0.0025",
+   "v": "ok",
+   "why": "강의 자료의 1873 K 평형상수 494에서 m=0.0020, 표에서도 0.05%C일 때 0.0405%O",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture7/7_5.htm",
+   "src": "Steelmaking Lecture 7: C–O 평형 계산표 (NPTEL)",
+   "calc": "1/494=0.00202, 0.05×0.0405=0.00203"
+  },
+  {
+   "claim": "초기 −dC/dt=k1·t, 중기는 송산 속도에 비례해 일정, 말기는 k3([C]−[C]e)",
+   "v": "ok",
+   "why": "고전 3단계 이론식 (12)~(14)와 일치",
+   "url": "https://www.mdpi.com/2075-4701/12/1/151",
+   "src": "Continuous Prediction Model of Carbon Content in 120 t Converter Blowing Process (2022, Metals)"
+  },
+  {
+   "claim": "초기에는 Si·Mn이 먼저 산화되어 탈탄이 늦고, 말기는 C 물질이동이 지배",
+   "v": "ok",
+   "why": "3단계 설명과 말기 탄소 물질이동 제한이 본문에 명시",
+   "url": "https://www.mdpi.com/2075-4701/12/1/151",
+   "src": "Continuous Prediction Model of Carbon Content in 120 t Converter Blowing Process (2022, Metals)"
+  },
+  {
+   "claim": "임계 [C] 약 0.2~0.6%, 교반·송산 조건에 따라 변함",
+   "v": "fix",
+   "was": "임계 [C] 약 0.3~0.5%(고정값처럼 표기)",
+   "why": "논문에 0.2~0.6% 범위이고 용탕 교반 강도에 좌우된다고 나옴. 0.35·0.43%를 쓰는 예도 소개",
+   "url": "https://www.mdpi.com/2075-4701/12/1/151",
+   "src": "Continuous Prediction Model of Carbon Content in 120 t Converter Blowing Process (2022, Metals)"
+  },
+  {
+   "claim": "교반을 강하게 하면 임계 [C]가 낮아진다",
+   "v": "ok",
+   "why": "2 t 시험 전로에서 저취 교반력이 커질수록 임계 탄소가 감소",
+   "url": "https://www.jstage.jst.go.jp/article/tetsutohagane1955/86/10/86_10_654/_article",
+   "src": "Effect of Top and Bottom Blowing Conditions on Metallurgical Characteristics in Converter (2000, 철과강)"
+  },
+  {
+   "claim": "저취 교반을 넣으면 말기 과산화가 줄어든다",
+   "v": "ok",
+   "why": "말기는 CO 발생이 적어 교반이 약하고 철 산화가 늘므로 저취 교반을 도입한다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture12/12_5.htm",
+   "src": "Steelmaking Lecture 12: Concept of bottom stirring (NPTEL)"
+  }
+ ]
+}

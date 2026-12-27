@@ -1,0 +1,82 @@
+{
+ "id": "109-1-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "2ZnS + 3O2 = 2ZnO + 2SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치, 본문 반응식과 같음",
+   "url": "https://en.wikipedia.org/wiki/Roasting_(metallurgy)",
+   "src": "Roasting (metallurgy) · Wikipedia (영문)",
+   "calc": "Zn2 S2 O6 = Zn2 O2 + S2 O4"
+  },
+  {
+   "claim": "2PbS+3O2=2PbO+2SO2, 4FeS2+11O2=2Fe2O3+8SO2, ZnS+2O2=ZnSO4",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "O: 6=2+4, 22=6+16, 4=4 / S: 2=2, 8=8, 1=1"
+  },
+  {
+   "claim": "2CuFeS2 + 4O2 = Cu2S + 2FeO + 3SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치(생성물은 단순화한 대표식)",
+   "calc": "Cu2 Fe2 S4 O8 = Cu2S + Fe2O2 + S3O6"
+  },
+  {
+   "claim": "구리광은 부분배소, 납·아연광은 산화물까지 완전배소한다",
+   "v": "ok",
+   "why": "본문 설명과 일치",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104060/lecture14/14_2.htm",
+   "src": "Lecture 14: Pyrometallurgical Extraction — Roasting · NPTEL (인도 공과대학 공개 강의)"
+  },
+  {
+   "claim": "배소 생성물(산화물·황산염)은 온도와 분압으로 결정된다",
+   "v": "ok",
+   "why": "온도와 pO2·pSO2에 따라 달라진다고 설명",
+   "url": "https://911metallurgist.com/wp-content/uploads/2015/12/Thermodynamics-of-roasting.pdf",
+   "src": "Thermodynamics of Roasting (강의 노트 PDF) · 911Metallurgist"
+  },
+  {
+   "claim": "MeO/MeSO4 경계는 log pSO2 = −½·log pO2 − log K로 기운 직선이다",
+   "v": "fix",
+   "was": "그림에 수평 경계만 있고 경계식 설명이 없음",
+   "why": "평형식에서 기울기를 유도해 설명을 보탬. 그림은 개략도로 유지",
+   "url": "https://911metallurgist.com/wp-content/uploads/2015/12/Thermodynamics-of-roasting.pdf",
+   "src": "Thermodynamics of Roasting (강의 노트 PDF) · 911Metallurgist",
+   "calc": "K=1/(pSO2·pO2^½) → log pSO2=−½log pO2−log K"
+  },
+  {
+   "claim": "Me/MeO, MeS/MeSO4 경계는 pSO2와 무관한 수직선이다",
+   "v": "ok",
+   "why": "Ni-S-O 예에서 두 경계 모두 수직선으로 설명",
+   "url": "https://911metallurgist.com/wp-content/uploads/2015/12/Thermodynamics-of-roasting.pdf",
+   "src": "Thermodynamics of Roasting (강의 노트 PDF) · 911Metallurgist"
+  },
+  {
+   "claim": "부분배소로 매트 품위를 조정하고 As·Sb도 제거한다",
+   "v": "ok",
+   "why": "황을 목표값까지만 줄이고 As를 제거한 뒤 자용로로 보낸다고 나옴",
+   "url": "https://metso.com/globalassets/pdfs-and-other-downloads/fluid-bed-roasting-process-solutions_4805_en.pdf",
+   "src": "Fluid bed roasting process solutions (기술 자료 PDF) · Metso"
+  },
+  {
+   "claim": "황산화배소는 약 650~700℃에서 Cu·Co를 황산염으로 바꾼다",
+   "v": "ok",
+   "why": "전형적 온도 범위로 명시",
+   "url": "https://www.scielo.org.za/j/jsaimm/a/8PKt5pQPdvLTZQDPWcgQ7Jw/?lang=en",
+   "src": "Sulphating roasting of copper-cobalt concentrates (2012, J. S. Afr. In · SAIMM 저널 (SciELO)"
+  },
+  {
+   "claim": "아연 정광 유동 사배소의 가스 온도는 보통 900~950℃",
+   "v": "ok",
+   "why": "사배소 설비 설명에 같은 범위가 나옴",
+   "url": "https://metso.com/globalassets/pdfs-and-other-downloads/fluid-bed-roasting-process-solutions_4805_en.pdf",
+   "src": "Fluid bed roasting process solutions (기술 자료 PDF) · Metso"
+  },
+  {
+   "claim": "배소로 정광이 다공질이 되어 반응성이 커진다",
+   "v": "open",
+   "why": "이번에 본 자료에서 직접 확인하지 못함"
+  }
+ ]
+}

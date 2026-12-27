@@ -1,0 +1,73 @@
+{
+ "id": "115-4-2",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "CaCO3 분해는 약 900℃에서 CO2 평형압 1 atm",
+   "v": "ok",
+   "why": "본문 수치와 일치",
+   "url": "https://en.wikipedia.org/wiki/Lime_kiln",
+   "src": "Wikipedia — Lime kiln"
+  },
+  {
+   "claim": "하소 ΔH° 약 +178 kJ/mol(흡열)",
+   "v": "ok",
+   "why": "생성엔탈피로 검산",
+   "calc": "−635.1 − 393.5 + 1206.9 = +178.3 kJ/mol"
+  },
+  {
+   "claim": "과소성이면 결정이 자라고 소결되어 표면적·기공·반응성↓, 밀도↑",
+   "v": "ok",
+   "why": "본문과 일치",
+   "url": "https://www.ispatguru.com/calcination-of-limestone/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "반응성 저하는 약 1,100~1,150℃를 넘으면 시작",
+   "v": "fix",
+   "was": "기준 온도 없이 '온도↑'로만 서술",
+   "why": "이 온도를 넘으면 CaO가 재결정해 반응성이 낮아진다고 설명",
+   "url": "https://www.ispatguru.com/limestone-its-processing-and-application-in-iron-and-steel-industry/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "사소 온도는 1,500℃ 이상으로 단정할 수 없고 자료마다 다름",
+   "v": "fix",
+   "was": "사소 약 1,500℃ 이상(통상)",
+   "why": "1,050·1,150·1,250℃를 연소·중소·사소로 나눈 실험이 있음",
+   "url": "https://www.cimprogetti.com/K_2019_EN_042.pdf",
+   "src": "ZKG (2019)"
+  },
+  {
+   "claim": "4N 염산 소비량으로 반응성을 평가, 제강용은 300 mL 이상",
+   "v": "ok",
+   "why": "시험법과 요구값이 본문에 있음",
+   "url": "https://www.ispatguru.com/quality-of-lime-for-steelmaking-in-converter/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "고활성 석회는 흡습성이 커서 보관 중 수화·분화됨",
+   "v": "ok",
+   "why": "공기 중 수분으로 수화되어 가루가 된다고 설명",
+   "url": "https://www.ispatguru.com/quality-of-lime-for-steelmaking-in-converter/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "병류축열식 로는 연소(활성) 석회 제조에 적합",
+   "v": "ok",
+   "why": "약 950℃의 긴 소성대로 연소 석회를 만든다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Lime_kiln",
+   "src": "Wikipedia — Lime kiln"
+  },
+  {
+   "claim": "경소 약 1,200~1,400℃, 사소 약 1,500℃ 이상의 경계값",
+   "v": "open",
+   "why": "공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "사소 석회를 내화물 원료로 쓰는 용도의 세부",
+   "v": "open",
+   "why": "사소 돌로마이트 제조만 확인됨 — 교재 대조 필요"
+  }
+ ]
+}

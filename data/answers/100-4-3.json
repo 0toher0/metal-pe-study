@@ -2,8 +2,8 @@
  "id": "100-4-3",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-14",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요",
@@ -41,7 +41,7 @@
   },
   {
    "h": "3. 본론 ① 적하대의 기능",
-   "body": "- **통액 경로**: 용철·슬래그를 노상까지 내려보내는 통로(코크스 공극)\n- **통기·가스 분배**: 연소대 가스를 위로 고르게 올려 융착대 코크스 슬릿으로 보냄\n- **직접환원 완료**: 슬래그 중 잔여 FeO 환원 — FeO + C = Fe + CO (흡열)\n- **침탄**: 용철이 코크스와 접촉하며 C 흡수 → 선철 통상 약 4~5%C 수준\n- **합금원소 환원**: SiO(g) + [C] = [Si] + CO,  (MnO) + C = [Mn] + CO,  P2O5 환원 → 용선 성분 결정\n- **열교환**: 고온가스(약 2000℃ 전후)가 적하 액체를 가열·과열 → 노상 용선 온도 확보\n- **슬래그 완성**: 1차 슬래그(FeO 높음)가 코크스 회분·플럭스를 흡수해 최종 슬래그로\n- **장입물 지지(노심)**: 노심 코크스가 상부 장입물 하중을 지지하고, 노심의 통액성이 노상 용선 흐름·출선에 영향"
+   "body": "- **통액 경로**: 용철·슬래그를 노상까지 내려보내는 통로(코크스 공극)\n- **통기·가스 분배**: 연소대 가스를 위로 고르게 올려 융착대 코크스 슬릿으로 보냄\n- **직접환원 완료**: 슬래그 중 잔여 FeO 환원 — FeO + C = Fe + CO (흡열)\n- **침탄**: 용철이 코크스와 접촉하며 C 흡수 → 선철 통상 약 3.8~4.7%C 수준\n- **합금원소 환원**: SiO(g) + [C] = [Si] + CO,  (MnO) + C = [Mn] + CO,  P2O5 환원(P는 거의 전량 용선으로) → 용선 성분 결정\n- **열교환**: 고온가스(약 2000℃ 전후)가 적하 액체를 가열·과열 → 노상 용선 온도 확보\n- **슬래그 완성**: 1차 슬래그(FeO 높음)에서 FeO가 환원되어 줄고 코크스 회분(SiO2·Al2O3)을 흡수해 최종 슬래그로\n- **장입물 지지(노심)**: 노심 코크스가 상부 장입물 하중을 지지하고, 노심의 통액성이 노상 용선 흐름·출선에 영향"
   },
   {
    "h": "3. 본론 ② 연소대(레이스웨이)의 기능",
@@ -67,49 +67,81 @@
  ],
  "theories": [
   {
-   "name": "레이스웨이 수송 현상",
-   "summary": "PCI 유무에 따른 레이스웨이 주변 가스·열 수송 시뮬레이션.",
+   "name": "레이스웨이와 연소대",
+   "summary": "풍구 앞에서 고속 열풍이 코크스를 태우며 만드는 공동이다. 산소가 먼저 CO2를 만들고 과잉 코크스가 이를 CO로 바꾼다. 깊이는 보통 1~2 m, 온도는 2,000℃를 넘는다.",
    "links": [
     {
-     "title": "Simulation of Transport Phenomena around the Raceway Zone in the Blast Furnace with and without Pulverized Coal Injection (1993, ISIJ International, 무료 PDF)",
+     "title": "Simulation of Transport Phenomena around the Raceway Zone in the Blast Furnace with and without Pulverized Coal Injection (1993, ISIJ International)",
      "url": "https://www.jstage.jst.go.jp/article/isijinternational1989/33/6/33_6_646/_pdf",
      "source": "ISIJ International (J-STAGE)",
-     "verified": "2026-10-03"
-    }
-   ]
-  },
-  {
-   "name": "고로 구조와 반응",
-   "summary": "고로 하부 구조와 연소·환원 반응 개요.",
-   "links": [
-    {
-     "title": "위키백과: Blast furnace",
-     "url": "https://en.wikipedia.org/wiki/Blast_furnace",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "미분탄 유무에 따른 레이스웨이·코크스층 온도 분포 계산"
     },
     {
-     "title": "Wikipedia — Hot blast",
-     "url": "https://en.wikipedia.org/wiki/Hot_blast",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Understanding Blast Furnace Ironmaking with Pulverized Coal Injection (IspatGuru)",
+     "url": "https://www.ispatguru.com/understanding-blast-furnace-ironmaking-with-pulverized-coal-injection/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "융착대 온도, 레이스웨이 깊이·온도, 노심의 설명"
+    },
+    {
+     "title": "BF Coke and its Role in Blast Furnace (IspatGuru)",
+     "url": "https://www.ispatguru.com/bf-coke-and-its-role-in-blast-furnace/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "고로 하부에서 코크스의 통기·지지 역할과 레이스웨이"
     }
    ]
   },
   {
-   "name": "코크스의 역할",
-   "summary": "코크스가 적하대에서 통기·통액 골격을 이루는 이유.",
+   "name": "적하대와 노심",
+   "summary": "융착대에서 녹은 용철과 슬래그가 코크스 충전층 사이로 떨어진다. 중심부에는 거의 움직이지 않는 코크스 더미인 노심이 있고, 그 통액성이 노상 흐름을 좌우한다.",
    "links": [
     {
-     "title": "Wikipedia — Coke (fuel)",
-     "url": "https://en.wikipedia.org/wiki/Coke_(fuel)",
-     "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "title": "Importance of Hearth, Dead man and Tapping in Blast Furnace Operation (IspatGuru)",
+     "url": "https://www.ispatguru.com/importance-of-hearth-dead-man-and-tapping-in-blast-furnace-operation/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "노심의 위치·형상·갱신과 조업 영향"
+    },
+    {
+     "title": "Development of Mathematical Model of Blast Furnace (2006, Nippon Steel Technical Report No.94)",
+     "url": "https://www.nipponsteel.com/en/tech/report/nsc/pdf/n9415.pdf",
+     "source": "Nippon Steel",
+     "verified": "2026-12-27",
+     "why": "융착대·적하대·레이스웨이·노심 모델 개요"
+    },
+    {
+     "title": "Blast Furnace Irregularities during Operation (IspatGuru)",
+     "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "행잉·슬립·플러딩의 원인, 상부·하부 행잉 구분과 조치"
+    }
+   ]
+  },
+  {
+   "name": "슬래그와 용선 성분의 형성",
+   "summary": "융착대의 1차 슬래그는 FeO가 많다. 내려오며 FeO가 환원되어 줄고 코크스 회분을 흡수해 최종 슬래그가 된다. Si는 주로 SiO 가스를 거쳐 용철로 들어간다.",
+   "links": [
+    {
+     "title": "Slag and its Role in Blast Furnace Ironmaking (IspatGuru)",
+     "url": "https://www.ispatguru.com/slag-and-its-role-in-blast-furnace-ironmaking/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "융착대·적하대·풍구·노상에서 달라지는 네 가지 슬래그"
+    },
+    {
+     "title": "Chemistry of the Ironmaking by Blast Furnace Process (IspatGuru)",
+     "url": "https://www.ispatguru.com/chemistry-of-the-ironmaking-by-blast-furnace-process/",
+     "source": "IspatGuru(제철 기술 해설)",
+     "verified": "2026-12-27",
+     "why": "고로 환원 반응식·반응열, 570℃ 경계, 탄소 석출과 슬래그 형성 설명"
     }
    ]
   }
  ],
  "pitfalls": "'기능'을 묻는 문제이므로 현상 나열이 아니라 '~하는 기능'으로 항목화하고 두 구간 기능 비교표로 마무리한다. 같은 주제 → 112-4-3(용융대·연소대 위치·현상), 133-2-2(4구간 현상), 코크스 역할 → 112-3-1 문항 참고.",
  "books": "제선기능장 / 제철공학 / 제철제강공학(양훈영)",
- "review_notes": "노심(deadman)과 적하대의 교재상 구분, 선철 탄소량·연소대 온도 수치를 교재로 대조할 것."
+ "review_notes": "노심과 적하대의 교재상 구분, 레이스웨이 깊이와 가스류(중심·주변) 관계를 교재로 대조할 것."
 }

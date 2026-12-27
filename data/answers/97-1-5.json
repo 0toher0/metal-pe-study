@@ -2,8 +2,8 @@
  "id": "97-1-5",
  "type": "mechanism",
  "status": "draft",
- "author": "Claude 작성 초안 — 교재 대조 전",
- "updated": "2026-12-16",
+ "author": "Claude 작성 · 웹 출처로 팩트체크(2026-12-27) · 교재 대조 전",
+ "updated": "2026-12-27",
  "frame": [
   {
    "h": "1. 개요(정의)",
@@ -29,11 +29,11 @@
   },
   {
    "h": "2. 원리",
-   "body": "**(1) 성립 조건**: 온도가 내려갈수록 고용도가 크게 감소할 것 (Al-Cu: 공정온도 약 548℃에서 Cu 최대 약 5.6% 고용 → 상온 부근 극소)\n\n```\n 온도(℃)\n   ↑        L\n 548 ─ α ──●───── 공정선\n   │  α   ╲  α + θ(CuAl2)\n   │  ↑ 용체화 ╲ 고용한도선\n   │  ↓ 급랭    ╲\n   │  시효(석출)\n   └──┬───────────→ Cu(wt%)\n     약 4 (2xxx 조성)\n```\n\n**(2) 석출 순서 (Al-Cu)**\n- SSSS(과포화 고용체) → GP대(GP I, Cu 원자 판상 집합) → θ''(GP II, 정합) → θ'(반정합) → θ(CuAl2, 비정합 평형상)\n- 정합 석출물은 주변에 **정합 변형장**을 만들어 전위 이동을 강하게 방해 → 최고 경도는 θ''~θ' 단계"
+   "body": "**(1) 성립 조건**: 온도가 내려갈수록 고용도가 크게 감소할 것 (Al-Cu: 공정온도 약 548℃에서 Cu 최대 약 5.65 wt% 고용 → 상온 부근 극소)\n\n```\n 온도(℃)\n   ↑        L\n 548 ─ α ──●───── 공정선\n   │  α   ╲  α + θ(CuAl2)\n   │  ↑ 용체화 ╲ 고용한도선\n   │  ↓ 급랭    ╲\n   │  시효(석출)\n   └──┬───────────→ Cu(wt%)\n     약 4 (2xxx 조성)\n```\n\n**(2) 석출 순서 (Al-Cu)**\n- SSSS(과포화 고용체) → GP대(GP I, Cu 원자 판상 집합) → θ''(GP II, 정합) → θ'(반정합) → θ(CuAl2, 비정합 평형상)\n- 정합 석출물은 주변에 **정합 변형장**을 만들어 전위 이동을 강하게 방해 → 최고 경도는 θ''~θ' 단계"
   },
   {
    "h": "3. 시효 곡선과 특징",
-   "body": "```\n 경도\n  ↑            최고(peak) 시효\n  │          ╱‾‾‾‾╲\n  │        ╱        ╲  과시효(연화)\n  │      ╱            ╲___\n  │ ___╱ 아시효(underaged)\n  └────────────────────────→ log 시효시간\n```\n- 아시효: 전위가 미세 석출물을 **절단(cutting)**\n- 과시효: 석출물 조대화(Ostwald ripening)·간격 증가 → 전위가 **우회(Orowan bypass)**, Δτ ≈ Gb/L 로 강화량 감소\n\n| 계열 | 주 합금원소 | 주 강화상(예) | 대표 합금·용도 |\n|---|---|---|---|\n| 2xxx | Cu(-Mg) | θ'(Al2Cu), S'(Al2CuMg) | 2024 — 항공기 동체 |\n| 6xxx | Mg-Si | β''(Mg-Si계) | 6061·6063 — 압출재·자동차 |\n| 7xxx | Zn-Mg(-Cu) | η'(MgZn2계) | 7075 — 항공 구조재(최고 강도) |\n\n- 시효 조건: 자연시효(T4), 인공시효 최고 경도(T6), 과시효(T7: 응력부식 저항 향상)"
+   "body": "```\n 경도\n  ↑            최고(peak) 시효\n  │          ╱‾‾‾‾╲\n  │        ╱        ╲  과시효(연화)\n  │      ╱            ╲___\n  │ ___╱ 아시효(underaged)\n  └────────────────────────→ log 시효시간\n```\n- 아시효: 전위가 미세 석출물을 **절단(cutting)**\n- 과시효: 석출물 조대화(Ostwald ripening)·간격 증가 → 전위가 **우회(Orowan bypass)**, Δτ ≈ Gb/L (L: 입자 간격)로 강화량 감소\n\n| 계열 | 주 합금원소 | 주 강화상(예) | 대표 합금·용도 |\n|---|---|---|---|\n| 2xxx | Cu(-Mg) | θ'(Al2Cu), S'(Al2CuMg) | 2024 — 항공기 동체 |\n| 6xxx | Mg-Si | β''(Mg-Si계) | 6061·6063 — 압출재·자동차 |\n| 7xxx | Zn-Mg(-Cu) | η'(MgZn2계) | 7075 — 항공 구조재(최고 강도) |\n\n- 시효 조건: 자연시효(T4), 인공시효 최고 경도(T6), 과시효(T7: 응력부식 저항 향상)"
   },
   {
    "h": "4. 현장 적용·결론",
@@ -51,55 +51,94 @@
  ],
  "theories": [
   {
-   "name": "석출경화 원리",
-   "summary": "용체화-급랭-시효, 정합 석출물에 의한 강화와 과시효 연화.",
+   "name": "Al-Cu계 석출 순서",
+   "summary": "과포화 고용체에서 GP대, θ″, θ′, θ 순으로 석출한다. 정합에서 반정합, 비정합으로 바뀌며 최고 경도는 중간 단계에서 나온다.",
    "links": [
+    {
+     "title": "A Comprehensive Review of θ-Series Precipitates in Aluminum Alloys (2025, Materials)",
+     "url": "https://www.mdpi.com/1996-1944/18/23/5406",
+     "source": "MDPI (오픈액세스)",
+     "verified": "2026-12-27",
+     "why": "1906년 Wilm의 발견, 과포화 고용체 → GP대 → θ″ → θ′ → θ 순서"
+    },
+    {
+     "title": "Effect of Copper Content on Phase Formation and Mechanical Response of Al–Cu Alloys (2025, International October Conference)",
+     "url": "https://scindeks-clanci.ceon.rs/data/pdf/proc-0055/2025/proc-00552505478Z.pdf",
+     "source": "SCIndeks (무료 PDF)",
+     "verified": "2026-12-27",
+     "why": "공정온도 548℃에서 Cu 최대 고용도 5.65 wt%"
+    },
     {
      "title": "Wikipedia — Precipitation hardening",
      "url": "https://en.wikipedia.org/wiki/Precipitation_hardening",
      "source": "Wikipedia (영문)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "용체화·급랭·시효의 원리와 고용도 조건"
+    }
+   ]
+  },
+  {
+   "name": "절단에서 우회로 — 과시효",
+   "summary": "석출물이 작을 때는 전위가 자르고 지나가고, 커지면 사이로 휘어 돌아간다. 그래서 경도는 최고점을 지나 떨어진다.",
+   "links": [
+    {
+     "title": "Recent advances in the metallurgy of aluminum alloys. Part II: Age hardening (2018, Comptes Rendus Physique)",
+     "url": "https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2018.10.012.pdf",
+     "source": "Académie des sciences",
+     "verified": "2026-12-27",
+     "why": "1906년 발견과 절단 → 우회 전환 설명"
+    },
+    {
+     "title": "The Al - Cu System (Kiel University 강의)",
+     "url": "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_8/advanced/a8_2_2.html",
+     "source": "Kiel University",
+     "verified": "2026-12-27",
+     "why": "정합 변형, 입자 크기에 따른 경도 최대와 감소"
     },
     {
      "title": "Wikipedia — Ostwald ripening",
      "url": "https://en.wikipedia.org/wiki/Ostwald_ripening",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-14"
+     "verified": "2026-12-27",
+     "why": "작은 입자가 녹고 큰 입자가 자라는 조대화"
     }
    ]
   },
   {
-   "name": "6xxx계 석출강화",
-   "summary": "Al-Mg-Si계의 석출 순서와 공정·석출강화 리뷰, 급랭 민감도.",
+   "name": "6xxx계와 급랭 민감도",
+   "summary": "Al-Mg-Si계는 β″가 주 강화상이다. 급랭이 느리면 조대 석출과 무석출대가 생겨 시효 후 강도가 낮아진다.",
    "links": [
     {
      "title": "Processing and precipitation strengthening of 6xxx series aluminium alloys: A review (2020, International Journal of Materials Science)",
      "url": "https://www.mechanicaljournals.com/materials-science/article/10/1-1-11-481.pdf",
      "source": "International Journal of Materials Science (오픈액세스)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "6xxx계 석출 순서와 β″ 강화상"
     },
     {
      "title": "Relating Quench Sensitivity to Microstructure in 6000 Series Aluminium Alloys (2011, MATERIALS TRANSACTIONS)",
      "url": "https://www.jstage.jst.go.jp/article/matertrans/52/5/52_L-MZ201111/_pdf",
      "source": "MATERIALS TRANSACTIONS (J-STAGE)",
-     "verified": "2026-10-03"
+     "verified": "2026-12-27",
+     "why": "급랭 속도와 조대 석출·무석출대의 관계"
     }
    ]
   },
   {
-   "name": "강화 기구(절단·Orowan)",
-   "summary": "석출물 절단과 Orowan 우회 기구, 강화량과 석출물 간격의 관계.",
+   "name": "7xxx계의 과시효 조질",
+   "summary": "7075는 T6에서 최고 강도를 내고, T7계 과시효로 강도를 조금 낮추는 대신 응력부식 저항을 높인다.",
    "links": [
     {
-     "title": "Wikipedia — Strengthening mechanisms of materials",
-     "url": "https://en.wikipedia.org/wiki/Strengthening_mechanisms_of_materials",
+     "title": "Wikipedia — 7075 aluminium alloy",
+     "url": "https://en.wikipedia.org/wiki/7075_aluminium_alloy",
      "source": "Wikipedia (영문)",
-     "verified": "2026-12-15"
+     "verified": "2026-12-27",
+     "why": "T6와 T7·T73 조질의 차이"
     }
    ]
   }
  ],
  "pitfalls": "석출 순서(GP대 → θ'' → θ' → θ)와 시효 곡선(과시효) 그림이 핵심 득점 요소다. Mg 석출경화 원소 → 109-1-1, 석출경화·분산강화 비교 → 121-2-1 답안 참고.",
- "review_notes": "Al-Cu 공정온도·최대 고용도(약 548℃, 5.6%)와 계열별 강화상 명칭, 조질 기호(T73 등)를 교재로 확인할 것.",
- "books": "실전 금속재료 기술사"
+ "books": "실전 금속재료 기술사",
+ "review_notes": "2xxx(S′)·7xxx(η′) 강화상 명칭과 인공시효 온도 범위(약 100~200℃)를 교재로 확인할 것."
 }

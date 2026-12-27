@@ -1,0 +1,54 @@
+{
+ "id": "109-1-11",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "탈황은 저 a_O·고 f_S·고염기도에서 유리",
+   "v": "ok",
+   "why": "최적 탈황 조건으로 같은 항목을 제시",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture11/11_3.html",
+   "src": "NPTEL (인도 공과대학 공개강의)"
+  },
+  {
+   "claim": "용선 [Si] 약 0.5~1.5%(조업에 따라 더 낮음)",
+   "v": "fix",
+   "was": "약 0.3~0.6%",
+   "why": "전로용 용선 성분 범위가 Si 0.5~1.5%로 제시됨",
+   "url": "https://www.ispatguru.com/materials-needed-for-steel-production-in-basic-oxygen-furnace/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "e_S^C 0.113, e_S^Si 0.063으로 모두 양수",
+   "v": "ok",
+   "why": "계산에 쓴 상호작용계수 표기와 일치",
+   "url": "http://www.kovmat.sav.sk/full.php?rr=50&cc=3&ss=185",
+   "src": "Kovové materiály"
+  },
+  {
+   "claim": "용선 f_S 약 3.2",
+   "v": "ok",
+   "why": "C 4.2%, Si 0.5%로 계산",
+   "calc": "log f_S=0.113×4.2+0.063×0.5=0.506 → 10^0.506=3.2"
+  },
+  {
+   "claim": "S 1kg 제거 비용은 용선 11, 고로 30, 전로 180(상대값)",
+   "v": "ok",
+   "why": "단계별 비용 비교값으로 제시",
+   "url": "https://www.ispatguru.com/pre-treatment-of-hot-metal/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "용선 탈황 후 0.005% 이하 가능",
+   "v": "ok",
+   "why": "KR·공동취입 모두 0.001% 미만까지 보고",
+   "url": "https://repository.tudelft.nl/file/File_7240ecee-ba57-4398-981c-0a154e4a85de",
+   "src": "TU Delft Repository"
+  },
+  {
+   "claim": "2CaO+[S]+½[Si]=CaS+½(2CaO·SiO2)",
+   "v": "ok",
+   "why": "양변 원자수가 일치",
+   "calc": "Ca 2=1+1, O 2=½×4, Si ½=½"
+  }
+ ]
+}

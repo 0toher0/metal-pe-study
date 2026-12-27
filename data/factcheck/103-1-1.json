@@ -1,0 +1,54 @@
+{
+ "id": "103-1-1",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "탈산력은 Ca·Al이 Si보다 강하고 Mn은 약하다",
+   "v": "ok",
+   "why": "Ca가 가장 강하고 Al도 Si보다 강하며, Si 탈산이 Mn보다 훨씬 완전하다고 설명됨",
+   "url": "https://www.ispatguru.com/deoxidation-of-steel/",
+   "src": "Deoxidation of Steel (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "Al2O3 융점은 약 2050℃로 제강 온도에서 고상",
+   "v": "ok",
+   "why": "개재물 물성 표에 2050℃로 제시됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture27/27_4.htm",
+   "src": "NPTEL 제강 강의 27강 — Clean Steel: 개재물의 융점·밀도 표"
+  },
+  {
+   "claim": "Mn 탈산 생성물은 조건에 따라 액상 또는 고상의 (Mn,Fe)O",
+   "v": "fix",
+   "was": "액상화 쉬움",
+   "why": "생성물이 액상 또는 고상 Mn(Fe)O라고 나오며 순수 MnO 융점은 1785℃로 높음",
+   "url": "https://www.ispatguru.com/deoxidation-of-steel/",
+   "src": "Deoxidation of Steel (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "Si-Mn 복합탈산은 [O]가 더 낮고 생성물이 액상이라 부상이 쉽다",
+   "v": "ok",
+   "why": "복합탈산의 이점 두 가지로 그대로 제시됨",
+   "url": "https://www.ispatguru.com/deoxidation-of-steel/",
+   "src": "Deoxidation of Steel (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "Mn/Si 비 약 4~7이면 액상 생성물을 얻기 좋다",
+   "v": "ok",
+   "why": "Mn과 Si를 7:1~4:1로 써서 묽은 액상 슬래그를 얻는다고 설명됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture24/24_5.htm",
+   "src": "NPTEL 제강 강의 24강 — Kinetics of Deoxidation"
+  },
+  {
+   "claim": "Ca는 비점이 약 1485℃라 용강에서 기화하므로 투입법이 필요",
+   "v": "ok",
+   "why": "비점과 특수 투입법의 필요성이 함께 설명됨",
+   "url": "https://www.ispatguru.com/deoxidation-of-steel/",
+   "src": "Deoxidation of Steel (IspatGuru 기술 해설)"
+  },
+  {
+   "claim": "시험에서 요구하는 구비조건 3가지의 정확한 문구",
+   "v": "open",
+   "why": "조건의 내용은 확인했으나 교재가 묶는 방식은 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}

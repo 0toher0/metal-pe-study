@@ -1,0 +1,66 @@
+{
+ "id": "124-1-13",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "건식은 반응이 분 단위로 빠르고 습식은 시간~년 단위로 느리다",
+   "v": "ok",
+   "why": "비교표에 속도 차이가 그대로 나옴",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/basics-of-extractive-metallurgy-processes/",
+   "src": "Basics of Extractive Metallurgy Processes — Aqueous Pathways · BCcampus 공개 교재"
+  },
+  {
+   "claim": "습식 침출은 수 시간~수개월 이상 걸린다",
+   "v": "fix",
+   "was": "습식 침출 수~수십 시간",
+   "why": "더미침출은 산화광 한두 달, 니켈 라테라이트는 2년까지 걸림",
+   "url": "https://en.wikipedia.org/wiki/Heap_leaching",
+   "src": "Heap leaching · Wikipedia (영문)"
+  },
+  {
+   "claim": "건식은 고품위 정광에 경제적이고 복합광에는 불리하다",
+   "v": "ok",
+   "why": "고품위 원료가 필요하고 복합광은 정광화가 어려워 부적합하다고 정리됨",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/basics-of-extractive-metallurgy-processes/",
+   "src": "Basics of Extractive Metallurgy Processes — Aqueous Pathways · BCcampus 공개 교재"
+  },
+  {
+   "claim": "건식은 Au·Ag·PGM 등 부산물 분리가 편하다",
+   "v": "ok",
+   "why": "비교표에 Ag, Au, Se, Te, PGM 분리가 편리하다고 명시",
+   "url": "https://pressbooks.bccampus.ca/hydrometallurgy/chapter/basics-of-extractive-metallurgy-processes/",
+   "src": "Basics of Extractive Metallurgy Processes — Aqueous Pathways · BCcampus 공개 교재"
+  },
+  {
+   "claim": "자용(플래시) 제련은 황과 산소의 자열 반응을 써서 연료가 적게 든다",
+   "v": "ok",
+   "why": "전기동 1톤당 약 23GJ로 욕용련 35~47GJ보다 적다고 나옴",
+   "url": "https://www.canada.ca/en/environment-climate-change/services/canadian-environmental-protection-act-registry/publications/code-practice-base-metals-smelters/chapter-3.html",
+   "src": "Environmental Code of Practice for Base Metals Smelters and Refineries · 캐나다 정부"
+  },
+  {
+   "claim": "2CuFeS2 + O2 → Cu2S + 2FeS + SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Cu2 Fe2 S4 O2 = 우 Cu2S + 2FeS + SO2 (Cu2 Fe2 S4 O2)"
+  },
+  {
+   "claim": "2FeS + 3O2 + SiO2 → 2FeO·SiO2 + 2SO2",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Fe2 S2 Si1 O8 = 우 Fe2 Si1 O4 + S2 O4"
+  },
+  {
+   "claim": "귀금속은 전해정련의 양극 슬라임으로 회수한다",
+   "v": "ok",
+   "why": "금·은·셀레늄·텔루륨이 양극 슬라임으로 가라앉는다고 나옴",
+   "url": "https://en.wikipedia.org/wiki/Copper_extraction",
+   "src": "Copper extraction · Wikipedia (영문)"
+  },
+  {
+   "claim": "배가스 황산 회수는 이중접촉식으로 한다",
+   "v": "open",
+   "why": "황산 회수는 확인했으나 이중접촉 방식은 이번에 본 자료에서 확인하지 못함"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "139-4-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "노벽 손모지수 RE = 아크전력 × 아크전압 / (전극~노벽 거리)²",
+   "v": "ok",
+   "why": "특허 본문이 같은 변수(1상 아크전력 MW, 아크전압 V, 전극 측면~노벽 최단거리 m)와 단위 MWV/m²로 정의",
+   "url": "https://patents.google.com/patent/US6689182B2/en",
+   "src": "US6689182B2 — Method and device for producing molten iron",
+   "calc": "MW·V/m² = P·V/L² (단위로 확인)"
+  },
+  {
+   "claim": "아크전력은 회로저항을 무시하면 R_arc = X에서 최대, cosφ ≈ 0.71",
+   "v": "fix",
+   "was": "R + R_arc ≈ X 부근에서 최대",
+   "why": "최대 조건을 정확히 고침. 특허 본문도 같은 조건에서 역률 0.7",
+   "url": "https://patents.google.com/patent/US6274851B1/en",
+   "src": "US6274851B1 — Electric arc furnace controller",
+   "calc": "P_arc=V²·R_arc/((R+R_arc)²+X²). R=0이면 dP/dR_arc=0 → R_arc=X, cosφ=1/√2=0.707"
+  },
+  {
+   "claim": "단아크(저전압·대전류)는 UHP 초기의 기본 운전이고 포밍 정착 뒤 장아크로 옮겨 갔다",
+   "v": "ok",
+   "why": "전통적으로 단아크·대전류였으나 포밍슬래그로 장아크·저전류가 가능해졌다고 설명",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies"
+  },
+  {
+   "claim": "대전류 운전은 전극 소모를 늘리고 역률을 낮춘다",
+   "v": "ok",
+   "why": "단아크 복귀의 두 단점으로 전극 손실 증가와 낮은 역률을 듦",
+   "url": "https://hrcak.srce.hr/file/226431",
+   "src": "Iron Loss in High-Power Arc Steelmaking Furnaces"
+  },
+  {
+   "claim": "역률은 장아크 약 0.8 안팎, 단아크 약 0.6대",
+   "v": "fix",
+   "was": "높다·낮다로만 표시",
+   "why": "장아크 이론 0.87·실제 0.76~0.81, 단아크 0.63~0.65로 나옴",
+   "url": "https://hrcak.srce.hr/file/226431",
+   "src": "Iron Loss in High-Power Arc Steelmaking Furnaces"
+  },
+  {
+   "claim": "아크가 길수록 역률이 높다",
+   "v": "ok",
+   "why": "아크 길이가 길수록 역률이 커져 역률을 아크 길이의 척도로 쓴다고 설명",
+   "url": "https://patents.google.com/patent/US4514218A/en",
+   "src": "US4514218A — Reduced iron melting method using electric arc furnace"
+  },
+  {
+   "claim": "포밍이 유지되지 않으면 전압을 낮춰 아크를 짧게 한다",
+   "v": "ok",
+   "why": "노체 손상을 피하려고 2차 전압과 아크 길이를 줄이는 것이 낫다고 명시",
+   "url": "https://www.ispatguru.com/foaming-of-slag-in-electric-arc-furnace/",
+   "src": "Foaming of Slag in Electric Arc Furnace"
+  },
+  {
+   "claim": "용해 초기 보링 후에는 장아크를 쓸 수 있다",
+   "v": "ok",
+   "why": "전극이 스크랩을 충분히 파고든 뒤 장아크 탭을 써도 천정 방사 손상 우려가 없다고 설명",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "Steelmaking in Electric Arc Furnace"
+  },
+  {
+   "claim": "장아크·저전류는 플리커와 아크 불안정을 키울 수 있다",
+   "v": "ok",
+   "why": "장아크 전환이 보링기 플리커·고조파와 불안정 조업을 가져왔다고 설명",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies"
+  },
+  {
+   "claim": "대전류 아크의 전자기력으로 탕면 교반이 강해진다",
+   "v": "open",
+   "why": "단아크가 용강을 빨리 데운다는 자료는 있으나 교반 효과를 직접 비교한 공개 자료는 찾지 못함"
+  }
+ ]
+}

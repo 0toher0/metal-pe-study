@@ -1,0 +1,96 @@
+{
+ "id": "124-4-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "ESR 열원은 아크가 아니라 용융 슬래그의 줄열이다",
+   "v": "ok",
+   "why": "슬래그 저항이 금속보다 훨씬 커 전력 대부분이 슬래그에서 열이 된다고 설명",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/08/raedwitz_influe_id_7729.pdf",
+   "src": "Influencing the ESR Process by varying Fluorine Content of the Slag (2015, EMC, 무료 PDF)"
+  },
+  {
+   "claim": "슬래그의 기능은 발열, 개재물 용해·정련, 대기로부터 용강 보호다",
+   "v": "ok",
+   "why": "슬래그의 기본 목적으로 같은 항목을 열거",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/role_aend_effec_id_2343.pdf",
+   "src": "Role and Effects of Slag Components in ESR Processes (RWTH Aachen IME, 무료 PDF)"
+  },
+  {
+   "claim": "전기전도도가 너무 높으면 발열이 부족하다",
+   "v": "ok",
+   "why": "높은 전도도는 불충분한 발열로 이어진다고 명시",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/role_aend_effec_id_2343.pdf",
+   "src": "Role and Effects of Slag Components in ESR Processes (RWTH Aachen IME, 무료 PDF)"
+  },
+  {
+   "claim": "CaO는 염기도·탈황, Al2O3는 점도·전기저항을 조절한다",
+   "v": "ok",
+   "why": "CaF2에 넣는 산화물의 역할로 설명",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/role_aend_effec_id_2343.pdf",
+   "src": "Role and Effects of Slag Components in ESR Processes (RWTH Aachen IME, 무료 PDF)"
+  },
+  {
+   "claim": "CaF2 70%–Al2O3 30%는 실제로 쓰이는 조성 예다",
+   "v": "ok",
+   "why": "ESR 실험에서 70/30 슬래그를 예열해 사용",
+   "url": "https://metallurgie.rwth-aachen.de/wp-content/uploads/2025/09/icrf_2018_full_id_3843.pdf",
+   "src": "ESR 회전 전극 실험 — CaF2 70%·Al2O3 30% 슬래그 (2018, 무료 PDF)"
+  },
+  {
+   "claim": "탈황 (CaO) + [S] = (CaS) + [O]",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "좌 Ca1 O1 S1 = 우 Ca1 S1 O1"
+  },
+  {
+   "claim": "대기 중 ESR은 수소 픽업 문제가 있어 불활성가스 분위기를 권장한다",
+   "v": "ok",
+   "why": "밀폐 불활성가스 ESR이 수소 픽업과 계절 변화 영향을 없앤다고 설명",
+   "url": "https://www.totalmateria.com/articles/electroslag-remelting-process-2/",
+   "src": "Electroslag Remelting Process: Part Two (Total Materia)"
+  },
+  {
+   "claim": "VAR에서 산화물은 풀 표면으로 떠올라 강괴 가장자리(white jacket)로 모인다",
+   "v": "fix",
+   "was": "VAR: 부상·분해로 감소",
+   "why": "ESR은 산화물이 슬래그에 녹지만 VAR은 대체로 변하지 않고 가장자리로 이동한다고 비교",
+   "url": "https://tms.org/superalloys/10.7449/1991/Superalloys_1991_29_41.pdf",
+   "src": "ESR과 VAR의 비교 — 합금 718의 건전성·편석 (1991, Superalloys, 무료 PDF)"
+  },
+  {
+   "claim": "가압 ESR의 질소는 주로 고체로 첨가하고 압력은 질소를 붙잡아 두는 역할이다",
+   "v": "fix",
+   "was": "가압 질소로 고질소강 제조",
+   "why": "용적의 체류시간이 짧아 기체 흡수만으로는 부족하다고 설명. 42 bar 조업 예",
+   "url": "https://www.totalmateria.com/articles/electroslag-remelting-process-2/",
+   "src": "Electroslag Remelting Process: Part Two (Total Materia)"
+  },
+  {
+   "claim": "VAR은 진공이라 수소·질소 탈가스에 유리하다",
+   "v": "ok",
+   "why": "진공에서 용존 가스가 빠져나간다고 설명",
+   "url": "https://en.wikipedia.org/wiki/Vacuum_arc_remelting",
+   "src": "Wikipedia — Vacuum arc remelting"
+  },
+  {
+   "claim": "ESR은 편석·수축공을 줄여 균질한 응고 조직을 만든다",
+   "v": "ok",
+   "why": "청정도와 응고조직 균질성을 동시에 준다고 설명",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/6/60_ISIJINT-2019-661/_pdf",
+   "src": "Deoxidation of Electroslag Remelting (ESR) – A Review (2020, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "전극 산화 스케일·슬래그 FeO·대기 수분이 산소 유입원이다",
+   "v": "ok",
+   "why": "ESR 산소 공급원으로 열거",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/60/6/60_ISIJINT-2019-661/_pdf",
+   "src": "Deoxidation of Electroslag Remelting (ESR) – A Review (2020, ISIJ International, 무료 PDF)"
+  },
+  {
+   "claim": "고CaF2 슬래그의 불소(HF) 휘발",
+   "v": "open",
+   "why": "관련 논문이 접속되지 않아 이번에 본문을 확인하지 못함"
+  }
+ ]
+}

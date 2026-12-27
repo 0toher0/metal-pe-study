@@ -1,0 +1,119 @@
+{
+ "id": "115-2-3",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "행잉은 장입물이 다리를 이뤄 연속 하강하지 못하는 현상이다",
+   "v": "ok",
+   "why": "정의와 일치(bridging)",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "슬립은 행잉이 무너져 장입물이 급강하하는 현상이다",
+   "v": "ok",
+   "why": "아래 공동으로 무너지는 현상으로 정의",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "가스 저항이 장입물 유효 중량을 넘으면 행잉이 생긴다",
+   "v": "ok",
+   "why": "유체역학 관점 설명과 일치",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-350/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "상부 원인에 탄소 석출(2CO = CO2 + C)과 알칼리 증기 응축을 포함",
+   "v": "fix",
+   "was": "상부 원인에 빠져 있었음",
+   "why": "상부 행잉의 주된 원인으로 두 가지를 듦",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "탄소 석출에 의한 공극 막힘은 약 500℃에서 가장 심하다",
+   "v": "ok",
+   "why": "실험에서 500℃일 때 통기성 저하가 가장 컸음",
+   "url": "https://www.jstage.jst.go.jp/article/isijintoverseas/4/1/4_26/_pdf",
+   "src": "Tetsu-to-Hagané Overseas (J-STAGE)"
+  },
+  {
+   "claim": "행잉 시 노정압은 저하, 노정온도는 초기 상승 후 장기화되면 저하",
+   "v": "fix",
+   "was": "노정온도 상승만(또는 노정압 변동)",
+   "why": "징후 목록에 노정압 저하, 온도는 초기 상승 뒤 저하로 나옴",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-350/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "행잉 시 송풍압↑·풍량↓·장입물 하강 정지",
+   "v": "ok",
+   "why": "징후 목록과 일치",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-350/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "노열·RAFT 과대는 융착대를 높여 행잉을 부른다",
+   "v": "ok",
+   "why": "노열 상승 시 융착대가 높아져 행잉에 이른다고 서술",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/advpub/0/advpub_ISIJINT-2023-350/_pdf",
+   "src": "ISIJ International (J-STAGE)"
+  },
+  {
+   "claim": "응급조치는 송풍온도와 송풍압을 낮추는 것",
+   "v": "ok",
+   "why": "복구 조치로 명시됨",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "슬립은 예열 안 된 장입물을 떨어뜨려 노냉을 부른다",
+   "v": "ok",
+   "why": "열적으로 준비 안 된 장입물이 떨어져 노가 식는다고 서술",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "슬립 시 가스가 치솟아 블리더가 열리고 노정 설비가 손상될 수 있다",
+   "v": "ok",
+   "why": "본문 서술과 일치",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "강제 슬립은 출선으로 노상을 비운 뒤 실시",
+   "v": "fix",
+   "was": "시점 조건이 없었음",
+   "why": "큰 슬립이 예상되므로 출선 후에만 하도록 명시",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "Ergun식: 공극률↓·유속↑이면 ΔP 급증",
+   "v": "ok",
+   "why": "식의 (1−ε)²/ε³ 항으로 확인",
+   "url": "https://en.wikipedia.org/wiki/Ergun_equation",
+   "src": "Wikipedia (영문)"
+  },
+  {
+   "claim": "플러딩: 가스·액 유량이 크면 용철·슬래그가 내려가지 못한다",
+   "v": "ok",
+   "why": "보시에서 가스·액 증가 시 액 하강이 막힌다고 서술",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "노벽 부착물은 단면을 줄이고 행잉·슬립을 부른다",
+   "v": "ok",
+   "why": "단면 감소와 행잉·슬립 조장을 서술",
+   "url": "https://www.ispatguru.com/irregularities-in-blast-furnace-during-operation/",
+   "src": "IspatGuru"
+  },
+  {
+   "claim": "슬립 후 용선 Si↓·S↑ 및 노정가스 CO2 급감",
+   "v": "open",
+   "why": "공개 자료에서 근거를 찾지 못함 — 교재 대조 필요"
+  }
+ ]
+}

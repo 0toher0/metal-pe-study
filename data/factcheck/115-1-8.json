@@ -1,0 +1,61 @@
+{
+ "id": "115-1-8",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "산소부화는 버너와 산소 취입으로 화학열을 보태는 조업",
+   "v": "ok",
+   "why": "측벽 산소-연료 버너와 용탕 산소 취입을 전기로 산소부화로 설명",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies"
+  },
+  {
+   "claim": "전기로 에너지 중 화학반응 기여는 최대 약 40%",
+   "v": "fix",
+   "was": "상당 부분이라고만 표시",
+   "why": "화학반응이 전체 에너지 수지의 최대 40%까지 기여한다고 명시",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/52/3/52_3_413/_pdf",
+   "src": "Modeling and Validation of an Electric Arc Furnace: Part 2, Thermo-chemistry"
+  },
+  {
+   "claim": "제강시간이 약 3~6분 줄어든 사례가 있다",
+   "v": "fix",
+   "was": "단축된다고만 표시",
+   "why": "산소부화로 사이클 3~6분 단축이라고 나옴",
+   "url": "https://teriin.org/files/Energy-Efficiency-options-in-Electric-Arc-Furnaces-Best-Practices-and-Technologies.pdf",
+   "src": "Energy Efficiency Options in Electric Arc Furnaces: Best Practices and Technologies"
+  },
+  {
+   "claim": "버너와 랜스는 냉점을 없애고 스크랩을 절단한다",
+   "v": "ok",
+   "why": "예열·절단·냉점 제거에 쓰인다고 설명",
+   "url": "https://www.mdpi.com/2227-9717/8/10/1202",
+   "src": "Improvement of Energy Efficiency and Productivity in an EAF through the Modification of Side-Wall Injector Systems"
+  },
+  {
+   "claim": "CO 기포가 [N]·[H]를 함께 빼낸다",
+   "v": "ok",
+   "why": "탈탄으로 생긴 CO와 함께 N2·H2가 씻겨 나간다고 설명",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "Steelmaking in Electric Arc Furnace"
+  },
+  {
+   "claim": "산소를 불면 Fe 일부가 FeO로 산화해 슬래그로 간다",
+   "v": "ok",
+   "why": "산소 취입에서 철 일부가 FeO가 되어 슬래그로 간다고 설명",
+   "url": "https://www.ispatguru.com/steelmaking-in-electric-arc-furnace/",
+   "src": "Steelmaking in Electric Arc Furnace"
+  },
+  {
+   "claim": "C·CO·Si·Fe 산화 반응식의 계수",
+   "v": "ok",
+   "why": "양변 원자 수 일치",
+   "calc": "C+½O2=CO; CO+½O2=CO2; Si+O2=SiO2; Fe+½O2=FeO"
+  },
+  {
+   "claim": "과잉 산소는 전극 산화 소모를 늘린다",
+   "v": "open",
+   "why": "이번에 연 자료에서 산소량과 전극 산화의 관계를 직접 확인하지 못함"
+  }
+ ]
+}

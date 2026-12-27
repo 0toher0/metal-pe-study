@@ -1,0 +1,105 @@
+{
+ "id": "97-3-6",
+ "checked": "2026-12-27",
+ "items": [
+  {
+   "claim": "용해도는 분압의 제곱근에 비례: [H]=K_H√P_H2",
+   "v": "ok",
+   "why": "이원자 기체의 용해도가 분압의 제곱근에 비례한다고 정의",
+   "url": "https://en.wikipedia.org/wiki/Sieverts%27_law",
+   "src": "Wikipedia — Sieverts's law"
+  },
+  {
+   "claim": "1,600℃, 1기압 수소에서 [H] 약 25~27 ppm, 약 1 torr에서 약 1 ppm",
+   "v": "ok",
+   "why": "진공 자료 표에 1000 mbar 25.8 ppm, 1 mbar 0.81 ppm",
+   "url": "https://koreascience.or.kr/article/JAKO201510254116731.pdf",
+   "src": "Steel Degassing에 사용되는 진공 기술 (2015, 진공 이야기, 무료 PDF)",
+   "calc": "25×√(1/760)=0.91 ppm"
+  },
+  {
+   "claim": "1,600℃ 부근 액체철의 질소 용해도 약 440~450 ppm",
+   "v": "ok",
+   "why": "강의 자료에 액체철의 최대 질소 용해도 450 ppm",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture25/25_2.htm",
+   "src": "Steelmaking Lecture 25: Principles of degassing 서론 (NPTEL)"
+  },
+  {
+   "claim": "실조업에서 [H]는 통상 2 ppm 이하로 낮아진다",
+   "v": "ok",
+   "why": "4~6 ppm에서 2 ppm 아래로 줄인다고 설명",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture26/26_3.htm",
+   "src": "Steelmaking Lecture 26: Ladle degassing (NPTEL)"
+  },
+  {
+   "claim": "[O] 500 ppm의 평형 P_O2는 약 3×10⁻¹⁰ atm",
+   "v": "fix",
+   "was": "수백 ppm에서 약 10⁻⁹~10⁻¹⁰ atm",
+   "why": "수백 ppm을 넣어 계산하면 10⁻¹¹~10⁻¹⁰대이고 10⁻⁹에는 800 ppm 이상 필요",
+   "url": "https://www.jstage.jst.go.jp/article/isijinternational/45/1/45_1_12/_pdf",
+   "src": "The Effect of Na2O and Al2O3 on Dephosphorization of Molten Steel (2005, ISIJ International, 무료 PDF)",
+   "calc": "K=exp((117110+3.39×1873)/(8.314×1873))=2774, P=(0.05/2774)²=3.2e-10"
+  },
+  {
+   "claim": "Sieverts 법칙은 산소에도 성립하나 평형 P_O2가 너무 낮아 O2로 못 빠진다",
+   "v": "fix",
+   "was": "Sieverts 법칙은 이원자 가스+분압 저하에만 유효해 산소에는 안 맞는 듯한 표현",
+   "why": "산소도 이 법칙을 따르는 이원자 기체의 예로 나옴",
+   "url": "https://en.wikipedia.org/wiki/Sieverts%27_law",
+   "src": "Wikipedia — Sieverts's law"
+  },
+  {
+   "claim": "용존 산소는 O2 분자로 제거할 수 없다",
+   "v": "ok",
+   "why": "강의 자료에 분자 산소로는 제거할 수 없다고 명시",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture25/25_2.htm",
+   "src": "Steelmaking Lecture 25: Principles of degassing 서론 (NPTEL)"
+  },
+  {
+   "claim": "고진공에서 C는 Al보다 강한 탈산제가 될 수 있으나 실제로는 여러 제약을 받는다",
+   "v": "fix",
+   "was": "진공 중 C의 탈산력 언급 없음",
+   "why": "논문이 고진공에서 탄소가 알루미늄보다 강한 탈산제라고 보고",
+   "url": "https://mdpi-res.com/d_attachment/metals/metals-09-00812/article_deploy/metals-09-00812.pdf?version=1563972170",
+   "src": "The Research of Low-Oxygen Control and Oxygen Behavior during RH Process in Silicon-Deoxidization Bearing Steel (2019, Metals, 무료 PDF)"
+  },
+  {
+   "claim": "탈질률은 통상 20% 미만이라는 보고가 있다",
+   "v": "fix",
+   "was": "실제 제거율은 수소보다 낮다고만 적음",
+   "why": "보고서에 구체적 제거율이 나옴",
+   "url": "https://www.energy.gov/sites/prod/files/2013/11/f4/casting_ops.pdf",
+   "src": "Hydrogen and Nitrogen Control in Ladle and Casting Operations (미국 에너지부 보고서, 무료 PDF)"
+  },
+  {
+   "claim": "용강의 O·S는 표면활성 원소라 질소 반응을 늦춘다",
+   "v": "ok",
+   "why": "산소와 황이 표면활성으로 질소 반응 속도를 늦춘다고 설명",
+   "url": "https://www.energy.gov/sites/prod/files/2013/11/f4/casting_ops.pdf",
+   "src": "Hydrogen and Nitrogen Control in Ladle and Casting Operations (미국 에너지부 보고서, 무료 PDF)"
+  },
+  {
+   "claim": "용강 1 m의 정수압은 약 0.7 atm",
+   "v": "ok",
+   "why": "밀도 7,000 kg/m³로 계산",
+   "calc": "7000×9.81×1/101325=0.68 atm"
+  },
+  {
+   "claim": "C·Si는 [H]·[N] 용해도를 낮추고 Cr은 [N] 용해도를 높인다",
+   "v": "ok",
+   "why": "상호작용계수가 C·Si는 양, 질소에 대한 Cr은 음으로 제시됨",
+   "url": "https://archive.nptel.ac.in/content/storage2/courses/113104059/lecture25/25_4.htm",
+   "src": "Steelmaking Lecture 25: 진공도별 [H] 계산 (NPTEL)"
+  },
+  {
+   "claim": "Ti·V·Mn이 [N] 용해도를 높인다",
+   "v": "open",
+   "why": "이번에 연 본문에서 수치를 확인하지 못함 — 교재 대조 필요"
+  },
+  {
+   "claim": "탈질 반응은 [N]에 대해 2차 반응이다",
+   "v": "open",
+   "why": "관련 논문 페이지가 열리지 않아 본문을 확인하지 못함 — 교재 대조 필요"
+  }
+ ]
+}
