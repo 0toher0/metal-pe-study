@@ -2,6 +2,7 @@
 
 실행: python -E -P scripts/build_app.py
 """
+import hashlib
 import json
 import re
 import sys
@@ -81,6 +82,20 @@ def main():
             m = json.loads(f.read_text(encoding="utf-8"))
             memory[m["id"]] = m
     questions = read("questions.json")
+    # 강의 대본·팩트체크 근거는 문항별 파일(docs/q/<id>.json)로 나눠 필요할 때만 받는다
+    pages = ROOT / "docs"
+    (pages / "q").mkdir(parents=True, exist_ok=True)
+    fc, qv = {}, {}
+    for i in answers:
+        lf, cf = DATA / "lecture" / f"{i}.json", DATA / "factcheck" / f"{i}.json"
+        lec = json.loads(lf.read_text(encoding="utf-8")) if lf.exists() else {"segs": []}
+        chk = json.loads(cf.read_text(encoding="utf-8")) if cf.exists() else {"items": [], "checked": ""}
+        if chk["items"]:
+            n = [sum(x["v"] == v for x in chk["items"]) for v in ("ok", "fix", "open")]
+            fc[i] = n + [chk["checked"]]
+        t = json.dumps({"segs": lec["segs"], "items": chk["items"], "checked": chk["checked"]}, ensure_ascii=False, separators=(",", ":"))
+        qv[i] = hashlib.sha1(t.encode()).hexdigest()[:8]
+        (pages / "q" / f"{i}.json").write_text(t, encoding="utf-8")
     bundle = {
         "questions": questions,
         "topics": read("topics.json"),
@@ -90,6 +105,9 @@ def main():
         "answers": answers,
         "memory": memory,
         "related": related(questions, answers),
+        "audio": read("audio.json") if (DATA / "audio.json").exists() else {},
+        "fc": fc,
+        "qv": qv,
     }
     js = "window.DATA = " + json.dumps(bundle, ensure_ascii=False, separators=(",", ":")) + ";\n"
     js = js.replace("</", "<\\/")
@@ -100,11 +118,13 @@ def main():
     assert tag in html
     out = ROOT / "dist"
     out.mkdir(exist_ok=True)
-    (out / "index.html").write_text(html.replace(tag, "<script>" + js + "</script>"), encoding="utf-8")
+    lecjs = (ROOT / "app" / "lecture.js").read_text(encoding="utf-8")
+    ltag = '<script src="lecture.js"></script>'
+    assert ltag in html
+    (out / "index.html").write_text(html.replace(tag, "<script>" + js + "</script>").replace(ltag, "<script>" + lecjs + "</script>"), encoding="utf-8")
 
     # GitHub Pages 배포용(docs/) — index.html + data.js 분리 그대로
-    pages = ROOT / "docs"
-    pages.mkdir(exist_ok=True)
+    (pages / "lecture.js").write_text(lecjs, encoding="utf-8")
     (pages / "index.html").write_text(html, encoding="utf-8")
     (pages / "data.js").write_text(js, encoding="utf-8")
     (pages / ".nojekyll").write_text("", encoding="utf-8")

@@ -10,3 +10,6 @@ raw/*.xlsx
 
 # wrangler 로컬 캐시(계정 정보) — 올리지 않는다
 worker/.wrangler/
+
+# 출처 본문 캐시·음성 작업 파일 — 올리지 않는다
+_cache/
